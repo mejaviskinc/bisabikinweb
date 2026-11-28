@@ -16,5 +16,7 @@
       "imageBrief": "Photorealistic Indonesian small-business owner and logistics coordinator reviewing product data on a tablet at a clean export warehouse, with packaged goods, shelves and a container port in the distance. Generic digital trade readiness and logistics, not an actual government meeting or named company, no official insignia, logos or readable text."
     }
   ],
-  "notes": "Only non-news drafts are included. News drafts require licensed journalistic photography or remain without a cover."
+  "notes": "Only non-news drafts are included. News drafts require licensed journalistic photography or remain without a cover.",
+  "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
+  "note": "Retry cover generation after expanding the editorial SEO regression test to include the five new drafts. News images remain excluded."
 }
