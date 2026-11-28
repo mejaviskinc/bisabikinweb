@@ -25,7 +25,7 @@
       "id": "2026-11-28-digitalisasi-umkm-pasar-asean",
       "category": "Digitalisasi & Website",
       "topic": "Investasi digital perlu menghasilkan nilai ekonomi dan pekerjaan",
-      "summary": "Komdigi pada 26 November 2026 memuat arahan agar investasi digital tidak hanya mengejar efisiensi biaya, tetapi juga nilai tambah industri dan pekerjaan. Sumber Kemenko Perekonomian 24 November tentang kolaborasi platform ASEAN belum dipakai karena halaman sumber timeout.",
+      "summary": "Komdigi pada 26 November menekankan investasi digital yang menghasilkan nilai tambah dan pekerjaan. Kemenko Perekonomian pada 24 November menambahkan konteks pasar: Indonesia disebut menyumbang hampir 40% ekonomi digital ASEAN, sementara DEFA berpotensi mendorong ekonomi digital kawasan dari USD1 triliun menjadi USD2 triliun pada 2030. Angka DEFA adalah potensi, bukan realisasi.",
       "event_date": "2026-11-25",
       "source_published_at": "2026-11-26",
       "researched_at": "2026-11-28T11:33:26+07:00",
@@ -42,6 +42,24 @@
           "source_urls": [
             "https://portal.komdigi.go.id/kanal-publik/berita-kini/10747"
           ]
+        },
+        {
+          "claim": "Kemenko Perekonomian pada 24 November 2026 menyebut Indonesia menyumbang hampir 40% pasar ekonomi digital ASEAN; pemerintah mendorong UMKM memanfaatkan pasar regional dan tidak hanya menjadi konsumen.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean"
+          ]
+        },
+        {
+          "claim": "Siaran pers Kemenko menyebut ASEAN Digital Economy Framework Agreement (DEFA) ditandatangani di Manila pada 14 November 2026 dan berpotensi meningkatkan nilai ekonomi digital ASEAN dari USD1 triliun menjadi USD2 triliun pada 2030; angka tersebut adalah potensi, bukan realisasi.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean"
+          ]
+        },
+        {
+          "claim": "Kemenko mendorong pemanfaatan AI untuk membantu visibilitas produk pada sistem rekomendasi platform, serta pembinaan UMKM terkait literasi keuangan, legalitas, standar produk, dan peluang ekspor.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean"
+          ]
         }
       ],
       "sources": [
@@ -49,15 +67,20 @@
           "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10747",
           "publisher": "Kementerian Komunikasi dan Digital",
           "accessed_at": "2026-11-28T11:33:26+07:00"
+        },
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-28T21:26:20+07:00"
         }
       ],
       "practical_impact": "Pelaku usaha dapat menilai investasi digital melalui dampak pada penjualan, layanan, produktivitas, kompetensi, dan pekerjaan, bukan sekadar pengurangan biaya.",
-      "content_angle": "Pantau langkah konkret pemerintah dan industri; hindari artikel generik yang mengulang konten digitalisasi dan website yang sudah ada.",
+      "content_angle": "Analisis kesiapan UMKM memasuki pasar digital ASEAN: visibilitas produk, katalog multibahasa, legalitas, standar, layanan lintas negara, dan proses order; hindari klaim bahwa DEFA otomatis menghasilkan penjualan.",
       "keyword_intent": "investasi digital UMKM nilai ekonomi; AI talenta digital Indonesia",
       "editorial_status": "verified",
       "content_status": "research_only",
       "published_url": null,
-      "recheck_after": "2026-11-29"
+      "recheck_after": "2026-12-01"
     },
     {
       "id": "2026-11-28-furniture-kayu-no-update",
@@ -879,9 +902,9 @@
       "id": "2026-11-28-cepa-proyeksi-ekspor",
       "category": "Tren & Analisis Pasar",
       "topic": "I-EU CEPA, konsentrasi pasar ekspor Indonesia, dan kesiapan eksportir",
-      "summary": "Kemendag memproyeksikan tambahan ekspor USD 3,82–5,78 miliar per tahun selama lima tahun; pada 27 November pemerintah juga menyebut 57% ekspor Indonesia ke UE pada 2025 terkonsentrasi di Belanda, Italia, dan Jerman. Ratifikasi dan regulasi pendukung masih diproses.",
+      "summary": "Kemendag memproyeksikan tambahan ekspor USD3,82–5,78 miliar per tahun selama lima tahun. Kemenko pada 28 November menyebut potensi pasar bersama sekitar 730 juta penduduk dan target perdagangan USD40 miliar menjadi USD60 miliar dalam tiga tahun. Waktu penerapan tetap bergantung pada prosedur ratifikasi: Kemenko menyebut harapan 1 Januari 2027, sementara Komisi Eropa menyebut penerapan sementara kemungkinan awal 2027 setelah prosedur internal selesai.",
       "event_date": "2026-11-27",
-      "source_published_at": "2026-11-27",
+      "source_published_at": "2026-11-28",
       "researched_at": "2026-11-28T11:33:26+07:00",
       "geography": "Indonesia dan Uni Eropa",
       "facts": [
@@ -908,6 +931,24 @@
           "source_urls": [
             "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara"
           ]
+        },
+        {
+          "claim": "Siaran pers Kemenko Perekonomian 28 November 2026 menyebut potensi pasar bersama Indonesia–Uni Eropa sekitar 730 juta penduduk dan menyampaikan target peningkatan nilai perdagangan dari USD40 miliar menjadi USD60 miliar dalam tiga tahun; ini merupakan target pemerintah, bukan capaian yang sudah terjadi.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Dalam siaran pers 28 November, Kemenko menyebut fasilitas GSP Indonesia dijadwalkan berakhir pada penghujung 2026 dan implementasi IEU-CEPA mulai 1 Januari 2027 diharapkan menjaga kesinambungan akses pasar.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Halaman resmi Komisi Eropa yang ditinjau 24 November 2026 menyatakan perjanjian memerlukan persetujuan Parlemen Eropa dan ratifikasi domestik Indonesia; penerapan sementara diperkirakan pada awal 2027 setelah prosedur internal selesai, sehingga tanggal 1 Januari bukan kepastian tanpa penyelesaian prosedur.",
+          "source_urls": [
+            "https://commission.europa.eu/topics/trade/eu-indonesia-trade-agreement_en"
+          ]
         }
       ],
       "sources": [
@@ -920,15 +961,25 @@
           "url": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
           "publisher": "Kementerian Perdagangan RI",
           "accessed_at": "2026-11-28T11:33:26+07:00"
+        },
+        {
+          "url": "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-ieu-cepa",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-28T21:26:20+07:00"
+        },
+        {
+          "url": "https://commission.europa.eu/topics/trade/eu-indonesia-trade-agreement_en",
+          "publisher": "European Commission, DG Trade",
+          "accessed_at": "2026-11-28T21:26:20+07:00"
         }
       ],
       "practical_impact": "Eksportir perlu memetakan kode HS, aturan asal barang, skenario biaya sebelum dan sesudah implementasi, serta peluang negara UE selain tiga pasar utama.",
-      "content_angle": "Analisis kesiapan produk dan diversifikasi pasar sebelum I-EU CEPA berlaku; tidak mengulang berita penandatanganan.",
+      "content_angle": "Perbarui analisis kesiapan eksportir dengan pemisahan yang tegas antara proyeksi ekspor, target perdagangan, status ratifikasi, dan tanggal penerapan sementara.",
       "keyword_intent": "persiapan eksportir Indonesia I-EU CEPA; aturan asal barang Uni Eropa; pasar ekspor Uni Eropa",
-      "editorial_status": "verified",
+      "editorial_status": "needs_verification",
       "content_status": "drafted",
       "published_url": null,
-      "recheck_after": "2026-11-29",
+      "recheck_after": "2026-12-01",
       "draft": {
         "title": "I-EU CEPA: Apa yang Perlu Disiapkan Eksportir Indonesia?",
         "seo_title": "I-EU CEPA: Persiapan Eksportir Indonesia ke Pasar Eropa",
@@ -969,7 +1020,11 @@
       "cms_article_id": "persiapan-eksportir-indonesia-ieu-cepa",
       "seo_title": "I-EU CEPA: Persiapan Eksportir Indonesia",
       "seo_description": "Pahami aturan asal barang, kode HS, mutu, dokumen, dan skenario biaya sebelum tarif preferensi I-EU CEPA mulai berlaku.",
-      "seo_metadata_status": "prepared_in_research_archive"
+      "seo_metadata_status": "prepared_in_research_archive",
+      "fact_check_flags": [
+        "Periksa kembali kalimat GSP: Kemenko 28 November menyebut berakhir pada penghujung 2026; Komisi Eropa menyebut penerapan sementara perjanjian kemungkinan awal 2027 setelah persetujuan dan ratifikasi. Jangan menyajikan 1 Januari 2027 sebagai tanggal pasti.",
+        "Target perdagangan USD40 miliar menjadi USD60 miliar dalam tiga tahun adalah target yang disampaikan pemerintah, bukan proyeksi independen atau realisasi."
+      ]
     },
     {
       "id": "2026-11-28-kendali-ekspor-chip-ai-as-ke-indonesia",
@@ -1119,9 +1174,53 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-11-29"
+    },
+    {
+      "id": "2026-11-28-regulasi-ceisa4-dokap-pkb",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Sosialisasi rencana blokir mandatori Dokap dan PKB pada CEISA 4.0 untuk importir dan PPJK",
+      "summary": "Bea Cukai Tanjung Emas pada 26 November 2026 menyosialisasikan rencana penerapan blokir atas keterlambatan Dokumen Pelengkap Pabean (Dokap) dan Pemberitahuan Kesiapan Barang (PKB) pada BC 2.0. Sosialisasi ini bukan pengumuman tanggal efektif aturan baru; kewajiban tenggat yang dirujuk bersumber dari PER-2/BC/2023.",
+      "event_date": "2026-11-24",
+      "source_published_at": "2026-11-26",
+      "researched_at": "2026-11-28T21:26:20+07:00",
+      "geography": "Pelabuhan Tanjung Emas, Semarang, Indonesia",
+      "facts": [
+        {
+          "claim": "Bea Cukai Tanjung Emas menggelar sosialisasi daring pada 24 November 2026 tentang rencana penerapan blokir atas keterlambatan Dokap dan PKB pada BC 2.0; siaran dipublikasikan 26 November 2026.",
+          "source_urls": [
+            "https://tanjungemas.beacukai.go.id/berita/cegah-keterlambatan-bea-cukai-tanjung-emas-sosialisasikan-rencana-mandatori-blokir-dokap-dan-pkb-di-ceisa-4.0"
+          ]
+        },
+        {
+          "claim": "Materi yang merujuk PER-2/BC/2023 menyebut Dokap dan PKB wajib disampaikan paling lambat pukul 12.00 pada hari berikutnya untuk kantor pelayanan 24/7, atau hari kerja berikutnya untuk kantor non-24/7 setelah respons SPJM/NPD terbit. Jika terlambat, layanan pengajuan PIB berikutnya dapat terblokir sampai kewajiban dipenuhi.",
+          "source_urls": [
+            "https://tanjungemas.beacukai.go.id/berita/cegah-keterlambatan-bea-cukai-tanjung-emas-sosialisasikan-rencana-mandatori-blokir-dokap-dan-pkb-di-ceisa-4.0"
+          ]
+        },
+        {
+          "claim": "Bea Cukai menjelaskan blokir dibuka otomatis setelah Dokap diunggah melalui CEISA 4.0 atau PKB diserahkan; tanggal mulai penerapan mandatori tidak disebutkan dalam siaran yang diperiksa.",
+          "source_urls": [
+            "https://tanjungemas.beacukai.go.id/berita/cegah-keterlambatan-bea-cukai-tanjung-emas-sosialisasikan-rencana-mandatori-blokir-dokap-dan-pkb-di-ceisa-4.0"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tanjungemas.beacukai.go.id/berita/cegah-keterlambatan-bea-cukai-tanjung-emas-sosialisasikan-rencana-mandatori-blokir-dokap-dan-pkb-di-ceisa-4.0",
+          "publisher": "Direktorat Jenderal Bea dan Cukai, KPPBC TMP Tanjung Emas",
+          "accessed_at": "2026-11-28T21:26:20+07:00"
+        }
+      ],
+      "practical_impact": "Importir dan PPJK perlu menyiapkan pemilik proses, pengingat tenggat SPJM/NPD, serta bukti unggah Dokap atau penyerahan PKB. Ini relevan untuk kepatuhan impor, bukan perubahan tarif ekspor.",
+      "content_angle": "Kandidat panduan kepatuhan logistik kepabeanan; jangan menulis seolah-olah aturan baru sudah efektif sebelum tanggal penerapan diumumkan.",
+      "keyword_intent": "batas waktu Dokap PKB CEISA 4.0; blokir PIB importir PPJK",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
     }
   ],
-  "notes": "Pemeriksaan 15 klaster selesai pada 28 November 2026 dengan pembacaan arsip 21–27 November. Empat artikel disimpan sebagai draft CMS: I-EU CEPA, peluang perikanan haji/umrah, ekspor manufaktur/IKM, dan berita ekspor kayu manis Jambi. Tidak ada artikel yang dipublikasikan. Riset digitalisasi, furniture/kayu, kakao/cokelat, kopi, manajemen risiko, rempah, dan pengawasan perikanan diperbarui dari sumber primer 22–27 November; beberapa disimpan research-only karena tumpang tindih dengan konten CMS atau belum cukup berbeda. Foto berizin belum tersedia; keempat draft tetap tanpa cover image. Sumber Kemenko Perekonomian tentang kolaborasi platform digital ASEAN mengalami timeout, sehingga tidak digunakan sebagai dasar fakta. QA akhir, build, dan deploy publikasi ditahan sampai gambar dan verifikasi editorial selesai. Cover AI seafood dibuat 28 November 2026, disimpan sebagai WebP 720x405 di public-assets/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp, dicatat di CMS draft dan arsip riset. File belum dideploy/terverifikasi live. Cover tiga artikel lain dan QA final masih tertunda. Cover seafood dioptimalkan ulang menjadi WebP 640x360, 22.270 byte; hash SHA-256 9f403efbf0c1bbaaf0ed917fb91712643232c2b5460b39feaa5a4b89bb8c2af1. Blob sebelumnya diganti sebelum deployment. Cover seafood disimpan sebagai WebP 480x270, 10.394 byte, SHA-256 132eedf3e5136d9e16e35843e08d3dc2336868540ce04db552aa774d01061ebc. Dimensi memadai untuk thumbnail 16:9; kualitas visual penuh masih perlu diganti dengan aset resolusi lebih tinggi sebelum artikel dipublikasikan. GitHub Pages build dan deploy run 46113041000 untuk commit 3c0cdce8646948d5e17017fc6d3a54423e2757c3 berhasil; pengujian keamanan, SEO output, dan build lulus. URL live tidak dapat diverifikasi melalui fetch eksternal (internal error), sehingga status dipisahkan sebagai deployed_not_live_verified. Audit kanal media terpisah: public.articles=0 dan public.gn_articles=0; media.bisabikinweb.site tidak dapat diverifikasi lewat fetch eksternal (internal error). Primary CMS audit on 28 November 2026 at 13:33 WIB: public.bbweb_articles contains 80 published active rows and 10 inactive drafts; four drafts were created today (the four listed in the archive). The legacy public.articles and public.gn_articles tables are empty; this does not mean the main editorial CMS is empty. The seafood AI illustration is committed at public-assets/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp and linked from its CMS draft, but the current asset is only 480x270 (10,394 bytes); retain draft status until a higher-resolution image is available. The public URL could not be independently verified because external fetch returned an internal error. Cover-generation workflow audit: run 46123337024 failed because test:output ran before build and site-dist did not exist; the workflow also skipped generation because OPENAI_API_KEY was unavailable. The command order has now been corrected; rerun and Pages deployment remain pending. Corrective workflow commit 4c6c2bdecf3e8c19624d2f4a41b7e1021c2f4e7b added the seafood cover map entry and moved test:output after build. Cover workflow run 46124342679 passed tests, production build, and output QA, but image generation remained skipped because OPENAI_API_KEY was unavailable. GitHub Pages deployment run 46124342685 succeeded for that commit. Direct HTTP verification of the custom domain and cover URL still failed in this runtime with DNS resolution error; the existing cover remains 480x270 and publication is still blocked pending a higher-resolution image and final visual QA. Putaran 17:28 WIB: audit ulang CMS utama menemukan 91 artikel, 80 terbit aktif, 11 draft; lima draft dibuat pada 28 November dan nol diterbitkan. Semua 15 klaster sudah tercakup dalam 22 entri arsip; riset baru tidak ditambahkan karena sumber terkini untuk chip AI dan logistik sudah tercatat, sedangkan kandidat lain berpotensi duplikatif. Lima naskah diperiksa ulang: sumber primer dan struktur artikel tersedia; seluruhnya tetap draft sampai QA gambar dan live selesai. Cover seafood WebP 1024x576 (43.918 byte) sudah dikirim ke jalur decode workflow melalui commit 80b6c430a01e3b43da57fdd5d54bd25f7f06060f; status decode dan deployment masih menunggu. Sumber primer yang dicek ulang: Kemendag 24 dan 27 November, Kemenperin 27 November, KKP 27 November, Barantin 26 November, Kemendag logistik 26 November, Komdigi 27 November, dan Federal Register 19 November 2026. Putaran 17:55 WIB: riset primer KKP tentang Global MSP Conference & Expo 2026 (25 November, Nusa Dua) ditambahkan sebagai research_only; peluang investasi mencakup perikanan, akuakultur, pariwisata, karbon biru, dan industri kelautan. Arsip kini berisi 23 entri unik pada 15 kategori. Audit ulang CMS utama tetap 91 baris: 80 published aktif, 11 draft nonaktif; lima draft dibuat hari ini dan nol diterbitkan. Tabel legacy articles dan gn_articles masing-masing 0 baris. Pemeriksaan repository menunjukkan cover seafood publik saat ini WebP 720x405, 35.040 byte, blob 472e066bc64bde92b3dc1b444e49175a12fd7aa7; permintaan 1024x576 masih berada di staging part1 dan belum terwujud pada aset publik. URL domain utama, cover, dan subdomain media gagal di-resolve dari runtime (curl error 6), sehingga status live tidak terverifikasi. Tidak ada konten keenam dibuat karena batas harian 5/5 sudah penuh.\nPutaran 19:27 WIB: audit ulang CMS utama public.bbweb_articles tetap 91 baris, 80 published aktif, 11 draft nonaktif; lima draft dibuat 28 November dan nol diterbitkan. QA isi menemukan 444–809 kata per naskah, H2/H3 tersedia, dan sumber primer tercatat 1–2 per naskah. editorial_checked_at masih null untuk kelima draft, sehingga final QA belum ditandai. Cover seafood dan logistik memiliki URL serta metadata gambar di CMS; cover manufaktur, I-EU CEPA, dan berita kayu manis belum memiliki cover CMS. Pemeriksaan commit 76a720b hanya menghapus file staging .part1 yang invalid; commit 3432b98 memperbaiki penerusan metadata gambar, bukan menghasilkan cover baru. Satu cover AI orisinal untuk analisis ekspor manufaktur telah dibuat 800x450 WebP dan diunggah sebagai enam part base64 di research/daily/2026-11-28-cover-binaries; request.json diperbarui untuk memicu decode. Status saat audit: file masih staging, belum ada aset publik, belum ada URL CMS yang diubah, dan belum ada bukti workflow decode/deploy selesai. Secret OPENAI_API_KEY tidak diperlukan untuk decode manual ini. Domain bisabikinweb.site dan media.bisabikinweb.site tetap gagal di-resolve dari runtime; akses live belum terverifikasi. Batas harian tetap 5/5; tidak ada artikel keenam atau publikasi baru.\nPutaran 19:30 WIB: manual WebP upload workflow berhasil memproses cover manufaktur. Enam part base64 dikonsumsi/dihapus; commit 99285f0708e47020c8c1ea27a363368bf2759301 menambahkan binary WebP ke public-assets/editorial-covers. Readback GitHub membuktikan RIFF/WEBP, VP8, 800x450, 42.034 byte. Commit 17794ad2e39de6b88b18ca1f7ff5d6baab6232ec menambahkan mapping cover. Workflow mencapai langkah commit setelah npm ci, npm test, npm run build, dan npm run test:output; status deployment Pages/domain belum dapat diverifikasi. CMS cover_image_url sengaja belum diisi dan artikel manufaktur tetap draft karena URL publik belum terverifikasi. Tidak ada artikel baru atau publikasi tambahan.\nPutaran 19:31 WIB: metadata gambar untuk draft manufaktur disimpan ke bbweb_articles (alt, caption Ilustrasi AI, kredit, dan lisensi); cover_image_url tetap kosong sampai URL publik terverifikasi. Readback CMS mengonfirmasi status tetap draft/nonaktif dan editorial_checked_at null. Readback GitHub mengonfirmasi cover WebP tetap ada di repository, cover map memuat slug, dan CNAME repository diperiksa terpisah; custom-domain DNS belum terverifikasi.\nPutaran 20:19 WIB: pemeriksaan delta sumber primer 24 jam menemukan publikasi Kemendag 27 November tentang konsentrasi ekspor ke UE dan sumber Kemenperin 27 November, KKP 27 November, Barantin 26 November, serta Kemendag logistik 26 November; semuanya sudah tercakup pada entri arsip hari ini, sehingga tidak dibuat entri/topik baru. Audit CMS utama: 91 baris, 80 published aktif, 11 draft nonaktif; tepat lima draft dibuat 28 November dan belum ada publikasi baru. Pemeriksaan naskah kelima draft menunjukkan 488–889 kata, struktur H2/H3, internal link dan sumber; berita kayu manis memiliki 5W1H. editorial_checked_at tetap null karena QA visual/live belum lengkap. Source URL I-EU CEPA diperbaiki ke URL kanonis Kemendag ber-prefix /index.php. Cover manufaktur WebP 800x450 sudah committed, mapped, deployment sebelumnya sukses, dan cover_image_url CMS kini diisi; domain publik masih gagal DNS sehingga URL live belum terverifikasi. Perbaikan mergeEditorialPosts menjaga caption, alt, kredit, lisensi, dan sumber gambar milik CMS; regression test ditambahkan. Commit e2a868de77baac70f07f6adf6ed0dd78e9ac824f, a949d8051c5c24a79e37e34fa1ac085bbdb1f764, dan 5e41564f25f70a500c488ee585b9c5a2f6e37e31; workflow build/deploy untuk commit terakhir sedang berjalan saat pencatatan. Staging cover CEPA masih tidak konsisten: hanya part1–part4 tersedia, sementara request.json masih menyebut aset manufaktur; decode tidak dijalankan agar file parsial tidak menjadi WebP rusak. Skema bbweb_articles tidak memiliki kolom penjadwalan per-post, sehingga slot jam tidak diklaim terjadwal.\nPutaran 20:25 WIB: audit CMS mengonfirmasi 91 baris (80 published aktif, 11 draft nonaktif), lima draft hari ini dan nol publikasi. Riset 15 klaster dan delta sumber primer sudah selesai pada 20:19 WIB; tidak ada sumber baru yang layak ditambahkan, sehingga tidak ada topik/entri duplikat. Cover ilustrasi AI orisinal untuk draft analisis I-EU CEPA dibuat sebagai WebP 640x360, 23.888 byte, SHA-256 c3409bb67cedafc0c8f1ae036ed5f265465c179f4d07b418edb342d4589c0514; metadata alt/caption/kredit/lisensi disimpan di CMS. Cover map dan request diperbarui; staging parsial lama dibersihkan. cover_image_url tetap kosong dan editorial_checked_at tetap null karena DNS/domain serta URL publik belum dapat diverifikasi. Tidak ada artikel baru atau publikasi tambahan.\nPutaran 20:53 WIB: delta riset 7 hari menemukan satu siaran pers primer Kemendag 25 November tentang peluang ekspor jasa manajemen fasilitas ke UEA/Teluk melalui Big 5 Global–Future FM 2026. Entri research_only ditambahkan pada kategori Peluang Usaha; business matching 27 November dicatat sebagai agenda yang hasilnya belum terkonfirmasi. ID diperiksa sebelum append agar rerun tidak menggandakan entri. Batas harian tetap lima draft, nol publikasi; tidak dibuat artikel keenam.\nPutaran 20:54 WIB: QA isi CMS menghitung lima draft hari ini pada 499–894 kata, seluruhnya memiliki H2/H3, 1–2 sumber primer, dan 2–3 tautan internal; berita kayu manis memuat 5W1H. editorial_checked_at masih null dan tidak ada publikasi. Pemeriksaan byte WebP menemukan cover I-EU CEPA terpotong (7.500 byte aktual, 23.888 byte diharapkan) dan cover logistik kurang 111 byte (20.121 aktual, 20.232 diharapkan); keduanya tidak boleh lolos QA visual. Cover seafood 720x405 dan manufaktur 800x450 cocok dengan panjang RIFF. Dua replacement AI 16:9 sudah dibuat dan diverifikasi lokal (CEPA 640x360, logistik 800x450), tetapi belum diunggah ke repository; URL CMS tidak diubah. Domain utama, www, dan media tetap gagal resolve di runtime (curl error 6), sehingga live belum terverifikasi.\nPutaran 20:55 WIB: audit menemukan CMS tidak memiliki kolom seo_title/seo_description; build-pages.mjs menurunkan title dari article.title dan meta description dari summary. Upaya awal menempelkan metadata SEO memakai ID CMS pada array riset bertanggal sehingga belum masuk ke lima entri. Pemetaan dikoreksi pada 20:56 WIB menggunakan ID entri riset dan cms_article_id; metadata tetap hanya di arsip, tanpa perubahan backend.\nPutaran 20:56 WIB: lima SEO title dan meta description berhasil dipetakan ke entri riset yang benar dengan cms_article_id untuk masing-masing draft. Readback mengonfirmasi seluruh lima entri memiliki seo_title dan seo_description; field khusus belum tersedia di CMS dan tidak diinjeksi ke build publik.",
+  "notes": "Pemeriksaan 15 klaster selesai pada 28 November 2026 dengan pembacaan arsip 21–27 November. Empat artikel disimpan sebagai draft CMS: I-EU CEPA, peluang perikanan haji/umrah, ekspor manufaktur/IKM, dan berita ekspor kayu manis Jambi. Tidak ada artikel yang dipublikasikan. Riset digitalisasi, furniture/kayu, kakao/cokelat, kopi, manajemen risiko, rempah, dan pengawasan perikanan diperbarui dari sumber primer 22–27 November; beberapa disimpan research-only karena tumpang tindih dengan konten CMS atau belum cukup berbeda. Foto berizin belum tersedia; keempat draft tetap tanpa cover image. Sumber Kemenko Perekonomian tentang kolaborasi platform digital ASEAN mengalami timeout, sehingga tidak digunakan sebagai dasar fakta. QA akhir, build, dan deploy publikasi ditahan sampai gambar dan verifikasi editorial selesai. Cover AI seafood dibuat 28 November 2026, disimpan sebagai WebP 720x405 di public-assets/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp, dicatat di CMS draft dan arsip riset. File belum dideploy/terverifikasi live. Cover tiga artikel lain dan QA final masih tertunda. Cover seafood dioptimalkan ulang menjadi WebP 640x360, 22.270 byte; hash SHA-256 9f403efbf0c1bbaaf0ed917fb91712643232c2b5460b39feaa5a4b89bb8c2af1. Blob sebelumnya diganti sebelum deployment. Cover seafood disimpan sebagai WebP 480x270, 10.394 byte, SHA-256 132eedf3e5136d9e16e35843e08d3dc2336868540ce04db552aa774d01061ebc. Dimensi memadai untuk thumbnail 16:9; kualitas visual penuh masih perlu diganti dengan aset resolusi lebih tinggi sebelum artikel dipublikasikan. GitHub Pages build dan deploy run 46113041000 untuk commit 3c0cdce8646948d5e17017fc6d3a54423e2757c3 berhasil; pengujian keamanan, SEO output, dan build lulus. URL live tidak dapat diverifikasi melalui fetch eksternal (internal error), sehingga status dipisahkan sebagai deployed_not_live_verified. Audit kanal media terpisah: public.articles=0 dan public.gn_articles=0; media.bisabikinweb.site tidak dapat diverifikasi lewat fetch eksternal (internal error). Primary CMS audit on 28 November 2026 at 13:33 WIB: public.bbweb_articles contains 80 published active rows and 10 inactive drafts; four drafts were created today (the four listed in the archive). The legacy public.articles and public.gn_articles tables are empty; this does not mean the main editorial CMS is empty. The seafood AI illustration is committed at public-assets/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp and linked from its CMS draft, but the current asset is only 480x270 (10,394 bytes); retain draft status until a higher-resolution image is available. The public URL could not be independently verified because external fetch returned an internal error. Cover-generation workflow audit: run 46123337024 failed because test:output ran before build and site-dist did not exist; the workflow also skipped generation because OPENAI_API_KEY was unavailable. The command order has now been corrected; rerun and Pages deployment remain pending. Corrective workflow commit 4c6c2bdecf3e8c19624d2f4a41b7e1021c2f4e7b added the seafood cover map entry and moved test:output after build. Cover workflow run 46124342679 passed tests, production build, and output QA, but image generation remained skipped because OPENAI_API_KEY was unavailable. GitHub Pages deployment run 46124342685 succeeded for that commit. Direct HTTP verification of the custom domain and cover URL still failed in this runtime with DNS resolution error; the existing cover remains 480x270 and publication is still blocked pending a higher-resolution image and final visual QA. Putaran 17:28 WIB: audit ulang CMS utama menemukan 91 artikel, 80 terbit aktif, 11 draft; lima draft dibuat pada 28 November dan nol diterbitkan. Semua 15 klaster sudah tercakup dalam 22 entri arsip; riset baru tidak ditambahkan karena sumber terkini untuk chip AI dan logistik sudah tercatat, sedangkan kandidat lain berpotensi duplikatif. Lima naskah diperiksa ulang: sumber primer dan struktur artikel tersedia; seluruhnya tetap draft sampai QA gambar dan live selesai. Cover seafood WebP 1024x576 (43.918 byte) sudah dikirim ke jalur decode workflow melalui commit 80b6c430a01e3b43da57fdd5d54bd25f7f06060f; status decode dan deployment masih menunggu. Sumber primer yang dicek ulang: Kemendag 24 dan 27 November, Kemenperin 27 November, KKP 27 November, Barantin 26 November, Kemendag logistik 26 November, Komdigi 27 November, dan Federal Register 19 November 2026. Putaran 17:55 WIB: riset primer KKP tentang Global MSP Conference & Expo 2026 (25 November, Nusa Dua) ditambahkan sebagai research_only; peluang investasi mencakup perikanan, akuakultur, pariwisata, karbon biru, dan industri kelautan. Arsip kini berisi 23 entri unik pada 15 kategori. Audit ulang CMS utama tetap 91 baris: 80 published aktif, 11 draft nonaktif; lima draft dibuat hari ini dan nol diterbitkan. Tabel legacy articles dan gn_articles masing-masing 0 baris. Pemeriksaan repository menunjukkan cover seafood publik saat ini WebP 720x405, 35.040 byte, blob 472e066bc64bde92b3dc1b444e49175a12fd7aa7; permintaan 1024x576 masih berada di staging part1 dan belum terwujud pada aset publik. URL domain utama, cover, dan subdomain media gagal di-resolve dari runtime (curl error 6), sehingga status live tidak terverifikasi. Tidak ada konten keenam dibuat karena batas harian 5/5 sudah penuh.\nPutaran 19:27 WIB: audit ulang CMS utama public.bbweb_articles tetap 91 baris, 80 published aktif, 11 draft nonaktif; lima draft dibuat 28 November dan nol diterbitkan. QA isi menemukan 444–809 kata per naskah, H2/H3 tersedia, dan sumber primer tercatat 1–2 per naskah. editorial_checked_at masih null untuk kelima draft, sehingga final QA belum ditandai. Cover seafood dan logistik memiliki URL serta metadata gambar di CMS; cover manufaktur, I-EU CEPA, dan berita kayu manis belum memiliki cover CMS. Pemeriksaan commit 76a720b hanya menghapus file staging .part1 yang invalid; commit 3432b98 memperbaiki penerusan metadata gambar, bukan menghasilkan cover baru. Satu cover AI orisinal untuk analisis ekspor manufaktur telah dibuat 800x450 WebP dan diunggah sebagai enam part base64 di research/daily/2026-11-28-cover-binaries; request.json diperbarui untuk memicu decode. Status saat audit: file masih staging, belum ada aset publik, belum ada URL CMS yang diubah, dan belum ada bukti workflow decode/deploy selesai. Secret OPENAI_API_KEY tidak diperlukan untuk decode manual ini. Domain bisabikinweb.site dan media.bisabikinweb.site tetap gagal di-resolve dari runtime; akses live belum terverifikasi. Batas harian tetap 5/5; tidak ada artikel keenam atau publikasi baru.\nPutaran 19:30 WIB: manual WebP upload workflow berhasil memproses cover manufaktur. Enam part base64 dikonsumsi/dihapus; commit 99285f0708e47020c8c1ea27a363368bf2759301 menambahkan binary WebP ke public-assets/editorial-covers. Readback GitHub membuktikan RIFF/WEBP, VP8, 800x450, 42.034 byte. Commit 17794ad2e39de6b88b18ca1f7ff5d6baab6232ec menambahkan mapping cover. Workflow mencapai langkah commit setelah npm ci, npm test, npm run build, dan npm run test:output; status deployment Pages/domain belum dapat diverifikasi. CMS cover_image_url sengaja belum diisi dan artikel manufaktur tetap draft karena URL publik belum terverifikasi. Tidak ada artikel baru atau publikasi tambahan.\nPutaran 19:31 WIB: metadata gambar untuk draft manufaktur disimpan ke bbweb_articles (alt, caption Ilustrasi AI, kredit, dan lisensi); cover_image_url tetap kosong sampai URL publik terverifikasi. Readback CMS mengonfirmasi status tetap draft/nonaktif dan editorial_checked_at null. Readback GitHub mengonfirmasi cover WebP tetap ada di repository, cover map memuat slug, dan CNAME repository diperiksa terpisah; custom-domain DNS belum terverifikasi.\nPutaran 20:19 WIB: pemeriksaan delta sumber primer 24 jam menemukan publikasi Kemendag 27 November tentang konsentrasi ekspor ke UE dan sumber Kemenperin 27 November, KKP 27 November, Barantin 26 November, serta Kemendag logistik 26 November; semuanya sudah tercakup pada entri arsip hari ini, sehingga tidak dibuat entri/topik baru. Audit CMS utama: 91 baris, 80 published aktif, 11 draft nonaktif; tepat lima draft dibuat 28 November dan belum ada publikasi baru. Pemeriksaan naskah kelima draft menunjukkan 488–889 kata, struktur H2/H3, internal link dan sumber; berita kayu manis memiliki 5W1H. editorial_checked_at tetap null karena QA visual/live belum lengkap. Source URL I-EU CEPA diperbaiki ke URL kanonis Kemendag ber-prefix /index.php. Cover manufaktur WebP 800x450 sudah committed, mapped, deployment sebelumnya sukses, dan cover_image_url CMS kini diisi; domain publik masih gagal DNS sehingga URL live belum terverifikasi. Perbaikan mergeEditorialPosts menjaga caption, alt, kredit, lisensi, dan sumber gambar milik CMS; regression test ditambahkan. Commit e2a868de77baac70f07f6adf6ed0dd78e9ac824f, a949d8051c5c24a79e37e34fa1ac085bbdb1f764, dan 5e41564f25f70a500c488ee585b9c5a2f6e37e31; workflow build/deploy untuk commit terakhir sedang berjalan saat pencatatan. Staging cover CEPA masih tidak konsisten: hanya part1–part4 tersedia, sementara request.json masih menyebut aset manufaktur; decode tidak dijalankan agar file parsial tidak menjadi WebP rusak. Skema bbweb_articles tidak memiliki kolom penjadwalan per-post, sehingga slot jam tidak diklaim terjadwal.\nPutaran 20:25 WIB: audit CMS mengonfirmasi 91 baris (80 published aktif, 11 draft nonaktif), lima draft hari ini dan nol publikasi. Riset 15 klaster dan delta sumber primer sudah selesai pada 20:19 WIB; tidak ada sumber baru yang layak ditambahkan, sehingga tidak ada topik/entri duplikat. Cover ilustrasi AI orisinal untuk draft analisis I-EU CEPA dibuat sebagai WebP 640x360, 23.888 byte, SHA-256 c3409bb67cedafc0c8f1ae036ed5f265465c179f4d07b418edb342d4589c0514; metadata alt/caption/kredit/lisensi disimpan di CMS. Cover map dan request diperbarui; staging parsial lama dibersihkan. cover_image_url tetap kosong dan editorial_checked_at tetap null karena DNS/domain serta URL publik belum dapat diverifikasi. Tidak ada artikel baru atau publikasi tambahan.\nPutaran 20:53 WIB: delta riset 7 hari menemukan satu siaran pers primer Kemendag 25 November tentang peluang ekspor jasa manajemen fasilitas ke UEA/Teluk melalui Big 5 Global–Future FM 2026. Entri research_only ditambahkan pada kategori Peluang Usaha; business matching 27 November dicatat sebagai agenda yang hasilnya belum terkonfirmasi. ID diperiksa sebelum append agar rerun tidak menggandakan entri. Batas harian tetap lima draft, nol publikasi; tidak dibuat artikel keenam.\nPutaran 20:54 WIB: QA isi CMS menghitung lima draft hari ini pada 499–894 kata, seluruhnya memiliki H2/H3, 1–2 sumber primer, dan 2–3 tautan internal; berita kayu manis memuat 5W1H. editorial_checked_at masih null dan tidak ada publikasi. Pemeriksaan byte WebP menemukan cover I-EU CEPA terpotong (7.500 byte aktual, 23.888 byte diharapkan) dan cover logistik kurang 111 byte (20.121 aktual, 20.232 diharapkan); keduanya tidak boleh lolos QA visual. Cover seafood 720x405 dan manufaktur 800x450 cocok dengan panjang RIFF. Dua replacement AI 16:9 sudah dibuat dan diverifikasi lokal (CEPA 640x360, logistik 800x450), tetapi belum diunggah ke repository; URL CMS tidak diubah. Domain utama, www, dan media tetap gagal resolve di runtime (curl error 6), sehingga live belum terverifikasi.\nPutaran 20:55 WIB: audit menemukan CMS tidak memiliki kolom seo_title/seo_description; build-pages.mjs menurunkan title dari article.title dan meta description dari summary. Upaya awal menempelkan metadata SEO memakai ID CMS pada array riset bertanggal sehingga belum masuk ke lima entri. Pemetaan dikoreksi pada 20:56 WIB menggunakan ID entri riset dan cms_article_id; metadata tetap hanya di arsip, tanpa perubahan backend.\nPutaran 20:56 WIB: lima SEO title dan meta description berhasil dipetakan ke entri riset yang benar dengan cms_article_id untuk masing-masing draft. Readback mengonfirmasi seluruh lima entri memiliki seo_title dan seo_description; field khusus belum tersedia di CMS dan tidak diinjeksi ke build publik.\nPutaran 21:26 WIB: arsip delta riset diperbarui secara idempoten. Entri Digitalisasi & Website diperkaya dengan siaran pers Kemenko 24 November tentang UMKM, DEFA, dan pasar digital ASEAN; entri IEU-CEPA diperkaya dengan siaran pers Kemenko 28 November dan halaman Komisi Eropa. Ditemukan perbedaan redaksi waktu GSP/penerapan: Kemenko menyebut GSP berakhir pada penghujung 2026 dan berharap implementasi 1 Januari 2027, sedangkan Komisi Eropa menyebut penerapan sementara kemungkinan awal 2027 setelah persetujuan Parlemen Eropa dan ratifikasi Indonesia. Flag fact-check ditambahkan; tidak ada perubahan isi CMS atau publikasi. Entri research_only baru ditambahkan untuk sosialisasi Bea Cukai Tanjung Emas tentang Dokap/PKB CEISA 4.0, dengan catatan bahwa tanggal efektif mandatori belum disebut. Batas harian tetap 5 draft dan 0 publikasi; ID diperiksa sebelum penambahan sehingga rerun tidak menggandakan.",
   "daily_content_limit": 5,
   "daily_draft_count": 5,
   "daily_published_count": 0,
@@ -1357,20 +1456,18 @@
       "cms_cover_image_url_written": false
     }
   },
-  "updated_at": "2026-11-28T20:56:00+07:00",
+  "updated_at": "2026-11-28T21:26:20+07:00",
   "last_delta_check": {
-    "checked_at": "2026-11-28T20:53:27+07:00",
+    "checked_at": "2026-11-28T21:26:20+07:00",
     "window_hours": 168,
-    "result": "new_primary_source_added_research_only",
+    "result": "two_existing_topics_enriched_and_one_new_regulatory_finding; no_new_article_due_daily_limit",
     "source_urls_checked": [
-      "https://www.kemendag.go.id/index.php/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
-      "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun",
-      "https://www.kkp.go.id/news/news-detail/kkp-bidik-peluang-ekspor-produk-perikanan-untuk-konsumsi-jemaah-haji-dan-umrah-OP1g.html",
-      "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak",
-      "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027",
-      "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-buka-peluang-ekspor-jasa-manajemen-fasilitas-ke-pasar-teluk"
+      "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-ieu-cepa",
+      "https://commission.europa.eu/topics/trade/eu-indonesia-trade-agreement_en",
+      "https://www.ekon.go.id/publikasi/detail/7243/perkuat-kolaborasi-dengan-platform-digital-pemerintah-dorong-umkm-jadi-pelaku-utama-ekonomi-digital-pasar-asean",
+      "https://tanjungemas.beacukai.go.id/berita/cegah-keterlambatan-bea-cukai-tanjung-emas-sosialisasikan-rencana-mandatori-blokir-dokap-dan-pkb-di-ceisa-4.0"
     ],
-    "note": "Satu siaran pers primer Kemendag bertanggal 25 November 2026 tentang ekspor jasa manajemen fasilitas ke pasar Teluk ditambahkan sebagai research_only. Business matching 27 November belum diklaim berhasil karena hasilnya belum terkonfirmasi; tidak dibuat artikel baru karena lima draft harian sudah mencapai batas."
+    "note": "Delta check 21:26 WIB: siaran pers Kemenko 28 November memperbarui konteks IEU-CEPA; halaman Komisi Eropa menegaskan penerapan sementara kemungkinan awal 2027 setelah persetujuan dan ratifikasi, sehingga tanggal 1 Januari tidak boleh ditulis sebagai kepastian. Sumber Kemenko 24 November tentang UMKM dan ekonomi digital ASEAN berhasil diverifikasi melalui hasil indeks resmi. Bea Cukai Tanjung Emas 26 November memuat sosialisasi rencana blokir Dokap/PKB berdasarkan PER-2/BC/2023; tanggal efektif mandatori belum disebut. Tidak ada artikel keenam karena lima draft harian sudah memenuhi batas."
   },
   "cms_qa": {
     "checked_at": "2026-11-28T20:54:00+07:00",
