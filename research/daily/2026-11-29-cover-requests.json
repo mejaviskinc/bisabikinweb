@@ -6,17 +6,36 @@
       "title": "Studi Kasus SRG Bantul: Resi Gudang Bantu Petani Menjaga Harga dan Modal",
       "category": "Manajemen Risiko",
       "articleType": "case-study",
-      "imageBrief": "Photorealistic Indonesian agricultural warehouse scene: farmers and a warehouse quality officer inspect soybeans on a sorting table beside sacks, a calibrated scale, drying equipment and storage racks. Generic rural Java warehouse, no identifiable real people, no logos, no readable labels, no staged government event."
+      "imageBrief": "Photorealistic Indonesian agricultural warehouse scene: farmers and a warehouse quality officer inspect soybeans on a sorting table beside sacks, a calibrated scale, drying equipment and storage racks. Generic rural Java warehouse, no identifiable real people, no logos, no readable labels, no staged government event.",
+      "generated_cover": {
+        "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "format": "WebP",
+        "width": 512,
+        "height": 288,
+        "bytes": 18502,
+        "sha256": "177f8031bb565264ff35c0115ac71b08ef3aaac564f24bebfacf7275b75c6af1",
+        "status": "committed_pending_public_url"
+      }
     },
     {
       "id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
       "title": "Perpres 98/2026: Apa Dampak Koordinasi Lima Kementerian bagi UMKM?",
       "category": "Tren & Analisis Pasar",
       "articleType": "analysis",
-      "imageBrief": "Photorealistic Indonesian small-business owner and logistics coordinator reviewing product data on a tablet at a clean export warehouse, with packaged goods, shelves and a container port in the distance. Generic digital trade readiness and logistics, not an actual government meeting or named company, no official insignia, logos or readable text."
+      "imageBrief": "Photorealistic Indonesian small-business owner and logistics coordinator reviewing product data on a tablet at a clean export warehouse, with packaged goods, shelves and a container port in the distance. Generic digital trade readiness and logistics, not an actual government meeting or named company, no official insignia, logos or readable text.",
+      "generated_cover": {
+        "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WebP",
+        "width": 512,
+        "height": 288,
+        "bytes": 18070,
+        "sha256": "4c63f415b9a4c1c29bebb1ed4d148c021acd735a33c644d5d9efafafe9ef5ff6",
+        "status": "committed_pending_public_url"
+      }
     }
   ],
-  "notes": "Only non-news drafts are included. News drafts require licensed journalistic photography or remain without a cover.",
+  "notes": "Two non-news covers were generated directly, converted to WebP 16:9, validated and committed. CMS cover_image_url remains blank until the public URL is verified. News drafts remain without covers pending licensed journalistic photography.",
   "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
-  "note": "Retry cover generation after expanding the editorial SEO regression test to include the five new drafts. News images remain excluded."
+  "note": "Retry cover generation after expanding the editorial SEO regression test to include the five new drafts. News images remain excluded.",
+  "updated_at": "2026-11-29T01:27:49+07:00"
 }

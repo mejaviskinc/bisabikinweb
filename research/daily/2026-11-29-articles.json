@@ -543,6 +543,53 @@
       "related_article_ids": [
         "perpres-98-2026-umkm-digitalisasi-akses-pasar"
       ]
+    },
+    {
+      "id": "2026-11-29-ieu-cepa-market-diversification",
+      "category": "Tren & Analisis Pasar",
+      "topic": "Ekspor Indonesia ke Uni Eropa masih terkonsentrasi pada tiga negara; I-EU CEPA berpotensi membuka 24 pasar anggota lain",
+      "summary": "Kemendag pada 27 November 2026 menyebut 57 persen ekspor Indonesia ke UE pada 2025 terkonsentrasi di Belanda, Italia, dan Jerman. Pemerintah melihat I-EU CEPA sebagai peluang diversifikasi, dengan jadwal penghapusan tarif yang tetap bergantung pada implementasi perjanjian.",
+      "event_date": "2025",
+      "source_published_at": "2026-11-27",
+      "researched_at": "2026-11-29T01:27:49+07:00",
+      "geography": "Indonesia dan Uni Eropa",
+      "facts": [
+        {
+          "claim": "Sekitar 57 persen ekspor Indonesia ke Uni Eropa pada 2025 terkonsentrasi di Belanda, Italia, dan Jerman; Kemendag menyebut peluang untuk menggarap 24 negara anggota UE lainnya.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara"
+          ]
+        },
+        {
+          "claim": "Kemendag menyebut 90,42 persen pos tarif UE direncanakan dihapus saat I-EU CEPA diimplementasikan; 7,92 persen lainnya dihapus bertahap dalam 3–15 tahun. Jadwal ini bukan fasilitas yang sudah dapat digunakan sebelum implementasi.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara"
+          ]
+        },
+        {
+          "claim": "Program UMKM BISA Ekspor mencatat nilai transaksi USD361,61 juta pada Januari–September 2026, dibandingkan USD134 juta sepanjang 2025; angka ini adalah transaksi program, bukan nilai ekspor nasional.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
+          "publisher": "Kementerian Perdagangan Republik Indonesia",
+          "accessed_at": "2026-11-29T01:27:49+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir dapat memetakan buyer di luar Belanda, Italia, dan Jerman, tetapi harus memvalidasi permintaan, standar, logistik, aturan asal barang, dan tanggal implementasi sebelum menawarkan harga berbasis tarif preferensi.",
+      "content_angle": "Tambahan konteks pasar untuk draft I-EU CEPA yang sudah ada; tidak membuat artikel atau URL baru.",
+      "keyword_intent": "ekspor Indonesia ke 24 negara Uni Eropa; diversifikasi pasar ekspor; I-EU CEPA",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "persiapan-eksportir-indonesia-ieu-cepa"
+      ]
     }
   ],
   "qa": {
@@ -583,13 +630,49 @@
     "workflow_result": "success",
     "image_generation": "skipped",
     "reason": "Repository secret OPENAI_API_KEY is not configured; no API call was made and no cover files were committed.",
-    "news_covers": "3 news drafts remain without cover because licensed journalistic photography was not verified."
+    "news_covers": "3 news drafts remain without cover because licensed journalistic photography was not verified.",
+    "generated_covers": [
+      {
+        "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "format": "WebP",
+        "width": 512,
+        "height": 288,
+        "bytes": 18502,
+        "sha256": "177f8031bb565264ff35c0115ac71b08ef3aaac564f24bebfacf7275b75c6af1",
+        "origin": "OpenAI Image Generation",
+        "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
+        "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
+        "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
+        "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
+        "status": "committed_pending_public_url",
+        "public_url_verified": false
+      },
+      {
+        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+        "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WebP",
+        "width": 512,
+        "height": 288,
+        "bytes": 18070,
+        "sha256": "4c63f415b9a4c1c29bebb1ed4d148c021acd735a33c644d5d9efafafe9ef5ff6",
+        "origin": "OpenAI Image Generation",
+        "caption": "Ilustrasi AI — gambaran umum pelaku UMKM meninjau katalog dan proses pengemasan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
+        "alt": "Ilustrasi AI: tiga pelaku usaha kecil meninjau contoh produk, kemasan, dan laptop di ruang kerja pengemasan yang rapi.",
+        "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
+        "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
+        "status": "committed_pending_public_url",
+        "public_url_verified": false
+      }
+    ]
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
     "correction": "Updated tests/editorial-posts.test.mjs to include all ten daily SEO metadata IDs, then retriggered the pages build.",
     "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
-    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles."
+    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles.",
+    "latest_commit_status": "pending",
+    "latest_commit_sha": null
   },
   "deployment": {
     "workflow_run_id": 46171466214,
@@ -599,7 +682,9 @@
     "artifact_id": 15273817289,
     "artifact_size_bytes": 21117916,
     "artifact_sha256": "9eddb2714d5bbd92b2096186e6187421b3e969e41572814c9789cb50e9589553",
-    "live_domain_probe": "https://bisabikinweb.site/ was not accessible from the verification runtime; no live metadata/image claim."
+    "live_domain_probe": "https://bisabikinweb.site/ was not accessible from the verification runtime; no live metadata/image claim.",
+    "latest_status": "pending",
+    "public_domain_verified": false
   },
   "media_audit": {
     "main_cms_rows": 96,
@@ -607,5 +692,40 @@
     "legacy_public_gn_articles_rows": 0,
     "media_subdomain_probe": "https://media.bisabikinweb.site/ was not accessible from the verification runtime.",
     "conclusion": "Legacy tables are empty; independent media subdomain publication could not be verified."
-  }
+  },
+  "research_updates": [
+    {
+      "id": "2026-11-29-ieu-cepa-market-diversification",
+      "reason": "Sumber primer baru tanggal 27 November ditemukan setelah riset awal; menambah konteks diversifikasi pasar UE tanpa membuat artikel duplikat."
+    }
+  ],
+  "run_history": [
+    {
+      "run_id": "2026-11-29T01:27:49+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-11",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-ieu-cepa-market-diversification"
+      ],
+      "generated_non_news_covers": 2,
+      "news_covers_generated": 0,
+      "publication_count": 0,
+      "actions": [
+        "Generated two original AI covers for non-news drafts",
+        "Converted and validated WebP 512x288 16:9 files and RIFF sizes",
+        "Added cover URLs to static cover map but left CMS cover_image_url blank pending public URL verification",
+        "Added one official market-diversification research update to existing CEPA coverage"
+      ],
+      "timestamp": "2026-11-29T01:27:49+07:00"
+    }
+  ]
 }
