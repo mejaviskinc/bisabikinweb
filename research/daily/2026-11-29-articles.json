@@ -13,6 +13,10 @@
     "created_today_wib": 0
   },
   "cms_after_insert": {
+    "total": 96,
+    "published_active": 80,
+    "draft_or_inactive": 16,
+    "created_today_wib": 5,
     "new_drafts": 5,
     "published_new": 0,
     "all_new_content_is_draft": true
@@ -540,5 +544,68 @@
         "perpres-98-2026-umkm-digitalisasi-akses-pasar"
       ]
     }
-  ]
+  ],
+  "qa": {
+    "quality_gate": "5/5 pass",
+    "word_counts": {
+      "campuspreneur-kemendag-ui-akses-ekspor-2026": 487,
+      "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 411,
+      "knmp-katapiang-layanan-perizinan-kusuka-2026": 415,
+      "studi-kasus-srg-bantul-kedelai-modal-petani": 581,
+      "perpres-98-2026-umkm-digitalisasi-akses-pasar": 597
+    },
+    "structure": {
+      "all_have_h1_h2_h3": true,
+      "all_have_at_least_one_h2": true,
+      "all_have_at_least_one_h3": true,
+      "all_have_verified_internal_links": true,
+      "all_have_one_primary_source_url": true
+    },
+    "schema_plan": {
+      "news_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026"
+      ],
+      "blog_posting_ids": [
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ]
+    },
+    "seo_metadata": "5/5 title and meta overrides committed; all titles 49–55 characters and descriptions 127–155 characters.",
+    "editorial_checked_at": null,
+    "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete."
+  },
+  "media_assets": {
+    "non_news_cover_requests": 2,
+    "request_file": "research/daily/2026-11-29-cover-requests.json",
+    "workflow_run_id": 46171265551,
+    "workflow_result": "success",
+    "image_generation": "skipped",
+    "reason": "Repository secret OPENAI_API_KEY is not configured; no API call was made and no cover files were committed.",
+    "news_covers": "3 news drafts remain without cover because licensed journalistic photography was not verified."
+  },
+  "ci": {
+    "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
+    "correction": "Updated tests/editorial-posts.test.mjs to include all ten daily SEO metadata IDs, then retriggered the pages build.",
+    "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
+    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles."
+  },
+  "deployment": {
+    "workflow_run_id": 46171466214,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46171466214",
+    "result": "success",
+    "commit": "4d3b315b509c54ab3100ce03ac5ab62dc19b6e1b",
+    "artifact_id": 15273817289,
+    "artifact_size_bytes": 21117916,
+    "artifact_sha256": "9eddb2714d5bbd92b2096186e6187421b3e969e41572814c9789cb50e9589553",
+    "live_domain_probe": "https://bisabikinweb.site/ was not accessible from the verification runtime; no live metadata/image claim."
+  },
+  "media_audit": {
+    "main_cms_rows": 96,
+    "legacy_public_articles_rows": 0,
+    "legacy_public_gn_articles_rows": 0,
+    "media_subdomain_probe": "https://media.bisabikinweb.site/ was not accessible from the verification runtime.",
+    "conclusion": "Legacy tables are empty; independent media subdomain publication could not be verified."
+  }
 }
