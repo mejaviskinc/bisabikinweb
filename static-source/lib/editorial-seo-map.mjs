@@ -1,5 +1,6 @@
 // Per-article SEO overrides. Applied only when the matching CMS article is published and included in the static build.
 // Keep the visible H1/article headline separate from concise title-tag and search-snippet copy.
+// 29 November 2026: concise metadata for five new editorial drafts.
 export const editorialSeoMap = {
   "persiapan-eksportir-indonesia-ieu-cepa": {
     title: "I-EU CEPA: Persiapan Eksportir Indonesia",
