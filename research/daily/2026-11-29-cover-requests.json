@@ -10,11 +10,13 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9712,
-        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
-        "status": "committed_pending_public_url"
+        "width": 512,
+        "height": 288,
+        "bytes": 16504,
+        "sha256": "4e761bab1fc4a4ae80e1ff44f840d84d18fdddda81868e3d90f5142e876f585d",
+        "status": "committed_pending_public_url",
+        "origin": "OpenAI Image Generation",
+        "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul."
       }
     },
     {
@@ -26,16 +28,18 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9616,
-        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
-        "status": "committed_pending_public_url"
+        "width": 512,
+        "height": 288,
+        "bytes": 13374,
+        "sha256": "7894ed3652f4eee92b38080664db957eafcbc3d4a969301a1c6f7d0ffc9a886d",
+        "status": "committed_pending_public_url",
+        "origin": "OpenAI Image Generation",
+        "caption": "Ilustrasi AI — pelaku usaha dan petugas logistik meninjau dokumen pengiriman di pelabuhan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu."
       }
     }
   ],
-  "notes": "Two original non-news AI illustrations were regenerated after artifact readback found the previous WebP files truncated. Replacement WebP files are valid 16:9 and committed; CMS cover_image_url remains blank until public URL verification. News drafts remain without covers pending licensed journalistic photography.",
+  "notes": "Two original non-news AI illustrations were regenerated from 384x216 to 512x288 (16:9) to improve article-card clarity. WebP files were verified and include EXIF description/software metadata. They are not full-width hero resolution. CMS cover_image_url remains blank until public URL verification. News drafts remain without covers pending licensed journalistic photography.",
   "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
   "note": "Integrity repair run 12: replaced invalid cover binaries, updated cache-busting hashes, and preserved draft-only publication policy.",
-  "updated_at": "2026-11-29T01:54:53+07:00"
+  "updated_at": "2026-11-29T06:29:35+07:00"
 }

@@ -578,11 +578,11 @@
     {
       "id": "2026-11-29-ieu-cepa-market-diversification",
       "category": "Tren & Analisis Pasar",
-      "topic": "Ekspor Indonesia ke Uni Eropa masih terkonsentrasi pada tiga negara; I-EU CEPA berpotensi membuka 24 pasar anggota lain",
-      "summary": "Kemendag pada 27 November 2026 menyebut 57 persen ekspor Indonesia ke UE pada 2025 terkonsentrasi di Belanda, Italia, dan Jerman. Pemerintah melihat I-EU CEPA sebagai peluang diversifikasi, dengan jadwal penghapusan tarif yang tetap bergantung pada implementasi perjanjian.",
+      "topic": "IEU-CEPA dan IPA ditandatangani 21 November 2026; target implementasi 1 Januari 2027 masih bergantung pada proses hukum dan ratifikasi, sementara pemerintah menargetkan perdagangan bilateral USD60 miliar dalam tiga tahun.",
+      "summary": "Kemenko Perekonomian pada 28 November 2026 menyebut target perdagangan Indonesia–Uni Eropa naik dari sekitar USD40 miliar menjadi USD60 miliar dalam tiga tahun. IEU-CEPA telah ditandatangani 21 November, tetapi implementasi mulai 1 Januari 2027 masih bergantung pada legal scrubbing, penyiapan naskah bahasa, dan ratifikasi domestik. GSP dijadwalkan berakhir pada penghujung 2026; pembahasan EUDR tetap terpisah dan pengakuan ISPO/RSPO masih dibahas.",
       "event_date": "2025",
-      "source_published_at": "2026-11-27",
-      "researched_at": "2026-11-29T01:27:49+07:00",
+      "source_published_at": "2026-11-28",
+      "researched_at": "2026-11-29T06:29:35+07:00",
       "geography": "Indonesia dan Uni Eropa",
       "facts": [
         {
@@ -602,6 +602,37 @@
           "source_urls": [
             "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara"
           ]
+        },
+        {
+          "claim": "IEU-CEPA dan Investment Protection Agreement (IPA) ditandatangani Indonesia dan Uni Eropa di Brussels pada 21 November 2026. Kemenko Perekonomian pada 28 November menyebut implementasi mulai 1 Januari 2027 sebagai target/harapan yang masih bergantung pada legal scrubbing, penyiapan naskah bahasa untuk Parlemen Eropa, dan ratifikasi domestik.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
+            "https://www.ekon.go.id/publikasi/detail/7238/indonesia-dan-uni-eropa-resmi-tanda-tangani-ieu-cepa-dan-ipa-perkuat-kerja-sama-perdagangan-dan-investasi-berkelanjutan"
+          ]
+        },
+        {
+          "claim": "Pemerintah menargetkan nilai perdagangan Indonesia–Uni Eropa meningkat dari sekitar USD40 miliar menjadi USD60 miliar dalam tiga tahun; angka tersebut merupakan target pemerintah, bukan realisasi atau jaminan pertumbuhan.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Kemenko Perekonomian menyebut fasilitas Generalized Scheme of Preferences (GSP) Uni Eropa bagi Indonesia dijadwalkan berakhir pada penghujung 2026; kesinambungan akses pasar menjadi salah satu alasan pemerintah mendorong implementasi IEU-CEPA mulai 1 Januari 2027.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Pembahasan European Union Deforestation Regulation (EUDR) disebut terpisah dari IEU-CEPA. Pengakuan standar ISPO/RSPO dalam pemenuhan EUDR masih dibahas dan belum dapat diperlakukan sebagai pengecualian yang telah disahkan.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Peluang akses bahan baku nikel untuk industri baterai dan kendaraan listrik Eropa mencakup nickel pig iron (NPI) dan precursor, tetapi pemerintah menyatakan peluang tersebut perlu disertai kesepakatan investasi yang saling menguntungkan.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
         }
       ],
       "sources": [
@@ -609,15 +640,20 @@
           "url": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
           "publisher": "Kementerian Perdagangan Republik Indonesia",
           "accessed_at": "2026-11-29T01:27:49+07:00"
+        },
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
+          "accessed_at": "2026-11-29T06:29:35+07:00"
         }
       ],
-      "practical_impact": "Eksportir dapat memetakan buyer di luar Belanda, Italia, dan Jerman, tetapi harus memvalidasi permintaan, standar, logistik, aturan asal barang, dan tanggal implementasi sebelum menawarkan harga berbasis tarif preferensi.",
-      "content_angle": "Tambahan konteks pasar untuk draft I-EU CEPA yang sudah ada; tidak membuat artikel atau URL baru.",
+      "practical_impact": "Eksportir perlu memetakan tarif per HS code, aturan asal barang, dokumen asal, standar pasar, dan kesiapan buyer. Jangan memasukkan tarif preferensi IEU-CEPA ke penawaran sebelum tanggal berlaku dan persyaratan produk terkonfirmasi; eksportir sawit juga harus memantau EUDR secara terpisah.",
+      "content_angle": "Pembaruan faktual untuk riset dan artikel terkait persiapan eksportir I-EU CEPA; tidak membuat artikel atau URL baru pada 29 November karena kuota harian sudah penuh.",
       "keyword_intent": "ekspor Indonesia ke 24 negara Uni Eropa; diversifikasi pasar ekspor; I-EU CEPA",
       "editorial_status": "verified",
       "content_status": "research_only",
       "published_url": null,
-      "recheck_after": "2026-11-30",
+      "recheck_after": "2026-12-01",
       "related_article_ids": [
         "persiapan-eksportir-indonesia-ieu-cepa"
       ]
@@ -810,6 +846,96 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-29-dsi-export-price-transparency",
+      "category": "Manajemen Risiko",
+      "topic": "DSI dan transparansi harga ekspor: pencegahan under-invoicing serta margin perdagangan yang tertahan di negara ketiga",
+      "summary": "Kemenko Perekonomian pada 28 November 2026 menjelaskan peran Danantara Sumberdaya Indonesia (DSI) untuk menjaga harga ekspor mengacu pada tolok ukur internasional. Tujuan yang disebut meliputi pencegahan under-invoicing, penghindaran pajak, dan penumpukan margin perdagangan di negara ketiga. Siaran pers belum merinci cakupan komoditas, mekanisme, atau dasar hukum operasionalnya.",
+      "event_date": "2026-11-27",
+      "source_published_at": "2026-11-28",
+      "researched_at": "2026-11-29T06:29:35+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemenko Perekonomian menyebut DSI berperan menjaga harga ekspor agar mengacu pada tolok ukur internasional.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Tujuan yang disebut pemerintah ialah mencegah under-invoicing, penghindaran pajak, dan penumpukan margin perdagangan di negara ketiga; siaran pers ini tidak dengan sendirinya membuktikan adanya kewajiban price-control baru bagi seluruh eksportir.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Cakupan komoditas, benchmark, proses penetapan harga, tata kelola, serta hubungan mekanisme DSI dengan kepabeanan dan perpajakan belum dirinci dalam siaran pers 28 November.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
+          "accessed_at": "2026-11-29T06:29:35+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir sebaiknya menyimpan kontrak, invoice, bukti pembayaran, dokumen pihak berelasi, dan dasar kewajaran harga transaksi. Jangan menganggap DSI menetapkan satu harga jual wajib sebelum aturan dan cakupan operasional resmi tersedia.",
+      "content_angle": "Calon explainer manajemen risiko ekspor; tahan penulisan artikel sampai cakupan dan dasar hukum operasional DSI dapat dikonfirmasi dari sumber primer.",
+      "keyword_intent": "DSI harga ekspor Indonesia; under-invoicing ekspor; benchmark harga komoditas; transparansi perdagangan",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01",
+      "related_article_ids": []
+    },
+    {
+      "id": "2026-11-29-arm-semiconductor-ai-talent-target",
+      "category": "Digitalisasi & Website",
+      "topic": "Kerja sama ARM dan target pengembangan 15.000 insinyur muda AI/semikonduktor serta enam IP semikonduktor",
+      "summary": "Kemenko Perekonomian pada 28 November 2026 menyebut kerja sama dengan ARM Limited sebagai bagian dari pengembangan ekosistem semikonduktor Indonesia. Pemerintah menargetkan pengembangan 15.000 insinyur muda di bidang AI dan semikonduktor serta pengadaan enam intellectual property (IP) semikonduktor. Target tersebut bukan bukti bahwa jumlah talenta telah dilatih atau chip telah diproduksi di dalam negeri.",
+      "event_date": "2026-11-27",
+      "source_published_at": "2026-11-28",
+      "researched_at": "2026-11-29T06:29:35+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemenko Perekonomian menyatakan Indonesia menjalin kerja sama dengan ARM Limited, perusahaan perancang arsitektur chip asal Inggris.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Pemerintah menargetkan pengembangan 15.000 insinyur muda pada ekosistem AI dan semikonduktor serta pengadaan enam IP semikonduktor; keduanya merupakan target yang diumumkan, bukan capaian yang sudah terverifikasi.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        },
+        {
+          "claim": "Siaran pers tidak menyatakan bahwa kerja sama tersebut mencakup pembangunan pabrik fabrikasi wafer atau produksi massal chip di Indonesia.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian Republik Indonesia",
+          "accessed_at": "2026-11-29T06:29:35+07:00"
+        }
+      ],
+      "practical_impact": "Pelaku usaha teknologi, kampus, dan penyedia pelatihan dapat memantau kebutuhan desain chip, lisensi IP, kurikulum, dan penempatan talenta. Jangan menyamakan pengembangan arsitektur/desain dengan kapasitas fabrikasi semikonduktor.",
+      "content_angle": "Calon berita/analisis teknologi setelah target, mitra pelaksana, kurikulum, pendanaan, dan jadwal pelatihan dikonfirmasi dari sumber primer tambahan.",
+      "keyword_intent": "kerja sama ARM Indonesia; 15000 insinyur AI semikonduktor; intellectual property chip Indonesia",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01",
+      "related_article_ids": []
     }
   ],
   "qa": {
@@ -981,6 +1107,18 @@
     {
       "id": "2026-11-29-rempah-no-update",
       "reason": "Sumber primer Barantin 26 November 2026 memperbarui klaster Rempah & Minyak Atsiri dengan data ekspor kayu manis Jambi/Kerinci, tujuan pasar, dan persyaratan fitosanitari; menggantikan status no_meaningful_update tanpa menambah artikel."
+    },
+    {
+      "id": "2026-11-29-ieu-cepa-implementation-update",
+      "reason": "Menambahkan siaran pers primer Kemenko Perekonomian 28 November tentang target perdagangan USD40 miliar ke USD60 miliar, tahapan implementasi IEU-CEPA, akhir GSP, pembahasan EUDR yang terpisah, dan peluang nikel; digabung ke entri CEPA yang sudah ada."
+    },
+    {
+      "id": "2026-11-29-dsi-export-price-transparency",
+      "reason": "Mencatat penjelasan pemerintah tentang peran DSI pada tolok ukur harga ekspor dan risiko under-invoicing; menahan artikel sampai mekanisme dan dasar hukum terperinci tersedia."
+    },
+    {
+      "id": "2026-11-29-arm-semiconductor-ai-talent-target",
+      "reason": "Mencatat target 15.000 talenta AI/semikonduktor dan enam IP semikonduktor dari sumber primer; membedakan target pengembangan talenta/desain dari fabrikasi chip."
     }
   ],
   "run_history": [
@@ -1146,9 +1284,44 @@
       "timestamp": "2026-11-29T05:25:29+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
+    },
+    {
+      "run_id": "2026-11-29T06:29:35+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-16",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-ieu-cepa-implementation-update",
+        "2026-11-29-dsi-export-price-transparency",
+        "2026-11-29-arm-semiconductor-ai-talent-target"
+      ],
+      "generated_non_news_covers": 2,
+      "news_covers_generated": 0,
+      "publication_count": 0,
+      "actions": [
+        "Re-read editorial CMS, editorial-posts module, build-pages, media image policy, research README, cover requests, cover map, and daily archive.",
+        "Verified CMS has 96 article records, 80 published/active and 16 draft/inactive; exactly five articles belong to 29 November WIB, so no new CMS article was created.",
+        "Reused the completed 15-cluster research scan and added three distinct facts from the official 28 November Kemenko Perekonomian release: IEU-CEPA implementation dependencies, DSI export-price transparency, and ARM/AI-semiconductor talent targets.",
+        "Regenerated two original non-news AI illustration covers, verified as 512x288 WebP with EXIF description/software metadata; these remain draft illustrations, not documentary images.",
+        "Updated the cover map with content-hash cache-busting values; CMS cover_image_url remains blank pending public URL verification.",
+        "Updated alt/caption metadata for two draft articles. All five daily articles remain draft/inactive and editorial_checked_at remains empty.",
+        "No news photo was generated or used; the three news drafts remain without cover pending licensed journalistic photography.",
+        "No publication, backend, login, payment, or database schema changes."
+      ],
+      "timestamp": "2026-11-29T06:29:35+07:00",
+      "deployment_verified": false,
+      "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T05:25:29+07:00",
+  "last_updated_at": "2026-11-29T06:29:35+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1158,6 +1331,11 @@
     {
       "at": "2026-11-29T05:25:29+07:00",
       "action": "updated Barantin cinnamon export research and verified/corrected USTR Section 301 proposal details from the Indonesia-specific Federal Register notice",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T06:29:35+07:00",
+      "action": "added 28 November IEU-CEPA/DSI/ARM research updates and replaced two 384x216 draft covers with verified 512x288 original AI WebP assets; no CMS publication",
       "article_count_unchanged": true
     }
   ]
