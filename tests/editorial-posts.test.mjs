@@ -24,6 +24,24 @@ test('bundled editorial article survives Supabase payload without duplicate slug
 });
 
 
+test('cover map preserves CMS image provenance instead of replacing captions',()=>{
+ const draft={
+  id:'ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm',
+  title:'Ekspor Manufaktur Indonesia: Peluang IKM',
+  image_alt:'Ilustrasi AI: pekerja memeriksa komponen di fasilitas manufaktur.',
+  image_caption:'Ilustrasi AI — bukan dokumentasi perusahaan atau pengiriman tertentu.',
+  image_credit:'OpenAI Image Generation, dibuat khusus pada 28 November 2026.',
+  image_license:'Ilustrasi AI orisinal; tidak menggunakan foto pihak ketiga.',
+  image_source_url:''
+ };
+ const merged=mergeEditorialPosts([draft]).find(article=>article.id===draft.id);
+ assert.ok(merged.image.endsWith('/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp'));
+ assert.equal(merged.image_caption,draft.image_caption);
+ assert.equal(merged.image_credit,draft.image_credit);
+ assert.equal(merged.image_license,draft.image_license);
+ assert.equal(merged.image_alt,draft.image_alt);
+});
+
 test('all 40 Instagram-referenced news have unique locally-hosted SVG covers',async()=>{
  const {readFile}=await import('node:fs/promises');
  const {fileURLToPath}=await import('node:url');
