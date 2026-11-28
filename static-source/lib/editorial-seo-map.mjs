@@ -20,7 +20,7 @@ export const editorialSeoMap = {
   "logistik-ekspor-2027-biaya-keandalan-integrasi": {
     title: "Logistik Ekspor 2027: Biaya, Waktu & Integrasi",
     description: "Kemendag menyoroti biaya total, ketepatan pengiriman, integrasi dokumen, dan transparansi. Ini cara eksportir mengukur efisiensi logistik 2027."
-  }
+  },
   "campuspreneur-kemendag-ui-akses-ekspor-2026": {"title":"Campuspreneur Kemendag dan UI: Peluang Ekspor Mahasiswa","description":"Kemendag dan FEB UI menandatangani kerja sama Campuspreneur pada 27 November 2026 untuk pengembangan produk, pelatihan ekspor, dan jejaring buyer."},
   "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": {"title":"Barantin Periksa Ikan Beku untuk Ekspor ke Tiongkok","description":"Karantina Jawa Tengah memeriksa hampir 25 ton ikan ayam-ayam beku dan 491 kg ikan layur sebelum sertifikat kesehatan ekspor ke Tiongkok."},
   "knmp-katapiang-layanan-perizinan-kusuka-2026": {"title":"KNMP Katapiang Disiapkan untuk Layanan Izin Perikanan","description":"KKP menyiapkan KNMP Katapiang di Padang Pariaman untuk layanan izin perikanan tangkap, pendaftaran KUSUKA, dan bantuan nelayan."},
