@@ -29,4 +29,5 @@ export const editorialCoverMap = {
   "peluang-ekspor-ikan-haji-umrah-indonesia": "https://bisabikinweb.site/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp",
   "logistik-ekspor-2027-biaya-keandalan-integrasi": "https://bisabikinweb.site/editorial-covers/logistik-ekspor-2027-biaya-keandalan-integrasi.webp",
   "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
+  "persiapan-eksportir-indonesia-ieu-cepa": "https://bisabikinweb.site/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp",
 };
