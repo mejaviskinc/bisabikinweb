@@ -657,7 +657,7 @@
       "id": "2026-11-29-bi-rate-6pct-klm-umkm-credit",
       "category": "Manajemen Risiko",
       "topic": "BI-Rate naik menjadi 6,00% pada November 2026, sementara insentif likuiditas makroprudensial untuk pembiayaan sektor usaha dan UMKM dijadwalkan berlaku 1 Desember 2026",
-      "summary": "Tinjauan Kebijakan Moneter November 2026 yang diterbitkan Bank Indonesia pada 23 November mencatat RDG 17–18 November menaikkan BI-Rate 25 bps menjadi 6,00%, Deposit Facility menjadi 5,25%, dan Lending Facility menjadi 6,75%. Pada saat yang sama, BI menyiapkan KLM financing channel paling tinggi 3% dari DPK untuk mendukung kredit/pembiayaan sektor usaha pencipta lapangan kerja dan UMKM, berlaku 1 Desember 2026. Data BI juga menunjukkan kredit modal kerja tumbuh 12,99% yoy pada Oktober 2026. BI-Rate bukan suku bunga pinjaman langsung; dampak ke debitur bergantung pada pricing, profil risiko, tenor, dan kebijakan masing-masing bank.",
+      "summary": "Tinjauan Kebijakan Moneter November 2026 mencatat BI-Rate 6,00%, KLM financing channel hingga 3% DPK berlaku 1 Desember, kredit Oktober tumbuh 13,21% yoy, dan insentif KLM bank mencapai Rp466,2 triliun pada minggu pertama November. Angka KLM adalah insentif pada tingkat perbankan, bukan diskon bunga otomatis bagi peminjam.",
       "event_date": null,
       "source_published_at": "2026-11-23",
       "researcher": "BisaBikinWeb Indonesia Editorial",
@@ -693,6 +693,24 @@
           "source_urls": [
             "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
           ]
+        },
+        {
+          "claim": "Kredit perbankan Oktober 2026 tumbuh 13,21% yoy; kredit modal kerja 12,99%, kredit investasi 21,32%, dan kredit konsumsi 4,73% yoy.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "Hingga minggu pertama November 2026, insentif KLM yang diperoleh bank tercatat Rp466,2 triliun, terdiri dari financing channel Rp345,2 triliun dan pendalaman pasar uang Rp121,0 triliun.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "Pada Oktober 2026, volume transaksi pembayaran digital mencapai 6,18 miliar transaksi atau tumbuh 31,47% yoy; transaksi QRIS tumbuh 70,95% yoy dengan 71,91 juta pengguna dan 51,31 juta merchant.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
         }
       ],
       "sources": [
@@ -702,9 +720,66 @@
           "accessed_at": "2026-11-29T03:33:50+07:00"
         }
       ],
-      "practical_impact": "UMKM dan eksportir perlu menghitung ulang biaya modal kerja berdasarkan bunga aktual yang ditawarkan bank, tenor, agunan, biaya administrasi, dan risiko kurs; BI-Rate tidak otomatis menjadi bunga pinjaman nasabah. Pelaku usaha dapat menanyakan kelayakan pembiayaan yang didukung KLM kepada bank setelah kebijakan mulai berlaku, tetapi tidak boleh menganggap insentif bank sebagai hibah atau persetujuan kredit otomatis.",
+      "practical_impact": "UMKM dan eksportir perlu membandingkan bunga efektif/nominal, tenor, agunan, biaya administrasi, jadwal repricing, serta skema angsuran dari bank. KLM adalah insentif likuiditas untuk mendorong intermediasi bank, bukan hibah dan bukan jaminan persetujuan kredit.",
       "content_angle": "Analisis praktis tentang dampak BI-Rate 6,00% dan KLM financing channel terhadap biaya modal kerja UMKM, dengan contoh perhitungan arus kas dan daftar pertanyaan saat membandingkan penawaran kredit. Tahan sebagai riset untuk tanggal berikutnya karena kuota lima konten 29 November telah penuh.",
       "keyword_intent": "BI Rate 6 persen November 2026; KLM financing channel UMKM; biaya modal kerja eksportir; suku bunga kredit UMKM",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01",
+      "simulation": {
+        "purpose": "Sensitivitas ilustratif angsuran terhadap perubahan suku bunga 25 basis poin; bukan prediksi perubahan bunga bank.",
+        "principal_idr": 100000000,
+        "tenor_months": 12,
+        "repayment_method": "annuity_monthly_reducing_balance",
+        "nominal_annual_rate_scenarios": [
+          0.12,
+          0.1225
+        ],
+        "monthly_installment_idr_rounded": [
+          8884879,
+          8896578
+        ],
+        "monthly_difference_idr_rounded": 11699,
+        "total_difference_over_tenor_idr_rounded": 140394,
+        "caveat": "Asumsi bunga nominal tahunan tetap, pembayaran bulanan anuitas, tanpa biaya provisi, administrasi, asuransi, pajak, penalti, atau perubahan jadwal. Suku bunga aktual ditetapkan bank dan tidak otomatis bergerak satu banding satu mengikuti BI-Rate."
+      },
+      "updated_at": "2026-11-29T04:50:45+07:00"
+    },
+    {
+      "id": "2026-11-29-bi-digital-payment-qris-october",
+      "category": "Digitalisasi & Website",
+      "topic": "Transaksi pembayaran digital Oktober 2026 tumbuh 31,47% yoy; transaksi QRIS tumbuh 70,95%",
+      "summary": "Bank Indonesia dalam Tinjauan Kebijakan Moneter November 2026 menyebut volume transaksi pembayaran digital Oktober mencapai 6,18 miliar transaksi, tumbuh 31,47% yoy. Transaksi QRIS tumbuh 70,95% yoy dengan 71,91 juta pengguna dan 51,31 juta merchant.",
+      "event_date": null,
+      "source_published_at": "2026-11-23",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T04:50:45+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Volume transaksi pembayaran digital pada Oktober 2026 mencapai 6,18 miliar transaksi atau tumbuh 31,47% yoy.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "Transaksi QRIS pada Oktober 2026 tumbuh 70,95% yoy; jumlah pengguna mencapai 71,91 juta dan merchant 51,31 juta.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
+          "publisher": "Bank Indonesia, Tinjauan Kebijakan Moneter November 2026",
+          "accessed_at": "2026-11-29T04:50:45+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dapat memastikan kanal pembayaran QRIS berjalan, melakukan rekonsiliasi transaksi, dan menautkan instruksi pembayaran dengan alur pemesanan online. Pertumbuhan transaksi nasional bukan bukti bahwa omzet setiap merchant ikut naik.",
+      "content_angle": "Riset lanjutan tentang kesiapan pembayaran digital untuk website UMKM: integrasi checkout, rekonsiliasi pesanan, bukti pembayaran, dan pengendalian risiko. Tidak membuat artikel tambahan karena kuota lima konten tanggal 29 November telah penuh.",
+      "keyword_intent": "QRIS UMKM 2026; transaksi digital Indonesia Oktober 2026; pembayaran digital website bisnis",
       "editorial_status": "verified",
       "content_status": "research_only",
       "published_url": null,
@@ -1009,6 +1084,14 @@
       "timestamp": "2026-11-29T03:33:50+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
+    }
+  ],
+  "last_updated_at": "2026-11-29T04:50:45+07:00",
+  "update_log": [
+    {
+      "at": "2026-11-29T04:50:45+07:00",
+      "action": "verified BI November monetary review; refreshed credit/KLM data, added explicit illustrative loan sensitivity and separate QRIS adoption research",
+      "article_count_unchanged": true
     }
   ]
 }
