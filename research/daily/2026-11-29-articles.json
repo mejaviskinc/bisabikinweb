@@ -695,12 +695,6 @@
           ]
         },
         {
-          "claim": "Kredit perbankan Oktober 2026 tumbuh 13,21% yoy; kredit modal kerja 12,99%, kredit investasi 21,32%, dan kredit konsumsi 4,73% yoy.",
-          "source_urls": [
-            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
-          ]
-        },
-        {
           "claim": "Hingga minggu pertama November 2026, insentif KLM yang diperoleh bank tercatat Rp466,2 triliun, terdiri dari financing channel Rp345,2 triliun dan pendalaman pasar uang Rp121,0 triliun.",
           "source_urls": [
             "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
@@ -717,7 +711,7 @@
         {
           "url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
           "publisher": "Bank Indonesia, Tinjauan Kebijakan Moneter November 2026",
-          "accessed_at": "2026-11-29T03:33:50+07:00"
+          "accessed_at": "2026-11-29T04:50:45+07:00"
         }
       ],
       "practical_impact": "UMKM dan eksportir perlu membandingkan bunga efektif/nominal, tenor, agunan, biaya administrasi, jadwal repricing, serta skema angsuran dari bank. KLM adalah insentif likuiditas untuk mendorong intermediasi bank, bukan hibah dan bukan jaminan persetujuan kredit.",
