@@ -1179,7 +1179,7 @@
       "caption": "Ilustrasi AI — gambaran umum pemeriksaan mutu di fasilitas manufaktur, bukan dokumentasi perusahaan atau pengiriman tertentu.",
       "cms_url_written": false,
       "public_asset_committed": false,
-      "decode_status": "pending_workflow",
+      "decode_status": "pending_workflow; no public asset readback yet",
       "source_file": "/mnt/data/factory_floor_quality_inspection.png",
       "staging_commits": [
         "568169749d5710cd71947a606e487f9f0020bb15",
@@ -1190,7 +1190,9 @@
         "b30f41283ce6f07d6171ec17edb6c9cd5a444c33",
         "501607d7efaa46ae78d1908c144720b18d62bec1"
       ],
-      "note": "The original WebP was verified locally before base64 staging. The repository currently contains only staging parts and a request trigger; do not publish or set CMS cover URL until workflow decode, asset readback and deployment are verified."
+      "note": "The original WebP was verified locally before base64 staging. The repository currently contains only staging parts and a request trigger; do not publish or set CMS cover URL until workflow decode, asset readback and deployment are verified.",
+      "source_sha256": "285b93d4bc6d969a55191a3e796852b2f2dc02245a798d6a54aa24689e682c81",
+      "webp_sha256": "bcc2fc3048f1b0dcd858f3201fa7133cffe7435ac1f99ef7ec75583636635a4b"
     }
   },
   "cover_workflow_audit": {
@@ -1236,5 +1238,5 @@
       "note": "The workflow push trigger includes research/daily/*-cover-binaries/request.json. Current commit has no reported status checks yet; no success claim."
     }
   },
-  "updated_at": "2026-11-28T19:27:46+07:00"
+  "updated_at": "2026-11-28T19:29:30+07:00"
 }
