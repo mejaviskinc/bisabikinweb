@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+      "title": "Studi Kasus SRG Bantul: Resi Gudang Bantu Petani Menjaga Harga dan Modal",
+      "category": "Manajemen Risiko",
+      "articleType": "case-study",
+      "imageBrief": "Photorealistic Indonesian agricultural warehouse scene: farmers and a warehouse quality officer inspect soybeans on a sorting table beside sacks, a calibrated scale, drying equipment and storage racks. Generic rural Java warehouse, no identifiable real people, no logos, no readable labels, no staged government event."
+    },
+    {
+      "id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+      "title": "Perpres 98/2026: Apa Dampak Koordinasi Lima Kementerian bagi UMKM?",
+      "category": "Tren & Analisis Pasar",
+      "articleType": "analysis",
+      "imageBrief": "Photorealistic Indonesian small-business owner and logistics coordinator reviewing product data on a tablet at a clean export warehouse, with packaged goods, shelves and a container port in the distance. Generic digital trade readiness and logistics, not an actual government meeting or named company, no official insignia, logos or readable text."
+    }
+  ],
+  "notes": "Only non-news drafts are included. News drafts require licensed journalistic photography or remain without a cover."
+}
