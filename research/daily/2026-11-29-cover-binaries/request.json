@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "assets": [
+    {
+      "source_base": "studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+      "expected_width": 512,
+      "expected_height": 288,
+      "expected_sha256": "6317698f9c4d4def792e2f55716b5075aa31e4f4abd5f007c832a0cbe1dfebb0",
+      "note": "Original AI illustration; normalize to 16:9 WebP and preserve EXIF."
+    }
+  ]
+}
