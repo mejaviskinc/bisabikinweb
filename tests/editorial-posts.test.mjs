@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {editorialPosts,mergeEditorialPosts} from '../static-source/lib/editorial-posts.mjs';
 import {isNewsArticle} from '../static-source/lib/news.mjs';
+import {editorialSeoMap} from '../static-source/lib/editorial-seo-map.mjs';
 
 test('published SEO article has a stable slug, date and substantive content',()=>{
  const post=editorialPosts.find(p=>p.id==='jasa-pembuatan-website-profesional');
@@ -96,4 +97,26 @@ test('CMS image alt, caption and rights metadata reach public article pages',asy
  assert.match(ui,/a\.image_caption/);
  assert.match(ui,/a\.image_credit/);
  assert.match(ui,/articleImageSource\(a\)/);
+});
+
+
+test('daily editorial drafts have concise SEO title and description overrides wired into the page build',async()=>{
+ const ids=[
+  'persiapan-eksportir-indonesia-ieu-cepa',
+  'peluang-ekspor-ikan-haji-umrah-indonesia',
+  'ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm',
+  'ekspor-kayu-manis-jambi-rp275-miliar-2026',
+  'logistik-ekspor-2027-biaya-keandalan-integrasi'
+ ];
+ assert.deepEqual(Object.keys(editorialSeoMap).sort(),ids.sort());
+ for(const id of ids){
+  const seo=editorialSeoMap[id];
+  assert.ok(seo.title.length>=25&&seo.title.length<=60,id+' needs a concise SEO title');
+  assert.ok(seo.description.length>=120&&seo.description.length<=160,id+' needs a useful search description');
+ }
+ const {readFile}=await import('node:fs/promises');
+ const build=await readFile('build-pages.mjs','utf8');
+ assert.match(build,/editorialSeoMap\[article\.id\]/,'Build must apply per-article SEO overrides');
+ assert.match(build,/const title=article\?\(name\.length<=30\?/,'Article title tags should avoid appending a long brand suffix');
+ assert.match(build,/name:article\?\.title\|\|name/,'Breadcrumbs should retain the article H1, not the SEO title');
 });

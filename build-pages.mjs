@@ -9,6 +9,7 @@ import {provincePages,localityPages,provinceBySlug,localityByPath} from './stati
 import {industryPages,industryByPath} from './static-source/lib/industry-pages.mjs';
 import {keywordPages,keywordPageByPath} from './static-source/lib/seo-solutions.mjs';
 import {serviceSeoById} from './static-source/lib/service-seo.mjs';
+import {editorialSeoMap} from './static-source/lib/editorial-seo-map.mjs';
 import {websiteDemos} from './static-source/lib/website-demos.mjs';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 const configFile=new URL('./vite.pages.mjs',import.meta.url).pathname;
@@ -155,8 +156,9 @@ for(const [kind,prefix] of [['services','jasa'],['portfolio','portfolio'],['prod
 }
 pages['/jasa/kelola-instagram']=['Jasa Kelola Instagram Bulanan untuk UMKM & Brand','Layanan admin Instagram dan desain konten bisnis: feed, Story, Reels sederhana, caption, penjadwalan, laporan insight, serta opsi pengelolaan Meta Ads.'];
 for(const article of buildArticles){
- const firstParagraph=Array.isArray(article.body)?article.body.find(line=>typeof line==='string'&&line.trim()&&!/^#+\\s/.test(line)):null;
- pages['/artikel/'+article.id]=[article.title,article.summary||firstParagraph||'Baca artikel '+article.title+' dari '+(article.author_store_name||'redaksi BisaBikinWeb')+'.'];
+ const firstParagraph=Array.isArray(article.body)?article.body.find(line=>typeof line==='string'&&line.trim()&&!/^#+\s/.test(line)):null;
+ const seo=editorialSeoMap[article.id]||{};
+ pages['/artikel/'+article.id]=[seo.title||article.title,seo.description||article.summary||firstParagraph||'Baca artikel '+article.title+' dari '+(article.author_store_name||'redaksi BisaBikinWeb')+'.'];
 }
 const articleByPath=new Map(buildArticles.map(article=>['/artikel/'+article.id,article]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot',"'":'&#39;'}[c]));
@@ -187,7 +189,7 @@ function protectHtml(html){
 const template=await readFile('site-dist/index.html','utf8');
 for(const [path,[name,description]] of Object.entries(pages)){
   const article=articleByPath.get(path);
-  const title=article?(article.title.length<=55?article.title+' | '+brand:article.title):(path==='/'?name:(name.toLowerCase().includes('bisabikinweb')?name:name+' | '+brand));
+  const title=article?(name.length<=30?name+' | '+brand:name):(path==='/'?name:(name.toLowerCase().includes('bisabikinweb')?name:name+' | '+brand));
   const url=origin+(path==='/'?'/':path+'/');
   const isService=path.startsWith('/jasa/')||Boolean(industryByPath[path]);
   const cityPage=cityLandingPages.find(city=>path==='/wilayah/'+city.slug);
@@ -211,7 +213,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
     const crumbs=path==='/'?[]:[{name:'Beranda',url:origin+'/'}];
     if(section)crumbs.push({name:pages[section][0],url:origin+section+'/'});
     if(geoLocality)crumbs.push({name:geoLocality.province,url:origin+geoLocality.provincePath+'/'});
-    if(path!=='/')crumbs.push({name:section?name:pages[path][0],url});
+    if(path!=='/')crumbs.push({name:article?.title||name,url});
     const breadcrumbId=url+'#breadcrumb';
     const pageType=(['/jasa','/portfolio','/artikel','/berita','/merch','/wilayah','/solusi'].includes(path)||geoProvince)?'CollectionPage':'WebPage';
     schemas.push({'@context':'https://schema.org','@type':pageType,'@id':url+'#webpage',url,name:title,description:metaDescription,inLanguage:'id-ID',isPartOf:{'@id':origin+'/#website'},publisher:{'@id':origin+'/#organization'},...(crumbs.length>1?{breadcrumb:{'@id':breadcrumbId}}:{})});
