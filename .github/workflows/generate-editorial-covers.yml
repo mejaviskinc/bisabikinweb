@@ -114,19 +114,36 @@ jobs:
                   continue
               if path.suffix.lower() != ".webp" or not path.exists():
                   continue
-              with Image.open(path) as source:
-                  image = source.convert("RGB")
-              width, height = image.size
-              target_height = round(width * 9 / 16)
-              if height > target_height:
-                  top = (height - target_height) // 2
-                  image = image.crop((0, top, width, top + target_height))
-              elif height < target_height:
-                  target_width = round(height * 16 / 9)
-                  left = (width - target_width) // 2
-                  image = image.crop((left, 0, left + target_width, height))
-              image.save(path, "WEBP", quality=82, method=6)
-              print(f"Normalized {path}: {image.width}x{image.height}")
+              try:
+                  with Image.open(path) as source:
+                      if source.format != "WEBP":
+                          raise ValueError(f"expected WebP, received {source.format}")
+                      exif = source.info.get("exif", b"")
+                      image = source.convert("RGB")
+                  width, height = image.size
+                  target_height = round(width * 9 / 16)
+                  if height > target_height:
+                      top = (height - target_height) // 2
+                      image = image.crop((0, top, width, top + target_height))
+                  elif height < target_height:
+                      target_width = round(height * 16 / 9)
+                      left = (width - target_width) // 2
+                      image = image.crop((left, 0, left + target_width, height))
+                  image.save(path, "WEBP", quality=82, method=6, exif=exif)
+                  with Image.open(path) as check:
+                      if check.format != "WEBP" or check.size[0] * 9 != check.size[1] * 16:
+                          raise ValueError("normalized image failed format or 16:9 verification")
+                      check.verify()
+                  print(f"Normalized and verified {path}: {image.width}x{image.height}; EXIF preserved")
+              except Exception as error:
+                  print(f"::warning file={path}::Skipping invalid editorial cover: {error}")
+                  tracked = subprocess.run(["git", "ls-files", "--error-unmatch", str(path)], capture_output=True)
+                  if tracked.returncode == 0:
+                      subprocess.run(["git", "checkout", "--", str(path)], check=True)
+                      print(f"Restored previous tracked asset: {path}")
+                  else:
+                      path.unlink(missing_ok=True)
+                      print(f"Removed invalid untracked asset: {path}")
           PY
       - name: Check editorial tests and production build
         run: |
