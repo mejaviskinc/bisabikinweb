@@ -27,7 +27,7 @@ export const editorialCoverMap = {
   "checklist-landing-page-jasa-untuk-konversi": "https://bisabikinweb.site/editorial-covers/cara-meningkatkan-konversi-website.webp",
   "checklist-maintenance-website-bisnis-bulanan": "https://bisabikinweb.site/editorial-covers/jasa-pembuatan-website-profesional.webp",
   "peluang-ekspor-ikan-haji-umrah-indonesia": "https://bisabikinweb.site/editorial-covers/peluang-ekspor-ikan-haji-umrah-indonesia.webp",
-  "logistik-ekspor-2027-biaya-keandalan-integrasi": "https://bisabikinweb.site/editorial-covers/logistik-ekspor-2027-biaya-keandalan-integrasi.webp",
+  "logistik-ekspor-2027-biaya-keandalan-integrasi": "https://bisabikinweb.site/editorial-covers/logistik-ekspor-2027-biaya-keandalan-integrasi.webp?v=2da7bb5",
   "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
-  "persiapan-eksportir-indonesia-ieu-cepa": "https://bisabikinweb.site/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp",
+  "persiapan-eksportir-indonesia-ieu-cepa": "https://bisabikinweb.site/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp?v=2da7bb5",
 };
