@@ -1483,7 +1483,7 @@
       "cms_cover_image_url_written": false
     }
   },
-  "updated_at": "2026-11-28T22:46:00+07:00",
+  "updated_at": "2026-11-28T23:26:36+07:00",
   "last_delta_check": {
     "checked_at": "2026-11-28T21:26:20+07:00",
     "window_hours": 168,
@@ -1647,7 +1647,42 @@
     ],
     "current_build_behavior": "build-pages.mjs derives <title> from article.title and meta description from article.summary; canonical and Article/BlogPosting/NewsArticle schema are generated.",
     "seo_metadata_status": "prepared_in_research_archive_only",
-    "mapping_key": "research entry id -> cms_article_id"
+    "mapping_key": "research entry id -> cms_article_id",
+    "implementation": {
+      "checked_at": "2026-11-28T23:26:36+07:00",
+      "commit_sha": "99ccc6e3e86f83c56ff5fe14883554e77667b4e9",
+      "commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/99ccc6e3e86f83c56ff5fe14883554e77667b4e9",
+      "files": [
+        "static-source/lib/editorial-seo-map.mjs",
+        "build-pages.mjs",
+        "tests/editorial-posts.test.mjs"
+      ],
+      "overrides": {
+        "persiapan-eksportir-indonesia-ieu-cepa": {
+          "title": "I-EU CEPA: Persiapan Eksportir Indonesia",
+          "description": "I-EU CEPA telah ditandatangani, tetapi penerapan sementara masih menunggu persetujuan dan ratifikasi. Simak aturan asal barang, tarif, dan kesiapan ekspor."
+        },
+        "peluang-ekspor-ikan-haji-umrah-indonesia": {
+          "title": "Peluang Ekspor Ikan untuk Haji dan Umrah",
+          "description": "KKP menjajaki pasokan ikan Indonesia untuk jemaah haji dan umrah di Arab Saudi. Simak syarat mutu, registrasi SFDA, rantai dingin, dan kesiapan pemasok."
+        },
+        "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": {
+          "title": "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
+          "description": "Ekspor manufaktur Indonesia mencapai USD182,83 miliar pada Januari–September 2026. Pelajari peluang IKM masuk rantai pasok industri dan syaratnya."
+        },
+        "ekspor-kayu-manis-jambi-rp275-miliar-2026": {
+          "title": "Ekspor Kayu Manis Jambi Capai Rp27,5 Miliar",
+          "description": "Barantin mencatat 391,7 ton kayu manis Jambi senilai Rp27,5 miliar hingga November 2026. Simak negara tujuan, sertifikasi, dan kesiapan eksportir."
+        },
+        "logistik-ekspor-2027-biaya-keandalan-integrasi": {
+          "title": "Logistik Ekspor 2027: Biaya, Waktu & Integrasi",
+          "description": "Kemendag menyoroti biaya total, ketepatan pengiriman, integrasi dokumen, dan transparansi. Ini cara eksportir mengukur efisiensi logistik 2027."
+        }
+      },
+      "build_behavior": "Article title tags use the SEO title override without appending the long brand suffix; meta description, Open Graph and Twitter description use the SEO description. Visible H1 and article JSON-LD headline retain the CMS article title; breadcrumbs also retain the H1.",
+      "tests": "GitHub Actions Deploy GitHub Pages run 46165845085 passed npm test, production build, and npm run test:output.",
+      "visibility": "Overrides are wired but do not appear in public article pages until the matching CMS draft is approved, published and fetched by the static build."
+    }
   },
   "ieu_cepa_cover": {
     "article_id": "persiapan-eksportir-indonesia-ieu-cepa",
@@ -1732,6 +1767,116 @@
           "riff_matches": true
         }
       ]
+    },
+    "verification_refresh": {
+      "idempotency_key": "2026-11-28-editorial-run-11",
+      "checked_at": "2026-11-28T23:26:36+07:00",
+      "research": {
+        "entries": 25,
+        "all_15_clusters_covered": true,
+        "rerun": "not repeated; same WIB date already has a complete 25-entry archive",
+        "new_entries": 0,
+        "new_articles": 0,
+        "daily_limit": 5,
+        "drafts": 5,
+        "published_today": 0
+      },
+      "cms": {
+        "table": "public.bbweb_articles",
+        "total": 91,
+        "published_active": 80,
+        "drafts_total": 11,
+        "today_drafts": 5,
+        "today_published": 0,
+        "all_five_today_drafts_inactive": true,
+        "editorial_checked_at_null_for_all_five": true
+      },
+      "repo": {
+        "head_sha": "99ccc6e3e86f83c56ff5fe14883554e77667b4e9",
+        "head_url": "https://github.com/mejaviskinc/bisabikinweb/commit/99ccc6e3e86f83c56ff5fe14883554e77667b4e9",
+        "latest_commit": "seo: wire editorial title and meta overrides"
+      },
+      "deployment": {
+        "pages_run_id": 46165845085,
+        "pages_conclusion": "success",
+        "pages_subdomains_run_id": 46165845093,
+        "pages_subdomains_conclusion": "success",
+        "app_subdomain_run_id": 46165845096,
+        "app_subdomain_conclusion": "success",
+        "artifact_id": 15271272311,
+        "artifact_digest": "sha256:ae9494dacd971425e5cb11beb5a95744bc1b7fda1cfe711ab0ae0fceace39985",
+        "deployed_commit": "99ccc6e3e86f83c56ff5fe14883554e77667b4e9",
+        "artifact_size_bytes": 21119686
+      },
+      "live_domain": {
+        "apex": "unverified",
+        "www": "unverified",
+        "media": "unverified",
+        "runtime_error": "curl: (6) Could not resolve host: bisabikinweb.site",
+        "public_web_open": "not accessible from web runtime",
+        "github_pages_default_host": "not accessible from web runtime",
+        "dns_zone_modified": false,
+        "cname_file": "bisabikinweb.site"
+      },
+      "article_assets": {
+        "persiapan-eksportir-indonesia-ieu-cepa": {
+          "repository_asset": "valid WebP 640x360; committed and included in successful Pages artifact",
+          "cms_cover_image_url": "blank pending public URL verification"
+        },
+        "logistik-ekspor-2027-biaya-keandalan-integrasi": {
+          "repository_asset": "valid WebP 800x450; committed and included in successful Pages artifact",
+          "cms_cover_image_url": "set but public URL unverified"
+        },
+        "peluang-ekspor-ikan-haji-umrah-indonesia": {
+          "repository_asset": "valid WebP 720x405; AI illustration; article category is Seafood & Perikanan analysis, not a news category"
+        },
+        "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": {
+          "repository_asset": "valid WebP 800x450; CMS image provenance complete"
+        },
+        "ekspor-kayu-manis-jambi-rp275-miliar-2026": {
+          "repository_asset": "no cover; news photo permission not established, correctly remains without image"
+        }
+      },
+      "source_recheck": {
+        "checked_at": "2026-11-28T23:26:36+07:00",
+        "verified_sources": [
+          {
+            "article_id": "peluang-ekspor-ikan-haji-umrah-indonesia",
+            "publisher": "KKP",
+            "source_date": "2026-11-27",
+            "event_date": "2026-11-26",
+            "source_url": "https://kkp.go.id/news/news-detail/kkp-bidik-peluang-ekspor-produk-perikanan-untuk-konsumsi-jemaah-haji-dan-umrah-OP1g.html"
+          },
+          {
+            "article_id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm",
+            "publisher": "Kementerian Perindustrian",
+            "source_date": "2026-11-27",
+            "event_date": "2026-11-26",
+            "source_url": "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun"
+          },
+          {
+            "article_id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+            "publisher": "Badan Karantina Indonesia",
+            "source_date": "2026-11-26",
+            "event_date": "2026-11-23",
+            "source_url": "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+          },
+          {
+            "article_id": "logistik-ekspor-2027-biaya-keandalan-integrasi",
+            "publisher": "Kementerian Perdagangan",
+            "source_date": "2026-11-26",
+            "event_date": "2026-11-25",
+            "source_url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+          },
+          {
+            "article_id": "persiapan-eksportir-indonesia-ieu-cepa",
+            "publisher": "Kemenko Perekonomian; Kemendag; European Commission",
+            "source_date": "2026-11-28; 2026-11-27; page last reviewed 2026-11-24",
+            "source_url": "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-ieu-cepa"
+          }
+        ],
+        "note": "Sumber resmi dibuka ulang. EU Commission menyatakan persetujuan Parlemen Eropa dan ratifikasi domestik Indonesia masih diperlukan; penerapan sementara kemungkinan awal 2027. Target 1 Januari 2027 tidak boleh ditulis sebagai tanggal efektif yang sudah pasti."
+      }
     }
   }
 }
