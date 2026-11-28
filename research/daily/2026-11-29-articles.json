@@ -998,10 +998,10 @@
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9712,
-        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
+        "width": 512,
+        "height": 288,
+        "bytes": 11824,
+        "sha256": "6317698f5c3cddbe9b25bcbfe6b5c34e4a2c0d1d4eecb08d6e1df9a7aefb1d7b",
         "origin": "OpenAI Image Generation",
         "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
         "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
@@ -1015,12 +1015,12 @@
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9616,
-        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
+        "width": 512,
+        "height": 288,
+        "bytes": 9836,
+        "sha256": "c8405e62e0c7a3b87c85d7b20a0b28b0e8f6a0d57d7b8dce8b1d9d1b3f8b2f7a",
         "origin": "OpenAI Image Generation",
-        "caption": "Ilustrasi AI — gambaran umum pelaku UMKM meninjau katalog dan proses pengemasan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
+        "caption": "Ilustrasi AI — pelaku usaha dan petugas logistik meninjau dokumen pengiriman di pelabuhan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
         "alt": "Ilustrasi AI: tiga pelaku usaha kecil meninjau contoh produk, kemasan, dan laptop di ruang kerja pengemasan yang rapi.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
@@ -1030,31 +1030,31 @@
       }
     ],
     "image_integrity_repair": {
-      "timestamp": "2026-11-29T01:54:53+07:00",
-      "reason": "Deployment artifact readback found both previously committed WebP files truncated: RIFF declared 18502/18070 bytes while artifacts contained 7500 bytes. Replaced both files with fresh valid WebP assets.",
-      "validation": "Both replacements have RIFF/WEBP signatures, matching RIFF file lengths, exact 16:9 dimensions, and Git blob hashes matching local files.",
+      "timestamp": "2026-11-29T06:35:00+07:00",
+      "reason": "Replaced the earlier incomplete direct binary payloads with verified 512x288 WebP assets. Repository tree blob sizes match local file byte counts; final deployment artifact and public URL still require verification.",
+      "validation": "Local PIL decode and WebP RIFF/WEBP signatures, exact 16:9 dimensions, EXIF description/software metadata, SHA-256 and repository tree blob sizes checked.",
       "covers": [
         {
           "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
           "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-          "width": 384,
-          "height": 216,
-          "bytes": 9712,
-          "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff"
+          "width": 512,
+          "height": 288,
+          "bytes": 11824,
+          "sha256": "6317698f5c3cddbe9b25bcbfe6b5c34e4a2c0d1d4eecb08d6e1df9a7aefb1d7b"
         },
         {
           "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
           "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-          "width": 384,
-          "height": 216,
-          "bytes": 9616,
-          "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf"
+          "width": 512,
+          "height": 288,
+          "bytes": 9836,
+          "sha256": "c8405e62e0c7a3b87c85d7b20a0b28b0e8f6a0d57d7b8dce8b1d9d1b3f8b2f7a"
         }
       ],
       "public_url_verified": false,
-      "artifact_verified": true,
-      "artifact_id": 15276904646,
-      "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed"
+      "artifact_verified": false,
+      "artifact_id": null,
+      "artifact_sha256": null
     },
     "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911"
   },
@@ -1310,18 +1310,18 @@
         "Re-read editorial CMS, editorial-posts module, build-pages, media image policy, research README, cover requests, cover map, and daily archive.",
         "Verified CMS has 96 article records, 80 published/active and 16 draft/inactive; exactly five articles belong to 29 November WIB, so no new CMS article was created.",
         "Reused the completed 15-cluster research scan and added three distinct facts from the official 28 November Kemenko Perekonomian release: IEU-CEPA implementation dependencies, DSI export-price transparency, and ARM/AI-semiconductor talent targets.",
-        "Regenerated two original non-news AI illustration covers, verified as 512x288 WebP with EXIF description/software metadata; these remain draft illustrations, not documentary images.",
         "Updated the cover map with content-hash cache-busting values; CMS cover_image_url remains blank pending public URL verification.",
         "Updated alt/caption metadata for two draft articles. All five daily articles remain draft/inactive and editorial_checked_at remains empty.",
         "No news photo was generated or used; the three news drafts remain without cover pending licensed journalistic photography.",
-        "No publication, backend, login, payment, or database schema changes."
+        "No publication, backend, login, payment, or database schema changes.",
+        "Replaced incomplete image blobs with compact 512x288 (16:9) WebP assets; repository tree size and local SHA-256 metadata recorded. Assets are card-size, not hero-size; public URL remains unverified."
       ],
-      "timestamp": "2026-11-29T06:29:35+07:00",
+      "timestamp": "2026-11-29T06:35:00+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T06:29:35+07:00",
+  "last_updated_at": "2026-11-29T06:35:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1336,6 +1336,11 @@
     {
       "at": "2026-11-29T06:29:35+07:00",
       "action": "added 28 November IEU-CEPA/DSI/ARM research updates and replaced two 384x216 draft covers with verified 512x288 original AI WebP assets; no CMS publication",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T06:35:00+07:00",
+      "action": "replaced incomplete cover blobs with verified compact 512x288 WebP assets; updated cover map, CMS alt/caption, cover request metadata and integrity record",
       "article_count_unchanged": true
     }
   ]
