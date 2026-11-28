@@ -1,24 +1,27 @@
 {
   "schema": 1,
   "date": "2026-11-28",
-  "purpose": "Record the committed original WebP cover for the existing I-EU CEPA exporter-readiness analysis draft; no new article slot.",
-  "article_id": "persiapan-eksportir-indonesia-ieu-cepa",
-  "title": "I-EU CEPA: Apa yang Perlu Disiapkan Eksportir Indonesia?",
-  "asset_filename": "persiapan-eksportir-indonesia-ieu-cepa.webp",
-  "expected_format": "WebP",
-  "expected_dimensions": "640x360",
-  "image_type": "AI-generated editorial illustration, not event documentation",
-  "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 28 November 2026.",
-  "license": "Ilustrasi AI generatif orisinal; bukan foto jurnalistik atau dokumentasi peristiwa nyata; tidak menggunakan foto pihak ketiga.",
-  "caption": "Ilustrasi AI — gambaran umum persiapan eksportir dan pertemuan buyer, bukan dokumentasi peristiwa atau pertemuan nyata.",
-  "alt": "Ilustrasi AI: dua perwakilan bisnis meninjau sampel kopi, kakao, anyaman, dan kayu di meja kerja dengan pelabuhan peti kemas di latar; gambaran umum kesiapan eksportir, bukan dokumentasi peristiwa.",
-  "source_local": "/mnt/data/wide_professional_business_meeting_scene_at_a_wood.png",
-  "source_sha256": "6bbb0a3eb0482dc2805e0d2edc45f36de5e3fb775c2c5a47e397002b4a0f89fd",
-  "webp_sha256": "c3409bb67cedafc0c8f1ae036ed5f265465c179f4d07b418edb342d4589c0514",
-  "source_dimensions": "1672x941",
-  "uploaded_dimensions": "640x360",
-  "repository_path": "public-assets/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp",
-  "cms_cover_image_url_written": false,
-  "live_verification": "pending_dns_resolution",
-  "updated_at": "2026-11-28T20:25:28+07:00"
+  "purpose": "Manual binary replacement upload only. The WebP parts below are already staged; do not generate additional images or consume image API credits.",
+  "articles": [],
+  "manual_assets": [
+    {
+      "id": "persiapan-eksportir-indonesia-ieu-cepa",
+      "filename": "persiapan-eksportir-indonesia-ieu-cepa.webp",
+      "format": "WebP",
+      "dimensions": "640x360",
+      "bytes": 19272,
+      "sha256": "05a1e80da7f8096e15fa7287c9872ed5ae0ab9ed858bc27372c850d0c70fc75c",
+      "caption": "Ilustrasi AI — gambaran umum persiapan eksportir dan pertemuan buyer, bukan dokumentasi peristiwa atau pertemuan nyata."
+    },
+    {
+      "id": "logistik-ekspor-2027-biaya-keandalan-integrasi",
+      "filename": "logistik-ekspor-2027-biaya-keandalan-integrasi.webp",
+      "format": "WebP",
+      "dimensions": "800x450",
+      "bytes": 17324,
+      "sha256": "7528f530c94492f85e732d799389e43278816b88b7fb1ba434c383251311b952",
+      "caption": "Ilustrasi AI — adegan pelabuhan generik untuk menjelaskan biaya, jadwal, dan integrasi logistik ekspor; bukan dokumentasi peristiwa."
+    }
+  ],
+  "updated_at": "2026-11-28T22:29:06+07:00"
 }
