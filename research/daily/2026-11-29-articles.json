@@ -652,6 +652,63 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-bi-rate-6pct-klm-umkm-credit",
+      "category": "Manajemen Risiko",
+      "topic": "BI-Rate naik menjadi 6,00% pada November 2026, sementara insentif likuiditas makroprudensial untuk pembiayaan sektor usaha dan UMKM dijadwalkan berlaku 1 Desember 2026",
+      "summary": "Tinjauan Kebijakan Moneter November 2026 yang diterbitkan Bank Indonesia pada 23 November mencatat RDG 17–18 November menaikkan BI-Rate 25 bps menjadi 6,00%, Deposit Facility menjadi 5,25%, dan Lending Facility menjadi 6,75%. Pada saat yang sama, BI menyiapkan KLM financing channel paling tinggi 3% dari DPK untuk mendukung kredit/pembiayaan sektor usaha pencipta lapangan kerja dan UMKM, berlaku 1 Desember 2026. Data BI juga menunjukkan kredit modal kerja tumbuh 12,99% yoy pada Oktober 2026. BI-Rate bukan suku bunga pinjaman langsung; dampak ke debitur bergantung pada pricing, profil risiko, tenor, dan kebijakan masing-masing bank.",
+      "event_date": null,
+      "source_published_at": "2026-11-23",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T03:33:50+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "RDG Bank Indonesia pada 17–18 November 2026 menaikkan BI-Rate 25 basis poin menjadi 6,00%, Deposit Facility menjadi 5,25%, dan Lending Facility menjadi 6,75%.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "Bank Indonesia menyatakan KLM financing channel paling tinggi 3% dari DPK dipersiapkan untuk mendorong dukungan pembiayaan perbankan ke sektor usaha yang mendukung penciptaan lapangan kerja dan UMKM; kebijakan ini dijadwalkan berlaku 1 Desember 2026.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "Pada Oktober 2026 kredit perbankan tumbuh 13,21% yoy; kredit modal kerja tumbuh 12,99% yoy dan kredit investasi 21,32% yoy.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "BI mencatat nilai tukar Rupiah pada 17 November 2026 sebesar Rp18.245 per dolar AS, melemah 0,66% point-to-point dibanding posisi akhir Oktober 2026; angka ini adalah snapshot tanggal 17 November, bukan kurs spot saat ini.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        },
+        {
+          "claim": "BI menyatakan kenaikan suku bunga diarahkan untuk memperkuat stabilisasi nilai tukar dan menjaga inflasi 2026–2027 dalam sasaran 2,5±1%.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
+          "publisher": "Bank Indonesia, Tinjauan Kebijakan Moneter November 2026",
+          "accessed_at": "2026-11-29T03:33:50+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dan eksportir perlu menghitung ulang biaya modal kerja berdasarkan bunga aktual yang ditawarkan bank, tenor, agunan, biaya administrasi, dan risiko kurs; BI-Rate tidak otomatis menjadi bunga pinjaman nasabah. Pelaku usaha dapat menanyakan kelayakan pembiayaan yang didukung KLM kepada bank setelah kebijakan mulai berlaku, tetapi tidak boleh menganggap insentif bank sebagai hibah atau persetujuan kredit otomatis.",
+      "content_angle": "Analisis praktis tentang dampak BI-Rate 6,00% dan KLM financing channel terhadap biaya modal kerja UMKM, dengan contoh perhitungan arus kas dan daftar pertanyaan saat membandingkan penawaran kredit. Tahan sebagai riset untuk tanggal berikutnya karena kuota lima konten 29 November telah penuh.",
+      "keyword_intent": "BI Rate 6 persen November 2026; KLM financing channel UMKM; biaya modal kerja eksportir; suku bunga kredit UMKM",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
     }
   ],
   "qa": {
@@ -815,6 +872,10 @@
     {
       "id": "2026-11-29-ustr-section301-proposed-tariffs",
       "reason": "Notice primer USTR dan siaran pers Kemenko 28 November menambah isu risiko tarif AS yang berbeda dari draft CEPA; dicatat sebagai riset saja karena kuota lima artikel 29 November sudah penuh."
+    },
+    {
+      "id": "2026-11-29-bi-rate-6pct-klm-umkm-credit",
+      "reason": "Laporan resmi BI 23 November yang belum tercatat pada riset awal menambah konteks biaya modal kerja dan insentif pembiayaan UMKM; disimpan sebagai riset saja karena lima draft tanggal 29 November sudah memenuhi batas harian."
     }
   ],
   "run_history": [
@@ -915,6 +976,39 @@
         "Kept editorial_checked_at null and all five articles unpublished because three news drafts still lack verified commercial photo permissions and final human QA."
       ],
       "timestamp": "2026-11-29T02:24:20+07:00"
+    },
+    {
+      "run_id": "2026-11-29T03:33:50+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-14",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-bi-rate-6pct-klm-umkm-credit"
+      ],
+      "generated_non_news_covers": 0,
+      "news_covers_generated": 0,
+      "publication_count": 0,
+      "actions": [
+        "Re-read research/README.md, MEDIA-IMAGE-POLICY.md, static-source/lib/editorial-posts.mjs, build-pages.mjs, SEO map, and the 29 November archive.",
+        "Queried the primary BisaBikinWeb Supabase CMS: 96 total rows, 80 published active, 16 draft/inactive; exactly five records were created on 29 November WIB.",
+        "Read back all five daily CMS records: each remains status=draft, is_active=false, published_at=null, cover_image_url blank, and editorial_checked_at null.",
+        "Confirmed editorialPosts merges repository content with CMS records by ID, with CMS versions taking precedence; build-pages.mjs applies editorialSeoMap to article route metadata and emits NewsArticle or BlogPosting JSON-LD based on article classification.",
+        "Reused the completed 15-cluster daily research; did not rerun or duplicate the initial cluster scan.",
+        "Added a verified Bank Indonesia research entry on the 23 November Monetary Policy Review: BI-Rate 6.00%, Deposit Facility 5.25%, Lending Facility 6.75%, KLM financing channel up to 3% of DPK effective 1 December 2026, and October credit-growth context. Kept it research_only because the daily content cap is full.",
+        "Rechecked public homepage and media subdomain; both remain inaccessible through the web verification runtime.",
+        "No new article inserted, no CMS publication changes, no backend/login/payment changes, and no new deployment triggered because only the research archive changed."
+      ],
+      "timestamp": "2026-11-29T03:33:50+07:00",
+      "deployment_verified": false,
+      "public_domain_verified": false
     }
   ]
 }
