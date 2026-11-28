@@ -622,15 +622,15 @@
     "seo_metadata": "5/5 title and meta overrides committed; all titles 49–55 characters and descriptions 127–155 characters.",
     "editorial_checked_at": null,
     "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete.",
-    "visual_asset_integrity": "2/2 non-news WebP files valid locally and Git blob hashes match; public URL still pending deployment/DNS verification."
+    "visual_asset_integrity": "2/2 non-news WebP files verified in the deployed GitHub Pages artifact: exact byte counts and SHA-256 match, RIFF length is valid, dimensions 384x216 (16:9). Public URL remains unverified because the domain is inaccessible."
   },
   "media_assets": {
     "non_news_cover_requests": 2,
     "request_file": "research/daily/2026-11-29-cover-requests.json",
-    "workflow_run_id": 46171265551,
+    "workflow_run_id": 46180391911,
     "workflow_result": "success",
-    "image_generation": "completed_with_original_imagegen_assets",
-    "reason": "Repository secret OPENAI_API_KEY is not configured; no API call was made and no cover files were committed.",
+    "image_generation": "completed_via_direct_imagegen",
+    "reason": "The GitHub image workflow skipped API generation because OPENAI_API_KEY is not configured; two original covers were generated directly and committed as validated WebP binaries.",
     "news_covers": "3 news drafts remain without cover because licensed journalistic photography was not verified.",
     "generated_covers": [
       {
@@ -690,27 +690,37 @@
           "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf"
         }
       ],
-      "public_url_verified": false
-    }
+      "public_url_verified": false,
+      "artifact_verified": true,
+      "artifact_id": 15276904646,
+      "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed"
+    },
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911"
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
     "correction": "Updated tests/editorial-posts.test.mjs to include all ten daily SEO metadata IDs, then retriggered the pages build.",
     "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
     "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles.",
-    "latest_commit_status": "pending",
-    "latest_commit_sha": null
+    "latest_commit_status": "success",
+    "latest_commit_sha": "797ebe3afa88807f9a83b0fef688fdb80e6070c3",
+    "verified_run_ids": [
+      46180391891,
+      46180391909,
+      46180391911,
+      46180391943
+    ]
   },
   "deployment": {
-    "workflow_run_id": 46171466214,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46171466214",
+    "workflow_run_id": 46180391891,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391891",
     "result": "success",
-    "commit": "4d3b315b509c54ab3100ce03ac5ab62dc19b6e1b",
-    "artifact_id": 15273817289,
-    "artifact_size_bytes": 21117916,
-    "artifact_sha256": "9eddb2714d5bbd92b2096186e6187421b3e969e41572814c9789cb50e9589553",
-    "live_domain_probe": "https://bisabikinweb.site/ was not accessible from the verification runtime; no live metadata/image claim.",
-    "latest_status": "pending",
+    "commit": "797ebe3afa88807f9a83b0fef688fdb80e6070c3",
+    "artifact_id": 15276904646,
+    "artifact_size_bytes": 21138085,
+    "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed",
+    "live_domain_probe": "GitHub Pages artifact is valid; direct HTTPS requests to bisabikinweb.site and both cover URLs remain inaccessible from verification runtime.",
+    "latest_status": "success",
     "public_domain_verified": false
   },
   "media_audit": {
@@ -777,9 +787,23 @@
         "Read back the latest deployment artifact and found both previously committed WebP covers truncated despite stale archive metadata.",
         "Generated replacement original AI illustrations and converted them to valid 16:9 WebP files at 384x216.",
         "Verified RIFF/WEBP signatures, exact byte lengths, SHA-256 values, and Git blob hashes; queued replacement binaries and cache-buster updates for deployment.",
-        "Kept all five articles as drafts; no CMS cover URL or publication status changed."
+        "Kept all five articles as drafts; no CMS cover URL or publication status changed.",
+        "GitHub Pages deployment, three-subdomain build, cover workflow QA, and app-subdomain QA all completed successfully.",
+        "115 unit/integration tests and 2 output tests passed; production build prerendered 1,310 pages including 292 published articles.",
+        "Downloaded the final Pages artifact and verified both replacement covers byte-for-byte against SHA-256, RIFF length, WebP signature, and 16:9 dimensions.",
+        "Verified homepage title, meta description, Open Graph title, canonical URL, and JSON-LD in the artifact; five new draft slugs remain absent from public HTML.",
+        "Public domain and cover URLs remain inaccessible from the verification runtime; no live-domain claim made."
       ],
-      "timestamp": "2026-11-29T01:54:53+07:00"
+      "timestamp": "2026-11-29T01:54:53+07:00",
+      "deployment_verified": true,
+      "deployment_workflow_run_id": 46180391891,
+      "subdomain_build_run_id": 46180391909,
+      "cover_workflow_run_id": 46180391911,
+      "app_qa_run_id": 46180391943,
+      "artifact_id": 15276904646,
+      "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed",
+      "artifact_verified": true,
+      "public_domain_verified": false
     }
   ]
 }
