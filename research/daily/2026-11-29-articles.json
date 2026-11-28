@@ -590,6 +590,68 @@
       "related_article_ids": [
         "persiapan-eksportir-indonesia-ieu-cepa"
       ]
+    },
+    {
+      "id": "2026-11-29-ustr-section301-proposed-tariffs",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "USTR mengusulkan bea tambahan Section 301 hingga 18% atau 25% untuk barang Indonesia; proposal belum berlaku",
+      "summary": "Notice USTR mengenai investigasi structural excess capacity dan produksi manufaktur Indonesia mengusulkan pertimbangan bea tambahan hingga 18% net dari bea Section 301 yang sudah ada, atau hingga 25% bila konsultasi dan komitmen dinilai tidak memadai. Dokumen meminta komentar tertulis paling lambat 5 Januari 2027 dan menjadwalkan hearing mulai 25 Januari 2027. Kemenko Perekonomian pada 28 November secara terpisah menyebut 2.273 pos tarif telah memperoleh pengecualian 0% pada pengaturan Section 301 yang berjalan; hubungan dan cakupan pengecualian terhadap proposal baru harus dipetakan per kode HTSUS, bukan diasumsikan otomatis.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T02:24:20+07:00",
+      "geography": "Indonesia dan Amerika Serikat",
+      "facts": [
+        {
+          "claim": "USTR menyatakan kebijakan Indonesia terkait structural excess capacity dan produksi sektor manufaktur dapat ditindak berdasarkan Section 301; dokumen juga memuat posisi pemerintah Indonesia yang membantah penilaian tersebut.",
+          "source_urls": [
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
+          ]
+        },
+        {
+          "claim": "USTR mengusulkan pertimbangan bea tambahan hingga 18% net dari bea Section 301 yang sudah ada; alternatif hingga 25% dapat dipertimbangkan jika konsultasi dan komitmen dinilai tidak memadai. Ini proposal, bukan tarif baru yang sudah berlaku.",
+          "source_urls": [
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
+          ]
+        },
+        {
+          "claim": "Komentar tertulis dan permintaan tampil pada hearing harus diajukan paling lambat 5 Januari 2027; hearing dijadwalkan mulai 25 Januari 2027.",
+          "source_urls": [
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
+          ]
+        },
+        {
+          "claim": "Kemenko Perekonomian pada 28 November 2026 menyebut 2.273 pos tarif produk Indonesia memperoleh pengecualian 0% pada pengaturan Section 301 yang berjalan; cakupan terhadap proposal baru tidak boleh diasumsikan sama tanpa pemetaan kode HTSUS.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        },
+        {
+          "claim": "Notice USTR menyebut wood products dalam kelompok pengecualian, tetapi Annex menetapkan klasifikasi HTSUS dan scope limitations; ini bukan pengecualian otomatis untuk seluruh jenis furniture atau produk kayu.",
+          "source_urls": [
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf",
+          "publisher": "Office of the United States Trade Representative (USTR)",
+          "accessed_at": "2026-11-29T02:24:20+07:00"
+        },
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-29T02:24:20+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir yang menjual ke AS perlu memetakan HS Indonesia ke HTSUS, memisahkan tarif yang sedang berlaku dari proposal tambahan, memeriksa Annex pengecualian, menghitung ulang landed cost pada skenario 18% dan 25%, serta berkonsultasi dengan importir atau customs broker. Jangan mengubah harga penawaran seolah proposal sudah menjadi tarif final.",
+      "content_angle": "Riset untuk artikel penjelas eksportir tentang status proposal Section 301, perbedaan tarif berjalan dan tarif yang diusulkan, pengecualian per HTSUS, serta langkah bisnis sebelum tenggat komentar. Tidak dibuat sebagai artikel baru pada tanggal ini karena batas lima konten telah tercapai.",
+      "keyword_intent": "tarif Section 301 Indonesia 2026; proposal tarif impor AS 18 persen 25 persen; USTR Indonesia; HTSUS ekspor Indonesia",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
     }
   ],
   "qa": {
@@ -622,7 +684,22 @@
     "seo_metadata": "5/5 title and meta overrides committed; all titles 49–55 characters and descriptions 127–155 characters.",
     "editorial_checked_at": null,
     "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete.",
-    "visual_asset_integrity": "2/2 non-news WebP files verified in the deployed GitHub Pages artifact: exact byte counts and SHA-256 match, RIFF length is valid, dimensions 384x216 (16:9). Public URL remains unverified because the domain is inaccessible."
+    "visual_asset_integrity": "2/2 non-news WebP files verified in the deployed GitHub Pages artifact: exact byte counts and SHA-256 match, RIFF length is valid, dimensions 384x216 (16:9). Public URL remains unverified because the domain is inaccessible.",
+    "last_review": {
+      "reviewed_at": "2026-11-29T02:24:20+07:00",
+      "reviewed_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "body_structure": "5/5 have title-derived H1, at least one H2 and one H3; internal links checked; source blocks present.",
+      "news_5w1h": "Campuspreneur, Barantin, and KNMP checked against primary releases. Barantin lead corrected to specify Semarang, the location stated by Barantin.",
+      "non_news_review": "SRG and Perpres 98 claims reviewed against Kemendag and Kemenko primary material; causal claims and policy implementation limits remain qualified.",
+      "editorial_checked_at": null,
+      "publication_decision": "Keep all five drafts unpublished; image rights for three news covers and public cover URL verification remain open."
+    }
   },
   "media_assets": {
     "non_news_cover_requests": 2,
@@ -734,6 +811,10 @@
     {
       "id": "2026-11-29-ieu-cepa-market-diversification",
       "reason": "Sumber primer baru tanggal 27 November ditemukan setelah riset awal; menambah konteks diversifikasi pasar UE tanpa membuat artikel duplikat."
+    },
+    {
+      "id": "2026-11-29-ustr-section301-proposed-tariffs",
+      "reason": "Notice primer USTR dan siaran pers Kemenko 28 November menambah isu risiko tarif AS yang berbeda dari draft CEPA; dicatat sebagai riset saja karena kuota lima artikel 29 November sudah penuh."
     }
   ],
   "run_history": [
@@ -804,6 +885,36 @@
       "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed",
       "artifact_verified": true,
       "public_domain_verified": false
+    },
+    {
+      "run_id": "2026-11-29T02:24:20+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-13",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-ustr-section301-proposed-tariffs"
+      ],
+      "generated_non_news_covers": 0,
+      "news_covers_generated": 0,
+      "publication_count": 0,
+      "actions": [
+        "Re-read the 15-cluster daily research archive and CMS; five 29 November drafts already fill the daily cap, so no new article or duplicate was inserted.",
+        "Reviewed all five draft bodies, H1/H2/H3 structure, source references, internal links, and NewsArticle versus BlogPosting classification.",
+        "Corrected the Barantin frozen-fish news lead to specify Semarang, matching the primary source; the article remains a draft.",
+        "Added a USTR Section 301 proposed-tariff research item, separating proposed 18%/25% duties from existing measures and recording the 5 January 2027 comment deadline and 25 January hearing.",
+        "Confirmed two non-news WebP covers are committed and mapped, but left CMS cover_image_url blank because the public domain still fails DNS resolution.",
+        "Rechecked bisabikinweb.site, www, media, and both cover URLs; no public-domain verification was possible.",
+        "Kept editorial_checked_at null and all five articles unpublished because three news drafts still lack verified commercial photo permissions and final human QA."
+      ],
+      "timestamp": "2026-11-29T02:24:20+07:00"
     }
   ]
 }
