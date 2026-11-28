@@ -417,22 +417,53 @@
     {
       "id": "2026-11-29-rempah-no-update",
       "category": "Rempah & Minyak Atsiri",
-      "topic": "Tidak ada pembaruan primer baru tentang rempah dan minyak atsiri dalam tujuh hari",
-      "summary": "Informasi pameran rempah yang ditemukan bertanggal 17 November berada di luar jendela tujuh hari dan tidak diperlakukan sebagai perkembangan baru.",
-      "event_date": null,
-      "source_published_at": null,
+      "topic": "Ekspor kayu manis Jambi mencapai Rp27,5 miliar dengan pengiriman ke 3 kawasan pasar",
+      "summary": "Barantin melaporkan ekspor kayu manis asal Jambi/Kerinci mencapai 391,7 ton senilai Rp27,5 miliar sepanjang Januari–November 2026, melalui 204 pengiriman. Belanda menjadi tujuan dengan frekuensi terbanyak (47 pengiriman), disusul Amerika Serikat (22) dan Vietnam (19). Pada 18 November, dua pengiriman yang diperiksa berjumlah 37,5 ton: 25 ton ke Vietnam dan 12,5 ton ke Belanda, dengan nilai gabungan sekitar Rp3,29 miliar. Pemeriksaan administrasi, fisik, dan persyaratan fitosanitari/organisme pengganggu tumbuhan menjadi bagian dari kesiapan pengiriman.",
+      "event_date": "2026-11-18",
+      "source_published_at": "2026-11-26",
       "researcher": "BisaBikinWeb Indonesia Editorial",
-      "researched_at": "2026-11-29T00:29:22+07:00",
-      "geography": "Indonesia",
-      "facts": [],
-      "sources": [],
-      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
-      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
-      "keyword_intent": "",
-      "editorial_status": "no_meaningful_update",
+      "researched_at": "2026-11-29T05:25:29+07:00",
+      "geography": "Jambi dan Kerinci, Indonesia; Vietnam, Belanda, Amerika Serikat",
+      "facts": [
+        {
+          "claim": "Ekspor kayu manis Jambi mencapai 391,7 ton dengan nilai Rp27,5 miliar dan 204 pengiriman selama Januari–November 2026.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+          ]
+        },
+        {
+          "claim": "Belanda menjadi tujuan dengan frekuensi pengiriman tertinggi sebanyak 47 kali; Amerika Serikat 22 kali dan Vietnam 19 kali.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+          ]
+        },
+        {
+          "claim": "Pada 18 November 2026, Barantin memeriksa dua pengiriman: 25 ton ke Vietnam senilai sekitar Rp2,56 miliar dan 12,5 ton ke Belanda senilai sekitar Rp731,26 juta; total 37,5 ton sekitar Rp3,29 miliar.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+          ]
+        },
+        {
+          "claim": "Pemeriksaan administrasi dan fisik dilakukan untuk memastikan dokumen serta persyaratan fitosanitari negara tujuan, termasuk ketentuan organisme pengganggu tumbuhan.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak",
+          "publisher": "Badan Karantina Indonesia (Barantin), Siaran Pers Nomor 4011/R-Barantin/11.2026",
+          "accessed_at": "2026-11-29T05:25:29+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir kayu manis perlu menjaga konsistensi mutu, ketertelusuran asal, dokumen dan persyaratan fitosanitari negara tujuan. Angka pengiriman Jambi menunjukkan pasar yang sudah dilayani, bukan jaminan bahwa setiap eksportir otomatis memperoleh akses yang sama.",
+      "content_angle": "Artikel bisnis/ekspor berbasis data primer tentang jalur pasar kayu manis Jambi, persyaratan fitosanitari, dan hal yang perlu disiapkan eksportir. Tidak dibuat sebagai artikel baru karena kuota lima konten tanggal 29 November telah penuh.",
+      "keyword_intent": "ekspor kayu manis Jambi 2026; ekspor kayu manis ke Belanda; sertifikat fitosanitari kayu manis; pasar ekspor rempah Indonesia",
+      "editorial_status": "verified",
       "content_status": "research_only",
       "published_url": null,
-      "recheck_after": "2026-11-30"
+      "recheck_after": "2026-12-02"
     },
     {
       "id": "2026-11-29-walet-no-update",
@@ -594,40 +625,41 @@
     {
       "id": "2026-11-29-ustr-section301-proposed-tariffs",
       "category": "Regulasi & Sertifikasi",
-      "topic": "USTR mengusulkan bea tambahan Section 301 hingga 18% atau 25% untuk barang Indonesia; proposal belum berlaku",
-      "summary": "Notice USTR mengenai investigasi structural excess capacity dan produksi manufaktur Indonesia mengusulkan pertimbangan bea tambahan hingga 18% net dari bea Section 301 yang sudah ada, atau hingga 25% bila konsultasi dan komitmen dinilai tidak memadai. Dokumen meminta komentar tertulis paling lambat 5 Januari 2027 dan menjadwalkan hearing mulai 25 Januari 2027. Kemenko Perekonomian pada 28 November secara terpisah menyebut 2.273 pos tarif telah memperoleh pengecualian 0% pada pengaturan Section 301 yang berjalan; hubungan dan cakupan pengecualian terhadap proposal baru harus dipetakan per kode HTSUS, bukan diasumsikan otomatis.",
-      "event_date": null,
-      "source_published_at": null,
+      "topic": "USTR menetapkan temuan Section 301 untuk Indonesia dan mengusulkan bea tambahan hingga 18%, dengan alternatif hingga 25%",
+      "summary": "Pada 25 November 2026, USTR menyatakan kebijakan dan praktik Indonesia terkait structural excess capacity dan produksi manufaktur dapat ditindak berdasarkan Section 301. USTR mengusulkan untuk mempertimbangkan bea tambahan hingga 18% atas barang Indonesia, bersih dari bea Section 301 yang sudah ada, dengan pengecualian tertentu. Jika konsultasi dan komitmen yang ada dinilai tidak memadai, USTR mengusulkan alternatif hingga 25%, juga bersih dari bea Section 301 yang sudah ada. Ini merupakan usulan yang masih dibuka untuk komentar, bukan tarif tambahan yang sudah berlaku. Komentar tertulis dan permintaan tampil pada hearing harus diajukan paling lambat 5 Januari 2027; hearing dijadwalkan mulai 25 Januari 2027 pukul 10.00 waktu Washington. Annex memuat kode HTSUS dan batas cakupan; beberapa kode furniture 9403.20.00, 9403.70.40, dan 9403.70.80 muncul dengan scope limitation “Aircraft”, sehingga tidak dapat dianggap sebagai pengecualian umum untuk furniture biasa.",
+      "event_date": "2026-11-25",
+      "source_published_at": "2026-11-25",
       "researcher": "BisaBikinWeb Indonesia Editorial",
-      "researched_at": "2026-11-29T02:24:20+07:00",
+      "researched_at": "2026-11-29T05:25:29+07:00",
       "geography": "Indonesia dan Amerika Serikat",
       "facts": [
         {
-          "claim": "USTR menyatakan kebijakan Indonesia terkait structural excess capacity dan produksi sektor manufaktur dapat ditindak berdasarkan Section 301; dokumen juga memuat posisi pemerintah Indonesia yang membantah penilaian tersebut.",
+          "claim": "USTR pada 25 November 2026 menetapkan bahwa tindakan, kebijakan, dan praktik Indonesia yang ditelaah dalam investigasi structural excess capacity dan produksi manufaktur dapat ditindak berdasarkan Section 301; dokumen juga memuat bantahan/posisi Pemerintah Indonesia.",
+          "source_urls": [
+            "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
+          ]
+        },
+        {
+          "claim": "USTR mengusulkan untuk mempertimbangkan bea tambahan hingga 18% atas barang Indonesia, bersih dari bea Section 301 yang sudah ada, dengan pengecualian tertentu.",
           "source_urls": [
             "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
           ]
         },
         {
-          "claim": "USTR mengusulkan pertimbangan bea tambahan hingga 18% net dari bea Section 301 yang sudah ada; alternatif hingga 25% dapat dipertimbangkan jika konsultasi dan komitmen dinilai tidak memadai. Ini proposal, bukan tarif baru yang sudah berlaku.",
+          "claim": "Sebagai alternatif jika konsultasi dan komitmen yang ada dinilai tidak memadai, USTR mengusulkan untuk mempertimbangkan tarif hingga 25%, bersih dari bea Section 301 yang sudah ada, dengan pengecualian yang ditentukan dalam Annex.",
           "source_urls": [
             "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
           ]
         },
         {
-          "claim": "Komentar tertulis dan permintaan tampil pada hearing harus diajukan paling lambat 5 Januari 2027; hearing dijadwalkan mulai 25 Januari 2027.",
+          "claim": "Komentar tertulis dan permintaan tampil pada hearing harus diajukan paling lambat 5 Januari 2027; hearing dijadwalkan mulai 25 Januari 2027 pukul 10.00 di USITC, Washington DC.",
           "source_urls": [
             "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
           ]
         },
         {
-          "claim": "Kemenko Perekonomian pada 28 November 2026 menyebut 2.273 pos tarif produk Indonesia memperoleh pengecualian 0% pada pengaturan Section 301 yang berjalan; cakupan terhadap proposal baru tidak boleh diasumsikan sama tanpa pemetaan kode HTSUS.",
-          "source_urls": [
-            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
-          ]
-        },
-        {
-          "claim": "Notice USTR menyebut wood products dalam kelompok pengecualian, tetapi Annex menetapkan klasifikasi HTSUS dan scope limitations; ini bukan pengecualian otomatis untuk seluruh jenis furniture atau produk kayu.",
+          "claim": "Annex memuat kode HTSUS dan scope limitations. Kode 9403.20.00, 9403.70.40, dan 9403.70.80 untuk jenis furniture tertentu tercantum dengan batas cakupan 'Aircraft'; ini bukan pengecualian menyeluruh untuk semua furniture.",
           "source_urls": [
             "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf"
           ]
@@ -635,23 +667,23 @@
       ],
       "sources": [
         {
-          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf",
-          "publisher": "Office of the United States Trade Representative (USTR)",
-          "accessed_at": "2026-11-29T02:24:20+07:00"
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "publisher": "Office of the United States Trade Representative (USTR), siaran pers 25 November 2026",
+          "accessed_at": "2026-11-29T05:25:29+07:00"
         },
         {
-          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
-          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
-          "accessed_at": "2026-11-29T02:24:20+07:00"
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Indonesia%20FRN.pdf",
+          "publisher": "USTR, Notice of Determination and Request for Comments, Docket USTR-2026-0732/0741",
+          "accessed_at": "2026-11-29T05:25:29+07:00"
         }
       ],
-      "practical_impact": "Eksportir yang menjual ke AS perlu memetakan HS Indonesia ke HTSUS, memisahkan tarif yang sedang berlaku dari proposal tambahan, memeriksa Annex pengecualian, menghitung ulang landed cost pada skenario 18% dan 25%, serta berkonsultasi dengan importir atau customs broker. Jangan mengubah harga penawaran seolah proposal sudah menjadi tarif final.",
-      "content_angle": "Riset untuk artikel penjelas eksportir tentang status proposal Section 301, perbedaan tarif berjalan dan tarif yang diusulkan, pengecualian per HTSUS, serta langkah bisnis sebelum tenggat komentar. Tidak dibuat sebagai artikel baru pada tanggal ini karena batas lima konten telah tercapai.",
-      "keyword_intent": "tarif Section 301 Indonesia 2026; proposal tarif impor AS 18 persen 25 persen; USTR Indonesia; HTSUS ekspor Indonesia",
+      "practical_impact": "Eksportir yang memasok pasar AS perlu memetakan kode HS Indonesia ke HTSUS secara presisi, memeriksa Annex beserta scope limitations, memisahkan bea yang sudah berlaku dari proposal baru, dan menghitung skenario landed cost. Jangan mengubah harga kontrak seolah usulan 18% atau 25% sudah menjadi tarif final.",
+      "content_angle": "Analisis risiko perdagangan untuk eksportir Indonesia, termasuk pembacaan proposal 18% dan alternatif 25%, tenggat konsultasi, serta pemetaan HTSUS untuk furniture, manufaktur, dan produk lain. Tetap research_only pada 29 November karena lima slot artikel telah terisi.",
+      "keyword_intent": "Section 301 Indonesia 2026; proposal tarif USTR 18 persen 25 persen; HTSUS furniture Indonesia; tarif impor Amerika Serikat",
       "editorial_status": "verified",
       "content_status": "research_only",
       "published_url": null,
-      "recheck_after": "2026-11-30"
+      "recheck_after": "2026-12-01"
     },
     {
       "id": "2026-11-29-bi-rate-6pct-klm-umkm-credit",
@@ -940,11 +972,15 @@
     },
     {
       "id": "2026-11-29-ustr-section301-proposed-tariffs",
-      "reason": "Notice primer USTR dan siaran pers Kemenko 28 November menambah isu risiko tarif AS yang berbeda dari draft CEPA; dicatat sebagai riset saja karena kuota lima artikel 29 November sudah penuh."
+      "reason": "Pemeriksaan langsung atas siaran pers USTR dan Notice/Federal Register PDF 25 November 2026 memperjelas status penetapan Section 301, usulan 18% dan alternatif 25%, tanggal komentar/hearing, serta batas kode HTSUS untuk furniture. Angka tetap proposal, bukan tarif berlaku."
     },
     {
       "id": "2026-11-29-bi-rate-6pct-klm-umkm-credit",
       "reason": "Laporan resmi BI 23 November yang belum tercatat pada riset awal menambah konteks biaya modal kerja dan insentif pembiayaan UMKM; disimpan sebagai riset saja karena lima draft tanggal 29 November sudah memenuhi batas harian."
+    },
+    {
+      "id": "2026-11-29-rempah-no-update",
+      "reason": "Sumber primer Barantin 26 November 2026 memperbarui klaster Rempah & Minyak Atsiri dengan data ekspor kayu manis Jambi/Kerinci, tujuan pasar, dan persyaratan fitosanitari; menggantikan status no_meaningful_update tanpa menambah artikel."
     }
   ],
   "run_history": [
@@ -1078,13 +1114,50 @@
       "timestamp": "2026-11-29T03:33:50+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
+    },
+    {
+      "run_id": "2026-11-29T05:25:29+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-15",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-rempah-no-update",
+        "2026-11-29-ustr-section301-proposed-tariffs"
+      ],
+      "publication_count": 0,
+      "actions": [
+        "Re-read the 15-cluster archive, research README, image policy, editorial CMS records, SEO map, build logic, and Pages workflow.",
+        "Verified exactly five CMS records were created on 29 November WIB; all remain draft, inactive, unpublished, and without verified public cover URLs.",
+        "Updated the Rempah & Minyak Atsiri research item with Barantin's 26 November primary release on Jambi cinnamon exports, destinations, shipment volumes, and phytosanitary checks.",
+        "Re-checked the USTR 25 November press release and Indonesia-specific Federal Register notice; recorded the 18% proposal, alternative 25%, 5 January 2027 deadline, 25 January hearing, and HTSUS scope limitations for selected furniture codes.",
+        "Corrected source publication date and clarified that the proposed duties are not in force; no new article was added because the daily five-content cap is full.",
+        "Confirmed per-post scheduling is not supported by the CMS status constraint or build query; the 15-minute Pages schedule only rebuilds the site and is not a publication scheduler.",
+        "Confirmed pages.yml does not trigger on research/daily JSON changes; no public-site deployment was triggered by this research-only commit.",
+        "No CMS publication, backend, login, payment, or database schema changes."
+      ],
+      "timestamp": "2026-11-29T05:25:29+07:00",
+      "deployment_verified": false,
+      "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T04:50:45+07:00",
+  "last_updated_at": "2026-11-29T05:25:29+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
       "action": "verified BI November monetary review; refreshed credit/KLM data, added explicit illustrative loan sensitivity and separate QRIS adoption research",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T05:25:29+07:00",
+      "action": "updated Barantin cinnamon export research and verified/corrected USTR Section 301 proposal details from the Indonesia-specific Federal Register notice",
       "article_count_unchanged": true
     }
   ]
