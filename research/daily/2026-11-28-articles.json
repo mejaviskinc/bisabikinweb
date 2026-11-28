@@ -1876,6 +1876,16 @@
           }
         ],
         "note": "Sumber resmi dibuka ulang. EU Commission menyatakan persetujuan Parlemen Eropa dan ratifikasi domestik Indonesia masih diperlukan; penerapan sementara kemungkinan awal 2027. Target 1 Januari 2027 tidak boleh ditulis sebagai tanggal efektif yang sudah pasti."
+      },
+      "media_audit": {
+        "checked_at": "2026-11-28T23:26:36+07:00",
+        "legacy_tables": {
+          "public.articles": 0,
+          "public.gn_articles": 0
+        },
+        "media_subdomain": "https://media.bisabikinweb.site/",
+        "live_status": "not_verifiable_due_runtime_dns_resolution_failure",
+        "interpretation": "These are legacy tables, not the main bbweb_articles CMS. No independent newsroom publication is confirmed from this check."
       }
     }
   }
