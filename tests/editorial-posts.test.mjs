@@ -62,3 +62,20 @@ test('editorial quality does not count repeated prose, headings or credit lines 
  assert.equal(result.paragraphs,1);
  assert.ok(result.bodyWords<180);
 });
+
+test('CMS image alt, caption and rights metadata reach public article pages',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const [build,supabase,ui]=await Promise.all([
+  readFile('build-pages.mjs','utf8'),
+  readFile('static-source/lib/supabase.ts','utf8'),
+  readFile('static-source/features/Studio.tsx','utf8')
+ ]);
+ for(const field of ['image_alt','image_caption','image_credit','image_license','image_source_url']){
+  assert.ok(build.includes(field),`build-pages must fetch/map ${field}`);
+  assert.ok(supabase.includes(field),`client query must fetch/map ${field}`);
+ }
+ assert.match(ui,/alt=\{a\.image_alt\|\|a\.title\}/);
+ assert.match(ui,/a\.image_caption/);
+ assert.match(ui,/a\.image_credit/);
+ assert.match(ui,/articleImageSource\(a\)/);
+});
