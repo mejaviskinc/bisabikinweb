@@ -30,6 +30,6 @@ export const editorialCoverMap = {
   "logistik-ekspor-2027-biaya-keandalan-integrasi": "https://bisabikinweb.site/editorial-covers/logistik-ekspor-2027-biaya-keandalan-integrasi.webp?v=2da7bb5",
   "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
   "persiapan-eksportir-indonesia-ieu-cepa": "https://bisabikinweb.site/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp?v=2da7bb5",
-  "studi-kasus-srg-bantul-kedelai-modal-petani": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=6317698f",
-  "perpres-98-2026-umkm-digitalisasi-akses-pasar": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=c8405e62",
+  "studi-kasus-srg-bantul-kedelai-modal-petani": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=91002b46",
+  "perpres-98-2026-umkm-digitalisasi-akses-pasar": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=2aa548b3",
 };

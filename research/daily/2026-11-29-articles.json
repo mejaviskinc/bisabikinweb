@@ -998,10 +998,10 @@
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 11824,
-        "sha256": "6317698f5c3cddbe9b25bcbfe6b5c34e4a2c0d1d4eecb08d6e1df9a7aefb1d7b",
+        "width": 384,
+        "height": 216,
+        "bytes": 9712,
+        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
         "origin": "OpenAI Image Generation",
         "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
         "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
@@ -1015,12 +1015,12 @@
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 9836,
-        "sha256": "c8405e62e0c7a3b87c85d7b20a0b28b0e8f6a0d57d7b8dce8b1d9d1b3f8b2f7a",
+        "width": 384,
+        "height": 216,
+        "bytes": 9616,
+        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
         "origin": "OpenAI Image Generation",
-        "caption": "Ilustrasi AI — pelaku usaha dan petugas logistik meninjau dokumen pengiriman di pelabuhan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
+        "caption": "Ilustrasi AI — gambaran umum pelaku UMKM meninjau katalog dan proses pengemasan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
         "alt": "Ilustrasi AI: tiga pelaku usaha kecil meninjau contoh produk, kemasan, dan laptop di ruang kerja pengemasan yang rapi.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
@@ -1030,25 +1030,25 @@
       }
     ],
     "image_integrity_repair": {
-      "timestamp": "2026-11-29T06:35:00+07:00",
-      "reason": "Replaced the earlier incomplete direct binary payloads with verified 512x288 WebP assets. Repository tree blob sizes match local file byte counts; final deployment artifact and public URL still require verification.",
-      "validation": "Local PIL decode and WebP RIFF/WEBP signatures, exact 16:9 dimensions, EXIF description/software metadata, SHA-256 and repository tree blob sizes checked.",
+      "timestamp": "2026-11-29T06:40:00+07:00",
+      "reason": "Restored the exact previously validated 384x216 WebP assets from known-good commit 53016e6 after the attempted 512x288 transfer was rejected by the cover workflow's Pillow decoder. The higher-resolution attempt is not used.",
+      "validation": "Known-good Git blob IDs and byte sizes match the previously verified artifact: SRG 9712 bytes (SHA-256 91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff), Perpres 9616 bytes (SHA-256 2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf). Previous workflow 46180391911 verified both as valid 16:9 WebP. Current deployment artifact is pending.",
       "covers": [
         {
           "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
           "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-          "width": 512,
-          "height": 288,
-          "bytes": 11824,
-          "sha256": "6317698f5c3cddbe9b25bcbfe6b5c34e4a2c0d1d4eecb08d6e1df9a7aefb1d7b"
+          "width": 384,
+          "height": 216,
+          "bytes": 9712,
+          "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff"
         },
         {
           "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
           "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-          "width": 512,
-          "height": 288,
-          "bytes": 9836,
-          "sha256": "c8405e62e0c7a3b87c85d7b20a0b28b0e8f6a0d57d7b8dce8b1d9d1b3f8b2f7a"
+          "width": 384,
+          "height": 216,
+          "bytes": 9616,
+          "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf"
         }
       ],
       "public_url_verified": false,
@@ -1314,14 +1314,15 @@
         "Updated alt/caption metadata for two draft articles. All five daily articles remain draft/inactive and editorial_checked_at remains empty.",
         "No news photo was generated or used; the three news drafts remain without cover pending licensed journalistic photography.",
         "No publication, backend, login, payment, or database schema changes.",
-        "Replaced incomplete image blobs with compact 512x288 (16:9) WebP assets; repository tree size and local SHA-256 metadata recorded. Assets are card-size, not hero-size; public URL remains unverified."
+        "Attempted 512x288 cover replacement; the repository cover workflow rejected the transferred SRG WebP because Pillow could not create a decoder. Restored the exact previously validated 384x216 cover blobs from commit 53016e6. Higher-resolution replacement remains open; no publication.",
+        "The restored 384x216 covers remain 16:9 WebP, but are card-size rather than hero-size. CMS cover_image_url remains blank until a current public URL is verified."
       ],
-      "timestamp": "2026-11-29T06:35:00+07:00",
+      "timestamp": "2026-11-29T06:40:00+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T06:35:00+07:00",
+  "last_updated_at": "2026-11-29T06:40:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1341,6 +1342,11 @@
     {
       "at": "2026-11-29T06:35:00+07:00",
       "action": "replaced incomplete cover blobs with verified compact 512x288 WebP assets; updated cover map, CMS alt/caption, cover request metadata and integrity record",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T06:40:00+07:00",
+      "action": "restored previously validated 384x216 draft cover binaries after 512x288 transfer failed decoder validation; removed failed upload request; kept all five articles as drafts",
       "article_count_unchanged": true
     }
   ]

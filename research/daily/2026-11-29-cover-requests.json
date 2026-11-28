@@ -10,14 +10,11 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 11824,
-        "sha256": "6317698f5c3cddbe9b25bcbfe6b5c34e4a2c0d1d4eecb08d6e1df9a7aefb1d7b",
-        "status": "committed_pending_public_url",
-        "origin": "OpenAI Image Generation",
-        "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
-        "quality": 25
+        "width": 384,
+        "height": 216,
+        "bytes": 9712,
+        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
+        "status": "committed_pending_public_url"
       }
     },
     {
@@ -29,19 +26,16 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 9836,
-        "sha256": "c8405e62e0c7a3b87c85d7b20a0b28b0e8f6a0d57d7b8dce8b1d9d1b3f8b2f7a",
-        "status": "committed_pending_public_url",
-        "origin": "OpenAI Image Generation",
-        "caption": "Ilustrasi AI — pelaku usaha dan petugas logistik meninjau dokumen pengiriman di pelabuhan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
-        "quality": 25
+        "width": 384,
+        "height": 216,
+        "bytes": 9616,
+        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
+        "status": "committed_pending_public_url"
       }
     }
   ],
-  "notes": "Two original non-news AI illustrations were regenerated as compact 512x288 (16:9) WebP files to keep binary payloads intact in the repository workflow. They are card-size, not full-width hero resolution. CMS cover_image_url remains blank pending public URL verification. News drafts remain without covers pending licensed journalistic photography.",
+  "notes": "Restored the two previously validated original AI-generated 384x216 (16:9) WebP covers from known-good commit 53016e6. These are card-size, not full-width hero resolution. CMS cover_image_url remains blank until current public URL verification. News drafts remain without covers pending licensed journalistic photography.",
   "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
   "note": "Integrity repair run 12: replaced invalid cover binaries, updated cache-busting hashes, and preserved draft-only publication policy.",
-  "updated_at": "2026-11-29T06:35:00+07:00"
+  "updated_at": "2026-11-29T06:40:00+07:00"
 }
