@@ -621,14 +621,15 @@
     },
     "seo_metadata": "5/5 title and meta overrides committed; all titles 49–55 characters and descriptions 127–155 characters.",
     "editorial_checked_at": null,
-    "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete."
+    "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete.",
+    "visual_asset_integrity": "2/2 non-news WebP files valid locally and Git blob hashes match; public URL still pending deployment/DNS verification."
   },
   "media_assets": {
     "non_news_cover_requests": 2,
     "request_file": "research/daily/2026-11-29-cover-requests.json",
     "workflow_run_id": 46171265551,
     "workflow_result": "success",
-    "image_generation": "skipped",
+    "image_generation": "completed_with_original_imagegen_assets",
     "reason": "Repository secret OPENAI_API_KEY is not configured; no API call was made and no cover files were committed.",
     "news_covers": "3 news drafts remain without cover because licensed journalistic photography was not verified.",
     "generated_covers": [
@@ -636,35 +637,61 @@
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 18502,
-        "sha256": "177f8031bb565264ff35c0115ac71b08ef3aaac564f24bebfacf7275b75c6af1",
+        "width": 384,
+        "height": 216,
+        "bytes": 9712,
+        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
         "origin": "OpenAI Image Generation",
         "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
         "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
         "status": "committed_pending_public_url",
-        "public_url_verified": false
+        "public_url_verified": false,
+        "integrity_verified": true
       },
       {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 18070,
-        "sha256": "4c63f415b9a4c1c29bebb1ed4d148c021acd735a33c644d5d9efafafe9ef5ff6",
+        "width": 384,
+        "height": 216,
+        "bytes": 9616,
+        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
         "origin": "OpenAI Image Generation",
         "caption": "Ilustrasi AI — gambaran umum pelaku UMKM meninjau katalog dan proses pengemasan; bukan dokumentasi rapat pemerintah atau perusahaan tertentu.",
         "alt": "Ilustrasi AI: tiga pelaku usaha kecil meninjau contoh produk, kemasan, dan laptop di ruang kerja pengemasan yang rapi.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
         "status": "committed_pending_public_url",
-        "public_url_verified": false
+        "public_url_verified": false,
+        "integrity_verified": true
       }
-    ]
+    ],
+    "image_integrity_repair": {
+      "timestamp": "2026-11-29T01:54:53+07:00",
+      "reason": "Deployment artifact readback found both previously committed WebP files truncated: RIFF declared 18502/18070 bytes while artifacts contained 7500 bytes. Replaced both files with fresh valid WebP assets.",
+      "validation": "Both replacements have RIFF/WEBP signatures, matching RIFF file lengths, exact 16:9 dimensions, and Git blob hashes matching local files.",
+      "covers": [
+        {
+          "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+          "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+          "width": 384,
+          "height": 216,
+          "bytes": 9712,
+          "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff"
+        },
+        {
+          "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+          "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+          "width": 384,
+          "height": 216,
+          "bytes": 9616,
+          "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf"
+        }
+      ],
+      "public_url_verified": false
+    }
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
@@ -726,6 +753,33 @@
         "Added one official market-diversification research update to existing CEPA coverage"
       ],
       "timestamp": "2026-11-29T01:27:49+07:00"
+    },
+    {
+      "run_id": "2026-11-29T01:54:53+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-12",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [],
+      "generated_non_news_covers": 2,
+      "news_covers_generated": 0,
+      "publication_count": 0,
+      "actions": [
+        "Rechecked CMS: the five 29 November drafts already exist; no duplicate content inserted and daily cap remains 5.",
+        "Reused the completed 15-cluster research archive and existing CEPA diversification update.",
+        "Read back the latest deployment artifact and found both previously committed WebP covers truncated despite stale archive metadata.",
+        "Generated replacement original AI illustrations and converted them to valid 16:9 WebP files at 384x216.",
+        "Verified RIFF/WEBP signatures, exact byte lengths, SHA-256 values, and Git blob hashes; queued replacement binaries and cache-buster updates for deployment.",
+        "Kept all five articles as drafts; no CMS cover URL or publication status changed."
+      ],
+      "timestamp": "2026-11-29T01:54:53+07:00"
     }
   ]
 }

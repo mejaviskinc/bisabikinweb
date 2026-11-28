@@ -10,10 +10,10 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 18502,
-        "sha256": "177f8031bb565264ff35c0115ac71b08ef3aaac564f24bebfacf7275b75c6af1",
+        "width": 384,
+        "height": 216,
+        "bytes": 9712,
+        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
         "status": "committed_pending_public_url"
       }
     },
@@ -26,16 +26,16 @@
       "generated_cover": {
         "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
         "format": "WebP",
-        "width": 512,
-        "height": 288,
-        "bytes": 18070,
-        "sha256": "4c63f415b9a4c1c29bebb1ed4d148c021acd735a33c644d5d9efafafe9ef5ff6",
+        "width": 384,
+        "height": 216,
+        "bytes": 9616,
+        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
         "status": "committed_pending_public_url"
       }
     }
   ],
-  "notes": "Two non-news covers were generated directly, converted to WebP 16:9, validated and committed. CMS cover_image_url remains blank until the public URL is verified. News drafts remain without covers pending licensed journalistic photography.",
+  "notes": "Two original non-news AI illustrations were regenerated after artifact readback found the previous WebP files truncated. Replacement WebP files are valid 16:9 and committed; CMS cover_image_url remains blank until public URL verification. News drafts remain without covers pending licensed journalistic photography.",
   "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
-  "note": "Retry cover generation after expanding the editorial SEO regression test to include the five new drafts. News images remain excluded.",
-  "updated_at": "2026-11-29T01:27:49+07:00"
+  "note": "Integrity repair run 12: replaced invalid cover binaries, updated cache-busting hashes, and preserved draft-only publication policy.",
+  "updated_at": "2026-11-29T01:54:53+07:00"
 }
