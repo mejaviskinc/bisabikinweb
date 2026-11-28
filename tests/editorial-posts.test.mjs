@@ -106,7 +106,12 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'peluang-ekspor-ikan-haji-umrah-indonesia',
   'ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm',
   'ekspor-kayu-manis-jambi-rp275-miliar-2026',
-  'logistik-ekspor-2027-biaya-keandalan-integrasi'
+  'logistik-ekspor-2027-biaya-keandalan-integrasi',
+  'campuspreneur-kemendag-ui-akses-ekspor-2026',
+  'barantin-periksa-ikan-beku-ekspor-tiongkok-2026',
+  'knmp-katapiang-layanan-perizinan-kusuka-2026',
+  'studi-kasus-srg-bantul-kedelai-modal-petani',
+  'perpres-98-2026-umkm-digitalisasi-akses-pasar'
  ];
  assert.deepEqual(Object.keys(editorialSeoMap).sort(),ids.sort());
  for(const id of ids){
