@@ -1,0 +1,544 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Jakarta",
+  "idempotency_key": "2026-11-29-articles",
+  "research_status": "complete",
+  "researched_at": "2026-11-29T00:29:22+07:00",
+  "research_window_days": 7,
+  "target_daily_new_content_max": 5,
+  "cms_before": {
+    "total": 91,
+    "published_active": 80,
+    "draft_or_inactive": 11,
+    "created_today_wib": 0
+  },
+  "cms_after_insert": {
+    "new_drafts": 5,
+    "published_new": 0,
+    "all_new_content_is_draft": true
+  },
+  "selected_article_ids": [
+    "campuspreneur-kemendag-ui-akses-ekspor-2026",
+    "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+    "knmp-katapiang-layanan-perizinan-kusuka-2026",
+    "studi-kasus-srg-bantul-kedelai-modal-petani",
+    "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+  ],
+  "duplicate_policy": "Checked CMS titles and slugs before insertion. The 28 November CEPA and logistics drafts were not duplicated; overlapping cluster research was retained as research_only.",
+  "entries": [
+    {
+      "id": "2026-11-29-briket-energi-no-update",
+      "category": "Briket & Energi",
+      "topic": "Tidak ada pembaruan bermakna tentang briket dan biomassa",
+      "summary": "Pencarian sumber resmi ESDM dan unit energi baru terbarukan untuk 23–29 November tidak menemukan perkembangan spesifik yang cukup kuat tentang standar, akses pasar, atau transaksi briket ekspor.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
+      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-digitalisasi-perpres-98",
+      "category": "Digitalisasi & Website",
+      "topic": "Perpres 98/2026 menyoroti keterampilan digital, STEM, AI, dan keamanan siber",
+      "summary": "Kemenko Perekonomian pada 28 November menjelaskan tindak lanjut Perpres 98/2026 dan fokus lima kementerian, termasuk AI untuk credit scoring UMKM dan riset produk dengan tata kelola serta keamanan siber.",
+      "event_date": "2026-11-27",
+      "source_published_at": "2026-11-28",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Rapat koordinasi tindak lanjut Perpres 98/2026 berlangsung 27 November 2026 dan mencakup lima kementerian dalam lingkup Kemenko Perekonomian.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        },
+        {
+          "claim": "Pemerintah menyebut penguatan keterampilan digital dan STEM, pengembangan merek lokal, efisiensi logistik, serta AI untuk credit scoring UMKM dan riset produk.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dapat merapikan data transaksi, katalog, stok, dan keamanan akun; belum ada bukti insentif baru otomatis tersedia.",
+      "content_angle": "Sudut digitalisasi dicakup dalam analisis Perpres 98 agar satu kebijakan tidak dipecah menjadi URL yang tumpang tindih.",
+      "keyword_intent": "digitalisasi UMKM; AI untuk UMKM; keamanan siber bisnis",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ]
+    },
+    {
+      "id": "2026-11-29-furniture-no-new-angle",
+      "category": "Furniture & Kayu",
+      "topic": "Riset ekspor kriya kayu Bali sudah tercatat pada arsip sebelumnya",
+      "summary": "Sumber Kemenperin 24 November membahas ekspor kerajinan kayu Bali 2025 dan workshop diversifikasi 11–14 November; sudah direkam pada arsip 28 November.",
+      "event_date": "2026-11-14",
+      "source_published_at": "2026-11-24",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Bali, Indonesia",
+      "facts": [
+        {
+          "claim": "Kemenperin menyebut ekspor kerajinan kayu Bali tahun 2025 sebesar USD32,72 juta dan workshop diversifikasi produk di Gianyar diikuti 24 pelaku IKM.",
+          "source_urls": [
+            "https://ikm.kemenperin.go.id/ekspor-kerajinan-kayu-tembus-usd-32-juta-kemenperin-poles-inovasi-ikm-kriya-bali"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ikm.kemenperin.go.id/ekspor-kerajinan-kayu-tembus-usd-32-juta-kemenperin-poles-inovasi-ikm-kriya-bali",
+          "publisher": "Kementerian Perindustrian",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Perajin dapat mengevaluasi desain, fungsi, HPP, dan harga berdasarkan segmen buyer.",
+      "content_angle": "Tidak dibuat ulang karena fakta dan sudut yang sama sudah tercatat pada arsip 28 November.",
+      "keyword_intent": "ekspor kerajinan kayu Bali; diversifikasi produk kriya",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-kakao-cepa-no-duplicate",
+      "category": "Kakao & Coklat",
+      "topic": "Kakao disebut dalam konteks akses tarif IEU-CEPA; sudah tercakup di draft CEPA",
+      "summary": "Siaran pers Kemenko 28 November menyebut kakao di antara produk yang berpotensi memperoleh fasilitas tarif dalam IEU-CEPA; sudutnya sama dengan draft CEPA sebelumnya.",
+      "event_date": "2026-11-21",
+      "source_published_at": "2026-11-28",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia dan Uni Eropa",
+      "facts": [
+        {
+          "claim": "IEU-CEPA ditandatangani 21 November 2026 dan ditargetkan berlaku penuh pada Triwulan I-2027; kakao disebut dalam daftar produk unggulan yang berpotensi memperoleh fasilitas tarif.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir kakao perlu memeriksa HS code, aturan asal barang, dan dokumen sebelum menghitung manfaat tarif.",
+      "content_angle": "Sudah tercakup dalam draft I-EU CEPA tanggal 28 November; tidak membuat artikel kakao terpisah.",
+      "keyword_intent": "ekspor kakao Uni Eropa; tarif IEU CEPA",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "persiapan-eksportir-indonesia-ieu-cepa"
+      ]
+    },
+    {
+      "id": "2026-11-29-kelapa-no-update",
+      "category": "Kelapa & Turunannya",
+      "topic": "Tidak ada pembaruan primer baru yang spesifik tentang kelapa",
+      "summary": "Pencarian sumber resmi 23–29 November tidak menemukan perubahan akses pasar, standar, atau transaksi ekspor kelapa dan turunannya yang cukup kuat untuk artikel.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
+      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-kopi-cepa-no-duplicate",
+      "category": "Kopi",
+      "topic": "Kopi disebut dalam konteks akses tarif IEU-CEPA; sudah tercakup di draft CEPA",
+      "summary": "Siaran pers Kemenko 28 November memasukkan kopi sebagai produk unggulan yang berpotensi memperoleh fasilitas tarif; sudut ini sudah dibahas di draft CEPA.",
+      "event_date": "2026-11-21",
+      "source_published_at": "2026-11-28",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia dan Uni Eropa",
+      "facts": [
+        {
+          "claim": "Kopi disebut dalam daftar produk unggulan yang berpotensi memperoleh fasilitas tarif IEU-CEPA; target implementasi penuh yang disampaikan pemerintah adalah Triwulan I-2027 dan masih bergantung proses ratifikasi.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir kopi perlu menyiapkan data asal barang, mutu, dan dokumen pendukung sebelum mengasumsikan manfaat tarif berlaku.",
+      "content_angle": "Sudah tercakup dalam draft I-EU CEPA tanggal 28 November; tidak membuat URL kopi baru.",
+      "keyword_intent": "ekspor kopi Indonesia ke Uni Eropa; tarif IEU-CEPA",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "persiapan-eksportir-indonesia-ieu-cepa"
+      ]
+    },
+    {
+      "id": "2026-11-29-logistik-no-duplicate",
+      "category": "Logistik & Pengiriman",
+      "topic": "Kemendag menekankan biaya, keandalan waktu, integrasi, dan transparansi logistik",
+      "summary": "Siaran pers Kemendag 26 November membahas deregulasi, digitalisasi, integrasi INATRADE dengan SINSW, dan Single Sign-On; sudutnya sudah masuk draft Logistik Ekspor 2027.",
+      "event_date": "2026-11-25",
+      "source_published_at": "2026-11-26",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemendag menyebut efisiensi logistik mencakup biaya kompetitif, waktu pengiriman andal, proses terintegrasi, dan layanan transparan.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+          ]
+        },
+        {
+          "claim": "Integrasi INATRADE dengan SINSW dan Single Sign-On disebut sebagai bagian digitalisasi proses perizinan perdagangan luar negeri.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu mengukur total landed cost, lead time, variasi waktu, dan duplikasi data dokumen.",
+      "content_angle": "Sudah tercakup dalam draft Logistik Ekspor 2027 28 November; tidak membuat artikel serupa.",
+      "keyword_intent": "efisiensi logistik ekspor 2027; INATRADE SINSW",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "logistik-ekspor-2027-biaya-keandalan-integrasi"
+      ]
+    },
+    {
+      "id": "2026-11-29-manajemen-risiko-srg",
+      "category": "Manajemen Risiko",
+      "topic": "SRG Bantul memperlihatkan hubungan penyimpanan, agunan resi, dan modal kerja petani",
+      "summary": "Kemendag pada 26 November memaparkan pengalaman petani pengguna SRG Bantul, termasuk laporan hasil kedelai dan mutu Grade A serta pemanfaatan resi sebagai agunan.",
+      "event_date": "2026-11-26",
+      "source_published_at": "2026-11-26",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Bantul, DI Yogyakarta, Indonesia",
+      "facts": [
+        {
+          "claim": "Petani pengguna SRG Bantul melaporkan produksi kedelai naik dari 1,2–1,3 menjadi 2–2,2 ton per hektare dalam lima tahun dan porsi Grade A naik dari 65% menjadi 85%; ini laporan petani, bukan bukti kausal SRG.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani"
+          ]
+        },
+        {
+          "claim": "Gudang SRG Bantul seluas 700 meter persegi berkapasitas 1.500 ton, dikelola KUD Tani Harjo, dan bekerja sama dengan BRI untuk pembiayaan.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani"
+          ]
+        },
+        {
+          "claim": "Resi gudang dapat digunakan sebagai agunan pembiayaan perbankan sehingga petani memiliki opsi menyimpan panen ketika harga belum menguntungkan.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Petani perlu membandingkan biaya simpan, standar mutu, akses bank, dan kepastian pasar sebelum memakai SRG.",
+      "content_angle": "Dibuat sebagai studi kasus manajemen risiko dengan batas klaim kausal dinyatakan eksplisit.",
+      "keyword_intent": "sistem resi gudang Bantul; resi gudang agunan; risiko harga petani",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "studi-kasus-srg-bantul-kedelai-modal-petani"
+      ]
+    },
+    {
+      "id": "2026-11-29-peluang-campuspreneur",
+      "category": "Peluang Usaha",
+      "topic": "Kemendag dan FEB UI menandatangani kerja sama Campuspreneur",
+      "summary": "PKS ditandatangani di UI Depok pada 27 November 2026 untuk menghubungkan mahasiswa dan UMKM binaan kampus dengan pengembangan produk, pelatihan ekspor, dan jaringan buyer.",
+      "event_date": "2026-11-27",
+      "source_published_at": "2026-11-27",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Depok, Jawa Barat, Indonesia",
+      "facts": [
+        {
+          "claim": "PKS ditandatangani Dirjen PEN Kemendag Fajarini Puntodewi dan Dekan FEB UI Yulianti pada 27 November 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir"
+          ]
+        },
+        {
+          "claim": "Sekitar 80 UKM rekomendasi kampus dikurasi untuk TEI 2026; 25 pelaku usaha dari 20 perguruan tinggi terpilih mengikuti Booth Campuspreneur, termasuk dua UKM binaan UI.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir"
+          ]
+        },
+        {
+          "claim": "Stan Campuspreneur mencatat potensi transaksi USD24,57 juta dari LoI, MoU, dan inquiry form; angka tersebut bukan PO yang seluruhnya terealisasi.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Mahasiswa dan UMKM kampus dapat menyiapkan spesifikasi produk, harga, kapasitas, legalitas, kemasan, dan tindak lanjut buyer.",
+      "content_angle": "Dibuat sebagai berita bisnis 5W1H; potensi transaksi dibedakan dari PO dan pembayaran.",
+      "keyword_intent": "Campuspreneur Kemendag UI; program ekspor mahasiswa; UMKM kampus",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026"
+      ]
+    },
+    {
+      "id": "2026-11-29-pertanian-buah-no-update",
+      "category": "Pertanian & Buah",
+      "topic": "Tidak ada perkembangan ekspor buah atau pertanian yang cukup berbeda untuk artikel",
+      "summary": "Pencarian sumber resmi 23–29 November menemukan kegiatan pembinaan daerah, tetapi tidak menemukan perubahan akses pasar, protokol fitosanitari, atau data ekspor buah yang layak menjadi artikel.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
+      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-regulasi-lab-karantina",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Karantina Jatim menyelesaikan asesmen re-akreditasi lima laboratorium",
+      "summary": "Barantin pada 27 November melaporkan asesmen re-akreditasi lima laboratorium penguji berdasarkan SNI ISO/IEC 17025:2017; tidak ada temuan kritis, tetapi ada temuan minor dan observasi.",
+      "event_date": "2026-11-25",
+      "source_published_at": "2026-11-27",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Jawa Timur, Indonesia",
+      "facts": [
+        {
+          "claim": "Asesmen lima laboratorium berlangsung 23–25 November di Sidoarjo, Surabaya, dan Bangkalan berdasarkan SNI ISO/IEC 17025:2017.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karantina-jatim-perkuat-mutu-lima-laboratorium-tak-ada-temuan-kritis-dalam-asesmen-kan1"
+          ]
+        },
+        {
+          "claim": "Asesmen mencatat tidak ada temuan kritis, 43 ketidaksesuaian minor, dan tiga observasi yang harus ditindaklanjuti.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karantina-jatim-perkuat-mutu-lima-laboratorium-tak-ada-temuan-kritis-dalam-asesmen-kan1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://karantinaindonesia.go.id/berita/karantina-jatim-perkuat-mutu-lima-laboratorium-tak-ada-temuan-kritis-dalam-asesmen-kan1",
+          "publisher": "Badan Karantina Indonesia",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu memastikan ruang lingkup akreditasi laboratorium sesuai jenis parameter dan produk; asesmen ini bukan jaminan semua pengujian memenuhi aturan negara tujuan.",
+      "content_angle": "Research only; ruang lingkup parameter dan status tindak lanjut perlu diperiksa lebih lanjut.",
+      "keyword_intent": "laboratorium karantina; SNI ISO IEC 17025; sertifikasi ekspor",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-rempah-no-update",
+      "category": "Rempah & Minyak Atsiri",
+      "topic": "Tidak ada pembaruan primer baru tentang rempah dan minyak atsiri dalam tujuh hari",
+      "summary": "Informasi pameran rempah yang ditemukan bertanggal 17 November berada di luar jendela tujuh hari dan tidak diperlakukan sebagai perkembangan baru.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
+      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-walet-no-update",
+      "category": "Sarang Burung Walet",
+      "topic": "Tidak ada pembaruan primer baru tentang sarang burung walet dalam tujuh hari",
+      "summary": "Pencarian sumber resmi Karantina dan kementerian terkait tidak menemukan pengumuman 23–29 November yang cukup spesifik mengenai akses pasar atau sertifikasi sarang burung walet.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada tindakan komersial baru yang dapat dipastikan dari sumber primer dalam jendela ini.",
+      "content_angle": "Tidak membuat artikel baru sampai tersedia sumber primer bertanggal dan bernilai.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-seafood-knmp-fish",
+      "category": "Seafood & Perikanan",
+      "topic": "KKP menyiapkan pusat layanan nelayan di KNMP Katapiang; Barantin memeriksa ikan beku tujuan Tiongkok",
+      "summary": "Dua perkembangan berbeda ditemukan: rencana layanan perizinan dan KUSUKA di KNMP Katapiang pada 27 November, serta pemeriksaan ikan ayam-ayam beku dan ikan layur sebelum sertifikat kesehatan ekspor.",
+      "event_date": "2026-11-23",
+      "source_published_at": "2026-11-27",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Padang Pariaman dan Jawa Tengah, Indonesia",
+      "facts": [
+        {
+          "claim": "KKP menyiapkan KNMP Katapiang di Padang Pariaman untuk layanan izin perikanan tangkap, KUSUKA, dan bantuan pemerintah; layanan masih dalam persiapan.",
+          "source_urls": [
+            "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html"
+          ]
+        },
+        {
+          "claim": "Karantina Jawa Tengah memeriksa hampir 25 ton ikan ayam-ayam beku dan 491 kilogram ikan layur beku yang disiapkan untuk ekspor ke Tiongkok.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+          "publisher": "Kementerian Kelautan dan Perikanan",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        },
+        {
+          "url": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+          "publisher": "Badan Karantina Indonesia",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "Nelayan dapat menyiapkan data usaha dan mengikuti pengumuman layanan resmi; eksportir ikan perlu menyiapkan dokumen, identitas spesies, mutu, dan rantai dingin.",
+      "content_angle": "Dua artikel terpisah dibuat karena peristiwa, audiens, dan intent pencariannya berbeda.",
+      "keyword_intent": "KUSUKA Katapiang; pemeriksaan ikan beku ekspor Tiongkok; sertifikat kesehatan ikan",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026"
+      ]
+    },
+    {
+      "id": "2026-11-29-tren-perpres-98",
+      "category": "Tren & Analisis Pasar",
+      "topic": "Perpres 98/2026 diikuti konsolidasi lima kementerian dengan fokus jasa bernilai tambah dan akses pasar",
+      "summary": "Kemenko Perekonomian menerbitkan siaran pers 28 November tentang rapat koordinasi 27 November dan fokus transformasi ekonomi, termasuk keterampilan digital, pengembangan merek, AI, tata kelola, dan keamanan siber.",
+      "event_date": "2026-11-27",
+      "source_published_at": "2026-11-28",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T00:29:22+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Lima kementerian yang disebut berada dalam koordinasi Kemenko Perekonomian adalah Ketenagakerjaan, Perdagangan, Pariwisata, Komunikasi dan Digital, serta Ekonomi Kreatif/Badan Ekonomi Kreatif.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        },
+        {
+          "claim": "Pemerintah menyebut penguatan jasa bernilai tambah, R&D dan desain, keterampilan digital dan STEM, efisiensi logistik, serta AI untuk credit scoring UMKM dan riset produk dengan tata kelola dan keamanan siber.",
+          "source_urls": [
+            "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-11-29T00:29:22+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dapat merapikan data transaksi, katalog, keamanan, dan efisiensi logistik sambil menunggu aturan pelaksana atau program spesifik.",
+      "content_angle": "Dibuat sebagai analisis; tidak mengklaim bantuan, insentif, atau manfaat otomatis yang belum diumumkan.",
+      "keyword_intent": "Perpres 98 2026 UMKM; digitalisasi bisnis; akses pasar global",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-11-30",
+      "related_article_ids": [
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ]
+    }
+  ]
+}
