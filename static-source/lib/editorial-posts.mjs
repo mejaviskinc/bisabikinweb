@@ -76,7 +76,7 @@ export const editorialPosts = [
     ]
   },
   {
-    id:'landing-page-konversi-bisnis',title:'Landing Page yang Mengubah Pengunjung Menjadi Prospek: Struktur dan Contohnya',category:'Marketing',read:'6 menit',summary:'Pelajari struktur landing page yang fokus pada konversi, dari pesan utama, bukti sosial, hingga CTA yang memudahkan calon pelanggan.',image:'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=80',author_type:'editorial',author_store_name:'BisaBikinWeb',published_at:'2026-10-29T08:00:00+07:00',updated_at:'2026-10-29T08:00:00+07:00',sort_order:2,body:[
+    id:'landing-page-konversi-bisnis',title:'Landing Page yang Mengubah Pengunjung Menjadi Prospek: Struktur dan Contohnya',category:'Marketing',read:'6 menit',summary:'Pelajari struktur landing page yang fokus pada konversi, dari pesan utama, bukti sosial, hingga CTA yang memudahkan calon pelanggan.',image:'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=80',author_type:'editorial',author_store_name:'BisaBikinWeb',published_at:'2026-10-29T08:00:00+07:00',updated_at:'2026-11-29T23:34:39+07:00',sort_order:2,body:[
       'Landing page adalah halaman dengan satu tujuan utama, misalnya mengumpulkan calon pelanggan, menjual produk, atau mengarahkan pengunjung ke konsultasi. Karena fokusnya sempit, setiap elemen harus membantu pengunjung mengambil keputusan.',
       '## Rumus pesan utama',
       'Bagian awal perlu menjawab tiga hal: untuk siapa layanan ini, masalah apa yang dibantu, dan tindakan apa yang bisa dilakukan sekarang. Judul sebaiknya konkret; hindari kalimat umum yang tidak menjelaskan manfaat.',
@@ -86,6 +86,13 @@ export const editorialPosts = [
       'Gunakan satu tindakan utama, seperti “Minta Penawaran” atau “Konsultasi WhatsApp”. Formulir sebaiknya hanya meminta data yang diperlukan untuk tindak lanjut. Terlalu banyak kolom sering membuat pengunjung berhenti di tengah jalan.',
       '## Ukur lalu perbaiki',
       'Pantau sumber trafik, klik tombol, pengiriman formulir, dan halaman keluar. Uji satu perubahan dalam satu waktu, misalnya judul atau posisi CTA, sehingga hasilnya lebih mudah dipahami. Konversi yang sehat bukan sekadar banyak klik, tetapi prospek yang relevan.',
+      '## Contoh alur landing page jasa website',
+      'Untuk jasa website, bagian awal dapat menjelaskan jenis klien, hasil yang ditawarkan, dan tindakan berikutnya. Setelah itu tampilkan cakupan pekerjaan, tahapan kerja, contoh portofolio yang memang boleh ditampilkan, faktor yang memengaruhi biaya, lalu jawaban atas pertanyaan umum. Urutan ini membantu calon pelanggan menilai kecocokan sebelum menghubungi tim.',
+      '### Formulir singkat yang tetap memberi konteks',
+      'Formulir awal cukup meminta nama, kontak, jenis usaha, kebutuhan utama, dan perkiraan waktu. Anggaran dapat dibuat opsional. Jelaskan mengapa data diminta, bagaimana tindak lanjut dilakukan, dan tautkan kebijakan privasi. Hindari meminta kata sandi, nomor identitas, atau data pembayaran pada tahap konsultasi.',
+      '## Pemeriksaan sebelum kampanye dimulai',
+      'Buka halaman dari ponsel, uji semua tombol dan formulir, pastikan pesan konfirmasi muncul setelah pengiriman berhasil, dan periksa bahwa halaman tidak menampilkan klaim atau testimoni tanpa izin. Catat sumber trafik, klik CTA, formulir terkirim, dan prospek yang benar-benar relevan. Ubah satu elemen pada satu waktu agar hasil pengujian dapat dibandingkan.',
+      'Jika landing page menjadi pintu masuk layanan, baca juga panduan [company profile UMKM](https://bisabikinweb.site/artikel/panduan-company-profile-umkm/) dan [SEO lokal](https://bisabikinweb.site/artikel/seo-lokal-umkm-2026/) agar pesan kampanye, informasi bisnis, dan kebutuhan pencarian saling mendukung.',
       'Landing page paling efektif ketika iklan, konten media sosial, dan penawaran bisnis menyampaikan pesan yang konsisten.'
     ]
   },
