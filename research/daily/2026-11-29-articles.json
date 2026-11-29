@@ -1813,7 +1813,11 @@
         "Re-queried Supabase: 96 bbweb_articles total, 80 published-active, 16 draft/inactive; exactly five records created on 29 November WIB and zero published today. All five selected records remain draft, inactive, and editorial_checked_at is null.",
         "Added two distinct official research-only updates: Makassar Coffee Week (28–29 November, about 30 coffee businesses) and Kriya Jemari Lampung (26–29 November, 2025 transaction figure distinguished from the unconfirmed 2026 projection). No sixth article was created.",
         "Created and validated a new original AI cover for the existing Perpres 98/2026 non-news analysis draft as a 640x360 WebP with EXIF creator, caption, and AI-illustration provenance; staged its base64 binary part for the repository decode workflow. CMS URL remains unchanged pending commit and artifact verification.",
-        "Perpres 98 cover binary transfer completed in four base64 parts (8,000 + 8,000 + 8,000 + 9,024 chars); reassembled bytes=24,766, RIFF/WEBP signature valid, dimensions 512x288 from source, SHA-256 exactly matches 04385dbc19723ce43fe02e2f7dcf7d402c23eb2ecbfd529ca3e121cd1d3f9c1c. Staging commits: aed3bd4935e67869b09d97b5120c34507bec326a, 388117e313b88a7b4a71d99cb1ea86c8643c89be, e2011b7475467caac601f27d2ffe2b75931b4966, 1ece5117c4fe9a68f6e9fe72e7fa1a35195f7e91; decode trigger manifest commit 96cc848f8038d3b9b658119933a6d7edeba98c1c. No decoded asset commit or new Pages deployment was observed; current public-assets cover blob remains the old 9,616-byte WebP (blob 1fc0c3b710951677c345317afffda331f9d92b9a), so CMS cover URL was deliberately not changed."
+        "Perpres 98 cover binary transfer completed in four base64 parts (8,000 + 8,000 + 8,000 + 9,024 chars); reassembled bytes=24,766, RIFF/WEBP signature valid, dimensions 512x288 from source, SHA-256 exactly matches 04385dbc19723ce43fe02e2f7dcf7d402c23eb2ecbfd529ca3e121cd1d3f9c1c. Staging commits: aed3bd4935e67869b09d97b5120c34507bec326a, 388117e313b88a7b4a71d99cb1ea86c8643c89be, e2011b7475467caac601f27d2ffe2b75931b4966, 1ece5117c4fe9a68f6e9fe72e7fa1a35195f7e91; decode trigger manifest commit 96cc848f8038d3b9b658119933a6d7edeba98c1c. No decoded asset commit or new Pages deployment was observed; current public-assets cover blob remains the old 9,616-byte WebP (blob 1fc0c3b710951677c345317afffda331f9d92b9a), so CMS cover URL was deliberately not changed.",
+        "GitHub cover decode workflow committed the Perpres 98 WebP asset to public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp (asset commit 323ab440db2bb8442e112291813f194cbd551d0d). The normalized file was re-read from GitHub: RIFF/WEBP, 512x288, 25,654 bytes, SHA-256 6267cb51ceaf93844761479b5f3e54bb8f3f907445b8f2b35c3113c0ad0c949e; EXIF chunk contains AI caption, creator, credit and license text.",
+        "Updated static-source/lib/editorial-cover-map.mjs to use cache-buster v=6267cb51 (commit a478e2b8b2e61d1bec593936f610de7927782c53).",
+        "Updated and read back the Perpres 98 draft CMS cover URL and image metadata. The record remains status=draft, is_active=false, editorial_checked_at=null; no publication was performed.",
+        "Re-queried CMS counts: bbweb_articles=96, published-active=80, draft/inactive=16, five created on 29 November WIB, zero published today. Legacy articles and gn_articles tables remain empty."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1890,30 +1894,27 @@
           "summary": "Kriya Jemari 26–29 Nov; 2025 transactions Rp1.3bn, 2026 only projected to rise; buyer network and MICE strategies."
         }
       ],
-      "last_checkpoint_at": "2026-11-29T13:19:28+07:00",
+      "last_checkpoint_at": "2026-11-29T13:41:37+07:00",
       "cover_asset_staging": {
         "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-        "source_dimensions": {
+        "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "repository_asset_commit": "323ab440db2bb8442e112291813f194cbd551d0d",
+        "dimensions": {
           "width": 512,
           "height": 288
         },
-        "source_bytes": 24766,
-        "source_sha256": "04385dbc19723ce43fe02e2f7dcf7d402c23eb2ecbfd529ca3e121cd1d3f9c1c",
-        "binary_parts": [
-          8000,
-          8000,
-          8000,
-          9024
-        ],
-        "decoded_bytes_verified": true,
-        "repository_asset_committed": false,
+        "bytes": 25654,
+        "sha256": "6267cb51ceaf93844761479b5f3e54bb8f3f907445b8f2b35c3113c0ad0c949e",
+        "exif_verified": true,
+        "cover_map_commit": "a478e2b8b2e61d1bec593936f610de7927782c53",
+        "cms_cover_url_updated": true,
         "deployment_verified": false,
-        "cms_cover_url_changed": false,
-        "blocker": "No decoded-asset commit or new Pages deployment observed after trigger manifest commit."
+        "public_url_verified": false,
+        "publication_status": "draft"
       }
     }
   ],
-  "last_updated_at": "2026-11-29T13:19:28+07:00",
+  "last_updated_at": "2026-11-29T13:41:37+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2004,6 +2005,12 @@
       "action": "Verified exact Perpres WebP base64 reassembly and staged four parts plus decode manifest; asset decode/deploy still pending.",
       "sha256": "04385dbc19723ce43fe02e2f7dcf7d402c23eb2ecbfd529ca3e121cd1d3f9c1c",
       "decoded_bytes": 24766
+    },
+    {
+      "at": "2026-11-29T13:41:37+07:00",
+      "action": "Perpres 98 WebP committed, SHA-verified, EXIF metadata verified, cover map cache-buster updated, and draft CMS cover metadata updated; waiting for Pages deployment/public URL verification.",
+      "article_count_unchanged": true,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2090,26 +2097,23 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts still lack verified licensed journalistic photos; Perpres 98 cover binary parts are SHA-verified but the decode workflow has not yet produced a new repository asset or deployment; public domain URL/DNS cannot be verified from this runtime; human editorial sign-off remains pending."
+    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts still lack verified licensed journalistic photos; Perpres 98 cover is committed and metadata verified but Pages deployment/public URL verification is pending; public domain URL/DNS cannot be verified from this runtime; human editorial sign-off remains pending."
   },
   "cover_asset_staging": {
     "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-    "source_dimensions": {
+    "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+    "repository_asset_commit": "323ab440db2bb8442e112291813f194cbd551d0d",
+    "dimensions": {
       "width": 512,
       "height": 288
     },
-    "source_bytes": 24766,
-    "source_sha256": "04385dbc19723ce43fe02e2f7dcf7d402c23eb2ecbfd529ca3e121cd1d3f9c1c",
-    "binary_parts": [
-      8000,
-      8000,
-      8000,
-      9024
-    ],
-    "decoded_bytes_verified": true,
-    "repository_asset_committed": false,
+    "bytes": 25654,
+    "sha256": "6267cb51ceaf93844761479b5f3e54bb8f3f907445b8f2b35c3113c0ad0c949e",
+    "exif_verified": true,
+    "cover_map_commit": "a478e2b8b2e61d1bec593936f610de7927782c53",
+    "cms_cover_url_updated": true,
     "deployment_verified": false,
-    "cms_cover_url_changed": false,
-    "blocker": "No decoded-asset commit or new Pages deployment observed after trigger manifest commit."
+    "public_url_verified": false,
+    "publication_status": "draft"
   }
 }
