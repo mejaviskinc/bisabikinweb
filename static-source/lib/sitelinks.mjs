@@ -10,5 +10,6 @@ export const sitelinkTargets = Object.freeze([
   {href:'/jasa/ecommerce/',label:'Buat Toko Online',navLabel:'Toko Online',description:'Katalog produk, keranjang belanja, dan alur pemesanan untuk brand.'},
   {href:'/portfolio/',label:'Portofolio Website',navLabel:'Portofolio',description:'Jelajahi proyek website bisnis dan brand yang kami tampilkan.'},
   {href:'/wilayah/',label:'Jasa Website Seluruh Indonesia',navLabel:'Wilayah',description:'Cari layanan dan panduan website untuk 38 provinsi dan kota besar.'},
+  {href:'/perusahaan/pt-ghazali-digital-indonesia/',label:'PT Ghazali Digital Indonesia',navLabel:'Profil Perusahaan',description:'Kenali perusahaan, founder Bondan Bani Ghazali, dan layanan teknologi serta digital.'},
   {href:'/kontak/',label:'Konsultasi & Kontak',navLabel:'Kontak',description:'Diskusikan pembuatan website secara online bersama BisaBikinWeb.'}
 ]);
