@@ -2015,7 +2015,10 @@
         "Started a targeted OpenSEO crawl from /artikel/ (audit fdcb30d8-19b9-464a-ba24-38baabea61d3). It completed 50/50 but repeated the same 50 sampled URLs and reported 572 URLs not crawled; this did not count as coverage of the remaining article URLs.",
         "Added an OpenSEO-Audit-only robots group to the generated robots.txt: disallow all by default for that crawler, allow /artikel/ and /berita/, while retaining User-agent: * Allow: / for public search crawlers. Added regression assertions to tests/seo-output.test.mjs.",
         "Committed crawler-scope code and test changes: aec8a92326932800f7649e60ee28891e8ae946d1, 1e0ffb631df4695e678d46b2d3a13785815bb62c, and 52ac258edee008028d8f4cc626c714cbede7ffd3. Post-change Pages artifact and targeted crawl are pending verification.",
-        "No new CMS article was inserted, no article was published, and no backend, login, payment, or database schema was changed."
+        "No new CMS article was inserted, no article was published, and no backend, login, payment, or database schema was changed.",
+        "Reopened KKP's 27 November primary release on export opportunities for Hajj and Umrah consumption. It estimates 700 tonnes of fish demand for Hajj, about two million Indonesian Umrah pilgrims annually, records a previous 237-tonne patin export in 2019, and identifies SFDA registration as a market-access barrier. The same research already exists in the 28 November archive, so no duplicate entry or article was added.",
+        "Re-ran the article-section crawl after the robots-scope commits (audit 9eecd175-6420-4dd2-ad8c-077dd3fe0678). It still sampled the same 50 URLs and reported 572 not crawled; therefore the new robots group is not yet proven deployed or honored, and the remaining URLs are still unverified.",
+        "Computed structural QA for the five current CMS drafts: 490–693 words, four or five H2 sections, one H3, one primary source URL each, and at least one internal article link. All remain draft/inactive with editorial_checked_at null; this is structural QA, not final human approval."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2145,14 +2148,14 @@
         "checked_at": "2026-11-29T15:50:01+07:00"
       },
       "run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-      "timestamp": "2026-11-29T19:42:33.833+07:00",
+      "timestamp": "2026-11-29T19:45:22.179+07:00",
       "new_articles_inserted": 0,
       "publication_count": 0,
       "research_reused": true,
       "research_updates_added": [
         "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity"
       ],
-      "seo_audit_id": "fdcb30d8-19b9-464a-ba24-38baabea61d3",
+      "seo_audit_id": "9eecd175-6420-4dd2-ad8c-077dd3fe0678",
       "deployment_verified": true,
       "public_domain_verified": "partial",
       "heading_order_remediation": {
@@ -2232,7 +2235,11 @@
         "1e0ffb631df4695e678d46b2d3a13785815bb62c",
         "52ac258edee008028d8f4cc626c714cbede7ffd3"
       ],
-      "robots_scope_deployment_status": "pending_verification"
+      "robots_scope_deployment_status": "pending_verification",
+      "seo_audit_ids": [
+        "fdcb30d8-19b9-464a-ba24-38baabea61d3",
+        "9eecd175-6420-4dd2-ad8c-077dd3fe0678"
+      ]
     }
   ],
   "last_updated_at": "2026-11-29T18:26:10+07:00",
@@ -2439,7 +2446,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T19:42:33.833+07:00",
+  "updated_at": "2026-11-29T19:45:22.179+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
