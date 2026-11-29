@@ -1030,6 +1030,96 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-29-makassar-coffee-week",
+      "category": "Kopi",
+      "topic": "Makassar Coffee Week mempertemukan sekitar 30 pelaku usaha kopi lokal dalam agenda promosi dan edukasi",
+      "summary": "Portal resmi Kota Makassar mencatat Festival Kopi/Makassar Coffee Week digelar Dinas Pariwisata pada 28–29 November 2026 pukul 10.00–21.00 WITA. Kegiatan menampilkan kopi Toraja dan kopi Sulawesi, produk turunan UMKM, kompetisi barista, serta kelas farm-to-cup, teknik seduh, dan peluang bisnis. Portal menyebut sekitar 30 pelaku usaha kopi sebagai peserta. Tidak ada data transaksi, kontrak buyer, atau volume penjualan yang diumumkan.",
+      "event_date": "2026-11-28",
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T13:19:28+07:00",
+      "geography": "Makassar, Sulawesi Selatan, Indonesia",
+      "facts": [
+        {
+          "claim": "Dinas Pariwisata Kota Makassar menggelar Makassar Coffee Week pada 28–29 November 2026 pukul 10.00–21.00 WITA sebagai bagian dari peringatan HUT Kota Makassar.",
+          "source_urls": [
+            "https://hut.makassarkota.go.id/program/47"
+          ]
+        },
+        {
+          "claim": "Acara menampilkan kopi Toraja dan kopi Sulawesi, produk turunan UMKM, kompetisi barista, serta kelas farm-to-cup, teknik seduh, dan peluang bisnis kopi.",
+          "source_urls": [
+            "https://hut.makassarkota.go.id/program/47"
+          ]
+        },
+        {
+          "claim": "Portal resmi menyebut sekitar 30 pelaku usaha kopi menjadi peserta; tidak mencantumkan nilai transaksi atau hasil business matching.",
+          "source_urls": [
+            "https://hut.makassarkota.go.id/program/47"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hut.makassarkota.go.id/program/47",
+          "publisher": "Portal Resmi Pemerintah Kota Makassar / Dinas Pariwisata",
+          "accessed_at": "2026-11-29T13:19:28+07:00"
+        }
+      ],
+      "practical_impact": "Pelaku usaha kopi dapat menilai manfaat promosi langsung, edukasi produk, dan jejaring lokal; dampak penjualan atau buyer baru belum dapat dinilai tanpa data transaksi pascaacara.",
+      "content_angle": "Riset peluang promosi dan edukasi kopi lokal; acara berakhir 29 November sehingga perlu menunggu laporan hasil resmi sebelum menyusun artikel evaluasi.",
+      "keyword_intent": "Makassar Coffee Week 2026; promosi kopi Toraja; UMKM kopi Sulawesi; peluang usaha kopi",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-29-kriya-jemari-lampung-market-network",
+      "category": "Peluang Usaha",
+      "topic": "Kriya Jemari Lampung 2026 menghubungkan pengrajin dengan jejaring pasar dan agenda MICE",
+      "summary": "PPID Pemerintah Provinsi Lampung melaporkan Pameran Kriya Jemari 2026 berlangsung 26–29 November di Graha Wangsa, Bandar Lampung. Pemerintah daerah menyebut penyelenggaraan 2025 selama tiga hari mencatat transaksi Rp1,3 miliar; angka 2026 baru berupa proyeksi kenaikan karena durasi diperpanjang menjadi empat hari, bukan realisasi yang telah diumumkan. Strategi yang disebut meliputi integrasi kalender acara, penguatan ekosistem MICE, perluasan jejaring ke desainer/distributor/buyer, serta pengukuran dampak ekonomi melalui QRIS.",
+      "event_date": "2026-11-26",
+      "source_published_at": "2026-11-26",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T13:19:28+07:00",
+      "geography": "Bandar Lampung, Lampung, Indonesia",
+      "facts": [
+        {
+          "claim": "Wakil Gubernur Lampung membuka Kriya Jemari 2026 di Graha Wangsa pada 26 November; pameran berlangsung empat hari sampai 29 November.",
+          "source_urls": [
+            "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkatkan-Nilai-Produk"
+          ]
+        },
+        {
+          "claim": "Pemerintah Provinsi Lampung menyebut penyelenggaraan 2025 selama tiga hari mencatat transaksi Rp1,3 miliar; nilai transaksi 2026 belum diumumkan dan hanya diproyeksikan meningkat.",
+          "source_urls": [
+            "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkatkan-Nilai-Produk"
+          ]
+        },
+        {
+          "claim": "Empat arah pengembangan meliputi integrasi kalender event, penguatan ekosistem MICE, perluasan jejaring ke desainer/distributor/buyer nasional dan internasional, serta pengukuran dampak ekonomi berbasis QRIS.",
+          "source_urls": [
+            "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkat-Nilai-Produk"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkat-Nilai-Produk",
+          "publisher": "PPID Pemerintah Provinsi Lampung",
+          "accessed_at": "2026-11-29T13:19:28+07:00"
+        }
+      ],
+      "practical_impact": "Pengrajin dapat menilai pameran bukan hanya dari penjualan ritel, tetapi juga prospek distributor, buyer, desainer, dan kesiapan pasokan. Angka transaksi 2026 harus menunggu laporan resmi; proyeksi tidak boleh ditulis sebagai hasil.",
+      "content_angle": "Riset peluang usaha dan pasar kriya; tunggu hasil transaksi 2026 serta data pertemuan buyer setelah pameran sebelum menulis artikel evaluasi.",
+      "keyword_intent": "Kriya Jemari Lampung 2026; pasar kerajinan Lampung; buyer kriya; UMKM MICE",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
     }
   ],
   "qa": {
@@ -1339,6 +1429,14 @@
     {
       "id": "2026-11-29-brmp-papua-tengah-seed-risk",
       "reason": "Menambahkan rilis BRMP Papua Tengah 29 November mengenai rapat 28 November untuk mitigasi risiko produksi/distribusi benih kakao dan kopi; rincian varietas, volume, sertifikasi, jadwal, dan hasil belum tersedia sehingga ditahan sebagai riset saja."
+    },
+    {
+      "id": "2026-11-29-makassar-coffee-week",
+      "reason": "Pembaruan sumber primer resmi pada jendela 26–29 November; dicatat sebagai riset saja karena kuota lima artikel hari ini sudah penuh dan data hasil transaksi belum tersedia."
+    },
+    {
+      "id": "2026-11-29-kriya-jemari-lampung-market-network",
+      "reason": "Pembaruan sumber primer resmi pada jendela 26–29 November; dicatat sebagai riset saja karena kuota lima artikel hari ini sudah penuh dan data hasil transaksi belum tersedia."
     }
   ],
   "run_history": [
@@ -1628,15 +1726,15 @@
       "research_refresh": {
         "clusters_completed_today": 15,
         "existing_research_entries": 23,
-        "new_unique_topics_found": 2,
-        "new_research_only_updates": 2,
+        "new_unique_topics_found": 4,
+        "new_research_only_updates": 4,
         "new_articles_created": 0,
         "duplicate_checks": [
           "Ekspor manufaktur 27 November already covered by existing CMS draft",
           "Ekspor kerajinan kayu Bali 24 November already recorded in daily archive",
           "IEU-CEPA 28 November implementation release already merged into existing CEPA research"
         ],
-        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created."
+        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created. Two further official event updates (Makassar Coffee Week and Kriya Jemari Lampung) were recorded as research-only; no article added because daily cap is full."
       },
       "cover_workflow": {
         "run_id": 46230890511,
@@ -1710,7 +1808,11 @@
         "GitHub Pages run 46231086470 completed with build and deploy jobs successful; downloaded artifact 15298350156 and verified the SRG cover is present. Homepage artifact metadata shows the correct BisaBikinWeb Indonesia title, description, index/follow robots and canonical https://bisabikinweb.site/.",
         "Rechecked public access after deployment: bisabikinweb.site, www, media, and mejaviskinc.github.io could not resolve in this runtime (curl error 6); public URL and live image fetch therefore remain unverified.",
         "Audited the separate Media CMS tables: bbweb_articles=96, articles=0, gn_articles=0. Subdomain package build 46231086514 succeeded, but this is not proof of public Media availability.",
-        "Requeried all five 29 November CMS records: five remain draft, is_active=false, editorial_checked_at=null; only SRG cover URL changed. No new article, activation, publication, backend, login, or payment change occurred."
+        "Requeried all five 29 November CMS records: five remain draft, is_active=false, editorial_checked_at=null; only SRG cover URL changed. No new article, activation, publication, backend, login, or payment change occurred.",
+        "Re-read the daily research archive, research README, image policy, editorial cover map, build-pages logic, and the exact CMS records before resuming the existing automation-run-11 idempotency record.",
+        "Re-queried Supabase: 96 bbweb_articles total, 80 published-active, 16 draft/inactive; exactly five records created on 29 November WIB and zero published today. All five selected records remain draft, inactive, and editorial_checked_at is null.",
+        "Added two distinct official research-only updates: Makassar Coffee Week (28–29 November, about 30 coffee businesses) and Kriya Jemari Lampung (26–29 November, 2025 transaction figure distinguished from the unconfirmed 2026 projection). No sixth article was created.",
+        "Created and validated a new original AI cover for the existing Perpres 98/2026 non-news analysis draft as a 640x360 WebP with EXIF creator, caption, and AI-illustration provenance; staged its base64 binary part for the repository decode workflow. CMS URL remains unchanged pending commit and artifact verification."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1769,11 +1871,28 @@
           "url": "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi",
           "status": "new_primary_source_research_only",
           "summary": "BRMP Papua Tengah coordinated mitigation of production/distribution risks for cocoa and coffee seedlings; no volumes, varieties or certification details in the release."
+        },
+        {
+          "cluster": "Kopi",
+          "published_at": null,
+          "event_date": "2026-11-28",
+          "url": "https://hut.makassarkota.go.id/program/47",
+          "status": "new_primary_source_research_only",
+          "summary": "Makassar Coffee Week, 28–29 Nov, around 30 coffee businesses, local coffee, barista competition and farm-to-cup classes; no transaction data."
+        },
+        {
+          "cluster": "Peluang Usaha / Tren & Analisis Pasar",
+          "published_at": "2026-11-26",
+          "event_date": "2026-11-26",
+          "url": "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkatkan-Nilai-Produk",
+          "status": "new_primary_source_research_only",
+          "summary": "Kriya Jemari 26–29 Nov; 2025 transactions Rp1.3bn, 2026 only projected to rise; buyer network and MICE strategies."
         }
-      ]
+      ],
+      "last_checkpoint_at": "2026-11-29T13:19:28+07:00"
     }
   ],
-  "last_updated_at": "2026-11-29T12:57:14+07:00",
+  "last_updated_at": "2026-11-29T13:19:28+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1848,6 +1967,13 @@
     {
       "at": "2026-11-29T12:57:14+07:00",
       "action": "committed and deployed the upgraded SRG cover; updated CMS and cover-map cache-buster; added two fresh official research-only updates; reverified all five drafts and separate Media table counts",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
+    },
+    {
+      "at": "2026-11-29T13:19:28+07:00",
+      "action": "added two verified official event updates as research-only and staged the Perpres 98 non-news WebP cover binary; no CMS article count or publication state changed",
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
@@ -1937,6 +2063,6 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts lack verified licensed journalistic photos; Perpres 98 cover remains low-resolution pending replacement; public domain/image URL cannot be verified due DNS resolution failure; final human editorial sign-off is pending."
+    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts still lack verified licensed journalistic photos; Perpres 98 replacement cover is staged but awaits decode, commit, artifact verification and CMS cache-busted URL update; public DNS/HTTPS remains unverified; final human editorial sign-off is pending."
   }
 }
