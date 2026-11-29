@@ -90,7 +90,8 @@ jobs:
             echo "No dated editorial cover request file changed; image generation skipped."
             exit 0
           fi
-          node scripts/generate-editorial-covers.mjs --draft-requests "$REQUEST_FILE" --overwrite
+          # Replayed request files must not regenerate covers that already exist.
+          node scripts/generate-editorial-covers.mjs --draft-requests "$REQUEST_FILE"
       - name: Generate published article covers from manual selection
         if: github.event_name == 'workflow_dispatch' && steps.check_secret.outputs.available == 'true'
         env:
