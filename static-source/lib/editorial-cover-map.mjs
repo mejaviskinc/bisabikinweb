@@ -1,5 +1,6 @@
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
+  "prosedur-serah-terima-akses-website": "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp",
   "website-skincare-komposisi-legalitas-klaim-produk": "https://bisabikinweb.site/editorial-covers/website-skincare-komposisi-legalitas-klaim-produk.webp",
   "katalog-fashion-online-foto-ukuran-varian": "https://bisabikinweb.site/editorial-covers/katalog-fashion-online-foto-ukuran-varian.webp",
   "website-lowongan-kerja-lokal-fitur-perusahaan-pelamar": "https://bisabikinweb.site/editorial-covers/website-lowongan-kerja-lokal-fitur-perusahaan-pelamar.webp",
