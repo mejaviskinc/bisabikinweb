@@ -1268,5 +1268,98 @@
         "public-assets/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp"
       ]
     }
+  ],
+  "execution_audits": [
+    {
+      "audit_key": "2026-11-30T04:55:10+07:00",
+      "run_at": "2026-11-30T04:55:10+07:00",
+      "cms_snapshot": {
+        "total": 98,
+        "published_active": 82,
+        "draft_or_inactive": 16,
+        "created_today_wib": 2,
+        "published_today_wib": 2
+      },
+      "daily_research": {
+        "status": "complete",
+        "reused_existing_15_cluster_research": true,
+        "research_window_days": 7,
+        "repeated_cluster_research": false
+      },
+      "article_state": {
+        "akur-ekspor-syarat-plafon-cara-daftar": {
+          "status": "published",
+          "is_active": true,
+          "published_at": "2026-11-30T03:55:24.636266+07:00",
+          "cover_committed": true,
+          "build_artifact_verified": true
+        },
+        "prosedur-serah-terima-akses-website": {
+          "status": "published",
+          "is_active": true,
+          "published_at": "2026-11-30T04:40:14.816162+07:00",
+          "created_on": "2026-11-25",
+          "cover_committed": true,
+          "build_artifact_verified": true
+        },
+        "rasio-kewirausahaan-kur-2026": {
+          "status": "draft",
+          "is_active": false,
+          "cover_image_url": "",
+          "publication_blocker": "Belum ada foto jurnalistik dengan izin penggunaan yang dapat diverifikasi."
+        }
+      },
+      "deployment_verification": {
+        "workflow_run_id": 46314032651,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46314032651",
+        "conclusion": "success",
+        "head_sha": "fae62c4a279443682bc9bd8a78b8053917790bd0",
+        "artifact_id": 15331480169,
+        "artifact_contains_both_article_pages_and_webp_covers": true,
+        "article_checks": {
+          "akur-ekspor-syarat-plafon-cara-daftar": {
+            "canonical": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+            "robots": "index,follow",
+            "schema": "BlogPosting",
+            "h1": 1,
+            "h2": 8,
+            "h3": 3,
+            "word_count": 874,
+            "cover_format": "WEBP",
+            "cover_dimensions": "640x360"
+          },
+          "prosedur-serah-terima-akses-website": {
+            "canonical": "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/",
+            "robots": "index,follow",
+            "schema": "BlogPosting",
+            "h1": 1,
+            "h2": 9,
+            "h3": 3,
+            "word_count": 989,
+            "cover_format": "WEBP",
+            "cover_dimensions": "640x360"
+          }
+        },
+        "live_custom_domain": {
+          "status": "not_verified",
+          "error": "curl: (6) Could not resolve host: bisabikinweb.site",
+          "checked_paths": [
+            "/",
+            "/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+            "/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
+            "/robots.txt",
+            "/sitemap.xml"
+          ]
+        }
+      },
+      "publication_changes_this_run": 0,
+      "new_articles_created_this_run": 0,
+      "daily_new_content_limit": 5,
+      "daily_new_content_created": 2,
+      "next_checks": [
+        "Verifikasi DNS dan HTTPS custom domain sebelum menyatakan URL live.",
+        "Pertahankan draft KUR sampai foto jurnalistik legal atau alternatif berlabel yang diizinkan tersedia."
+      ]
+    }
   ]
 }
