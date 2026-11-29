@@ -33,7 +33,7 @@ jobs:
         run: |
           python3 scripts/instagram_growth.py > /tmp/growth-audit.json
           echo '## Instagram growth: public publication audit' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Not Meta Insights; experimental target is advisory only.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'GitHub state only, not Meta Insights. Shared publisher cap: max 5 claimed/published attempts per WIB day; exact time/content mix remains advisory.' >> "$GITHUB_STEP_SUMMARY"
           echo '```json' >> "$GITHUB_STEP_SUMMARY"
           cat /tmp/growth-audit.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
