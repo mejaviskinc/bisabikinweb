@@ -97,4 +97,9 @@ export const editorialSeoMap = {
     title: "Landing Page Bisnis: Struktur, Bukti Sosial, dan CTA",
     description: "Pelajari struktur landing page bisnis yang mendorong prospek: pesan utama, manfaat, bukti sosial, formulir singkat, CTA, dan pengukuran konversi."
   },
+  // 30 November 2026: KUR and entrepreneurship-ratio news draft.
+  "rasio-kewirausahaan-kur-2026": {
+    title: "Rasio Wirausaha 3,30%, KUR Rp292,9 Triliun",
+    description: "Rasio kewirausahaan Indonesia mencapai 3,30 persen pada 2026. Kementerian UMKM mencatat KUR Rp292,9 triliun hingga 24 November untuk 4,55 juta debitur."
+  },
 };

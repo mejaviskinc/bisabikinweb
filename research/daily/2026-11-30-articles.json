@@ -1,0 +1,529 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Jakarta",
+  "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+  "research_status": "complete",
+  "researched_at": "2026-11-30T00:26:53+07:00",
+  "research_window_days": 7,
+  "research_window_description": "Prioritaskan perkembangan 24–72 jam; perluas hingga tujuh hari untuk konteks dan hindari mengulang temuan arsip 29 November.",
+  "target_daily_new_content_max": 5,
+  "cms_before": {
+    "total": 96,
+    "published_active": 80,
+    "draft_or_inactive": 16,
+    "created_today_wib": 0
+  },
+  "cms_after_insert": {
+    "total": 97,
+    "published_active": 80,
+    "draft_or_inactive": 17,
+    "created_today_wib": 1,
+    "new_drafts": 1,
+    "published_new": 0,
+    "all_new_content_is_draft": true
+  },
+  "selected_article_ids": [
+    "rasio-kewirausahaan-kur-2026"
+  ],
+  "duplicate_policy": "Memeriksa 96 judul CMS, slug/id, arsip 29 November, serta pencarian repo utama. Tidak ditemukan duplikat topik KUR/rasio kewirausahaan. Draft MBG tidak dibuat karena detail sumber primer belum dapat diverifikasi.",
+  "entries": [
+    {
+      "id": "2026-11-30-briket-energi-no-update",
+      "category": "Briket & Energi",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada pembaruan primer baru yang cukup kuat tentang briket, biomassa, standar atau transaksi ekspor dalam jendela pemantauan.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-digitalisasi-website-no-update",
+      "category": "Digitalisasi & Website",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada perkembangan primer baru yang berbeda dari riset Perpres 98/2026, Permendag 19/2026, dan transaksi pembayaran digital yang sudah tercatat pada 29 November.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-furniture-kayu-no-update",
+      "category": "Furniture & Kayu",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada pembaruan primer baru yang mengubah peluang ekspor furniture atau persyaratan kayu; riset kemasan dan kayu Bali sebelumnya dipertahankan.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-kakao-coklat-no-update",
+      "category": "Kakao & Coklat",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan perkembangan primer baru mengenai harga, pasokan, atau regulasi kakao; konteks kakao dalam IEU-CEPA sudah tercatat.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-kelapa-turunannya-no-update",
+      "category": "Kelapa & Turunannya",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan perkembangan primer baru yang berbeda dari dorongan produk turunan kelapa Kalimantan Barat yang tercatat pada 22 November.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-kopi-no-update",
+      "category": "Kopi",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan pembaruan primer baru tentang produksi, harga, atau pengiriman kopi; konteks kopi dalam IEU-CEPA sudah tercatat.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-logistik-pengiriman-no-update",
+      "category": "Logistik & Pengiriman",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada perkembangan primer baru yang terpisah dari pembahasan biaya, ketepatan waktu, dan integrasi logistik Kemendag pada 26 November.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-manajemen-risiko-no-update",
+      "category": "Manajemen Risiko",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada tindak lanjut baru yang terverifikasi; kedatangan 1.041 sapi perah Australia dan karantina 14 hari sudah tercatat pada arsip 29 November.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-kur-rasio-kewirausahaan",
+      "category": "Peluang Usaha",
+      "topic": "Rasio kewirausahaan 3,30 persen dan realisasi KUR Rp292,9 triliun hingga 24 November 2026",
+      "summary": "Kementerian UMKM melaporkan rasio kewirausahaan 3,30 persen pada 2026, melampaui target 3,20 persen. Realisasi KUR mencapai Rp292,9 triliun atau 89 persen target hingga 24 November, menjangkau lebih dari 4,55 juta debitur.",
+      "event_date": "2026-11-25",
+      "source_published_at": "2026-11-27",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Jakarta, Indonesia",
+      "facts": [
+        {
+          "claim": "Rasio kewirausahaan Indonesia pada 2026 dilaporkan sebesar 3,30 persen, melampaui target nasional 3,20 persen; target berikutnya 3,60 persen pada 2029 dan 8 persen pada 2045.",
+          "source_urls": [
+            "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7"
+          ]
+        },
+        {
+          "claim": "Penyaluran KUR hingga 24 November 2026 mencapai Rp292,9 triliun atau 89 persen target kepada lebih dari 4,55 juta debitur.",
+          "source_urls": [
+            "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7"
+          ]
+        },
+        {
+          "claim": "Porsi KUR untuk sektor produksi dilaporkan 66,3 persen, di atas target 65 persen; debitur baru 1,60 juta dan debitur graduasi 702 ribu.",
+          "source_urls": [
+            "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7"
+          ]
+        },
+        {
+          "claim": "Halaman siaran pers menampilkan tanggal 27 November 2026, sementara naskah memuat dateline Jakarta 26 November dan menyebut kegiatan Daya Fest pada 25 November.",
+          "source_urls": [
+            "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+            "https://umkm.go.id/berita?section=siaran-pers"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+          "publisher": "Kementerian Usaha Mikro, Kecil, dan Menengah Republik Indonesia",
+          "accessed_at": "2026-11-30T00:26:53+07:00"
+        },
+        {
+          "url": "https://umkm.go.id/berita?section=siaran-pers",
+          "publisher": "Kementerian Usaha Mikro, Kecil, dan Menengah Republik Indonesia — daftar siaran pers",
+          "accessed_at": "2026-11-30T00:26:53+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dapat membandingkan skala dukungan pembiayaan dengan kebutuhan modal dan kemampuan bayar; realisasi nasional tidak berarti pinjaman adalah hibah atau setiap pengajuan disetujui.",
+      "content_angle": "Berita 5W1H dengan pemisahan tanggal data KUR, tanggal acara, dateline naskah, dan tanggal yang ditampilkan pada halaman publikasi; sertakan peringatan bahwa KUR adalah pembiayaan yang harus dibayar kembali.",
+      "keyword_intent": "rasio kewirausahaan Indonesia 2026; penyaluran KUR November 2026; realisasi KUR 2026; jumlah debitur KUR",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-01",
+      "related_article_ids": []
+    },
+    {
+      "id": "2026-11-30-pertanian-buah-no-update",
+      "category": "Pertanian & Buah",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan pembaruan primer baru yang cukup berbeda dari mitigasi risiko benih kakao dan kopi Papua Tengah yang tercatat pada 29 November.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-regulasi-sertifikasi-no-update",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Belum ada dokumen primer baru yang menyelesaikan perbedaan tanggal Permendag 26/2026; statusnya tetap perlu verifikasi Berita Negara.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-rempah-minyak-atsiri-no-update",
+      "category": "Rempah & Minyak Atsiri",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ada perkembangan primer baru; ekspor kayu manis Jambi yang tercatat pada 26 November tidak diulang.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-sarang-burung-walet-no-update",
+      "category": "Sarang Burung Walet",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan pembaruan primer baru yang spesifik mengenai persyaratan atau volume ekspor sarang burung walet.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-seafood-perikanan-no-update",
+      "category": "Seafood & Perikanan",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan perkembangan primer baru yang terpisah dari draft KNMP Katapiang dan pemeriksaan ikan beku untuk Tiongkok.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-tren-analisis-pasar-no-update",
+      "category": "Tren & Analisis Pasar",
+      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+      "summary": "Tidak ditemukan sinyal primer tambahan yang cukup kuat di luar data KUR yang dipilih sebagai satu berita; tidak dibuat URL kedua dengan sudut serupa.",
+      "event_date": null,
+      "source_published_at": null,
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
+      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    }
+  ],
+  "research_updates": [
+    {
+      "id": "2026-11-30-panen-umkm-mbg-8000",
+      "category": "Peluang Usaha",
+      "topic": "Target fasilitasi 8.000 UMKM masuk rantai pasok Makan Bergizi Gratis melalui program PANEN UMKM",
+      "summary": "ANTARA melaporkan target 8.000 UMKM pada program PANEN UMKM di tujuh provinsi dan menyebut data BGN 63.608 pemasok per 9 Oktober. Halaman daftar siaran pers Kementerian UMKM menampilkan judul dan tanggal 26 November, tetapi halaman detail primer belum berhasil diakses.",
+      "event_date": null,
+      "source_published_at": "2026-11-27",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-30T00:26:53+07:00",
+      "geography": "Sumatera Utara, Sumatera Barat, Aceh, Jawa Tengah, Jawa Timur, Nusa Tenggara Timur, Maluku Utara",
+      "facts": [
+        {
+          "claim": "ANTARA melaporkan target 8.000 UMKM melalui PANEN UMKM di tujuh provinsi, dengan pendampingan dan fasilitasi kemitraan SPPG.",
+          "source_urls": [
+            "https://www.antaranews.com/berita/5881847/kementerian-umkm-fasilitasi-8000-umkm-masuk-rantai-pasok-mbg"
+          ]
+        },
+        {
+          "claim": "Daftar siaran pers resmi Kementerian UMKM menampilkan judul program dan tanggal 26 November 2026, tetapi detail primer tidak dapat diambil pada putaran ini.",
+          "source_urls": [
+            "https://umkm.go.id/berita?section=siaran-pers"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.antaranews.com/berita/5881847/kementerian-umkm-fasilitasi-8000-umkm-masuk-rantai-pasok-mbg",
+          "publisher": "ANTARA News — sumber sekunder",
+          "accessed_at": "2026-11-30T00:26:53+07:00"
+        },
+        {
+          "url": "https://umkm.go.id/berita?section=siaran-pers",
+          "publisher": "Kementerian UMKM — daftar siaran pers, belum memuat detail yang dapat diverifikasi pada runtime",
+          "accessed_at": "2026-11-30T00:26:53+07:00"
+        }
+      ],
+      "practical_impact": "Berpotensi relevan bagi pemasok pangan dan kebutuhan operasional SPPG, tetapi target 8.000 tidak boleh ditulis sebagai jumlah UMKM yang sudah berhasil bermitra.",
+      "content_angle": "Tahan sebagai research-only sampai siaran pers primer atau data resmi BGN/Kementerian UMKM yang merinci realisasi kemitraan dapat diperiksa.",
+      "keyword_intent": "UMKM pemasok MBG; PANEN UMKM; rantai pasok SPPG",
+      "editorial_status": "needs_verification",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    }
+  ],
+  "qa": {
+    "rasio-kewirausahaan-kur-2026": {
+      "article_type": "NewsArticle",
+      "category": "Berita Bisnis",
+      "title": "Rasio Kewirausahaan Indonesia 3,30%, Penyaluran KUR Rp292,9 Triliun",
+      "seo_title": "Rasio Wirausaha 3,30%, KUR Rp292,9 Triliun",
+      "seo_title_characters": 42,
+      "meta_description": "Rasio kewirausahaan Indonesia mencapai 3,30 persen pada 2026. Kementerian UMKM mencatat KUR Rp292,9 triliun hingga 24 November untuk 4,55 juta debitur.",
+      "meta_description_characters": 151,
+      "canonical_target": "https://bisabikinweb.site/artikel/rasio-kewirausahaan-kur-2026/",
+      "h1": "CMS title",
+      "h2_sections": 5,
+      "h3_sections": 1,
+      "body_words": 711,
+      "substantive_paragraphs": 16,
+      "5w1h": true,
+      "source_dates": {
+        "data_cutoff": "2026-11-24",
+        "event_date": "2026-11-25",
+        "release_dateline": "2026-11-26",
+        "listing_publication_date": "2026-11-27"
+      },
+      "internal_links": 2,
+      "automated_structural_gate": "pass",
+      "fact_verification": "official Kementerian UMKM source",
+      "editorial_checked_at": null,
+      "publishable": false,
+      "block_reason": "Foto jurnalistik legal untuk peristiwa belum ditemukan; cover_image_url tetap kosong; final editorial sign-off belum dilakukan."
+    }
+  },
+  "media_assets": {
+    "rasio-kewirausahaan-kur-2026": {
+      "status": "blocked_pending_legal_photo",
+      "cover_image_url": "",
+      "format": "none",
+      "reason": "Tidak menggunakan foto ANTARA atau foto pihak lain tanpa izin penggunaan komersial yang dapat dibuktikan; tidak mengganti foto berita dengan AI.",
+      "publication_status": "draft"
+    }
+  },
+  "ci": {
+    "status": "pending",
+    "trigger_paths": [
+      "static-source/lib/editorial-seo-map.mjs",
+      "tests/editorial-posts.test.mjs"
+    ]
+  },
+  "deployment": {
+    "status": "pending",
+    "public_content_changed": false,
+    "article_published": false
+  },
+  "media_audit": {
+    "bbweb_articles": 97,
+    "legacy_public_articles": 0,
+    "gn_articles": 0,
+    "duplicate_kur_matches": 1,
+    "duplicate_mbg_matches": 0
+  },
+  "search_console": {
+    "status": "not_connected",
+    "connect_url": "https://app.openseo.so/p/de655600-454a-4a03-a321-919adcc94d75/search-performance"
+  },
+  "fresh_official_source_checks": [
+    {
+      "category": "Peluang Usaha",
+      "source_published_at": "2026-11-27",
+      "url": "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+      "status": "verified_research_and_drafted",
+      "summary": "Rasio kewirausahaan 3,30 persen dan KUR Rp292,9 triliun sampai 24 November 2026; disimpan sebagai draft berita."
+    },
+    {
+      "category": "Peluang Usaha",
+      "source_published_at": "2026-11-27",
+      "url": "https://www.antaranews.com/berita/5881847/kementerian-umkm-fasilitasi-8000-umkm-masuk-rantai-pasok-mbg",
+      "status": "secondary_lead_only",
+      "summary": "Target 8.000 UMKM dalam PANEN UMKM; halaman resmi menampilkan headline 26 November, tetapi detail primer belum terverifikasi."
+    }
+  ],
+  "publication_gate": {
+    "all_new_content_is_draft": true,
+    "publication_count": 0,
+    "news_photo_rights": "not cleared",
+    "per_post_scheduling_supported": false,
+    "slots_configured": false
+  },
+  "no_sensitive_changes": "Tidak ada perubahan backend, login, pembayaran, atau skema database.",
+  "new_articles_inserted": 1,
+  "publication_count": 0,
+  "research_reused": false,
+  "run_id": "2026-11-30T00:26:53+07:00",
+  "timestamp": "2026-11-30T00:26:53+07:00",
+  "run_history": [
+    {
+      "run_id": "2026-11-30T00:26:53+07:00",
+      "actions": [
+        "Memeriksa CMS 96 artikel sebelum insert dan membandingkan judul/slug dengan arsip 29 November serta repo utama.",
+        "Menjalankan pemantauan 15 klaster bisnis dan ekspor untuk jendela 24–72 jam hingga tujuh hari.",
+        "Menambahkan satu draft berita KUR berbasis siaran pers primer Kementerian UMKM 27 November 2026.",
+        "Memastikan draft kategori Berita Bisnis memiliki 5W1H, H2/H3, dua internal link, sumber resmi, dan metadata SEO; foto jurnalistik belum memiliki izin komersial sehingga artikel tetap draft.",
+        "Menandai target 8.000 UMKM dalam PANEN UMKM sebagai research-only karena detail primer belum dapat diverifikasi.",
+        "Memastikan tidak ada duplikasi KUR pada CMS, tidak ada duplikasi MBG, dan tabel legacy articles serta gn_articles kosong."
+      ],
+      "publication_count": 0
+    }
+  ],
+  "last_updated_at": "2026-11-30T00:26:53+07:00",
+  "last_checkpoint_at": "2026-11-30T00:26:53+07:00",
+  "update_log": [
+    {
+      "at": "2026-11-30T00:26:53+07:00",
+      "action": "created_daily_archive_and_seo_metadata_for_one_kur_news_draft",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30"
+    }
+  ]
+}

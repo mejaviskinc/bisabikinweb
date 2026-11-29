@@ -134,6 +134,16 @@ test('daily editorial drafts have concise SEO title and description overrides wi
 });
 
 
+
+test('30 November KUR draft is classified as news and has concise SEO metadata',()=>{
+ const id='rasio-kewirausahaan-kur-2026';
+ const seo=editorialSeoMap[id];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ assert.equal(isNewsArticle({id,category:'Berita Bisnis',author_type:'editorial'}),true);
+});
+
 test('landing-page guide meets indexability and concise SEO metadata',async()=>{
  const post=editorialPosts.find(item=>item.id==='landing-page-konversi-bisnis');
  assert.ok(post);
