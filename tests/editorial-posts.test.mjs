@@ -132,3 +132,18 @@ test('daily editorial drafts have concise SEO title and description overrides wi
  assert.match(build,/const title=article\?\(name\.length<=30\?/,'Article title tags should avoid appending a long brand suffix');
  assert.match(build,/name:article\?\.title\|\|name/,'Breadcrumbs should retain the article H1, not the SEO title');
 });
+
+
+test('landing-page guide meets indexability and concise SEO metadata',async()=>{
+ const post=editorialPosts.find(item=>item.id==='landing-page-konversi-bisnis');
+ assert.ok(post);
+ const {assessEditorialQuality}=await import('../static-source/lib/editorial-quality.mjs');
+ const result=assessEditorialQuality(post,new Date('2026-11-30T00:00:00+07:00').getTime());
+ assert.equal(result.indexReady,true,result.issues.join('; '));
+ assert.ok(result.bodyWords>=180);
+ assert.ok(post.body.some(line=>line.startsWith('### ')));
+ assert.ok(post.body.some(line=>line.includes('/artikel/panduan-company-profile-umkm/')));
+ const seo=editorialSeoMap[post.id];
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+});
