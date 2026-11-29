@@ -109,7 +109,7 @@ const pages={
   '/layanan-digital':['Layanan Digital: Pulsa, Data, Token & Travel','Rencana layanan digital BisaBikinWeb meliputi pulsa, paket data, token listrik, dan kebutuhan perjalanan. Fitur masih dalam tahap persiapan.'],
   '/merch':['Merchandise & Koleksi Apparel BisaBikinWeb','Jelajahi koleksi merchandise BisaBikinWeb, desain apparel, dan produk kreatif. Lihat pilihan produk, informasi stok, varian, serta cara pemesanan.'],
   '/tentang':['Tentang Studio Digital BisaBikinWeb di Yogyakarta','Kenali pendekatan dan proses kerja BisaBikinWeb dalam merancang website bisnis. Dari kebutuhan UMKM hingga solusi web khusus untuk perusahaan.'],
-  '/kontak':['Konsultasi Website & Penawaran','Konsultasikan proyek website melalui WhatsApp atau email dari Indonesia maupun luar negeri. Ceritakan kebutuhan, anggaran, dan target waktu untuk penawaran.'],
+  '/kontak':['Konsultasi Jasa Website','Konsultasikan pembuatan website untuk bisnis atau UMKM. Sampaikan jenis usaha, fitur, anggaran, dan target waktu untuk penawaran yang sesuai.'],
   '/artikel':['Artikel SEO & Bisnis Digital','Baca panduan praktis tentang SEO, pembuatan website, desain web, pemasaran digital, dan pengembangan bisnis dari tim editorial BisaBikinWeb.'],
   '/berita':['Berita Bisnis, Ekonomi & Teknologi','Ikuti berita terkurasi BisaBikinWeb seputar ekonomi, bisnis, politik, teknologi, dan perkembangan dalam maupun luar negeri dengan rujukan sumber.'],
   '/redaksi':['Redaksi & Kebijakan Koreksi Berita','Ketahui standar editorial BisaBikinWeb: penggunaan sumber, verifikasi fakta, koreksi berita, hak penggunaan gambar, dan informasi kontak redaksi.'],
