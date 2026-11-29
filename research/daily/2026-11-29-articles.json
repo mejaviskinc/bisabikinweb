@@ -2205,5 +2205,90 @@
       }
     ],
     "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
+  },
+  "last_execution": {
+    "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-11",
+    "executed_at": "2026-11-29T15:01:30+07:00",
+    "cms_readback": {
+      "total": 96,
+      "published_active": 80,
+      "draft_or_inactive": 16,
+      "new_articles_today_wib": 5,
+      "new_published_today": 0,
+      "selected_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "word_counts": {
+        "campuspreneur": 533,
+        "barantin_frozen_fish": 455,
+        "knmp_katapiang": 463,
+        "srg_bantul": 625,
+        "perpres_98": 648
+      },
+      "h2_range": "4-5",
+      "h3_each": 1,
+      "seo_title_meta_map_coverage": "5/5",
+      "all_five_status": "draft; is_active=false; editorial_checked_at=null"
+    },
+    "research_monitoring": {
+      "daily_15_cluster_research_reused": true,
+      "new_unique_article_candidates": 0,
+      "note": "No new qualifying primary-source development was found beyond the existing 29 November archive. Kemenperin export release dated 27 November was already represented; the Kemendag UMKM BISA Ekspor page dated 19 November falls outside the seven-day window and was not duplicated."
+    },
+    "asset_audit": {
+      "repository_assets": {
+        "srg_bantul": {
+          "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+          "format": "WEBP",
+          "width": 512,
+          "height": 288,
+          "bytes": 29498
+        },
+        "perpres_98": {
+          "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+          "format": "WEBP",
+          "width": 512,
+          "height": 288,
+          "bytes": 25654
+        }
+      },
+      "local_candidate": {
+        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+        "filename": "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WEBP",
+        "width": 896,
+        "height": 504,
+        "bytes": 39092,
+        "sha256": "5d19c48ffdd4bd41ebe0d1c231f75c74b75a8d8db497747b952a4d8b453b74a3",
+        "exif_caption": "Ilustrasi AI — bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
+        "repository_status": "not_committed"
+      },
+      "stale_binary_parts": {
+        "directory": "research/daily/2026-11-29-cover-binaries",
+        "part_files": 7,
+        "combined_base64_characters": 50636,
+        "decoded_bytes": 37974,
+        "riff_declared_file_bytes": 38146,
+        "integrity": "invalid_or_truncated",
+        "note": "Part 0 has 7,999 characters (not divisible by four); concatenated payload is 172 bytes shorter than the RIFF-declared file. Do not decode or publish this staged payload."
+      }
+    },
+    "build_and_live": {
+      "latest_repository_commit": "761745f8c658cbff7fa1f9d158f45bf988d88287",
+      "commit_message": "media: stage Perpres 98 cover binary part 7",
+      "current_domain_verification": "unavailable; bisabikinweb.site and media.bisabikinweb.site could not be resolved",
+      "deployment_for_this_execution": "not run; no code or deployable asset commit was made",
+      "publication": "none; all five articles remain drafts"
+    },
+    "unresolved_blockers": [
+      "Replace the incomplete staged Perpres binary parts with a verified WebP upload.",
+      "Commit and deploy the improved cover before updating the CMS cover URL.",
+      "Restore DNS resolution before claiming public URL, canonical, image, or page verification.",
+      "Obtain documented commercial-use permission for original documentary photos for the three news drafts."
+    ]
   }
 }
