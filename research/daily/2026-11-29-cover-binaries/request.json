@@ -24,6 +24,29 @@
         "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part2",
         "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part3"
       ]
+    },
+    {
+      "article_slug": "checklist-pengemasan-furniture-sebelum-pengiriman",
+      "target_path": "public-assets/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp",
+      "source_sha256": "fc9d5704ee073009847500d68f0c40a2e5955419c2ccb9f16bcf2071a35c2e3b",
+      "source_format": "WEBP",
+      "source_dimensions": {
+        "width": 384,
+        "height": 216
+      },
+      "source_bytes": 15688,
+      "caption": "Ilustrasi AI — proses pengemasan furniture untuk pengiriman ekspor; bukan dokumentasi fasilitas atau perusahaan tertentu.",
+      "creator": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+      "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia, dibuat khusus pada 29 November 2026.",
+      "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
+      "editorial_status": "draft-only; no publication authorization",
+      "binary_parts": [
+        "checklist-pengemasan-furniture-sebelum-pengiriman.webp.part0",
+        "checklist-pengemasan-furniture-sebelum-pengiriman.webp.part1",
+        "checklist-pengemasan-furniture-sebelum-pengiriman.webp.part2",
+        "checklist-pengemasan-furniture-sebelum-pengiriman.webp.part3",
+        "checklist-pengemasan-furniture-sebelum-pengiriman.webp.part4"
+      ]
     }
   ]
 }

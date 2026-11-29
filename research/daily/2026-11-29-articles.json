@@ -1275,6 +1275,55 @@
       "published_url": null,
       "recheck_after": "2026-12-02",
       "visual_rights_note": "Foto pada halaman Barantin menampilkan kredit/hak cipta instansi; tidak disalin atau digunakan tanpa izin komersial yang jelas."
+    },
+    {
+      "id": "2026-11-29-furniture-packaging-ispm15",
+      "cluster": "Furniture & Kayu",
+      "topic": "Pengemasan furniture ekspor, ISPM 15, dan pengamanan muatan kontainer",
+      "researched_at": "2026-11-29T21:33:35+07:00",
+      "monitoring_window": "2026-11-22..2026-11-29",
+      "update_type": "primary_standard_and_compliance_guidance",
+      "novelty": "Sudut kepatuhan kemasan kayu dan pengamanan muatan berbeda dari riset tren pasar furniture; dipakai untuk memperbaiki draft checklist yang sudah ada, bukan membuat artikel keenam.",
+      "key_facts": [
+        "ISPM 15 mengatur material kemasan kayu dari kayu mentah dalam perdagangan internasional, termasuk palet, peti, kotak, dan dunnage; standar tidak otomatis mengatur semua produk furniture.",
+        "Pengecualian ISPM 15 mencakup material kemasan dari kayu olahan seperti plywood, particle board, oriented strand board, atau veneer yang dibuat dengan lem, panas, atau tekanan, serta kayu tipis 6 mm atau kurang.",
+        "Perlakuan dan penerapan tanda resmi harus berada di bawah otoritas NPPO; tanda memuat simbol IPPC dan kode identifikasi terkait.",
+        "USDA APHIS memperbarui panduan ekspor WPM pada 24 November 2026 dan menjelaskan contoh program AS: perlakuan panas mencapai suhu inti kayu minimal 56°C selama setidaknya 30 menit, atau fumigasi methyl bromide sesuai jadwal standar.",
+        "IMO/ILO/UNECE CTU Code 2014 adalah kode praktik global non-mandatory yang memberi panduan untuk pengemasan, pemuatan, dan pengamanan unit angkut kargo di jalur laut dan darat.",
+        "Badan Karantina Indonesia pada 7 September 2026 menjelaskan audit fasilitas kemasan kayu dan pentingnya konsistensi penerapan ISPM 15."
+      ],
+      "sources": [
+        {
+          "publisher": "International Plant Protection Convention / FAO",
+          "title": "ISPM 15: Regulation of wood packaging material in international trade",
+          "published_at": "2019-02-01",
+          "url": "https://www.ippc.int/static/media/files/publication/en/2019/02/ISPM_15_2018_En_WoodPackaging_Post-CPM13_Rev_Annex1and2_Fixed_2019-02-01.pdf"
+        },
+        {
+          "publisher": "Badan Karantina Indonesia",
+          "title": "Jangan Anggap Sepele Kemasan Kayu, Ada Standar Internasional yang Harus Dipenuhi",
+          "published_at": "2026-09-07",
+          "url": "https://karantinaindonesia.go.id/berita/jangan-anggap-sepele-kemasan-kayu-ada-standar-internasional-yang-harus-dipenuhi"
+        },
+        {
+          "publisher": "USDA APHIS",
+          "title": "Export ISPM 15-Compliant Wood Packaging Material From the United States to Another Country",
+          "published_at": "2026-11-24",
+          "url": "https://www.aphis.usda.gov/plant-exports/wood-packaging-material/export"
+        },
+        {
+          "publisher": "International Maritime Organization / ILO / UNECE",
+          "title": "Code of Practice for Packing of Cargo Transport Units (CTU Code)",
+          "published_at": "2014-01-01",
+          "url": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
+        }
+      ],
+      "editorial_use": "Expanded existing CMS draft checklist-pengemasan-furniture-sebelum-pengiriman with practical packing steps, ISPM 15 scope and exemptions, destination-country verification, CTU Code guidance, and official source links.",
+      "article_created": false,
+      "content_status": "existing_draft_expanded",
+      "image_status": "original_AI_WebP_staged_for_repository_decode",
+      "publication_status": "draft_only",
+      "publish_authorization": false
     }
   ],
   "qa": {
@@ -1325,7 +1374,7 @@
     }
   },
   "media_assets": {
-    "non_news_cover_requests": 2,
+    "non_news_cover_requests": 3,
     "request_file": "research/daily/2026-11-29-cover-requests.json",
     "workflow_run_id": 46180391911,
     "workflow_result": "success",
@@ -1371,6 +1420,24 @@
         "integrity_verified": true,
         "artifact_verified": true,
         "deployment_artifact_id": 15286379199
+      },
+      {
+        "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+        "path": "public-assets/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp",
+        "format": "WebP",
+        "width": 384,
+        "height": 216,
+        "bytes": 15688,
+        "source_sha256": "fc9d5704ee073009847500d68f0c40a2e5955419c2ccb9f16bcf2071a35c2e3b",
+        "origin": "OpenAI Image Generation",
+        "caption": "Ilustrasi AI — proses pengemasan furniture untuk pengiriman ekspor; bukan dokumentasi fasilitas atau perusahaan tertentu.",
+        "alt": "Dua pekerja di area pengemasan melindungi furniture kayu dengan busa, pelindung sudut, dan karton sebelum dikirim.",
+        "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia, dibuat khusus pada 29 November 2026.",
+        "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
+        "status": "binary_parts_staged_pending_decode",
+        "public_url_verified": false,
+        "integrity_verified": true,
+        "artifact_verified": false
       }
     ],
     "image_integrity_repair": {
@@ -1404,12 +1471,11 @@
     "latest_cover_workflow_run_id": 46230890511,
     "latest_cover_workflow_generation": "OPENAI_API_KEY unavailable; supplied SRG WebP binary parts decoded, normalized, and committed successfully.",
     "latest_cover_request": {
-      "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+      "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
       "request_file": "research/daily/2026-11-29-cover-binaries/request.json",
-      "status": "decoded_normalized_committed",
-      "commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+      "status": "binary_parts_staged_pending_decode",
       "image_generation_verified": true,
-      "cms_cover_url_changed": true
+      "cms_cover_url_changed": false
     },
     "checked_at": "2026-11-29T11:26:41+07:00",
     "repository_existing_assets": [
@@ -1606,6 +1672,10 @@
     {
       "id": "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity",
       "reason": "Sumber primer Barantin 28 November melaporkan 1.041 sapi perah Friesian Holstein asal Australia tiba di Probolinggo pada 26 November dan menjalani karantina 14 hari. Pencarian CMS tidak menemukan artikel serupa; dicatat research_only karena kuota lima artikel hari ini sudah penuh. Foto sumber tidak digunakan karena hak komersial belum jelas."
+    },
+    {
+      "id": "2026-11-29-furniture-packaging-ispm15",
+      "reason": "Sumber primer IPPC, Barantin, USDA APHIS (24 November 2026), dan IMO memperjelas ruang lingkup ISPM 15, pengecualian kayu olahan, perlakuan, tanda resmi, dan pengamanan CTU; dipakai untuk memperbaiki draft lama tanpa menambah artikel baru."
     }
   ],
   "run_history": [
@@ -1877,7 +1947,7 @@
     {
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
       "automation_run_number": 11,
-      "run_at": "2026-11-29T21:19:37+07:00",
+      "run_at": "2026-11-29T21:33:35+07:00",
       "cms_snapshot": {
         "total": 96,
         "published_active": 80,
@@ -1895,8 +1965,8 @@
       "daily_cap": 5,
       "research_refresh": {
         "clusters_completed_today": 15,
-        "existing_research_entries": 28,
-        "new_unique_topics_found": 0,
+        "existing_research_entries": 29,
+        "new_unique_topics_found": 1,
         "new_research_only_updates": 0,
         "new_articles_created": 0,
         "duplicate_checks": [
@@ -1906,7 +1976,7 @@
           "27 Nov KKP, Barantin fish and Campuspreneur releases already in the five drafts",
           "26 Nov SRG release already in existing draft"
         ],
-        "note": "Daily 15-cluster research was reused; no new unique topic was added in this run."
+        "note": "Daily 15-cluster scan was reused; one additional primary-standard research record was added to improve an existing Furniture & Kayu draft. No sixth article was created."
       },
       "cover_workflow": {
         "run_id": 46243955722,
@@ -1966,7 +2036,10 @@
         "Ran post-deploy OpenSEO audits from /artikel/ and /berita/: each crawled 50 pages, including 43 article detail pages, with HTTP 200, titles, meta descriptions, one H1 and alt text; no title-too-long or heading-order issues remained. Scoped robots exclusions were effective in the observed crawl.",
         "Re-read CMS and verified exactly five articles created on 29 November WIB; body lengths are 455, 533, 463, 648 and 625 words. All remain draft, inactive and editorial_checked_at=null; zero were published.",
         "Reused the completed 15-cluster research and 28-entry daily archive; no new unique candidate or research update was added, and no sixth article was created.",
-        "Rechecked both non-news cover files in the repository and confirmed CMS alt, caption, credit and license fields are populated. The three news drafts still have no cover because exact-event commercial photo reuse rights are not documented."
+        "Rechecked both non-news cover files in the repository and confirmed CMS alt, caption, credit and license fields are populated. The three news drafts still have no cover because exact-event commercial photo reuse rights are not documented.",
+        "Audited the CMS quality gate for all 96 records: 37 failed the structural minimum before this edit; expanded the existing draft checklist-pengemasan-furniture-sebelum-pengiriman from a short draft to 887 words with 6 H2 sections, 2 H3 sections, a practical checklist, internal links, and four official sources.",
+        "Generated an original non-news furniture-export packaging illustration, converted it to 384x216 WebP, verified format/dimensions/byte size locally, and staged base64 parts for the repository cover workflow.",
+        "Kept the furniture article draft-only; no new article was inserted, no article was published, and no backend/login/payment changes were made."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2314,7 +2387,7 @@
       }
     }
   ],
-  "last_updated_at": "2026-11-29T21:22:23+07:00",
+  "last_updated_at": "2026-11-29T21:33:35+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2476,6 +2549,16 @@
       "published_today": 0,
       "cover_files_verified": 2,
       "news_image_rights_cleared": 0
+    },
+    {
+      "at": "2026-11-29T21:33:35+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-18",
+      "action": "Expanded the existing furniture-export packaging draft with primary ISPM 15 and CTU Code sources; staged its original AI WebP cover for the repository decode workflow.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0,
+      "updated_existing_draft": "checklist-pengemasan-furniture-sebelum-pengiriman",
+      "cover_asset_staged": true
     }
   ],
   "qa_source_verification": {
@@ -2541,8 +2624,8 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T21:22:23+07:00",
-  "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+  "updated_at": "2026-11-29T21:33:35+07:00",
+  "current_run_id": "bisabikinweb-editorial-2026-11-29-run-18",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
     "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
@@ -2565,31 +2648,21 @@
     "reason": "Five articles remain draft/inactive and none has editorial sign-off. The Perpres 98 non-news AI cover is committed, deployed in the Pages artifact and assigned to its draft CMS record, but the custom-domain URL could not be resolved from the verification runtime. Three news drafts still lack documented commercial reuse permission for their exact event photos."
   },
   "cover_asset_staging": {
-    "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-    "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+    "article_slug": "checklist-pengemasan-furniture-sebelum-pengiriman",
+    "repository_path": "public-assets/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp",
     "format": "WEBP",
     "dimensions": {
-      "width": 640,
-      "height": 360
+      "width": 384,
+      "height": 216
     },
-    "bytes": 25664,
-    "sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
-    "exif_verified": true,
-    "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
-    "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+    "source_bytes": 15688,
+    "source_sha256": "fc9d5704ee073009847500d68f0c40a2e5955419c2ccb9f16bcf2071a35c2e3b",
+    "caption": "Ilustrasi AI — proses pengemasan furniture untuk pengiriman ekspor; bukan dokumentasi fasilitas atau perusahaan tertentu.",
+    "alt": "Dua pekerja di area pengemasan melindungi furniture kayu dengan busa, pelindung sudut, dan karton sebelum dikirim.",
+    "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia, dibuat khusus pada 29 November 2026.",
     "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
-    "repository_asset_commit": "9cb876c2978317b5e53df3839ef1b9161f144406",
-    "cover_map_commit": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
-    "cover_map_cache_buster": "5e219e1c",
-    "cms_cover_url_updated": true,
-    "cms_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c",
-    "pages_deployment_run_id": 46244244543,
-    "pages_artifact_id": 15302679757,
-    "artifact_verified": true,
-    "deployment_verified": true,
-    "public_url_verified": false,
-    "public_url_error": "curl error 6: Could not resolve host; web fetcher could not access custom domain",
-    "publication_status": "draft"
+    "status": "binary_parts_staged_pending_decode",
+    "public_url_verified": false
   },
   "news_image_rights": {
     "checked_at": "2026-11-29T15:50:01+07:00",
@@ -2636,7 +2709,7 @@
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
     "automation_run_number": 11,
-    "executed_at": "2026-11-29T21:22:23+07:00",
+    "executed_at": "2026-11-29T21:33:35+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
@@ -2876,6 +2949,25 @@
       "cms_metadata_present": true,
       "news_drafts_without_cover": 3,
       "news_photo_rights": "not cleared"
+    },
+    "draft_backlog_update": {
+      "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+      "before_words": 149,
+      "after_words": 887,
+      "substantive_paragraphs": 18,
+      "source_urls": 4,
+      "structural_gate": "pass",
+      "status": "draft",
+      "is_active": false,
+      "editorial_checked_at": null
+    },
+    "cover_upload": {
+      "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+      "source_dimensions": "384x216",
+      "source_bytes": 15688,
+      "source_sha256": "fc9d5704ee073009847500d68f0c40a2e5955419c2ccb9f16bcf2071a35c2e3b",
+      "status": "binary_parts_staged_pending_decode",
+      "publication_status": "draft"
     }
   },
   "perpres_cover_candidate": {
@@ -2908,8 +3000,8 @@
     "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
     "checked_at": "2026-11-29T21:19:37+07:00"
   },
-  "last_checkpoint_at": "2026-11-29T20:33:28+07:00",
-  "last_resumed_at": "2026-11-29T20:33:28+07:00",
+  "last_checkpoint_at": "2026-11-29T21:33:35+07:00",
+  "last_resumed_at": "2026-11-29T21:33:35+07:00",
   "public_url_verification": {
     "status": "verified_by_OpenSEO",
     "checked_at": "2026-11-29T21:19:37+07:00",
@@ -2997,8 +3089,8 @@
       "Added a regression test for the website-ekspor article heading order."
     ]
   },
-  "run_id": "2026-11-29T21:22:23+07:00",
-  "timestamp": "2026-11-29T21:22:23+07:00",
+  "run_id": "2026-11-29T21:33:35+07:00",
+  "timestamp": "2026-11-29T21:33:35+07:00",
   "new_articles_inserted": 0,
   "publication_count": 0,
   "research_reused": true,
@@ -3051,7 +3143,9 @@
     "a73287f4-a366-4047-b1cc-360f3c7ca017"
   ],
   "robots_scope_deployment_status": "verified_by_post_deploy_OpenSEO_crawl",
-  "research_updates_added": [],
+  "research_updates_added": [
+    "2026-11-29-furniture-packaging-ispm15"
+  ],
   "latestPages": {
     "run_id": 46271674801,
     "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
