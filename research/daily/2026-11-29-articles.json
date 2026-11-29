@@ -1172,6 +1172,51 @@
       "published_url": null,
       "recheck_after": "2026-12-06",
       "related_article_ids": []
+    },
+    {
+      "id": "2026-11-29-bi-seki-october-2026",
+      "category": "Tren & Analisis Pasar",
+      "topic": "Bank Indonesia menerbitkan SEKI Oktober 2026 sebagai sumber data makro, kredit, dan perdagangan eksternal",
+      "summary": "Bank Indonesia menerbitkan Statistik Ekonomi dan Keuangan Indonesia (SEKI) Oktober 2026 pada 23 November 2026. Halaman resmi menjelaskan cakupan sektor moneter, keuangan pemerintah, sektor riil, dan eksternal; bagian eksternal memuat seri ekspor dan impor menurut komoditas, negara tujuan/asal, serta valuta. Lampiran ZIP belum berhasil diekstrak pada pemeriksaan ini, sehingga belum ada angka baru yang dikutip.",
+      "event_date": null,
+      "source_published_at": "2026-11-23",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T16:34:00+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Bank Indonesia memublikasikan SEKI Oktober 2026 pada 23 November 2026 pukul 09.00 WIB.",
+          "source_urls": [
+            "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Pages/SEKI-OKTOBER-2026.aspx"
+          ]
+        },
+        {
+          "claim": "SEKI mencakup sektor moneter, keuangan pemerintah, sektor riil, dan eksternal; bagian eksternal memuat nilai ekspor menurut komoditas, negara tujuan, dan valuta serta sejumlah seri impor.",
+          "source_urls": [
+            "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/default.aspx",
+            "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Pages/SEKI-OKTOBER-2026.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Pages/SEKI-OKTOBER-2026.aspx",
+          "publisher": "Bank Indonesia, Departemen Statistik",
+          "accessed_at": "2026-11-29T16:34:00+07:00"
+        },
+        {
+          "url": "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/default.aspx",
+          "publisher": "Bank Indonesia",
+          "accessed_at": "2026-11-29T16:34:00+07:00"
+        }
+      ],
+      "practical_impact": "Data ini dapat dipakai untuk menguji konsentrasi pasar ekspor, pergerakan nilai dan volume komoditas, serta konteks kredit dan likuiditas. Angka harus diekstrak dan dibandingkan dengan periode sebelumnya sebelum menjadi klaim artikel.",
+      "content_angle": "Riset data-driven untuk membaca ekspor nonmigas Indonesia menurut komoditas dan negara tujuan; jangan menulis angka sebelum lampiran SEKI berhasil diolah.",
+      "keyword_intent": "SEKI Oktober 2026; data ekspor Indonesia menurut negara tujuan; statistik ekspor nonmigas Indonesia",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
     }
   ],
   "qa": {
@@ -1493,6 +1538,10 @@
     {
       "id": "2026-11-29-permendag-19-2026-pmse-umkm",
       "reason": "Rilis primer Ditjen PDN Kemendag tanggal 26 November tentang sosialisasi Permendag 19/2026 di Yogyakarta; belum tercakup pada artikel/CMS dan dicatat sebagai riset saja karena kuota lima konten hari ini sudah penuh."
+    },
+    {
+      "id": "2026-11-29-bi-seki-october-2026",
+      "reason": "Pemeriksaan sumber primer BI menemukan rilis SEKI Oktober 2026 bertanggal 23 November yang belum tercatat di arsip. Cakupan dan tanggal rilis diverifikasi, tetapi lampiran ZIP tidak dapat diekstrak pada sesi ini; dicatat sebagai riset saja tanpa angka atau artikel baru."
     }
   ],
   "run_history": [
@@ -1764,7 +1813,7 @@
     {
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
       "automation_run_number": 11,
-      "run_at": "2026-11-29T09:33:41+07:00",
+      "run_at": "2026-11-29T16:34:00+07:00",
       "cms_snapshot": {
         "total": 96,
         "published_active": 80,
@@ -1783,17 +1832,17 @@
       },
       "research_refresh": {
         "clusters_completed_today": 15,
-        "existing_research_entries": 23,
-        "new_unique_topics_found": 4,
-        "new_research_only_updates": 5,
+        "existing_research_entries": 27,
+        "new_unique_topics_found": 0,
+        "new_research_only_updates": 1,
         "new_articles_created": 0,
         "duplicate_checks": [
           "Ekspor manufaktur 27 November already covered by existing CMS draft",
           "Ekspor kerajinan kayu Bali 24 November already recorded in daily archive",
           "IEU-CEPA 28 November implementation release already merged into existing CEPA research"
         ],
-        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created. Two further official event updates (Makassar Coffee Week and Kriya Jemari Lampung) were recorded as research-only; no article added because daily cap is full.",
-        "latest_research_only_update": "2026-11-29-permendag-19-2026-pmse-umkm"
+        "note": "The completed 15-cluster scan was reused. The BI SEKI October 2026 official data release was added as research-only; its ZIP annex was not extracted, so no numeric claim or article was produced.",
+        "latest_research_only_update": "2026-11-29-bi-seki-october-2026"
       },
       "cover_workflow": {
         "run_id": 46243955722,
@@ -1806,18 +1855,12 @@
       "latest_pages_workflow": {
         "run_id": 46244244543,
         "conclusion": "success",
-        "event": "push",
-        "head_sha": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
         "build_job": "success",
         "deploy_job": "success",
         "artifact_id": 15302679757,
-        "artifact_size_bytes": 21175621,
         "artifact_verified": true,
-        "image_path": "editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-        "image_bytes": 25664,
-        "image_dimensions": "640x360",
-        "image_sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
-        "note": "Artifact image and EXIF were verified; custom-domain URL remains unverified due runtime DNS resolution failure."
+        "public_url_verified": false,
+        "note": "Both jobs were rechecked successfully. Custom-domain reachability remains unverified from the current runtime."
       },
       "generated_cover_candidate": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1838,9 +1881,9 @@
       },
       "publication_gate": {
         "status": "hold",
-        "reason": "Five drafts remain inactive; three news drafts still lack verified licensed journalistic photos; Perpres 98 cover remains 384x216 pending replacement; custom-domain and GitHub Pages host probes fail DNS in the verification runtime; editorial sign-off remains pending."
+        "reason": "Five drafts remain inactive. Three news drafts lack documented commercial reuse permission for their exact event photos. The SRG and Perpres non-news covers are committed and present in a successful Pages artifact, but custom-domain URLs remain unverified from this runtime. Final editorial sign-off is pending."
       },
-      "resumed_at": "2026-11-29T10:33:44+07:00",
+      "resumed_at": "2026-11-29T16:34:00+07:00",
       "actions": [
         "Resumed the existing automation-run-11 idempotency record in place; no duplicate run record or new article was created.",
         "Re-queried Supabase CMS: 96 total bbweb_articles, 80 published-active, 16 draft/inactive, exactly five records created on 29 November WIB. All five remain draft, inactive, unpublished, and editorial_checked_at is null.",
@@ -1893,7 +1936,15 @@
         "Attempted to verify the custom-domain homepage and image URL after deployment. Both curl requests returned error 6 (Could not resolve host); the web fetcher also could not access the domain. GitHub Pages build/deploy and artifact are verified, but public URL reachability is not.",
         "Rechecked the exact Kemendag, Barantin and KKP source pages for the three news drafts. Kemendag and KKP display copyright notices; Barantin states Hak Cipta Dilindungi. No explicit commercial-site reuse license or permission was found, so no source photo was copied and all three news drafts remain without covers.",
         "Requeried CMS and separate Media tables: 96 bbweb_articles total, 80 published-active, 16 draft/inactive; five records created today WIB, zero published today, PMSE duplicate count zero; articles=0 and gn_articles=0. All five daily articles remain draft/inactive with editorial_checked_at=null.",
-        "No per-post publishing scheduler was found in the CMS/build path. The Pages workflow cron rebuilds the site every 15 minutes and is not a post-level publication scheduler; the five requested time slots were not configured."
+        "No per-post publishing scheduler was found in the CMS/build path. The Pages workflow cron rebuilds the site every 15 minutes and is not a post-level publication scheduler; the five requested time slots were not configured.",
+        "Resumed the existing automation-run-11 record in place; no duplicate run record or new article was created.",
+        "Re-read the required repository files and archive. Confirmed the build filters CMS content to status=published and is_active=true; the Pages workflow runs a 15-minute rebuild cron, not per-post scheduling.",
+        "Re-queried CMS and separate Media tables: 96 bbweb_articles total, 80 published-active, 16 draft/inactive, exactly five records created on 29 November WIB, zero published today; all five remain draft, inactive and editorial_checked_at=null. Media tables: bbweb_articles=96, articles=0, gn_articles=0.",
+        "Fetched both committed cover binaries directly from GitHub and verified RIFF/WEBP signatures and dimensions: SRG 512x288, 29,498 bytes; Perpres 98 640x360, 25,664 bytes. Both remain assigned only to inactive drafts.",
+        "Rechecked GitHub Pages run 46244244543: build and deploy jobs both completed successfully; the deployed artifact includes the Perpres 98 WebP. No site code or asset changed in this run, so no new Pages deployment was triggered.",
+        "Verified CNAME contains bisabikinweb.site. The current runtime returned no address for the domain and curl error 6; the web fetcher also could not open the domain. This confirms public URL verification is blocked from this runtime, but does not isolate authoritative DNS from the runtime resolver.",
+        "Reused the completed 15-cluster scan. Added the official BI SEKI October 2026 release as research-only after confirming its 23 November publication date and data coverage. The ZIP attachment could not be extracted by the web reader, so no numerical claims were used and no article was created.",
+        "Confirmed no new unique article candidate justified publication. The daily cap remains 5/5; all five articles remain unpublished because three news images lack explicit commercial reuse permission and final human sign-off is pending."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2024,7 +2075,7 @@
       }
     }
   ],
-  "last_updated_at": "2026-11-29T15:50:01+07:00",
+  "last_updated_at": "2026-11-29T16:34:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2147,6 +2198,14 @@
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T16:34:00+07:00",
+      "research_id": "2026-11-29-bi-seki-october-2026",
+      "action": "Added Bank Indonesia's SEKI October 2026 release as a research-only source after verifying its 23 November publication date and scope; ZIP annex not extracted, no numerical claim or article created. Reverified five-draft cap, media tables, committed cover binaries, Pages build/deploy and custom-domain runtime failure.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2212,7 +2271,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T15:50:01+07:00",
+  "updated_at": "2026-11-29T16:34:00+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2306,7 +2365,7 @@
   },
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-    "executed_at": "2026-11-29T15:50:01+07:00",
+    "executed_at": "2026-11-29T16:34:00+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
@@ -2320,33 +2379,58 @@
         "gn_articles": 0
       },
       "all_five_status": "draft; is_active=false; editorial_checked_at=null",
-      "perpres_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c"
+      "perpres_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c",
+      "srg_cover_url": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=4017cc03"
     },
     "research_monitoring": {
       "daily_15_cluster_research_reused": true,
       "new_unique_article_candidates": 0,
       "research_only_updates_added": [
-        "2026-11-29-permendag-19-2026-pmse-umkm"
+        "2026-11-29-bi-seki-october-2026"
       ],
-      "duplicate_check": "No existing CMS/archive match for PMSE/Permendag 19/2026; no sixth article created because the daily cap is full."
+      "duplicate_check": "No existing BI SEKI October 2026 entry was found in the daily archive. The official release page was verified, but its ZIP annex was not extracted; no numeric claim was used. No sixth article was created because the daily cap is full."
     },
-    "perpres_cover": {
-      "format": "WEBP",
-      "width": 640,
-      "height": 360,
-      "bytes": 25664,
-      "sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
-      "exif_verified": true,
-      "repository_status": "committed_and_deployed",
-      "image_commit_sha": "9cb876c2978317b5e53df3839ef1b9161f144406",
-      "cover_map_commit": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
-      "pages_deployment_run_id": 46244244543,
+    "repository_assets_reverified": {
+      "srg": {
+        "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "format": "WEBP",
+        "width": 512,
+        "height": 288,
+        "bytes": 29498,
+        "git_blob_sha": "b4b697772a74ed9bb87fe866bbd515387054ff89"
+      },
+      "perpres": {
+        "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 360,
+        "bytes": 25664,
+        "git_blob_sha": "f0662b3e737b5406e52615aad68e046a04fbb35f"
+      }
+    },
+    "pages_workflow": {
+      "run_id": 46244244543,
+      "build": "success",
+      "deploy": "success",
       "artifact_id": 15302679757,
-      "artifact_verified": true,
-      "cms_cover_url_updated": true,
-      "public_url_verified": false
+      "rechecked_at": "2026-11-29T16:34:00+07:00",
+      "new_deployment_this_run": false,
+      "reason": "This run changed only the daily research archive; the Pages workflow path filter excludes research/daily JSON files."
     },
-    "news_image_rights": "No explicit commercial reuse permission found for the exact Kemendag, Barantin or KKP news photos; keep three news drafts without covers.",
+    "public_url_verification": {
+      "checked_at": "2026-11-29T16:34:00+07:00",
+      "status": "unverified",
+      "cname_file": "bisabikinweb.site",
+      "runtime_dns": "getent returned no addresses for bisabikinweb.site and www.bisabikinweb.site",
+      "curl_error": "6 Could not resolve host",
+      "web_fetch": "custom domain inaccessible to web fetcher",
+      "limitation": "This runtime result does not distinguish authoritative DNS configuration from the current resolver/network environment."
+    },
+    "scheduling": {
+      "per_post_supported": false,
+      "evidence": "build-pages.mjs selects status=published and is_active=true; it does not select a scheduled_at field. pages.yml cron */15 * * * * only rebuilds Pages.",
+      "slots_configured": false
+    },
     "publication": "none; all five articles remain drafts"
   },
   "perpres_cover_candidate": {
@@ -2379,6 +2463,15 @@
     "artifact_verified": true,
     "public_url_verified": false
   },
-  "last_checkpoint_at": "2026-11-29T15:50:01+07:00",
-  "last_resumed_at": "2026-11-29T15:50:01+07:00"
+  "last_checkpoint_at": "2026-11-29T16:34:00+07:00",
+  "last_resumed_at": "2026-11-29T16:34:00+07:00",
+  "public_url_verification": {
+    "status": "unverified",
+    "checked_at": "2026-11-29T16:34:00+07:00",
+    "cname_file": "bisabikinweb.site",
+    "runtime_dns": "No addresses returned for bisabikinweb.site or www.bisabikinweb.site",
+    "curl_error": "6 Could not resolve host",
+    "web_fetch": "Custom domain inaccessible to web fetcher",
+    "limitation": "The available runtime cannot distinguish authoritative DNS misconfiguration from resolver/network restrictions."
+  }
 }
