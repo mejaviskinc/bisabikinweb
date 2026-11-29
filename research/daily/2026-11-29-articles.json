@@ -1474,10 +1474,53 @@
       "publication_gate": {
         "status": "hold",
         "reason": "Semua lima artikel masih draft; cover berita berizin belum lengkap; kandidat cover SRG belum masuk repository; domain live belum dapat diverifikasi."
-      }
+      },
+      "resumed_at": "2026-11-29T10:33:44+07:00",
+      "actions": [
+        "Resumed the existing automation-run-11 idempotency record in place; no duplicate run record or new article was created.",
+        "Re-queried Supabase CMS: 96 total bbweb_articles, 80 published-active, 16 draft/inactive, exactly five records created on 29 November WIB. All five remain draft, inactive, unpublished, and editorial_checked_at is null.",
+        "Verified the owner-uploaded SRG Bantul WebP locally: 1024x576, 16:9, 71,194 bytes, SHA-256 7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294; EXIF identifies it as an original AI illustration and explicitly says it is not documentary evidence.",
+        "Inspected the cover-generation workflow and build policy. The repository's binary-parts decoder can ingest supplied WebP data, but the uploaded file has not yet been committed to public-assets/editorial-covers; no CMS cover URL or publication state was changed.",
+        "Fresh official-source scan found the 27 November Kemenperin export release and 27 November Kemendag EU-market concentration release; both are already covered by existing CMS drafts/research. BI's 23 November monetary-policy review (BI-Rate 6.00%) is already archived. No distinct new topic justified an additional article.",
+        "Rechecked bisabikinweb.site, www.bisabikinweb.site, and media.bisabikinweb.site from the runtime; all fail DNS resolution with curl error 6. No public URL, canonical, or cover-live claim made."
+      ],
+      "uploaded_cover_reverification": {
+        "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "file_name": "studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "dimensions": "1024x576",
+        "format": "WebP",
+        "bytes": 71194,
+        "sha256": "7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294",
+        "exif_verified": true,
+        "repository_status": "not_committed",
+        "cms_cover_url_unchanged": true
+      },
+      "fresh_official_source_checks": [
+        {
+          "cluster": "Tren & Analisis Pasar / Ekspor Manufaktur",
+          "published_at": "2026-11-27",
+          "url": "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun",
+          "status": "duplicate_already_covered",
+          "related_cms_id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm"
+        },
+        {
+          "cluster": "Regulasi & Sertifikasi / I-EU CEPA",
+          "published_at": "2026-11-27",
+          "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
+          "status": "duplicate_already_covered",
+          "related_cms_id": "persiapan-eksportir-indonesia-ieu-cepa"
+        },
+        {
+          "cluster": "Manajemen Risiko / Tren & Analisis Pasar",
+          "published_at": "2026-11-23",
+          "url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
+          "status": "already_archived",
+          "research_id": "2026-11-29-bi-rate-6pct-klm-umkm-credit"
+        }
+      ]
     }
   ],
-  "last_updated_at": "2026-11-29T08:32:03+07:00",
+  "last_updated_at": "2026-11-29T10:33:44+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1604,6 +1647,6 @@
     "human_review_complete": false,
     "publication_allowed": false
   },
-  "updated_at": "2026-11-29T09:33:41+07:00",
+  "updated_at": "2026-11-29T10:33:44+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11"
 }
