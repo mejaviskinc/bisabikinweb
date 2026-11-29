@@ -634,6 +634,15 @@
         "Artikel AKUR tetap draft nonaktif; tidak ada perubahan publikasi."
       ],
       "publication_count": 0
+    },
+    {
+      "run_id": "2026-11-30-cover-workflow-concurrency-fix",
+      "actions": [
+        "Menelusuri penolakan push kedua dan menemukan commit Instagram queue claim/publish yang masuk ke main saat workflow cover berjalan.",
+        "Memperbaiki workflow cover agar checkout mengambil full history, fetch origin/main, rebase commit asset, dan mencoba push ulang hingga lima kali.",
+        "Mempertahankan dua artikel sebagai draft; tidak mengubah status publikasi atau data backend."
+      ],
+      "publication_count": 0
     }
   ],
   "last_updated_at": "2026-11-30T03:49:49+07:00",
@@ -687,6 +696,12 @@
       "idempotency_key": "bisabikinweb-editorial-2026-11-30",
       "workflow_run_id": 46308454283,
       "retry_pending": true
+    },
+    {
+      "at": "2026-11-30T03:49:49+07:00",
+      "action": "make_cover_workflow_rebase_safe_for_concurrent_main_commits",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "previous_run_id": 46308856586
     }
   ],
   "public_url_verification": {
@@ -820,6 +835,11 @@
       "key": "2026-11-30-webp-workflow-non-fast-forward-recovery",
       "checked_at": "2026-11-30T03:49:49+07:00",
       "status": "decode/normalize/tests/build success; image push failed non-fast-forward; complete payload repaired; retry pending"
+    },
+    {
+      "key": "2026-11-30-cover-workflow-concurrency-fix",
+      "checked_at": "2026-11-30T03:49:49+07:00",
+      "status": "workflow now rebases generated image commit on latest main with bounded push retries; rerun triggered by workflow file commit"
     }
   ],
   "live_verification": {
@@ -906,6 +926,21 @@
       ],
       "remote_commit_status": "not_committed",
       "retry_required": true
+    },
+    {
+      "run_id": 46308856586,
+      "result": "partial_success",
+      "steps": {
+        "decode_supplied_webp": "success",
+        "normalize_16_9": "success",
+        "editorial_tests": "success",
+        "production_build": "success",
+        "commit_push": "failure"
+      },
+      "exact_error": "git push rejected: main -> main (fetch first). Concurrent Instagram queue claim/publish commits advanced main during the cover build.",
+      "remote_commit_at_failure": "dfcce4fcd04a2f835fa398d10f2e530fc732a32c",
+      "retry_required": true,
+      "remediation": "Updated generate-editorial-covers.yml to fetch full history, fetch latest origin/main, rebase the isolated image commit, and retry push up to five times."
     }
   ]
 }
