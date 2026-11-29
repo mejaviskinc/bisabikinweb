@@ -22,7 +22,7 @@ const searchIntentTargets=[
  '/jasa/ecommerce/','/jasa/kelola-instagram/','/harga/','/portfolio/','/wilayah/'
 ];
 const homeMarkup=await getHtml('');
-assert.equal(first(homeMarkup,/<title>([^<]+)<\\/title>/),'Jasa Pembuatan Website | BisaBikinWeb Indonesia','Homepage title should stay within the recommended 60-character limit');
+assert.equal(first(homeMarkup,/<title>([^<]+)<\/title>/),'Jasa Pembuatan Website | BisaBikinWeb Indonesia','Homepage title should stay within the recommended 60-character limit');
 assert.ok(first(homeMarkup,/<meta name="description" content="([^"]+)"/).length<=155,'Homepage description should stay within 155 characters');
 assert.ok(homeMarkup.includes('hreflang="id-ID"')&&homeMarkup.includes('hreflang="x-default"'),'Indexable pages need Indonesian and x-default alternates');
 const homeSchemas=scripts(homeMarkup);
