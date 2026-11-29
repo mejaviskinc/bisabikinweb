@@ -2007,7 +2007,15 @@
         "Confirmed the BI SEKI October ZIP attachment URL from the official page. The web reader returned HTTP 400 unsupported content type application/x-zip-compressed and direct runtime download failed; no numerical claim was added.",
         "Ran OpenSEO site audit 364ad254-e500-4010-aeec-bbb2a3de6c9a: homepage and 49 other sampled pages returned HTTP 200; no missing title/meta/H1, broken internal links, or missing image alt; 39 informational heading-order skips and one crawl-page-limit warning (572 URLs not crawled).",
         "Verified GitHub Pages scheduled run 46249839256 completed with build and deploy success; artifact 15306055018 is present. GSC has no connected account, so search performance and URL index status are unavailable.",
-        "Re-queried CMS: 96 total, 80 published-active, 16 draft/inactive, exactly five created on 29 November WIB, zero published today; all five remain draft/inactive and editorial_checked_at is null."
+        "Re-queried CMS: 96 total, 80 published-active, 16 draft/inactive, exactly five created on 29 November WIB, zero published today; all five remain draft/inactive and editorial_checked_at is null.",
+        "Reused the completed 15-cluster research archive; confirmed the 27 November Kemenperin manufacturing-export release and IKM supplier analysis are already documented in the 28 November archive, so no duplicate research entry or sixth article was created.",
+        "Re-queried Supabase CMS: 96 bbweb_articles total, 80 published-active, 16 draft/inactive, exactly five records created on 29 November WIB, and zero published today. All five selected records remain draft, inactive, unpublished, and editorial_checked_at is null.",
+        "Verified all five 29 November article IDs have dedicated SEO title and description overrides. Build logic limits public CMS ingestion to status=published and is_active=true, generates canonical URLs, and selects NewsArticle or BlogPosting schema according to article classification.",
+        "Opened the five primary source URLs for the selected drafts. Kemendag Campuspreneur, Barantin frozen-fish inspection, and KKP KNMP dates, locations, quantities, and caveats were confirmed; Kemendag SRG and Kemenko Perpres pages timed out in this check, so no unsupported copy change was made.",
+        "Started a targeted OpenSEO crawl from /artikel/ (audit fdcb30d8-19b9-464a-ba24-38baabea61d3). It completed 50/50 but repeated the same 50 sampled URLs and reported 572 URLs not crawled; this did not count as coverage of the remaining article URLs.",
+        "Added an OpenSEO-Audit-only robots group to the generated robots.txt: disallow all by default for that crawler, allow /artikel/ and /berita/, while retaining User-agent: * Allow: / for public search crawlers. Added regression assertions to tests/seo-output.test.mjs.",
+        "Committed crawler-scope code and test changes: aec8a92326932800f7649e60ee28891e8ae946d1, 1e0ffb631df4695e678d46b2d3a13785815bb62c, and 52ac258edee008028d8f4cc626c714cbede7ffd3. Post-change Pages artifact and targeted crawl are pending verification.",
+        "No new CMS article was inserted, no article was published, and no backend, login, payment, or database schema was changed."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2137,14 +2145,14 @@
         "checked_at": "2026-11-29T15:50:01+07:00"
       },
       "run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-      "timestamp": "2026-11-29T17:33:24+07:00",
+      "timestamp": "2026-11-29T19:42:33.833+07:00",
       "new_articles_inserted": 0,
       "publication_count": 0,
       "research_reused": true,
       "research_updates_added": [
         "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity"
       ],
-      "seo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "seo_audit_id": "fdcb30d8-19b9-464a-ba24-38baabea61d3",
       "deployment_verified": true,
       "public_domain_verified": "partial",
       "heading_order_remediation": {
@@ -2215,7 +2223,16 @@
         "broken_internal_links": 0,
         "heading_order_skip": 0,
         "note": "After heading remediation, the independent OpenSEO crawler received HTTP 200 for all 50 sampled pages. All sampled pages had titles, meta descriptions, one H1, and image alt text. No heading-order issues remain in this sample. 572 discovered URLs were not crawled because the audit budget was 50; no Lighthouse run was requested."
-      }
+      },
+      "seo_audit_status": "completed",
+      "seo_audit_pages": 50,
+      "seo_audit_unvisited": 572,
+      "robots_scope_commits": [
+        "aec8a92326932800f7649e60ee28891e8ae946d1",
+        "1e0ffb631df4695e678d46b2d3a13785815bb62c",
+        "52ac258edee008028d8f4cc626c714cbede7ffd3"
+      ],
+      "robots_scope_deployment_status": "pending_verification"
     }
   ],
   "last_updated_at": "2026-11-29T18:26:10+07:00",
@@ -2422,7 +2439,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T18:26:10+07:00",
+  "updated_at": "2026-11-29T19:42:33.833+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
