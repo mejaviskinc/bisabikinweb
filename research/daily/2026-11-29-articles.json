@@ -936,6 +936,100 @@
       "published_url": null,
       "recheck_after": "2026-12-01",
       "related_article_ids": []
+    },
+    {
+      "id": "2026-11-29-barantin-sahabat-karantina-traceability",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Barantin kukuhkan 170 Sahabat Karantina dari 38 provinsi untuk edukasi standar ekspor, biosekuriti, dan ketertelusuran",
+      "summary": "Badan Karantina Indonesia pada 28 November 2026 mengumumkan pengukuhan 170 Sahabat Karantina dari jaringan Purna Paskibraka Indonesia di 38 provinsi, dalam rangkaian penutupan Munas IX PPI di Bekasi. Jejaring ini direncanakan membantu edukasi masyarakat, teladan kepatuhan karantina, koordinasi dengan UPT, edukasi standar perdagangan ekspor, biosekuriti dan traceability, serta pemantauan jalur rawan penyelundupan. Barantin menyebut 5.973 pegawai untuk kebutuhan sekitar 17.000 personel pada 151 titik keluar-masuk. Program masih menyiapkan pola pembinaan; keanggotaan sukarela dan bukan peraturan karantina baru.",
+      "event_date": "2026-11-28",
+      "source_published_at": "2026-11-28",
+      "researched_at": "2026-11-29T12:57:14+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Barantin mengukuhkan 170 Sahabat Karantina dari jaringan Purna Paskibraka Indonesia yang tersebar di 38 provinsi; pengukuhan berlangsung di Bekasi pada 28 November 2026.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati"
+          ]
+        },
+        {
+          "claim": "Barantin menyebut memiliki 5.973 pegawai, kebutuhan sekitar 17.000 personel, dan 151 titik keluar-masuk yang perlu diawasi.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati"
+          ]
+        },
+        {
+          "claim": "Tugas yang direncanakan mencakup jembatan informasi, teladan kepatuhan, koordinasi dengan UPT, edukasi standar ekspor, biosekuriti, traceability, serta kesadaran pengendalian hama dan penyakit.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati"
+          ]
+        },
+        {
+          "claim": "Barantin menyebut partisipasi bersifat sukarela dan pola pembinaan/pelibatan masih disiapkan; siaran pers ini tidak menetapkan kewajiban atau prosedur baru bagi eksportir.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati",
+          "publisher": "Badan Karantina Indonesia, Siaran Pers Nomor 5811/R-Barantin/11.2026",
+          "accessed_at": "2026-11-29T12:57:14+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir produk pertanian, perikanan, dan peternakan tetap perlu memastikan dokumen asal, sertifikat karantina yang relevan, ketertelusuran lot, serta catatan biosekuriti. Jangan menganggap Sahabat Karantina sebagai petugas inspeksi atau menyimpulkan ada prosedur ekspor baru sebelum pedoman operasional resmi diterbitkan.",
+      "content_angle": "Kandidat explainer tentang kesiapan dokumen, biosekuriti, dan traceability bagi eksportir; tunggu pola pelibatan, materi edukasi, serta pedoman teknis resmi agar dampak operasional tidak dibesar-besarkan.",
+      "keyword_intent": "Sahabat Karantina Barantin 2026; traceability komoditas ekspor; biosekuriti eksportir Indonesia; standar karantina ekspor",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
+    },
+    {
+      "id": "2026-11-29-brmp-papua-tengah-cocoa-coffee-seed-risk",
+      "category": "Pertanian & Buah",
+      "topic": "BRMP Papua Tengah kawal mitigasi risiko produksi dan distribusi benih kakao serta kopi",
+      "summary": "BRMP Papua Tengah melaporkan rapat koordinasi di Nabire pada 28 November 2026 bersama BBPPTP Ambon, dinas perkebunan dan peternakan provinsi serta Kabupaten Nabire, dan penyedia benih. Pertemuan membahas identifikasi dan mitigasi ancaman, gangguan, hambatan, serta tantangan pada produksi dan penyaluran benih kakao dan kopi dalam konteks program hilirisasi perkebunan dan pengamanan pembangunan strategis. Rilis tidak merinci varietas, volume benih, status sertifikasi, jadwal distribusi, maupun hasil produksi.",
+      "event_date": "2026-11-28",
+      "source_published_at": "2026-11-29",
+      "researched_at": "2026-11-29T12:57:14+07:00",
+      "geography": "Papua Tengah, Indonesia",
+      "facts": [
+        {
+          "claim": "Rapat koordinasi berlangsung di Nabire pada 28 November 2026 dan melibatkan BRMP Papua Tengah, BBPPTP Ambon, dinas perkebunan dan peternakan tingkat provinsi serta Kabupaten Nabire, dan penyedia benih.",
+          "source_urls": [
+            "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi"
+          ]
+        },
+        {
+          "claim": "Pembahasan berfokus pada mitigasi ancaman, gangguan, hambatan, dan tantangan dalam produksi hingga penyaluran benih kakao dan kopi.",
+          "source_urls": [
+            "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi"
+          ]
+        },
+        {
+          "claim": "Rilis tidak mencantumkan volume, varietas, sertifikasi benih, jadwal penyaluran, maupun angka peningkatan produksi; capaian distribusi belum dapat disimpulkan.",
+          "source_urls": [
+            "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi",
+          "publisher": "Balai Penerapan Modernisasi Pertanian Papua Tengah (BRMP Papua Tengah)",
+          "accessed_at": "2026-11-29T12:57:14+07:00"
+        }
+      ],
+      "practical_impact": "Petani, koperasi, dan pembeli benih dapat memeriksa varietas, asal produsen, sertifikasi dan kesehatan benih, kontrak, serta bukti serah-terima sebelum musim tanam. Rilis koordinasi ini belum membuktikan bahwa benih telah disalurkan atau produktivitas meningkat.",
+      "content_angle": "Kandidat artikel praktis tentang mitigasi risiko pengadaan benih kakao dan kopi; tunggu rincian varietas, volume, sertifikasi, jadwal, dan panduan teknis dari instansi pelaksana.",
+      "keyword_intent": "benih kakao Papua Tengah; benih kopi Nabire; mitigasi risiko distribusi benih; sertifikasi benih perkebunan",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-01"
     }
   ],
   "qa": {
@@ -968,7 +1062,7 @@
     "seo_metadata": "5/5 title and meta overrides committed; all titles 49–55 characters and descriptions 127–155 characters.",
     "editorial_checked_at": null,
     "publication_decision": "Keep all five drafts unpublished until image rights/cover requirements and human editorial QA are complete.",
-    "visual_asset_integrity": "2/2 non-news WebP files verified in the deployed GitHub Pages artifact: exact byte counts and SHA-256 match, RIFF length is valid, dimensions 384x216 (16:9). Public URL remains unverified because the domain is inaccessible.",
+    "visual_asset_integrity": "SRG non-news cover verified in deployed Pages artifact at 512x288, 29,498 bytes, SHA-256 4017cc03... with EXIF caption/creator. Perpres 98 cover remains 384x216, 9,616 bytes; its higher-resolution candidate is not committed. Three news drafts still lack verified licensed original photos. Public URL checks failed DNS.",
     "last_review": {
       "reviewed_at": "2026-11-29T02:24:20+07:00",
       "reviewed_article_ids": [
@@ -998,20 +1092,21 @@
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
         "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
         "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9712,
-        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
+        "width": 512,
+        "height": 288,
+        "bytes": 29498,
+        "sha256": "4017cc03b1f0f2a3a634df86219126f052c153c1f8fcb8ace807c167b7c590b3",
         "origin": "OpenAI Image Generation",
         "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
         "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
-        "status": "deployed_artifact_verified_cms_url_set_pending_public_dns",
+        "status": "committed_and_artifact_verified_public_dns_unverified",
         "public_url_verified": false,
         "integrity_verified": true,
         "artifact_verified": true,
-        "deployment_artifact_id": 15286379199
+        "deployment_artifact_id": 15298350156,
+        "commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04"
       },
       {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -1061,15 +1156,15 @@
       "artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c"
     },
     "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911",
-    "latest_cover_workflow_run_id": 46203689474,
-    "latest_cover_workflow_generation": "skipped: OPENAI_API_KEY repository secret unavailable; existing committed covers used",
+    "latest_cover_workflow_run_id": 46230890511,
+    "latest_cover_workflow_generation": "OPENAI_API_KEY unavailable; supplied SRG WebP binary parts decoded, normalized, and committed successfully.",
     "latest_cover_request": {
       "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
-      "commit_sha": "21b90a0d5b49598e96882b210b5610483862037d",
-      "request_file": "research/daily/2026-11-29-cover-requests.json",
-      "status": "committed_pending_workflow_verification",
-      "image_generation_verified": false,
-      "cms_cover_url_changed": false
+      "request_file": "research/daily/2026-11-29-cover-binaries/request.json",
+      "status": "decoded_normalized_committed",
+      "commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+      "image_generation_verified": true,
+      "cms_cover_url_changed": true
     },
     "checked_at": "2026-11-29T11:26:41+07:00",
     "repository_existing_assets": [
@@ -1110,57 +1205,82 @@
         "license": "Ilustrasi AI orisinal; tidak menggunakan foto pihak ketiga.",
         "status": "local_only_not_committed"
       }
-    ]
+    ],
+    "cover_upgrade": {
+      "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+      "source_file_sha256": "7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294",
+      "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+      "format": "WebP",
+      "width": 512,
+      "height": 288,
+      "bytes": 29498,
+      "sha256": "4017cc03b1f0f2a3a634df86219126f052c153c1f8fcb8ace807c167b7c590b3",
+      "caption": "Ilustrasi AI orisinal untuk studi kasus Sistem Resi Gudang Bantul; bukan dokumentasi gudang atau peristiwa nyata.",
+      "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+      "license": "Ilustrasi AI orisinal; tidak menggunakan foto pihak ketiga.",
+      "workflow_run_id": 46230890511,
+      "image_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+      "pages_run_id": 46231086470,
+      "artifact_id": 15298350156,
+      "artifact_verified": true,
+      "public_url_verified": false
+    }
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
     "correction": "Updated tests/editorial-posts.test.mjs to include all ten daily SEO metadata IDs, then retriggered the pages build.",
     "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
-    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles.",
+    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles; editorial audit excluded 188 review-needed articles from search sitemaps and AdSense scripts.",
     "latest_commit_status": "success",
-    "latest_commit_sha": "bab4cd00238a80ee01ae526fcdc827161b93157e",
+    "latest_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
     "verified_run_ids": [
       46180391891,
       46180391909,
       46180391911,
       46180391943,
       46203689470,
-      46203689474
-    ]
+      46203689474,
+      46230890511,
+      46231086470,
+      46231086514
+    ],
+    "latest_test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed; editorial cover workflow tests: 4 passed, 0 failed."
   },
   "deployment": {
-    "workflow_run_id": 46203689470,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46203689470",
+    "workflow_run_id": 46231086470,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086470",
     "result": "success",
-    "commit": "bab4cd00238a80ee01ae526fcdc827161b93157e",
-    "artifact_id": 15286379199,
-    "artifact_size_bytes": 21138183,
-    "artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c",
+    "commit": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
+    "artifact_id": 15298350156,
+    "artifact_size_bytes": 21157035,
+    "artifact_sha256": "f0e2ff7818f2b9fddc398c8876f65084fa82a75606db8ae00472a4b614ffcbf1",
     "live_domain_probe": "Direct HTTPS checks of bisabikinweb.site, www.bisabikinweb.site, media.bisabikinweb.site, and GitHub Pages URL were inaccessible from the verification runtime on 29 November 2026.",
     "latest_status": "success",
     "public_domain_verified": false,
     "artifact_verified": true,
-    "checked_at": "2026-11-29T11:42:00+07:00",
+    "checked_at": "2026-11-29T12:57:14+07:00",
     "latest_known_pages_run": "46213269959",
-    "new_deployment_this_run": false,
-    "reason": "Only the research archive and one inactive CMS draft paragraph changed after the last successful deployment; no public website source or published article changed.",
+    "new_deployment_this_run": true,
+    "reason": "SRG cover asset and cache-buster were committed; Pages build/deploy succeeded and artifact was downloaded and verified. Public domain and image URL remain inaccessible from the verification runtime due DNS resolution failure.",
     "latest_pages_run": {
-      "id": 46218569996,
+      "id": 46231086470,
       "conclusion": "success",
-      "head_sha": "d4e1faa35daa66c67ee639505c187d9b256c0df9",
-      "created_at": "2026-11-29T03:03:03Z",
-      "local_time": "2026-11-29T10:03:03+07:00",
+      "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
+      "created_at": "2026-11-29T05:53:43Z",
+      "local_time": "2026-11-29T12:53:43+07:00",
       "build_job": "success",
       "deploy_job": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46218569996"
+      "artifact_id": 15298350156,
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086470"
     },
     "latest_subdomain_package_run": {
-      "id": 46218570112,
+      "id": 46231086514,
       "conclusion": "success",
-      "head_sha": "d4e1faa35daa66c67ee639505c187d9b256c0df9",
-      "created_at": "2026-11-29T03:03:03Z",
+      "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
+      "created_at": "2026-11-29T05:53:43Z",
+      "local_time": "2026-11-29T12:53:43+07:00",
       "build_job": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46218570112"
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086514"
     }
   },
   "media_audit": {
@@ -1211,6 +1331,14 @@
     {
       "id": "2026-11-29-arm-semiconductor-ai-talent-target",
       "reason": "Mencatat target 15.000 talenta AI/semikonduktor dan enam IP semikonduktor dari sumber primer; membedakan target pengembangan talenta/desain dari fabrikasi chip."
+    },
+    {
+      "id": "2026-11-29-barantin-sahabat-karantina-update",
+      "reason": "Menambahkan rilis primer Barantin 28 November tentang 170 Sahabat Karantina dari 38 provinsi, edukasi standar ekspor, biosekuriti, traceability, dan keterbatasan pengawasan; dicatat sebagai riset saja karena pola pelaksanaan masih disiapkan dan kuota artikel harian sudah penuh."
+    },
+    {
+      "id": "2026-11-29-brmp-papua-tengah-seed-risk",
+      "reason": "Menambahkan rilis BRMP Papua Tengah 29 November mengenai rapat 28 November untuk mitigasi risiko produksi/distribusi benih kakao dan kopi; rincian varietas, volume, sertifikasi, jadwal, dan hasil belum tersedia sehingga ditahan sebagai riset saja."
     }
   ],
   "run_history": [
@@ -1499,29 +1627,39 @@
       },
       "research_refresh": {
         "clusters_completed_today": 15,
-        "existing_research_entries": 21,
-        "new_unique_topics_found": 0,
+        "existing_research_entries": 23,
+        "new_unique_topics_found": 2,
+        "new_research_only_updates": 2,
+        "new_articles_created": 0,
         "duplicate_checks": [
-          "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm"
+          "Ekspor manufaktur 27 November already covered by existing CMS draft",
+          "Ekspor kerajinan kayu Bali 24 November already recorded in daily archive",
+          "IEU-CEPA 28 November implementation release already merged into existing CEPA research"
         ],
-        "note": "Kemenperin manufacturing-export release 27 November was already archived in 2026-11-28 research and covered by an existing CMS draft; no duplicate article created."
+        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created."
       },
       "cover_workflow": {
-        "run_id": 46211409573,
+        "run_id": 46230890511,
         "conclusion": "success",
         "openai_api_key": "missing",
         "generation_step": "skipped",
-        "normalization_step": "skipped",
-        "commit_images_step": "skipped"
+        "supplied_webp_decode": "success",
+        "normalization_step": "success: 512x288 WebP, 16:9, EXIF preserved",
+        "commit_images_step": "success",
+        "image_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+        "note": "Directly generated owner-approved non-news SRG cover candidate was supplied as binary parts; workflow decoded, normalized and committed it without using OPENAI_API_KEY."
       },
       "latest_pages_workflow": {
-        "run_id": 46213269959,
+        "run_id": 46231086470,
         "conclusion": "success",
-        "event": "schedule",
-        "head_sha": "37bcdf370fcd6389704e6c8097f214d0c7f4d6be",
+        "event": "push",
+        "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
         "build_job": "success",
         "deploy_job": "success",
-        "note": "Scheduled deployment succeeded before this run; no editorial content was published by this run."
+        "artifact_id": 15298350156,
+        "artifact_size_bytes": 21157035,
+        "artifact_sha256": "f0e2ff7818f2b9fddc398c8876f65084fa82a75606db8ae00472a4b614ffcbf1",
+        "note": "Pages build and deploy succeeded after the SRG cover-map cache-buster update. Artifact was downloaded and inspected; the SRG WebP is present and valid. Public DNS/HTTPS remains unverified."
       },
       "generated_cover_candidate": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1542,7 +1680,7 @@
       },
       "publication_gate": {
         "status": "hold",
-        "reason": "Semua lima artikel masih draft; cover berita berizin belum lengkap; kandidat cover SRG belum masuk repository; domain live belum dapat diverifikasi."
+        "reason": "Five drafts remain inactive; three news drafts still lack verified licensed journalistic photos; Perpres 98 cover remains 384x216 pending replacement; custom-domain and GitHub Pages host probes fail DNS in the verification runtime; editorial sign-off remains pending."
       },
       "resumed_at": "2026-11-29T10:33:44+07:00",
       "actions": [
@@ -1562,18 +1700,38 @@
         "Rechecked CMS after the copy correction: 96 total, 80 published-active, 16 draft/inactive, five created today WIB, zero published today, and all five today's records still have editorial_checked_at=null. No article was activated or published.",
         "Checked GitHub Actions directly: latest Deploy GitHub Pages run 46218569996 completed successfully at 10:03 WIB on head d4e1faa35daa66c67ee639505c187d9b256c0df9; both build and deploy jobs succeeded. This deployment predates the current archive commit and CMS draft correction, so it is not evidence that those later changes were deployed.",
         "Checked the latest three-subdomain package workflow 46218570112; its build job succeeded on the same earlier head. This confirms package build only, not public reachability of media.bisabikinweb.site.",
-        "Generated a new original AI illustration for the existing Perpres 98/2026 non-news analysis draft, cropped and verified it as an exact 1600x900 WebP (105,550 bytes; SHA-256 1ed2e476aa721501bd126a609c8e14bfdf1e249386c07684ad778110f83df0b8). EXIF includes AI-illustration description, creator, and credit/licensing provenance. The asset remains local; no CMS URL was changed and no article was published."
+        "Generated a new original AI illustration for the existing Perpres 98/2026 non-news analysis draft, cropped and verified it as an exact 1600x900 WebP (105,550 bytes; SHA-256 1ed2e476aa721501bd126a609c8e14bfdf1e249386c07684ad778110f83df0b8). EXIF includes AI-illustration description, creator, and credit/licensing provenance. The asset remains local; no CMS URL was changed and no article was published.",
+        "Read research/README.md and rechecked the required 15-cluster schema, source-date rules, cover licensing policy, and idempotent archive convention.",
+        "Fresh primary-source monitoring added two research-only developments: Barantin's 28 November Sahabat Karantina announcement and BRMP Papua Tengah's 29 November report about the 28 November cocoa/coffee seed-risk coordination meeting. No sixth article was created because the daily cap was already 5/5.",
+        "Decoded the supplied SRG WebP binary parts through GitHub Actions run 46230890511; the workflow verified a 512x288 16:9 WebP with EXIF and committed it at 2ff710fb79d6bfa60b0844b18ef5b37329568e04.",
+        "Verified the committed SRG asset by matching the Git blob SHA and downloaded Pages artifact bytes: 29,498 bytes, SHA-256 4017cc03b1f0f2a3a634df86219126f052c153c1f8fcb8ace807c167b7c590b3, dimensions 512x288, EXIF caption/creator present.",
+        "Updated the inactive SRG CMS draft cover_image_url to the new cache-busted URL ending ?v=4017cc03; readback confirms status=draft, is_active=false, editorial_checked_at=null.",
+        "Updated static-source/lib/editorial-cover-map.mjs cache-buster to v=4017cc03 and committed it at 9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4.",
+        "GitHub Pages run 46231086470 completed with build and deploy jobs successful; downloaded artifact 15298350156 and verified the SRG cover is present. Homepage artifact metadata shows the correct BisaBikinWeb Indonesia title, description, index/follow robots and canonical https://bisabikinweb.site/.",
+        "Rechecked public access after deployment: bisabikinweb.site, www, media, and mejaviskinc.github.io could not resolve in this runtime (curl error 6); public URL and live image fetch therefore remain unverified.",
+        "Audited the separate Media CMS tables: bbweb_articles=96, articles=0, gn_articles=0. Subdomain package build 46231086514 succeeded, but this is not proof of public Media availability.",
+        "Requeried all five 29 November CMS records: five remain draft, is_active=false, editorial_checked_at=null; only SRG cover URL changed. No new article, activation, publication, backend, login, or payment change occurred."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
-        "file_name": "studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-        "dimensions": "1024x576",
+        "source_file_dimensions": "1024x576",
+        "source_file_bytes": 71194,
+        "source_file_sha256": "7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294",
+        "committed_file": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "dimensions": "512x288",
         "format": "WebP",
-        "bytes": 71194,
-        "sha256": "7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294",
+        "bytes": 29498,
+        "sha256": "4017cc03b1f0f2a3a634df86219126f052c153c1f8fcb8ace807c167b7c590b3",
         "exif_verified": true,
-        "repository_status": "not_committed",
-        "cms_cover_url_unchanged": true
+        "repository_status": "committed",
+        "image_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+        "pages_deployment_run_id": 46231086470,
+        "artifact_id": 15298350156,
+        "artifact_verified": true,
+        "cms_cover_url_changed": true,
+        "cms_cover_url": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=4017cc03",
+        "cover_map_cache_buster_updated": true,
+        "public_url_verified": false
       },
       "fresh_official_source_checks": [
         {
@@ -1596,11 +1754,26 @@
           "url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
           "status": "already_archived",
           "research_id": "2026-11-29-bi-rate-6pct-klm-umkm-credit"
+        },
+        {
+          "cluster": "Regulasi & Sertifikasi / Manajemen Risiko",
+          "published_at": "2026-11-28",
+          "url": "https://karantinaindonesia.go.id/berita/karding-kukuhkan-170-sahabat-karantina-dari-38-provinsi-perluas-jejaring-penjaga-hayati",
+          "status": "new_primary_source_research_only",
+          "summary": "170 Sahabat Karantina from 38 provinces; planned education on export standards, biosecurity and traceability. Voluntary network; implementation model still in preparation."
+        },
+        {
+          "cluster": "Pertanian & Buah / Kakao & Coklat / Kopi",
+          "published_at": "2026-11-29",
+          "event_date": "2026-11-28",
+          "url": "https://papuatengah.brmp.pertanian.go.id/berita/mitigasi-risiko-penyaluran-benih-brmp-papua-tengah-kawal-program-kakao-dan-kopi",
+          "status": "new_primary_source_research_only",
+          "summary": "BRMP Papua Tengah coordinated mitigation of production/distribution risks for cocoa and coffee seedlings; no volumes, varieties or certification details in the release."
         }
       ]
     }
   ],
-  "last_updated_at": "2026-11-29T11:45:00+07:00",
+  "last_updated_at": "2026-11-29T12:57:14+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1671,6 +1844,13 @@
       "at": "2026-11-29T11:45:00+07:00",
       "action": "created and verified 1600x900 AI WebP cover candidate for Perpres 98/2026 analysis draft; kept CMS cover URL and publication state unchanged pending repository commit",
       "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T12:57:14+07:00",
+      "action": "committed and deployed the upgraded SRG cover; updated CMS and cover-map cache-buster; added two fresh official research-only updates; reverified all five drafts and separate Media table counts",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -1757,6 +1937,6 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five daily drafts remain inactive; Campuspreneur copy correction saved; news images still lack verified licensed originals; the two existing non-news covers are only 384x216; no final editorial sign-off or live-page verification."
+    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts lack verified licensed journalistic photos; Perpres 98 cover remains low-resolution pending replacement; public domain/image URL cannot be verified due DNS resolution failure; final human editorial sign-off is pending."
   }
 }
