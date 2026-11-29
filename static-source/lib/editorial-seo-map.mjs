@@ -88,4 +88,9 @@ export const editorialSeoMap = {
     title: "Serah Terima Akses Website yang Aman",
     description: "Checklist serah terima website: domain, hosting, repository, database, backup, MFA, secret, dokumentasi, uji penerimaan, dan pencabutan akses."
   },
+
+  "perbedaan-purchase-order-dan-potensi-transaksi-ekspor": {
+    title: "PO vs Potensi Transaksi Ekspor: Apa Bedanya?",
+    description: "Pahami perbedaan purchase order, MoU, LoI, dan potensi transaksi ekspor agar pipeline, pesanan, pembayaran, dan omzet tidak tercampur."
+  },
 };
