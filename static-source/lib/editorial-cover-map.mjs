@@ -31,7 +31,9 @@ export const editorialCoverMap = {
   "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
   "persiapan-eksportir-indonesia-ieu-cepa": "https://bisabikinweb.site/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp?v=2da7bb5",
   "studi-kasus-srg-bantul-kedelai-modal-petani": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=4017cc03",
-  "perpres-98-2026-umkm-digitalisasi-akses-pasar": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=9f7b7906",
+  "perpres-98-2026-umkm-digitalisasi-akses-pasar": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
+
+// Final deployed Perpres 98 cover SHA-256: 5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9.
