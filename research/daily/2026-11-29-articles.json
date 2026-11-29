@@ -1177,11 +1177,11 @@
       "id": "2026-11-29-bi-seki-october-2026",
       "category": "Tren & Analisis Pasar",
       "topic": "Bank Indonesia menerbitkan SEKI Oktober 2026 sebagai sumber data makro, kredit, dan perdagangan eksternal",
-      "summary": "Bank Indonesia menerbitkan Statistik Ekonomi dan Keuangan Indonesia (SEKI) Oktober 2026 pada 23 November 2026. Halaman resmi menjelaskan cakupan sektor moneter, keuangan pemerintah, sektor riil, dan eksternal; bagian eksternal memuat seri ekspor dan impor menurut komoditas, negara tujuan/asal, serta valuta. Lampiran ZIP belum berhasil diekstrak pada pemeriksaan ini, sehingga belum ada angka baru yang dikutip.",
+      "summary": "Bank Indonesia menerbitkan SEKI Oktober 2026 pada 23 November 2026. Halaman publikasi mencantumkan Lampiran 1 berupa SEKI_OKTOBER_2026.zip. Pembaca web menolak tipe konten application/x-zip-compressed (HTTP 400 unsupported content type) dan unduhan langsung dari runtime gagal; karena lampiran belum diekstrak, belum ada angka yang dikutip.",
       "event_date": null,
       "source_published_at": "2026-11-23",
       "researcher": "BisaBikinWeb Indonesia Editorial",
-      "researched_at": "2026-11-29T16:34:00+07:00",
+      "researched_at": "2026-11-29T17:33:24+07:00",
       "geography": "Indonesia",
       "facts": [
         {
@@ -1196,6 +1196,13 @@
             "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/default.aspx",
             "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Pages/SEKI-OKTOBER-2026.aspx"
           ]
+        },
+        {
+          "claim": "Halaman SEKI Oktober 2026 mencantumkan Lampiran 1 berupa file ZIP; file tidak berhasil diekstrak pada putaran ini sehingga tidak ada angka tabel yang digunakan.",
+          "source_urls": [
+            "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Pages/SEKI-OKTOBER-2026.aspx",
+            "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Documents/SEKI_OKTOBER_2026.zip"
+          ]
         }
       ],
       "sources": [
@@ -1208,6 +1215,11 @@
           "url": "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/default.aspx",
           "publisher": "Bank Indonesia",
           "accessed_at": "2026-11-29T16:34:00+07:00"
+        },
+        {
+          "url": "https://www.bi.go.id/id/statistik/ekonomi-keuangan/seki/Documents/SEKI_OKTOBER_2026.zip",
+          "publisher": "Bank Indonesia, Lampiran 1 SEKI Oktober 2026 (ZIP)",
+          "accessed_at": "2026-11-29T17:33:24+07:00"
         }
       ],
       "practical_impact": "Data ini dapat dipakai untuk menguji konsentrasi pasar ekspor, pergerakan nilai dan volume komoditas, serta konteks kredit dan likuiditas. Angka harus diekstrak dan dibandingkan dengan periode sebelumnya sebelum menjadi klaim artikel.",
@@ -1217,6 +1229,52 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-11-30"
+    },
+    {
+      "id": "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity",
+      "category": "Manajemen Risiko",
+      "topic": "1.041 sapi perah asal Australia tiba di Probolinggo dan menjalani karantina 14 hari",
+      "summary": "Badan Karantina Indonesia melaporkan 1.041 sapi perah Friesian Holstein asal Australia tiba di Pelabuhan Tanjung Tembaga, Probolinggo, pada 26 November 2026. Balai Karantina Jawa Timur memeriksa dokumen, kesiapan instalasi dan biosekuriti, serta kesehatan ternak sebelum pembongkaran. Sapi kemudian menjalani karantina 14 hari dengan pengamatan kesehatan rutin, pengobatan, vaksinasi, dan pengujian laboratorium sesuai ketentuan. Ini adalah laporan satu pemasukan ternak, bukan aturan umum atau bukti seluruh sapi telah dilepas.",
+      "event_date": "2026-11-26",
+      "source_published_at": "2026-11-28",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T17:33:24+07:00",
+      "geography": "Probolinggo, Jawa Timur, Indonesia; Australia",
+      "facts": [
+        {
+          "claim": "Sebanyak 1.041 sapi perah Friesian Holstein asal Australia tiba di Pelabuhan Tanjung Tembaga, Probolinggo, pada Kamis 26 November 2026.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari"
+          ]
+        },
+        {
+          "claim": "Ternak milik PT AJI diawasi Balai Karantina Jawa Timur; pemeriksaan meliputi dokumen, kesiapan instalasi karantina dan biosekuriti, serta dokumen dan kondisi kesehatan sapi di kapal sebelum pembongkaran.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari"
+          ]
+        },
+        {
+          "claim": "Sapi dijadwalkan menjalani karantina 14 hari dengan pengamatan kesehatan rutin; tindakan dapat mencakup pengobatan, vaksinasi, dan pengujian laboratorium sesuai ketentuan. Sertifikat pelepasan diterbitkan setelah seluruh persyaratan kesehatan dipenuhi.",
+          "source_urls": [
+            "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari",
+          "publisher": "Badan Karantina Indonesia, Balai Karantina Jawa Timur; publikasi 28 November 2026",
+          "accessed_at": "2026-11-29T17:33:24+07:00"
+        }
+      ],
+      "practical_impact": "Importir ternak dan pelaku usaha susu perlu memasukkan pemeriksaan dokumen, kesiapan fasilitas biosekuriti, masa karantina, pemantauan kesehatan, dan persyaratan pelepasan ke dalam perencanaan pasokan. Rincian kasus ini tidak boleh digeneralisasi menjadi ketentuan lengkap semua negara atau komoditas.",
+      "content_angle": "Penjelasan risiko biosekuriti dalam pemasukan sapi perah hidup dan bagaimana karantina berlapis melindungi rantai pasok peternakan. Simpan sebagai riset untuk kalender berikutnya; jangan membuat artikel keenam pada tanggal ini.",
+      "keyword_intent": "karantina sapi perah Australia Probolinggo 2026; biosekuriti ternak impor; karantina hewan 14 hari",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-02",
+      "visual_rights_note": "Foto pada halaman Barantin menampilkan kredit/hak cipta instansi; tidak disalin atau digunakan tanpa izin komersial yang jelas."
     }
   ],
   "qa": {
@@ -1542,6 +1600,10 @@
     {
       "id": "2026-11-29-bi-seki-october-2026",
       "reason": "Pemeriksaan sumber primer BI menemukan rilis SEKI Oktober 2026 bertanggal 23 November yang belum tercatat di arsip. Cakupan dan tanggal rilis diverifikasi, tetapi lampiran ZIP tidak dapat diekstrak pada sesi ini; dicatat sebagai riset saja tanpa angka atau artikel baru."
+    },
+    {
+      "id": "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity",
+      "reason": "Sumber primer Barantin 28 November melaporkan 1.041 sapi perah Friesian Holstein asal Australia tiba di Probolinggo pada 26 November dan menjalani karantina 14 hari. Pencarian CMS tidak menemukan artikel serupa; dicatat research_only karena kuota lima artikel hari ini sudah penuh. Foto sumber tidak digunakan karena hak komersial belum jelas."
     }
   ],
   "run_history": [
@@ -1825,11 +1887,7 @@
         "pmse_duplicate_count": 0,
         "perpres_cover_url_updated": true
       },
-      "daily_cap": {
-        "max_new_articles": 5,
-        "already_created_today": 5,
-        "new_articles_created_this_run": 0
-      },
+      "daily_cap": 5,
       "research_refresh": {
         "clusters_completed_today": 15,
         "existing_research_entries": 27,
@@ -1944,7 +2002,12 @@
         "Rechecked GitHub Pages run 46244244543: build and deploy jobs both completed successfully; the deployed artifact includes the Perpres 98 WebP. No site code or asset changed in this run, so no new Pages deployment was triggered.",
         "Verified CNAME contains bisabikinweb.site. The current runtime returned no address for the domain and curl error 6; the web fetcher also could not open the domain. This confirms public URL verification is blocked from this runtime, but does not isolate authoritative DNS from the runtime resolver.",
         "Reused the completed 15-cluster scan. Added the official BI SEKI October 2026 release as research-only after confirming its 23 November publication date and data coverage. The ZIP attachment could not be extracted by the web reader, so no numerical claims were used and no article was created.",
-        "Confirmed no new unique article candidate justified publication. The daily cap remains 5/5; all five articles remain unpublished because three news images lack explicit commercial reuse permission and final human sign-off is pending."
+        "Confirmed no new unique article candidate justified publication. The daily cap remains 5/5; all five articles remain unpublished because three news images lack explicit commercial reuse permission and final human sign-off is pending.",
+        "Verified a new primary Barantin report dated 28 November: 1,041 Friesian Holstein dairy cattle from Australia arrived at Tanjung Tembaga, Probolinggo on 26 November and entered a 14-day quarantine; no duplicate article exists in CMS, so it was stored research-only because the daily cap is full.",
+        "Confirmed the BI SEKI October ZIP attachment URL from the official page. The web reader returned HTTP 400 unsupported content type application/x-zip-compressed and direct runtime download failed; no numerical claim was added.",
+        "Ran OpenSEO site audit 364ad254-e500-4010-aeec-bbb2a3de6c9a: homepage and 49 other sampled pages returned HTTP 200; no missing title/meta/H1, broken internal links, or missing image alt; 39 informational heading-order skips and one crawl-page-limit warning (572 URLs not crawled).",
+        "Verified GitHub Pages scheduled run 46249839256 completed with build and deploy success; artifact 15306055018 is present. GSC has no connected account, so search performance and URL index status are unavailable.",
+        "Re-queried CMS: 96 total, 80 published-active, 16 draft/inactive, exactly five created on 29 November WIB, zero published today; all five remain draft/inactive and editorial_checked_at is null."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2072,10 +2135,21 @@
         "curl_error": "6 Could not resolve host",
         "web_fetch": "domain not accessible",
         "checked_at": "2026-11-29T15:50:01+07:00"
-      }
+      },
+      "run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+      "timestamp": "2026-11-29T17:33:24+07:00",
+      "new_articles_inserted": 0,
+      "publication_count": 0,
+      "research_reused": true,
+      "research_updates_added": [
+        "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity"
+      ],
+      "seo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "deployment_verified": true,
+      "public_domain_verified": "partial"
     }
   ],
-  "last_updated_at": "2026-11-29T16:34:00+07:00",
+  "last_updated_at": "2026-11-29T17:33:24+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2206,6 +2280,14 @@
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T17:33:24+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+      "action": "Reused the completed 15-cluster scan; added one distinct Barantin research-only update on 1,041 Australian dairy cattle arriving in Probolinggo and a 14-day quarantine; verified no CMS duplicate and kept the five-article cap. Rechecked the BI SEKI ZIP attachment and recorded the unsupported application/x-zip-compressed reader response. Ran a fresh 50-page OpenSEO crawl: homepage and all sampled pages returned HTTP 200; no missing title/meta/H1, broken links, or missing image alt were reported; 39 informational heading-order skips and one crawl-limit warning remain. Verified the latest scheduled Pages build/deploy succeeded. GSC has no connected accounts; no publication or backend/login/payment changes.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2271,7 +2353,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T16:34:00+07:00",
+  "updated_at": "2026-11-29T17:33:24+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2365,30 +2447,29 @@
   },
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-    "executed_at": "2026-11-29T16:34:00+07:00",
+    "executed_at": "2026-11-29T17:33:24+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
       "draft_or_inactive": 16,
       "new_articles_today_wib": 5,
       "new_published_today": 0,
-      "pmse_duplicate_count": 0,
+      "all_five_status": "draft; is_active=false; editorial_checked_at=null",
       "media_tables": {
         "bbweb_articles": 96,
         "articles": 0,
         "gn_articles": 0
-      },
-      "all_five_status": "draft; is_active=false; editorial_checked_at=null",
-      "perpres_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c",
-      "srg_cover_url": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=4017cc03"
+      }
     },
     "research_monitoring": {
       "daily_15_cluster_research_reused": true,
+      "cluster_coverage": 15,
+      "research_entry_count": 28,
       "new_unique_article_candidates": 0,
-      "research_only_updates_added": [
-        "2026-11-29-bi-seki-october-2026"
+      "research_updates_added": [
+        "2026-11-29-barantin-probolinggo-dairy-cattle-biosecurity"
       ],
-      "duplicate_check": "No existing BI SEKI October 2026 entry was found in the daily archive. The official release page was verified, but its ZIP annex was not extracted; no numeric claim was used. No sixth article was created because the daily cap is full."
+      "duplicate_check": "Supabase search for sapi perah, Australia/Probolinggo and biosekuriti returned no matching article; no sixth article inserted."
     },
     "repository_assets_reverified": {
       "srg": {
@@ -2409,29 +2490,66 @@
       }
     },
     "pages_workflow": {
-      "run_id": 46244244543,
+      "run_id": 46249839256,
+      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46249839256",
+      "event": "schedule",
+      "head_sha": "14bb4f140e9fc947ac9f71fb29ce36bf2cc1d4b8",
       "build": "success",
       "deploy": "success",
-      "artifact_id": 15302679757,
-      "rechecked_at": "2026-11-29T16:34:00+07:00",
-      "new_deployment_this_run": false,
-      "reason": "This run changed only the daily research archive; the Pages workflow path filter excludes research/daily JSON files."
+      "artifact_id": 15306055018,
+      "artifact_size_bytes": 21182480,
+      "completed_at": "2026-11-29T09:57:23Z",
+      "checked_at": "2026-11-29T17:33:24+07:00",
+      "note": "Scheduled GitHub Pages build/deploy after the latest archive commit completed successfully; artifact metadata verified, but this run's artifact binary was not downloaded for a second image hash inspection."
     },
     "public_url_verification": {
-      "checked_at": "2026-11-29T16:34:00+07:00",
-      "status": "unverified",
-      "cname_file": "bisabikinweb.site",
-      "runtime_dns": "getent returned no addresses for bisabikinweb.site and www.bisabikinweb.site",
-      "curl_error": "6 Could not resolve host",
-      "web_fetch": "custom domain inaccessible to web fetcher",
-      "limitation": "This runtime result does not distinguish authoritative DNS configuration from the current resolver/network environment."
+      "status": "partial_verified",
+      "checked_at": "2026-11-29T17:33:24+07:00",
+      "openseo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "homepage_http_status": 200,
+      "crawled_pages_http_200": 50,
+      "note": "OpenSEO's independent crawler accessed the custom domain and received HTTP 200 for all 50 sampled pages. Direct open from this chat's web/runtime resolver still failed to resolve the domain, so this is a resolver-specific discrepancy rather than evidence that the public site is down.",
+      "image_url_status": "not_independently_fetched_in_this_run",
+      "gsc_connected_accounts": 0
     },
     "scheduling": {
       "per_post_supported": false,
-      "evidence": "build-pages.mjs selects status=published and is_active=true; it does not select a scheduled_at field. pages.yml cron */15 * * * * only rebuilds Pages.",
       "slots_configured": false
     },
-    "publication": "none; all five articles remain drafts"
+    "publication": "none; all five articles remain drafts",
+    "seo_audit": {
+      "checked_at": "2026-11-29T17:33:24+07:00",
+      "audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "pages_crawled": 50,
+      "pages_total": 50,
+      "crawl_complete_for_budget": true,
+      "homepage_http_status": 200,
+      "all_crawled_pages_http_200": true,
+      "issue_counts": {
+        "critical": 0,
+        "warning": 1,
+        "info": 39
+      },
+      "issues": [
+        {
+          "type": "crawl-page-limit",
+          "severity": "warning",
+          "count": 1,
+          "urls_not_crawled": 572
+        },
+        {
+          "type": "heading-order-skip",
+          "severity": "info",
+          "count": 39
+        }
+      ],
+      "images_missing_alt": 0,
+      "missing_titles": 0,
+      "missing_meta_descriptions": 0,
+      "missing_h1": 0,
+      "broken_internal_links": 0,
+      "note": "Crawl dibatasi 50 URL; tidak mewakili seluruh 622 URL yang ditemukan. Tidak menjalankan Lighthouse."
+    }
   },
   "perpres_cover_candidate": {
     "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -2452,26 +2570,71 @@
     "public_url_verified": false
   },
   "latest_pages_workflow": {
-    "run_id": 46244244543,
-    "conclusion": "success",
-    "event": "push",
-    "head_sha": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
-    "build_job": "success",
-    "deploy_job": "success",
-    "artifact_id": 15302679757,
-    "artifact_size_bytes": 21175621,
-    "artifact_verified": true,
-    "public_url_verified": false
+    "run_id": 46249839256,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46249839256",
+    "event": "schedule",
+    "head_sha": "14bb4f140e9fc947ac9f71fb29ce36bf2cc1d4b8",
+    "build": "success",
+    "deploy": "success",
+    "artifact_id": 15306055018,
+    "artifact_size_bytes": 21182480,
+    "completed_at": "2026-11-29T09:57:23Z",
+    "checked_at": "2026-11-29T17:33:24+07:00",
+    "note": "Scheduled GitHub Pages build/deploy after the latest archive commit completed successfully; artifact metadata verified, but this run's artifact binary was not downloaded for a second image hash inspection."
   },
-  "last_checkpoint_at": "2026-11-29T16:34:00+07:00",
-  "last_resumed_at": "2026-11-29T16:34:00+07:00",
+  "last_checkpoint_at": "2026-11-29T17:33:24+07:00",
+  "last_resumed_at": "2026-11-29T17:33:24+07:00",
   "public_url_verification": {
-    "status": "unverified",
-    "checked_at": "2026-11-29T16:34:00+07:00",
-    "cname_file": "bisabikinweb.site",
-    "runtime_dns": "No addresses returned for bisabikinweb.site or www.bisabikinweb.site",
-    "curl_error": "6 Could not resolve host",
-    "web_fetch": "Custom domain inaccessible to web fetcher",
-    "limitation": "The available runtime cannot distinguish authoritative DNS misconfiguration from resolver/network restrictions."
+    "status": "partial_verified",
+    "checked_at": "2026-11-29T17:33:24+07:00",
+    "openseo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+    "homepage_http_status": 200,
+    "crawled_pages_http_200": 50,
+    "note": "OpenSEO's independent crawler accessed the custom domain and received HTTP 200 for all 50 sampled pages. Direct open from this chat's web/runtime resolver still failed to resolve the domain, so this is a resolver-specific discrepancy rather than evidence that the public site is down.",
+    "image_url_status": "not_independently_fetched_in_this_run",
+    "gsc_connected_accounts": 0
+  },
+  "fresh_official_source_checks": [
+    {
+      "cluster": "Manajemen Risiko / Peternakan & Biosekuriti",
+      "published_at": "2026-11-28",
+      "event_date": "2026-11-26",
+      "url": "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari",
+      "status": "new_primary_source_research_only",
+      "summary": "1.041 sapi perah Friesian Holstein asal Australia tiba di Tanjung Tembaga, Probolinggo; pemeriksaan dokumen, fasilitas/biosekuriti, pemeriksaan kesehatan di kapal, lalu karantina 14 hari. Tidak ada artikel CMS duplikat; foto tidak digunakan karena hak komersial belum jelas."
+    }
+  ],
+  "latest_seo_audit": {
+    "checked_at": "2026-11-29T17:33:24+07:00",
+    "audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+    "pages_crawled": 50,
+    "pages_total": 50,
+    "crawl_complete_for_budget": true,
+    "homepage_http_status": 200,
+    "all_crawled_pages_http_200": true,
+    "issue_counts": {
+      "critical": 0,
+      "warning": 1,
+      "info": 39
+    },
+    "issues": [
+      {
+        "type": "crawl-page-limit",
+        "severity": "warning",
+        "count": 1,
+        "urls_not_crawled": 572
+      },
+      {
+        "type": "heading-order-skip",
+        "severity": "info",
+        "count": 39
+      }
+    ],
+    "images_missing_alt": 0,
+    "missing_titles": 0,
+    "missing_meta_descriptions": 0,
+    "missing_h1": 0,
+    "broken_internal_links": 0,
+    "note": "Crawl dibatasi 50 URL; tidak mewakili seluruh 622 URL yang ditemukan. Tidak menjalankan Lighthouse."
   }
 }
