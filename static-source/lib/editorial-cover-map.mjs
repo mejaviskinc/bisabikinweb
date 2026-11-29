@@ -43,3 +43,6 @@ export const editorialCoverMap = {
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
 
 // Final deployed Perpres 98 cover SHA-256: 5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9.
+
+// 30 November 2026: local SEO guide cover decoded, normalized to 480x270 WebP and committed.
+// SHA-256: 633503f130e54e0bae0a3cd89247d4d966c354947df861a1e50183ec7fce1931.
