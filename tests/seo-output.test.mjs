@@ -36,7 +36,7 @@ const serviceMarkup=await getHtml('jasa');
 assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
 const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
-assert.match(companyMarkup,/<title>PT Ghazali Digital Indonesia \| Profil Perusahaan/);
+assert.match(companyMarkup,/<title>Profil PT Ghazali Digital Indonesia/);
 assert.match(companyMarkup,/<h1>PT GHAZALI<br\s*\/?><span|<h1>PT GHAZALI/);
 assert.match(companyMarkup,/Bondan Bani Ghazali/,'Company page must identify the founder');
 assert.match(companyMarkup,/Toko Online &amp; Sistem Pemesanan|Toko Online & Sistem Pemesanan/);
