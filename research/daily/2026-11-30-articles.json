@@ -703,7 +703,31 @@
     {
       "key": "2026-11-30-media-audit-cover-followup",
       "checked_at": "2026-11-30T02:40:07+07:00",
-      "status": "completed_with_asset_upload_blocked"
+      "status": "research_archive_committed; media_audit_done; cover_generated_local_pending_repo_upload; no_publish; live_verification_blocked"
     }
-  ]
+  ],
+  "live_verification": {
+    "checked_at": "2026-11-30T02:40:07+07:00",
+    "targets": [
+      "https://bisabikinweb.site/",
+      "https://bisabikinweb.site/robots.txt",
+      "https://bisabikinweb.site/sitemap.xml"
+    ],
+    "result": "not_verified",
+    "error": "Web fetch returned URL inaccessible; container fetch failed DNS resolution (Temporary failure in name resolution). No live visibility claim made.",
+    "new_article_url": null,
+    "deployment_this_run": "not_triggered_no_published_content_or_site-code_change"
+  },
+  "scheduling_support": {
+    "checked_at": "2026-11-30T02:40:07+07:00",
+    "cms_status_values": [
+      "draft",
+      "published",
+      "archived"
+    ],
+    "per_post_scheduling_proven": false,
+    "future_published_at_filter_in_build": false,
+    "slots_applied": [],
+    "decision": "Tidak menjadwalkan slot 08.30/11.30/14.30/17.30/20.30 karena mekanisme jadwal per-post belum terbukti; build hanya mengambil status published dan is_active."
+  }
 }
