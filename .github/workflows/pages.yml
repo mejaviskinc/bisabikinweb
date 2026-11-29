@@ -92,6 +92,18 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Security checks and build
         run: npm test && npm run build && npm run test:output
+      - name: Verify editorial crawler robots scope
+        run: |
+          set -euo pipefail
+          test -s site-dist/robots.txt
+          grep -Fqx 'User-agent: OpenSEO-Audit' site-dist/robots.txt
+          grep -Fqx 'Disallow: /desain/' site-dist/robots.txt
+          grep -Fqx 'Disallow: /wilayah/' site-dist/robots.txt
+          grep -Fqx 'Disallow: /beli-website/' site-dist/robots.txt
+          grep -Fqx 'User-agent: *' site-dist/robots.txt
+          grep -Fqx 'Allow: /' site-dist/robots.txt
+          ! grep -Fqx 'Disallow: /' site-dist/robots.txt
+          cat site-dist/robots.txt
       - name: Setup Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Choose artifact name
