@@ -101,7 +101,7 @@ const logo=origin+'/brand/bisabikinweb-logo-compact.svg';
 const phone='+62882003740969';
 const email='bisabikinw3b@gmail.com';
 const pages={
-  '/':['Jasa Pembuatan Website & Bikin Web | BisaBikinWeb Indonesia','Jasa pembuatan website untuk UMKM dan perusahaan: company profile, landing page, dan toko online. Lihat harga, portofolio, lalu konsultasikan kebutuhan.'],
+  '/':['Jasa Pembuatan Website | BisaBikinWeb Indonesia','Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.'],
   '/jasa':['Jasa Bikin Website Bisnis & UMKM','Cari jasa bikin website profesional? Pilih company profile, landing page, toko online, atau web app. Lihat layanan, harga mulai Rp1,49 juta, dan konsultasi.'],
   '/wilayah':['Jasa Website di Seluruh Indonesia','Lihat daftar layanan jasa bikin web BisaBikinWeb untuk Jakarta, Bandung, Surabaya, Medan, Makassar, seluruh 38 provinsi dan kota/kabupaten lainnya di Indonesia.'],
   '/harga':['Harga Website Mulai Rp1,49 Juta','Cek harga jasa bikin website mulai Rp1,49 juta. Bandingkan paket landing page, company profile, toko online, fitur, dan biaya perawatan sebelum konsultasi.'],
@@ -165,7 +165,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const jsonLd=value=>JSON.stringify(value).replace(/</g,'\\u003c');
 const buildDate=new Date().toISOString().slice(0,10);
 const plain=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
-const snippet=s=>{const value=plain(s);return value.length>160?value.slice(0,157).trimEnd()+'…':value};
+const snippet=s=>{const value=plain(s);return value.length>155?value.slice(0,152).trimEnd()+'…':value};
 const isoDate=value=>{if(!value)return null;const date=new Date(value);return Number.isNaN(date.getTime())?null:date.toISOString()};
 const dateOnly=value=>isoDate(value)?.slice(0,10)||buildDate;
 const safeHttpsUrl=value=>{try{const url=new URL(String(value||''));return url.protocol==='https:'&&!url.username&&!url.password?url.href:''}catch{return ''}};
@@ -206,6 +206,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
   if(!noindex){
     if(path==='/'||path==='/tentang')schemas.push(organization);
     if(path==='/')schemas.push(website);
+    if(path==='/')schemas.push({'@context':'https://schema.org','@type':'ProfessionalService','@id':origin+'/#professional-service',name:'BisaBikinWeb',url:origin+'/',description:'Jasa pembuatan website profesional untuk UMKM dan bisnis di Indonesia, termasuk company profile, landing page, toko online, dan web app custom.',provider:{'@id':origin+'/#organization'},areaServed:{'@type':'Country',name:'Indonesia'},priceRange:'Rp1.490.000–Rp12.500.000+',availableLanguage:['Indonesian','English'],hasOfferCatalog:{'@type':'OfferCatalog',name:'Layanan pembuatan website',itemListElement:defaults.services.map((service,index)=>({'@type':'OfferCatalog','name':service.name,'itemListElement':{'@type':'Service','name':service.name,'description':service.description,'provider':{'@id':origin+'/#organization'}}}))}});
     // Pertanyaan dan jawaban ini tampil sebagai teks di beranda dan halaman harga.
     if(path==='/'||path==='/harga')schemas.push({'@context':'https://schema.org','@type':'FAQPage','@id':url+'#faq',mainEntity:buildData.faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))});
     if(path==='/'||path==='/wilayah')schemas.push({'@context':'https://schema.org','@type':'Service','@id':url+'#nationwide-web-development',name:'Jasa Bikin Website Seluruh Indonesia',serviceType:'Jasa pembuatan website',description:metaDescription,url,provider:{'@id':origin+'/#organization'},areaServed:{'@type':'Country',name:'Indonesia'},availableLanguage:['id','en']});
@@ -233,8 +234,8 @@ for(const [path,[name,description]] of Object.entries(pages)){
     if(minutes>0)articleSchema.timeRequired='PT'+minutes+'M';
     schemas.push(articleSchema);
   }
-  const structured=schemas.map(s=>'<script type="application/ld+json">'+jsonLd(s)+'</script>').join('');
-  const canonicalMarkup=noindex?'':'<link rel="canonical" href="'+esc(url)+'"/><link rel="sitemap" type="application/xml" href="'+origin+'/sitemap.xml"/>';
+  const structured=path==='/'?'<script type="application/ld+json">'+jsonLd({'@context':'https://schema.org','@graph':schemas})+'</script>':schemas.map(s=>'<script type="application/ld+json">'+jsonLd(s)+'</script>').join('');
+  const canonicalMarkup=noindex?'':'<link rel="canonical" href="'+esc(url)+'"/><link rel="alternate" hreflang="id-ID" href="'+esc(url)+'"/><link rel="alternate" hreflang="x-default" href="'+esc(url)+'"/><link rel="sitemap" type="application/xml" href="'+origin+'/sitemap.xml"/>';
   const articleMeta=article?(publishedAt?'<meta property="article:published_time" content="'+esc(publishedAt)+'"/>':'')+(modifiedAt?'<meta property="article:modified_time" content="'+esc(modifiedAt)+'"/>':''):'';
   const seo=`<title>${esc(title)}</title><meta name="description" content="${esc(metaDescription)}"/><meta name="application-name" content="${brand}"/><meta name="author" content="${brand}"/><meta name="robots" content="${noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}"/><meta name="googlebot" content="${noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}"/>${canonicalMarkup}<meta property="og:type" content="${article?'article':'website'}"/><meta property="og:locale" content="id_ID"/><meta property="og:site_name" content="${brand}"/><meta property="og:title" content="${esc(title)}"/><meta property="og:description" content="${esc(metaDescription)}"/><meta property="og:url" content="${url}"/><meta property="og:image" content="${esc(imageUrl)}"/><meta property="og:image:alt" content="${esc(article?.title||'Bisabikinweb — jasa pembuatan website profesional')}"/>${articleMeta}<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(title)}"/><meta name="twitter:description" content="${esc(metaDescription)}"/><meta name="twitter:image" content="${esc(imageUrl)}"/>${structured}`;
  const monetized=!noindex&&(path==='/'||path==='/artikel'||path==='/berita'||(article&&article.author_type!=='seller'));
