@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Jakarta",
-  "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-17",
+  "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-18",
   "research_status": "complete",
   "researched_at": "2026-11-29T00:29:22+07:00",
   "research_window_days": 7,
@@ -1062,7 +1062,15 @@
     },
     "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911",
     "latest_cover_workflow_run_id": 46203689474,
-    "latest_cover_workflow_generation": "skipped: OPENAI_API_KEY repository secret unavailable; existing committed covers used"
+    "latest_cover_workflow_generation": "skipped: OPENAI_API_KEY repository secret unavailable; existing committed covers used",
+    "latest_cover_request": {
+      "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+      "commit_sha": "21b90a0d5b49598e96882b210b5610483862037d",
+      "request_file": "research/daily/2026-11-29-cover-requests.json",
+      "status": "committed_pending_workflow_verification",
+      "image_generation_verified": false,
+      "cms_cover_url_changed": false
+    }
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
@@ -1368,9 +1376,37 @@
       "deployment_artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c",
       "artifact_verified": true,
       "public_domain_verified": false
+    },
+    {
+      "run_id": "2026-11-29T08:30:26+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-18",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [],
+      "publication_count": 0,
+      "actions": [
+        "Re-read static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, the 29 November archive, cover map, cover generator, and the editorial cover workflow.",
+        "Queried the CMS directly: 96 total records, 80 published and active, 16 draft/inactive, and exactly five records created on 29 November WIB. All five remain draft and inactive.",
+        "Monitored fresh official sources within the 24–72 hour window. The 27 November Kemendag I-EU CEPA and other export developments found in search are already covered by existing drafts/research; no distinct new primary-source development justified a sixth article or a new research entry.",
+        "Updated research/daily/2026-11-29-cover-requests.json to request regeneration for the existing non-news SRG Bantul draft only. The request was committed as 21b90a0d5b49598e96882b210b5610483862037d; generated output and workflow completion are not yet verified.",
+        "Prepared a local original AI illustration and normalized it to 720x405 WebP (16:9, 36,452 bytes, SHA-256 b50d7b896e4422786f2cbeb1022a3c59113d3c6fc4758c148543f74667bee2b7), but it is not committed or deployed and no CMS URL was changed.",
+        "Retested HTTPS/DNS for bisabikinweb.site, www.bisabikinweb.site, and media.bisabikinweb.site; all three still fail with curl error 6, Could not resolve host.",
+        "No article inserted, no article published, no backend/login/payment changes, and no database schema changes."
+      ],
+      "timestamp": "2026-11-29T08:30:26+07:00",
+      "deployment_verified": false,
+      "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T07:40:00+07:00",
+  "last_updated_at": "2026-11-29T08:30:26+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1410,6 +1446,11 @@
     {
       "at": "2026-11-29T07:40:00+07:00",
       "action": "audited the separate media CMS tables and latest subdomain workflow; legacy media article tables are empty and the media package build passed, while public DNS verification remains pending",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T08:30:26+07:00",
+      "action": "rechecked the daily CMS cap and fresh official-source window, queued a higher-resolution cover request for the existing SRG draft, and revalidated DNS failure; no new article or publication",
       "article_count_unchanged": true
     }
   ],
