@@ -1094,7 +1094,23 @@
       "bytes": 32314,
       "sha256": "b3c8c8a8ffc14460ee38731e2f467191d3fa6794186f189a4738e617f0c2ceeb",
       "status": "local_only_not_committed"
-    }
+    },
+    "generated_cover_candidates": [
+      {
+        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+        "file": "/mnt/data/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WebP",
+        "dimensions": "1600x900",
+        "ratio": "16:9",
+        "bytes": 105550,
+        "sha256": "1ed2e476aa721501bd126a609c8e14bfdf1e249386c07684ad778110f83df0b8",
+        "exif_verified": true,
+        "caption": "Ilustrasi AI — gambaran umum UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau pelaku usaha tertentu.",
+        "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+        "license": "Ilustrasi AI orisinal; tidak menggunakan foto pihak ketiga.",
+        "status": "local_only_not_committed"
+      }
+    ]
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
@@ -1545,7 +1561,8 @@
         "Verified all seven internal article links used by the five drafts against Supabase; all seven target records exist and are status=published, is_active=true. Static editorial-posts.mjs does not contain these slugs because these pages are served from the CMS.",
         "Rechecked CMS after the copy correction: 96 total, 80 published-active, 16 draft/inactive, five created today WIB, zero published today, and all five today's records still have editorial_checked_at=null. No article was activated or published.",
         "Checked GitHub Actions directly: latest Deploy GitHub Pages run 46218569996 completed successfully at 10:03 WIB on head d4e1faa35daa66c67ee639505c187d9b256c0df9; both build and deploy jobs succeeded. This deployment predates the current archive commit and CMS draft correction, so it is not evidence that those later changes were deployed.",
-        "Checked the latest three-subdomain package workflow 46218570112; its build job succeeded on the same earlier head. This confirms package build only, not public reachability of media.bisabikinweb.site."
+        "Checked the latest three-subdomain package workflow 46218570112; its build job succeeded on the same earlier head. This confirms package build only, not public reachability of media.bisabikinweb.site.",
+        "Generated a new original AI illustration for the existing Perpres 98/2026 non-news analysis draft, cropped and verified it as an exact 1600x900 WebP (105,550 bytes; SHA-256 1ed2e476aa721501bd126a609c8e14bfdf1e249386c07684ad778110f83df0b8). EXIF includes AI-illustration description, creator, and credit/licensing provenance. The asset remains local; no CMS URL was changed and no article was published."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1583,7 +1600,7 @@
       ]
     }
   ],
-  "last_updated_at": "2026-11-29T11:42:00+07:00",
+  "last_updated_at": "2026-11-29T11:45:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1648,6 +1665,11 @@
     {
       "at": "2026-11-29T11:42:00+07:00",
       "action": "verified latest GitHub Pages build and deploy jobs succeeded on prior commit; updated deployment evidence without claiming the later draft/archive edits are live",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T11:45:00+07:00",
+      "action": "created and verified 1600x900 AI WebP cover candidate for Perpres 98/2026 analysis draft; kept CMS cover URL and publication state unchanged pending repository commit",
       "article_count_unchanged": true
     }
   ],
@@ -1714,7 +1736,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T11:42:00+07:00",
+  "updated_at": "2026-11-29T11:45:00+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
