@@ -1109,7 +1109,10 @@
     "subdomain_build_result": "success",
     "media_package_build_step": "success",
     "media_subdomain_probe": "https://media.bisabikinweb.site/ was not accessible from the verification runtime; public DNS/HTTPS verification remains pending.",
-    "conclusion": "Separate legacy media article tables are empty; the media static package builds successfully, but public media-domain delivery is not verified."
+    "conclusion": "Separate legacy media article tables are empty; the media static package builds successfully, but public media-domain delivery is not verified.",
+    "latest_check_at": "2026-11-29T08:30:26+07:00",
+    "public_media_domain_verified": false,
+    "note": "Separate legacy tables remain empty; media-domain DNS/HTTPS is unresolved."
   },
   "research_updates": [
     {
@@ -1400,7 +1403,8 @@
         "Prepared a local original AI illustration and normalized it to 720x405 WebP (16:9, 36,452 bytes, SHA-256 b50d7b896e4422786f2cbeb1022a3c59113d3c6fc4758c148543f74667bee2b7), but it is not committed or deployed and no CMS URL was changed.",
         "Retested HTTPS/DNS for bisabikinweb.site, www.bisabikinweb.site, and media.bisabikinweb.site; all three still fail with curl error 6, Could not resolve host.",
         "No article inserted, no article published, no backend/login/payment changes, and no database schema changes.",
-        "Ran a structural CMS QA query across the five selected drafts: 455–648 words each, 4–5 H2 headings, one H3, one primary source URL, and two internal-link lines each. Confirmed all five have dedicated title/description overrides in editorial-seo-map.mjs; build-pages.mjs emits canonical URLs and NewsArticle or BlogPosting JSON-LD for index-ready published pages. All five remain draft/inactive with editorial_checked_at null, so this is structural QA only, not final editorial approval."
+        "Ran a structural CMS QA query across the five selected drafts: 455–648 words each, 4–5 H2 headings, one H3, one primary source URL, and two internal-link lines each. Confirmed all five have dedicated title/description overrides in editorial-seo-map.mjs; build-pages.mjs emits canonical URLs and NewsArticle or BlogPosting JSON-LD for index-ready published pages. All five remain draft/inactive with editorial_checked_at null, so this is structural QA only, not final editorial approval.",
+        "Rechecked separate media-channel tables: bbweb_articles=96, legacy public.articles=0, and public.gn_articles=0. No new media-channel CMS content was found."
       ],
       "timestamp": "2026-11-29T08:30:26+07:00",
       "deployment_verified": false,
