@@ -1329,11 +1329,11 @@
       "id": "2026-11-29-permendag26-karet-sir-loc",
       "category": "Regulasi & Sertifikasi",
       "topic": "Permendag 26/2026 memperbarui tata cara ekspor karet alam SIR, termasuk TPP SIR dan Letter of Confirmation",
-      "summary": "Siaran pers Kemendag 13 November 2026 menjelaskan tiga area perubahan Permendag 26/2026: penyempurnaan TPP SIR, pengaturan Letter of Confirmation (LoC) sebagai dokumen pendukung ekspor karet alam ke Tiongkok, serta kejelasan alokasi ekspor untuk barang contoh dan pameran. Metadata hasil pencarian JDIH yang diperiksa menampilkan tanggal pengundangan 29 November, sementara rilis Kemendag telah membahas regulasi ini pada 13 November; tanggal pengundangan dan mulai berlaku perlu dicocokkan dengan Berita Negara sebelum dijadikan klaim berita.",
+      "summary": "Siaran pers Kemendag 13 November 2026 menjelaskan tiga area perubahan Permendag 26/2026: penyempurnaan TPP SIR, pengaturan Letter of Confirmation (LoC) sebagai dokumen pendukung ekspor karet alam ke Tiongkok, serta kejelasan alokasi ekspor untuk barang contoh dan pameran. Metadata hasil pencarian JDIH Kemendag yang diperiksa menampilkan penetapan 22 Oktober dan pengundangan 29 November 2026, sedangkan halaman GAPKINDO melaporkan pengundangan 29 Oktober dan mulai berlaku 12 November. Karena tanggal resmi bertentangan, klaim tanggal efektif tetap ditahan sampai naskah Berita Negara asli dapat diperiksa.",
       "event_date": "2026-11-12",
       "source_published_at": "2026-11-13",
       "researcher": "BisaBikinWeb Indonesia Editorial",
-      "researched_at": "2026-11-29T22:26:43+07:00",
+      "researched_at": "2026-11-29T23:45:56+07:00",
       "geography": "Indonesia; ekspor karet alam ke Republik Rakyat Tiongkok",
       "facts": [
         {
@@ -1361,9 +1361,10 @@
           ]
         },
         {
-          "claim": "Cuplikan metadata JDIH Kemendag yang ditemukan menampilkan tanggal penetapan 22 Oktober dan pengundangan 29 November 2026, sedangkan rilis Kemendag 13 November sudah menyebut Permendag 26/2026; tanggal pengundangan perlu diverifikasi langsung terhadap Berita Negara.",
+          "claim": "Metadata hasil pencarian JDIH Kemendag menampilkan penetapan 22 Oktober dan pengundangan 29 November 2026. Halaman GAPKINDO melaporkan pengundangan 29 Oktober dan mulai berlaku 12 November 2026, sementara siaran pers Kemendag menyebut sosialisasi berlangsung 12 November dan diterbitkan 13 November. Perbedaan ini belum dapat diselesaikan tanpa memeriksa naskah Berita Negara asli.",
           "source_urls": [
             "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-26-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-1-tahun-2026-tentang-ketentuan-karet-alam-spesifikasi-teknis-yang-akan-diekspor",
+            "https://www.gapkindosu.org/permendag26_2026",
             "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
           ]
         }
@@ -1372,12 +1373,17 @@
         {
           "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026",
           "publisher": "Kementerian Perdagangan Republik Indonesia",
-          "accessed_at": "2026-11-29T22:26:43+07:00"
+          "accessed_at": "2026-11-29T23:45:56+07:00"
         },
         {
           "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-26-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-1-tahun-2026-tentang-ketentuan-karet-alam-spesifikasi-teknis-yang-akan-diekspor",
           "publisher": "JDIH Kementerian Perdagangan Republik Indonesia",
-          "accessed_at": "2026-11-29T22:26:43+07:00"
+          "accessed_at": "2026-11-29T23:45:56+07:00"
+        },
+        {
+          "url": "https://www.gapkindosu.org/permendag26_2026",
+          "publisher": "GAPKINDO Sumatera Utara",
+          "accessed_at": "2026-11-29T23:45:56+07:00"
         }
       ],
       "practical_impact": "Eksportir produsen SIR perlu memeriksa status dan identitas TPP SIR, memastikan apakah LoC berlaku untuk negara tujuan dan jenis pengirimannya, serta mengikuti prosedur INATRADE terbaru. Jangan menganggap ketentuan LoC atau alokasi barang contoh/pameran berlaku sama untuk semua produk karet dan semua tujuan ekspor.",
@@ -1386,7 +1392,8 @@
       "editorial_status": "needs_verification",
       "content_status": "research_only",
       "published_url": null,
-      "recheck_after": "2026-11-30"
+      "recheck_after": "2026-11-30",
+      "verification_notes": "JDIH search metadata and GAPKINDO's regulatory summary disagree on promulgation date. Kemendag's 13 November press release confirms socialization on 12 November but does not resolve the JDIH date discrepancy. Direct JDIH page retrieval was rejected by the source server; original Berita Negara PDF was not obtained. Keep needs_verification/research_only; do not publish a legal effective-date claim."
     }
   ],
   "qa": {
@@ -2116,7 +2123,16 @@
         "Filled the existing furniture draft's CMS cover URL, alt text, AI-illustration caption, credit and license metadata; confirmed the article remains draft, inactive and editorial_checked_at=null.",
         "Re-queried the CMS after cover metadata updates: 96 total records, 80 published active, 16 draft/inactive, exactly five created on 29 November WIB, zero published today; all five daily drafts remain inactive and editorial_checked_at=null.",
         "Audited the separate media channel again: bbweb_articles=96, legacy public.articles=0 and public.gn_articles=0.",
-        "Verified all three existing non-news editorial cover URLs through OpenSEO: SRG Bantul, Perpres 98 and furniture packaging each returned HTTP 200; the furniture file is 384x216 WebP (16:9) and its CMS alt/caption/credit/license fields are now populated."
+        "Verified all three existing non-news editorial cover URLs through OpenSEO: SRG Bantul, Perpres 98 and furniture packaging each returned HTTP 200; the furniture file is 384x216 WebP (16:9) and its CMS alt/caption/credit/license fields are now populated.",
+        "Audited the published landing-page guide after a targeted 10-page OpenSEO crawl exposed its noindex state and overlong 77-character title; exact quality-gate calculation was 175 body words, below the 180-word minimum.",
+        "Expanded the existing landing-page guide in static-source/lib/editorial-posts.mjs with a practical service-page flow, privacy-aware short-form guidance, pre-campaign QA, one H3 subsection, and contextual links to two live guides; body now has 349 words and 10 substantive paragraphs.",
+        "Added a 52-character SEO title and 145-character meta description in editorial-seo-map.mjs while retaining the original visible H1; added a regression test for index readiness, H3, internal links, and metadata lengths.",
+        "GitHub Pages workflow 46285537257 completed successfully for commit 74bc1b0fc0e5d481da35ba472f7387555177c3d8; build/security checks, editorial crawler robots verification, artifact upload, and deploy all passed.",
+        "Downloaded Pages artifact 15319437927 (21,279,028 bytes; SHA-256 dbaf179726ac2ebfe676f1209dfe261160344bd88c42e28281ce361619c2f6d5) and verified the landing-page HTML has a self-canonical, index/follow robots, BlogPosting JSON-LD, one H1, H2/H3 outline, and sitemap inclusion.",
+        "Post-deploy OpenSEO audit f73658f1-df38-4689-9839-91fec2de8eea returned the landing-page URL HTTP 200 with the new 52-character title, 145-character description, 712 words, and no missing title/meta/H1/alt, noindex, or title-length issue; only the 10-page crawl limit remained.",
+        "Rechecked Permendag 26/2026 against the official Kemendag 13 November release and JDIH metadata. JDIH search metadata shows 29 November promulgation, while GAPKINDO reports 29 October and 12 November effective; kept the existing research record needs_verification and research_only pending the original Berita Negara.",
+        "Reused today's completed 15-cluster scan; no new article inserted, no sixth article created, no article published, and the five 29 November CMS drafts remain inactive.",
+        "No backend, login, payment, or database schema changes."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2253,15 +2269,15 @@
         "web_fetch": "domain not accessible",
         "checked_at": "2026-11-29T15:50:01+07:00"
       },
-      "run_id": "2026-11-29T20:33:28+07:00",
-      "timestamp": "2026-11-29T20:33:28+07:00",
+      "run_id": "2026-11-29T23:45:56+07:00",
+      "timestamp": "2026-11-29T23:45:56+07:00",
       "new_articles_inserted": 0,
       "publication_count": 0,
       "research_reused": true,
       "research_updates_added": [],
       "seo_audit_id": "9eecd175-6420-4dd2-ad8c-077dd3fe0678",
-      "deployment_verified": false,
-      "public_domain_verified": "partial",
+      "deployment_verified": true,
+      "public_domain_verified": true,
       "heading_order_remediation": {
         "checked_at": "2026-11-29T18:26:10+07:00",
         "baseline_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
@@ -2548,7 +2564,52 @@
           "asset_http_status": 200,
           "repository_verified": true
         }
-      ]
+      ],
+      "research_updates_refined": [
+        "2026-11-29-permendag26-karet-sir-loc"
+      ],
+      "editorial_maintenance": {
+        "article_id": "landing-page-konversi-bisnis",
+        "previous": {
+          "body_words": 175,
+          "substantive_paragraphs": 6,
+          "index_ready": false,
+          "seo_title_length": 77
+        },
+        "updated": {
+          "body_words": 349,
+          "substantive_paragraphs": 10,
+          "summary_chars": 132,
+          "seo_title": "Landing Page Bisnis: Struktur, Bukti Sosial, dan CTA",
+          "seo_title_chars": 52,
+          "meta_description_chars": 145,
+          "h2_sections": 6,
+          "h3_sections": 1,
+          "contextual_internal_links": 2,
+          "index_ready": true
+        },
+        "test": "tests/editorial-posts.test.mjs",
+        "pages_workflow_run_id": 46285537257,
+        "commit": "74bc1b0fc0e5d481da35ba472f7387555177c3d8",
+        "artifact_id": 15319437927,
+        "artifact_bytes": 21279028,
+        "artifact_sha256": "dbaf179726ac2ebfe676f1209dfe261160344bd88c42e28281ce361619c2f6d5",
+        "artifact_verified": true,
+        "open_seo_audit_id": "f73658f1-df38-4689-9839-91fec2de8eea",
+        "live_http_status": 200,
+        "canonical": "https://bisabikinweb.site/artikel/landing-page-konversi-bisnis/",
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "schema": "BlogPosting",
+        "sitemap_included": true,
+        "post_deploy_issues": [
+          "crawl-page-limit"
+        ]
+      },
+      "deployment_workflow_run_id": 46285537257,
+      "deployment_commit": "74bc1b0fc0e5d481da35ba472f7387555177c3d8",
+      "deployment_artifact_id": 15319437927,
+      "deployment_artifact_sha256": "dbaf179726ac2ebfe676f1209dfe261160344bd88c42e28281ce361619c2f6d5",
+      "post_deploy_landing_page_audit_id": "f73658f1-df38-4689-9839-91fec2de8eea"
     }
   ],
   "last_updated_at": "2026-11-29T21:33:35+07:00",
@@ -2723,6 +2784,16 @@
       "published_today": 0,
       "updated_existing_draft": "checklist-pengemasan-furniture-sebelum-pengiriman",
       "cover_asset_staged": true
+    },
+    {
+      "at": "2026-11-29T23:45:56+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11:landing-page-index-fix",
+      "action": "Expanded the existing landing-page guide from 175 to 349 body words, added concise SEO metadata and a regression test, deployed successfully, verified canonical/index robots/BlogPosting/sitemap in the artifact, and confirmed HTTP 200 plus 712 crawled words in the post-deploy audit. Refined the existing Permendag 26/2026 research record with conflicting official JDIH/GAPKINDO dates; kept it research-only.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0,
+      "pages_workflow_run_id": 46285537257,
+      "seo_audit_id": "f73658f1-df38-4689-9839-91fec2de8eea"
     }
   ],
   "qa_source_verification": {
@@ -2789,7 +2860,7 @@
     "editorial_checked_at": "null for all five"
   },
   "updated_at": "2026-11-29T21:33:35+07:00",
-  "current_run_id": "bisabikinweb-editorial-2026-11-29-run-18",
+  "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
     "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
@@ -2809,7 +2880,7 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five articles remain draft/inactive and none has editorial sign-off. The Perpres 98 non-news AI cover is committed, deployed in the Pages artifact and assigned to its draft CMS record, but the custom-domain URL could not be resolved from the verification runtime. Three news drafts still lack documented commercial reuse permission for their exact event photos."
+    "reason": "The five 29 November CMS drafts remain inactive with no editorial sign-off. Three news drafts still lack documented commercial reuse permission for exact-event photos. The existing non-news cover files remain assigned; no publication was authorized."
   },
   "cover_asset_staging": {
     "article_slug": "checklist-pengemasan-furniture-sebelum-pengiriman",
@@ -2873,14 +2944,15 @@
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
     "automation_run_number": 11,
-    "executed_at": "2026-11-29T21:33:35+07:00",
+    "executed_at": "2026-11-29T23:45:56+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
       "draft_or_inactive": 16,
-      "new_articles_today_wib": 5,
-      "new_published_today": 0,
-      "all_five_status": "draft; is_active=false; editorial_checked_at=null",
+      "created_today_wib": 5,
+      "all_five_today_status": "draft",
+      "all_five_today_is_active": false,
+      "published_today": 0,
       "media_tables": {
         "bbweb_articles": 96,
         "articles": 0,
@@ -2897,242 +2969,86 @@
     ],
     "draft_qa": {
       "quality_gate": "5/5 automated structural gate pass; human editorial sign-off remains open",
-      "body_words": {
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 455,
-        "campuspreneur-kemendag-ui-akses-ekspor-2026": 533,
-        "knmp-katapiang-layanan-perizinan-kusuka-2026": 463,
-        "perpres-98-2026-umkm-digitalisasi-akses-pasar": 648,
-        "studi-kasus-srg-bantul-kedelai-modal-petani": 625
-      },
-      "source_urls_each": 1,
-      "seo_title_meta_overrides": "5/5 present",
       "status": "all five draft, inactive, editorial_checked_at null",
-      "news_types": [
-        "campuspreneur-kemendag-ui-akses-ekspor-2026",
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
-        "knmp-katapiang-layanan-perizinan-kusuka-2026"
-      ],
-      "blog_posting_types": [
-        "studi-kasus-srg-bantul-kedelai-modal-petani",
-        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
-      ],
-      "image_status": "two non-news AI WebP covers assigned; three news drafts have no cover because commercial reuse permission is not documented"
+      "publication_count": 0
     },
     "research_monitoring": {
       "daily_15_cluster_research_reused": true,
       "cluster_coverage": 15,
-      "research_entry_count": 28,
+      "research_entry_count": 30,
       "new_unique_article_candidates": 0,
-      "research_updates_added": [],
-      "duplicate_check": "Existing 28 Nov/27 Nov/26 Nov topics already covered by drafts or research; no sixth article or duplicate was created."
-    },
-    "seo_audit": {
-      "checked_at": "2026-11-29T20:33:28+07:00",
-      "audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
-      "start_url": "https://bisabikinweb.site/artikel/",
-      "status": "completed",
-      "pages_crawled": 50,
-      "pages_total": 50,
-      "urls_not_crawled": 572,
-      "homepage_http_status": 200,
-      "all_crawled_pages_http_200": true,
-      "missing_titles": 0,
-      "missing_meta_descriptions": 0,
-      "missing_h1": 0,
-      "images_missing_alt": 0,
-      "heading_order_skip": 0,
-      "broken_internal_links": 0,
-      "issue_counts": {
-        "critical": 0,
-        "warning": 1,
-        "info": 0
-      },
-      "issues": [
-        {
-          "type": "crawl-page-limit",
-          "severity": "warning",
-          "count": 1,
-          "urls_not_crawled": 572
-        }
+      "new_articles_created": 0,
+      "research_updates_refined": [
+        "2026-11-29-permendag26-karet-sir-loc"
       ],
-      "route_sample": {
-        "home": 1,
-        "article_index": 1,
-        "news_index": 1,
-        "article_detail": 0,
-        "news_detail": 0,
-        "design": 25,
-        "catalogue": 9,
-        "regions": 1,
-        "other": 12
+      "permandag26_status": "needs_verification; research_only; date conflict between JDIH metadata and GAPKINDO summary"
+    },
+    "editorial_maintenance": {
+      "article_id": "landing-page-konversi-bisnis",
+      "previous": {
+        "body_words": 175,
+        "substantive_paragraphs": 6,
+        "index_ready": false,
+        "seo_title_length": 77
       },
-      "robots_scope_observation": "The crawl still fetched 25 /desain/, 9 /beli-website/, and 1 /wilayah/ page despite the intended OpenSEO-Audit-specific disallow group being committed. The observed crawl therefore does not prove the robots exclusion is live or honored; no article-detail or news-detail URL was reached.",
-      "note": "50 sampled pages returned HTTP 200 and passed title, meta description, single-H1, image-alt and heading-order checks. The crawl still spent most of its budget on non-editorial routes; 572 discovered URLs remain unvisited."
+      "updated": {
+        "body_words": 349,
+        "substantive_paragraphs": 10,
+        "summary_chars": 132,
+        "seo_title": "Landing Page Bisnis: Struktur, Bukti Sosial, dan CTA",
+        "seo_title_chars": 52,
+        "meta_description_chars": 145,
+        "h2_sections": 6,
+        "h3_sections": 1,
+        "contextual_internal_links": 2,
+        "index_ready": true
+      },
+      "test": "tests/editorial-posts.test.mjs",
+      "pages_workflow_run_id": 46285537257,
+      "commit": "74bc1b0fc0e5d481da35ba472f7387555177c3d8",
+      "artifact_id": 15319437927,
+      "artifact_bytes": 21279028,
+      "artifact_sha256": "dbaf179726ac2ebfe676f1209dfe261160344bd88c42e28281ce361619c2f6d5",
+      "artifact_verified": true,
+      "open_seo_audit_id": "f73658f1-df38-4689-9839-91fec2de8eea",
+      "live_http_status": 200,
+      "canonical": "https://bisabikinweb.site/artikel/landing-page-konversi-bisnis/",
+      "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+      "schema": "BlogPosting",
+      "sitemap_included": true,
+      "post_deploy_issues": [
+        "crawl-page-limit"
+      ]
     },
     "pages_workflow": {
-      "run_id": 46271674801,
-      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
-      "event": "push",
-      "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+      "run_id": 46285537257,
+      "commit": "74bc1b0fc0e5d481da35ba472f7387555177c3d8",
       "build": "success",
       "deploy": "success",
-      "artifact_id": 15313898562,
-      "artifact_size_bytes": 21177812,
-      "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
-      "checked_at": "2026-11-29T21:19:37+07:00"
+      "artifact_id": 15319437927,
+      "artifact_size_bytes": 21279028,
+      "artifact_sha256": "dbaf179726ac2ebfe676f1209dfe261160344bd88c42e28281ce361619c2f6d5",
+      "checked_at": "2026-11-29T23:45:56+07:00"
     },
-    "public_url_verification": {
-      "status": "partial_verified",
-      "checked_at": "2026-11-29T20:33:28+07:00",
-      "openseo_audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
-      "homepage_http_status": 200,
-      "crawled_pages_http_200": 50,
-      "robots_scope_effective_in_observed_crawl": false,
-      "limitation": "The OpenSEO crawler reached 50 pages but still fetched non-editorial paths. Direct robots.txt/sitemap fetch was unavailable from the verification web runtime, and no article-detail or news-detail URL was reached."
-    },
-    "scheduling": {
-      "per_post_supported": false,
-      "slots_configured": false
-    },
-    "publication": "none; all five articles remain drafts",
-    "no_sensitive_changes": "No backend, login, payment, or database schema changes.",
-    "article_audit": {
-      "audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
-      "start_url": "https://bisabikinweb.site/artikel/",
-      "status": "completed",
-      "pages_crawled": 50,
-      "pages_total": 50,
-      "urls_not_crawled": 102,
-      "article_detail_pages": 43,
-      "news_detail_paths": 0,
-      "non_editorial_pages_crawled": 0,
-      "http_200": 50,
+    "seo_audit": {
+      "audit_id": "f73658f1-df38-4689-9839-91fec2de8eea",
+      "pages_crawled": 10,
+      "article_detail_pages": 2,
+      "landing_page_http_200": true,
+      "landing_page_words": 712,
       "missing_titles": 0,
       "missing_meta_descriptions": 0,
       "missing_h1": 0,
       "images_missing_alt": 0,
+      "noindex_issues": 0,
       "title_too_long": 0,
-      "heading_order_skip": 0,
-      "issue_counts": {
-        "critical": 0,
-        "warning": 1,
-        "info": 0
-      },
       "issues": [
-        {
-          "type": "crawl-page-limit",
-          "severity": "warning",
-          "count": 1,
-          "urls_not_crawled": 102
-        }
+        "crawl-page-limit"
       ],
-      "robots_scope_effective_in_observed_crawl": true,
-      "note": "Crawler reached 43 article detail URLs and did not spend the 50-page budget on /desain/, /beli-website/ or /wilayah/. All sampled pages returned HTTP 200 and had title, meta description, one H1 and image alt. No title-too-long or heading-order issue remained."
+      "urls_not_crawled": 145
     },
-    "news_entry_audit": {
-      "audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
-      "start_url": "https://bisabikinweb.site/berita/",
-      "status": "completed",
-      "pages_crawled": 50,
-      "pages_total": 50,
-      "urls_not_crawled": 102,
-      "article_detail_pages": 43,
-      "news_detail_paths": 0,
-      "http_200": 50,
-      "missing_titles": 0,
-      "missing_meta_descriptions": 0,
-      "missing_h1": 0,
-      "images_missing_alt": 0,
-      "title_too_long": 0,
-      "issue_counts": {
-        "critical": 0,
-        "warning": 1,
-        "info": 0
-      },
-      "issues": [
-        {
-          "type": "crawl-page-limit",
-          "severity": "warning",
-          "count": 1,
-          "urls_not_crawled": 102
-        }
-      ],
-      "note": "The /berita/ entry point resolves to the same /artikel/{slug}/ detail route structure; the sampled 43 article detail pages passed title, meta, H1 and alt checks. No separate /berita/{slug}/ detail routes were found in this crawl."
-    },
-    "subdomain_package_run": {
-      "id": 46271674712,
-      "conclusion": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674712"
-    },
-    "app_subdomain_run": {
-      "id": 46271674721,
-      "conclusion": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674721"
-    },
-    "actions": [
-      "Fixed the false-positive GEO readiness test: it had searched for the substring 'Disallow: /', which also matched scoped paths such as 'Disallow: /desain/'. The test now rejects only an exact root Disallow line and verifies the wildcard Allow group.",
-      "Added tests/geo-readiness.test.mjs and tests/editorial-posts.test.mjs to the Pages workflow path filter so their QA changes trigger the production build.",
-      "Committed 41 concise title-tag overrides for previously crawled article pages and shortened the three industry-page titles plus /solusi/ title without changing visible article H1 headlines.",
-      "Changed the article-end consultation CTA from H3 to H2, updated desktop/mobile CSS and added a regression test for the website-ekspor article heading outline.",
-      "Deployed commit 7018066f25d7676ce11c55e53be439bb4a5a9876. Pages build, npm test, build output checks, robots scope verification and deploy all succeeded; app and three subdomain package builds also succeeded.",
-      "Ran post-deploy OpenSEO audits from /artikel/ and /berita/: each crawled 50 pages, including 43 article detail pages, with HTTP 200, titles, meta descriptions, one H1 and alt text; no title-too-long or heading-order issues remained. Scoped robots exclusions were effective in the observed crawl.",
-      "Re-read CMS and verified exactly five articles created on 29 November WIB; body lengths are 455, 533, 463, 648 and 625 words. All remain draft, inactive and editorial_checked_at=null; zero were published.",
-      "Reused the completed 15-cluster research and 28-entry daily archive; no new unique candidate or research update was added, and no sixth article was created."
-    ],
-    "cover_reverification": {
-      "checked_at": "2026-11-29T21:22:23+07:00",
-      "files": [
-        {
-          "id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-          "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-          "bytes": 25664,
-          "last_verified_dimensions": "640x360",
-          "cms_metadata": {
-            "alt": true,
-            "caption": true,
-            "credit": true,
-            "license": true,
-            "source_url": ""
-          }
-        },
-        {
-          "id": "studi-kasus-srg-bantul-kedelai-modal-petani",
-          "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-          "bytes": 29498,
-          "last_verified_dimensions": "512x288",
-          "cms_metadata": {
-            "alt": true,
-            "caption": true,
-            "credit": true,
-            "license": true,
-            "source_url": ""
-          }
-        }
-      ],
-      "repository_presence": true,
-      "cms_metadata_present": true,
-      "news_drafts_without_cover": 3,
-      "news_photo_rights": "not cleared"
-    },
-    "draft_backlog_update": {
-      "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
-      "before_words": 149,
-      "after_words": 887,
-      "substantive_paragraphs": 18,
-      "source_urls": 4,
-      "structural_gate": "pass",
-      "status": "draft",
-      "is_active": false,
-      "editorial_checked_at": null
-    },
-    "cover_upload": {
-      "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
-      "source_dimensions": "384x216",
-      "source_bytes": 15688,
-      "source_sha256": "fc9d5704ee073009847500d68f0c40a2e5955419c2ccb9f16bcf2071a35c2e3b",
-      "status": "binary_parts_staged_pending_decode",
-      "publication_status": "draft"
-    }
+    "publication": "none; all five 29 November articles remain drafts",
+    "no_sensitive_changes": "No backend, login, payment, or database schema changes."
   },
   "perpres_cover_candidate": {
     "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -3164,8 +3080,8 @@
     "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
     "checked_at": "2026-11-29T21:19:37+07:00"
   },
-  "last_checkpoint_at": "2026-11-29T21:33:35+07:00",
-  "last_resumed_at": "2026-11-29T21:33:35+07:00",
+  "last_checkpoint_at": "2026-11-29T23:45:56+07:00",
+  "last_resumed_at": "2026-11-29T23:45:56+07:00",
   "public_url_verification": {
     "status": "verified_by_OpenSEO",
     "checked_at": "2026-11-29T21:19:37+07:00",
@@ -3188,22 +3104,23 @@
     }
   ],
   "latest_seo_audit": {
-    "audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
-    "article_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
-    "pages_crawled": 50,
-    "urls_not_crawled": 102,
-    "article_detail_pages": 43,
-    "news_detail_paths": 0,
-    "non_editorial_pages_crawled": 0,
-    "title_too_long": 0,
-    "heading_order_skip": 0,
+    "audit_id": "f73658f1-df38-4689-9839-91fec2de8eea",
+    "start_url": "https://bisabikinweb.site/artikel/landing-page-konversi-bisnis/",
+    "pages_crawled": 10,
+    "urls_not_crawled": 145,
+    "landing_page_http_200": true,
+    "landing_page_words": 712,
+    "title": "Landing Page Bisnis: Struktur, Bukti Sosial, dan CTA",
+    "title_length": 52,
+    "meta_description_length": 145,
     "missing_titles": 0,
     "missing_meta_descriptions": 0,
     "missing_h1": 0,
     "images_missing_alt": 0,
+    "noindex_issues": 0,
+    "title_too_long": 0,
     "issue": "crawl-page-limit",
-    "robots_scope_status": "effective_in_observed_crawl",
-    "note": "Both /artikel/ and /berita/ entry audits reached 50 pages; 43 article detail URLs were sampled, all with HTTP 200 and required metadata. The remaining 102 discovered URLs are outside the audit budget."
+    "note": "Target article is indexable after deployment; the 10-page audit limit applies to the wider crawl."
   },
   "heading_order_remediation": {
     "checked_at": "2026-11-29T18:26:10+07:00",
