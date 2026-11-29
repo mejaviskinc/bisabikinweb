@@ -1772,7 +1772,9 @@
         "created_today_wib": 5,
         "all_five_today_status": "draft",
         "all_five_today_is_active": false,
-        "published_today": 0
+        "published_today": 0,
+        "pmse_duplicate_count": 0,
+        "perpres_cover_url_updated": true
       },
       "daily_cap": {
         "max_new_articles": 5,
@@ -1794,27 +1796,28 @@
         "latest_research_only_update": "2026-11-29-permendag-19-2026-pmse-umkm"
       },
       "cover_workflow": {
-        "run_id": 46230890511,
+        "run_id": 46243955722,
         "conclusion": "success",
-        "openai_api_key": "missing",
-        "generation_step": "skipped",
-        "supplied_webp_decode": "success",
-        "normalization_step": "success: 512x288 WebP, 16:9, EXIF preserved",
-        "commit_images_step": "success",
-        "image_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
-        "note": "Directly generated owner-approved non-news SRG cover candidate was supplied as binary parts; workflow decoded, normalized and committed it without using OPENAI_API_KEY."
+        "binary_decode": "success",
+        "normalization": "success: 640x360 WebP, EXIF preserved",
+        "image_commit_sha": "9cb876c2978317b5e53df3839ef1b9161f144406",
+        "image_sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9"
       },
       "latest_pages_workflow": {
-        "run_id": 46231086470,
+        "run_id": 46244244543,
         "conclusion": "success",
         "event": "push",
-        "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
+        "head_sha": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
         "build_job": "success",
         "deploy_job": "success",
-        "artifact_id": 15298350156,
-        "artifact_size_bytes": 21157035,
-        "artifact_sha256": "f0e2ff7818f2b9fddc398c8876f65084fa82a75606db8ae00472a4b614ffcbf1",
-        "note": "Pages build and deploy succeeded after the SRG cover-map cache-buster update. Artifact was downloaded and inspected; the SRG WebP is present and valid. Public DNS/HTTPS remains unverified."
+        "artifact_id": 15302679757,
+        "artifact_size_bytes": 21175621,
+        "artifact_verified": true,
+        "image_path": "editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "image_bytes": 25664,
+        "image_dimensions": "640x360",
+        "image_sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
+        "note": "Artifact image and EXIF were verified; custom-domain URL remains unverified due runtime DNS resolution failure."
       },
       "generated_cover_candidate": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1882,7 +1885,15 @@
         "Replaced the incomplete staged binary transfer with a direct Git binary blob; updated the Perpres cover-map cache-buster and removed obsolete incomplete binary parts/manifest. No CMS publication status or backend/login/payment setting changed.",
         "Kept all five 29 November articles as draft/inactive; three news drafts still have no cover because commercial reuse permission for the exact official photos has not been established. Per-post scheduling remains unsupported by the CMS/build path; the 15-minute Pages cron is only a rebuild.",
         "Artifact inspection caught the first direct-binary upload as truncated: the Pages artifact contained a 7,500-byte unreadable WebP. The draft remained unpublished. The replacement 640x360 WebP was split into four bounded base64 parts; concatenation was read back from GitHub blobs and validated as a 18,148-byte RIFF/WEBP file before decoding.",
-        "Staged four bounded base64 parts and a decoder manifest; no CMS cover URL or article publication status changed."
+        "Staged four bounded base64 parts and a decoder manifest; no CMS cover URL or article publication status changed.",
+        "Repository cover decoder workflow 46243955722 succeeded. Four bounded base64 parts were decoded, normalized, and committed as a valid 640x360 WebP at commit 9cb876c2978317b5e53df3839ef1b9161f144406.",
+        "Pages deployment 46244128622 succeeded. Its artifact 15303586098 contained the Perpres cover as a valid 640x360 WebP with EXIF caption/creator/license metadata; the first artifact inspection verified 25,664 bytes and SHA-256 5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9.",
+        "Updated the Perpres cover-map cache-buster to v=5e219e1c in commit e732f69fb61bfd7853fde312c7797ed01c02d6ca. Pages deployment 46244244543 succeeded; artifact 15302679757 was downloaded and rechecked, with the image hash, dimensions and EXIF matching.",
+        "Updated and read back the inactive Perpres 98 CMS draft cover_image_url to https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c and aligned caption, alt text and license metadata. The record remains draft, is_active=false, editorial_checked_at=null.",
+        "Attempted to verify the custom-domain homepage and image URL after deployment. Both curl requests returned error 6 (Could not resolve host); the web fetcher also could not access the domain. GitHub Pages build/deploy and artifact are verified, but public URL reachability is not.",
+        "Rechecked the exact Kemendag, Barantin and KKP source pages for the three news drafts. Kemendag and KKP display copyright notices; Barantin states Hak Cipta Dilindungi. No explicit commercial-site reuse license or permission was found, so no source photo was copied and all three news drafts remain without covers.",
+        "Requeried CMS and separate Media tables: 96 bbweb_articles total, 80 published-active, 16 draft/inactive; five records created today WIB, zero published today, PMSE duplicate count zero; articles=0 and gn_articles=0. All five daily articles remain draft/inactive with editorial_checked_at=null.",
+        "No per-post publishing scheduler was found in the CMS/build path. The Pages workflow cron rebuilds the site every 15 minutes and is not a post-level publication scheduler; the five requested time slots were not configured."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1978,48 +1989,16 @@
         "publication_status": "draft"
       },
       "news_image_rights": {
-        "checked_at": "2026-11-29T13:41:37+07:00",
-        "policy": "MEDIA-IMAGE-POLICY.md requires explicit reuse permission for commercial-site use; attribution alone is not permission.",
-        "candidates": [
-          {
-            "article": "campuspreneur-kemendag-ui-akses-ekspor-2026",
-            "source": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
-            "image_url": "https://www.kemendag.go.id/albums/9JodqAc6m2gnA8qk4N1XhtI9ZDoG5aH98b8bTERe.jpg",
-            "finding": "Exact official page includes an image link and a 2026 copyright footer, but no explicit commercial reuse license or permission statement was found. Image download timed out during inspection; not copied.",
-            "decision": "reject_pending_permission"
-          },
-          {
-            "article": "knmp-katapiang-layanan-perizinan-kusuka-2026",
-            "source": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
-            "image_url": "https://www.kkp.go.id/storage/Berita/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.jpg",
-            "finding": "Exact official KKP page has a relevant photo but states © Copyright 2026 KKP; no explicit reuse license for commercial sites was found.",
-            "decision": "reject_pending_permission"
-          },
-          {
-            "article": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
-            "source": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
-            "image_url": "https://karantinaindonesia.go.id/repository/main-web/articles/01M8DB6XS3MSFNT4TKMRKRZK15.jpg",
-            "finding": "Exact official page contains an image collage/infographic showing the inspection and a footer stating Hak Cipta Dilindungi; no explicit commercial reuse license was found.",
-            "decision": "reject_pending_permission"
-          }
+        "status": "not_cleared",
+        "checked_at": "2026-11-29T15:50:01+07:00",
+        "source_pages": [
+          "Kemendag Campuspreneur UI 27 Nov 2026",
+          "Barantin fish inspection 27 Nov 2026",
+          "KKP KNMP Katapiang 27 Nov 2026"
         ],
-        "rejected_mismatches": [
-          {
-            "image": "https://www.kemendag.go.id/albums/527p8gmCJDVhkBRwbt2oqdkYa0sKJtptB867pVzl.jpg",
-            "reason": "Campuspreneur at Universitas Sebelas Maret on 1–2 April 2026, not the UI cooperation announced 27 November 2026."
-          },
-          {
-            "image": "https://cdn.antaranews.com/cache/1200x800/2025/11/13/IMG_7431.jpg.webp",
-            "reason": "Katapiang KNMP documentation from 2025, not the specific 27 November 2026 service-center announcement; third-party agency rights not cleared."
-          },
-          {
-            "image": "https://karantinaindonesia.go.id/_next/image?q=75&url=https%3A%2F%2Fkarantinaindonesia.go.id%2Frepository%2Fmain-web%2Fslides%2F01KHWDC18E1HBC1NHB7MB2NEWH.jpeg&w=3840",
-            "reason": "Generic fish quarantine facility inspection, not the 23 November Semarang shipment described in the article."
-          }
-        ],
-        "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
+        "finding": "Exact pages display copyright notices or rights-protected footer; no explicit commercial reuse permission found. No photo copied."
       },
-      "last_resumed_at": "2026-11-29T15:27:00+07:00",
+      "last_resumed_at": "2026-11-29T15:50:01+07:00",
       "perpres_cover_candidate": {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2036,10 +2015,16 @@
         "expected_sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
         "direct_blob_transfer": "invalid_truncated_in_artifact",
         "replacement": "four bounded base64 parts read back and validated; workflow decode pending"
+      },
+      "public_url_verification": {
+        "status": "unverified",
+        "curl_error": "6 Could not resolve host",
+        "web_fetch": "domain not accessible",
+        "checked_at": "2026-11-29T15:50:01+07:00"
       }
     }
   ],
-  "last_updated_at": "2026-11-29T15:27:00+07:00",
+  "last_updated_at": "2026-11-29T15:50:01+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2155,6 +2140,13 @@
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T15:50:01+07:00",
+      "action": "Perpres 98 cover decoded and normalized, committed, included in a successful Pages deployment artifact, metadata/hash verified, and assigned to the inactive CMS draft with final cache-buster. Public custom-domain URL remains unverified. No new article or publication.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2220,7 +2212,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T15:27:00+07:00",
+  "updated_at": "2026-11-29T15:50:01+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2241,7 +2233,7 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five drafts remain inactive; three news drafts still lack documented commercial-use permission; Perpres 98 cover is staged as validated binary parts and awaits decoder workflow; public DNS/HTTPS and human editorial sign-off remain pending."
+    "reason": "Five articles remain draft/inactive and none has editorial sign-off. The Perpres 98 non-news AI cover is committed, deployed in the Pages artifact and assigned to its draft CMS record, but the custom-domain URL could not be resolved from the verification runtime. Three news drafts still lack documented commercial reuse permission for their exact event photos."
   },
   "cover_asset_staging": {
     "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -2251,33 +2243,27 @@
       "width": 640,
       "height": 360
     },
-    "bytes": 21914,
-    "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
+    "bytes": 25664,
+    "sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
     "exif_verified": true,
     "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
     "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
     "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
-    "cover_map_cache_buster": "9f7b7906",
-    "repository_status": "binary_parts_staged",
-    "deployment_verified": false,
+    "repository_asset_commit": "9cb876c2978317b5e53df3839ef1b9161f144406",
+    "cover_map_commit": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
+    "cover_map_cache_buster": "5e219e1c",
+    "cms_cover_url_updated": true,
+    "cms_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c",
+    "pages_deployment_run_id": 46244244543,
+    "pages_artifact_id": 15302679757,
+    "artifact_verified": true,
+    "deployment_verified": true,
     "public_url_verified": false,
-    "publication_status": "draft",
-    "expected_dimensions": {
-      "width": 640,
-      "height": 360
-    },
-    "expected_bytes": 18148,
-    "expected_sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
-    "direct_blob_transfer": "invalid_truncated_in_artifact",
-    "replacement_parts": 4,
-    "workflow_decode_pending": true,
-    "parts_readback_verified": true,
-    "base64_length": 24200,
-    "decoded_bytes": 18148,
-    "riFF_webp_signature_verified": true
+    "public_url_error": "curl error 6: Could not resolve host; web fetcher could not access custom domain",
+    "publication_status": "draft"
   },
   "news_image_rights": {
-    "checked_at": "2026-11-29T13:41:37+07:00",
+    "checked_at": "2026-11-29T15:50:01+07:00",
     "policy": "MEDIA-IMAGE-POLICY.md requires explicit reuse permission for commercial-site use; attribution alone is not permission.",
     "candidates": [
       {
@@ -2316,25 +2302,25 @@
         "reason": "Generic fish quarantine facility inspection, not the 23 November Semarang shipment described in the article."
       }
     ],
-    "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
+    "outcome": "No news photo is cleared for reuse on a commercial site in this run. Kemendag and KKP exact pages show copyright notices; Barantin states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Keep the three news drafts without covers until written permission or a suitable licensed source is obtained."
   },
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-    "executed_at": "2026-11-29T15:27:00+07:00",
+    "executed_at": "2026-11-29T15:50:01+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
       "draft_or_inactive": 16,
       "new_articles_today_wib": 5,
       "new_published_today": 0,
-      "selected_ids": [
-        "campuspreneur-kemendag-ui-akses-ekspor-2026",
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
-        "knmp-katapiang-layanan-perizinan-kusuka-2026",
-        "studi-kasus-srg-bantul-kedelai-modal-petani",
-        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
-      ],
-      "all_five_status": "draft; is_active=false; editorial_checked_at=null"
+      "pmse_duplicate_count": 0,
+      "media_tables": {
+        "bbweb_articles": 96,
+        "articles": 0,
+        "gn_articles": 0
+      },
+      "all_five_status": "draft; is_active=false; editorial_checked_at=null",
+      "perpres_cover_url": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=5e219e1c"
     },
     "research_monitoring": {
       "daily_15_cluster_research_reused": true,
@@ -2342,20 +2328,57 @@
       "research_only_updates_added": [
         "2026-11-29-permendag-19-2026-pmse-umkm"
       ],
-      "duplicate_check": "No existing CMS or archive match for PMSE/Permendag 19/2026; no new CMS article because the five-content daily cap is full."
+      "duplicate_check": "No existing CMS/archive match for PMSE/Permendag 19/2026; no sixth article created because the daily cap is full."
     },
     "perpres_cover": {
       "format": "WEBP",
       "width": 640,
       "height": 360,
-      "bytes": 18148,
-      "sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
+      "bytes": 25664,
+      "sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
       "exif_verified": true,
-      "repository_status": "binary_parts_staged",
-      "parts_readback_verified": true,
-      "workflow_decode_pending": true,
-      "deployment_verified": false
+      "repository_status": "committed_and_deployed",
+      "image_commit_sha": "9cb876c2978317b5e53df3839ef1b9161f144406",
+      "cover_map_commit": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
+      "pages_deployment_run_id": 46244244543,
+      "artifact_id": 15302679757,
+      "artifact_verified": true,
+      "cms_cover_url_updated": true,
+      "public_url_verified": false
     },
+    "news_image_rights": "No explicit commercial reuse permission found for the exact Kemendag, Barantin or KKP news photos; keep three news drafts without covers.",
     "publication": "none; all five articles remain drafts"
-  }
+  },
+  "perpres_cover_candidate": {
+    "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+    "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+    "format": "WEBP",
+    "width": 640,
+    "height": 360,
+    "bytes": 25664,
+    "sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9",
+    "exif_verified": true,
+    "repository_status": "committed_and_deployed",
+    "image_commit_sha": "9cb876c2978317b5e53df3839ef1b9161f144406",
+    "cover_map_commit": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
+    "pages_deployment_run_id": 46244244543,
+    "artifact_id": 15302679757,
+    "artifact_verified": true,
+    "cms_cover_url_updated": true,
+    "public_url_verified": false
+  },
+  "latest_pages_workflow": {
+    "run_id": 46244244543,
+    "conclusion": "success",
+    "event": "push",
+    "head_sha": "e732f69fb61bfd7853fde312c7797ed01c02d6ca",
+    "build_job": "success",
+    "deploy_job": "success",
+    "artifact_id": 15302679757,
+    "artifact_size_bytes": 21175621,
+    "artifact_verified": true,
+    "public_url_verified": false
+  },
+  "last_checkpoint_at": "2026-11-29T15:50:01+07:00",
+  "last_resumed_at": "2026-11-29T15:50:01+07:00"
 }
