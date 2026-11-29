@@ -257,8 +257,10 @@
           "batch_1_deadline": "2027-03-31",
           "checked_at": "2026-11-30T03:42:59+07:00",
           "verification": "Halaman program primer memuat plafon, bunga, tenor, 10 kriteria, alur SAPA UMKM/LPEI dan batas pendaftaran.",
-          "content_status": "drafted",
-          "duplicate_check": "Tidak ditemukan artikel CMS dengan istilah AKUR sebagai kata utuh; artikel KUR 3,30% adalah topik berbeda."
+          "content_status": "live",
+          "duplicate_check": "Tidak ditemukan artikel CMS dengan istilah AKUR sebagai kata utuh; artikel KUR 3,30% adalah topik berbeda.",
+          "published_url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+          "published_at": "2026-11-30T03:55:24.636266+07:00"
         }
       ]
     },
@@ -540,12 +542,15 @@
   "deployment": {
     "status": "success",
     "platform": "GitHub Pages",
-    "workflow_run_id": 46314032651,
-    "commit": "fae62c4a279443682bc9bd8a78b8053917790bd0",
+    "workflow_run_id": 46324202478,
+    "commit": "9a0e92446557cd9de5eb15cb68db9aa55329e22c",
     "public_content_changed": true,
     "article_published": true,
     "live_url_verified": true,
-    "note": "Checklist and AKUR are live. OpenSEO independently verified their article URLs and both WebP cover URLs; main Pages build, output QA and deploy all succeeded."
+    "note": "Build, tes, dan deploy berhasil. OpenSEO eksternal memverifikasi artikel HTTP 200; resolver container gagal melakukan DNS lookup, tetapi itu bukan bukti domain publik down.",
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46324202478",
+    "artifact_id": 15335088595,
+    "article_url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/"
   },
   "media_audit": {
     "bbweb_articles": 98,
@@ -554,7 +559,17 @@
     "duplicate_kur_matches": 1,
     "duplicate_mbg_matches": 0,
     "duplicate_akur_title_matches": 0,
-    "note": "Satu kecocokan KUR adalah satu-satunya draft KUR yang dipilih hari ini, bukan duplikasi kedua; tidak ada duplikasi tambahan."
+    "note": "MediaWeb is a separate mirror/editorial table. Current 98 records all share IDs with main CMS and media_original=true is zero; published mirror pages remain noindex,follow and excluded from Media sitemap.",
+    "main_cms_table": "public.bbweb_articles",
+    "main_cms_total": 99,
+    "main_cms_published_active": 84,
+    "main_cms_draft_or_inactive": 15,
+    "media_cms_table": "public.media_articles",
+    "media_total": 98,
+    "media_published_active": 82,
+    "media_draft_or_inactive": 16,
+    "media_original_true": 0,
+    "shared_ids": 98
   },
   "search_console": {
     "status": "not_connected",
@@ -584,23 +599,32 @@
     }
   ],
   "publication_gate": {
-    "checked_at": "2026-11-30T04:48:30+07:00",
-    "new_content_created_today": 2,
+    "checked_at": "2026-11-30T06:37:34+07:00",
+    "new_content_created_today": 3,
     "daily_maximum": 5,
-    "remaining_daily_capacity": 3,
+    "remaining_daily_capacity": 2,
     "selected_article_ids": [
       "akur-ekspor-syarat-plafon-cara-daftar",
       "rasio-kewirausahaan-kur-2026"
     ],
     "published_new": 2,
     "new_drafts": 1,
-    "decision": "AKUR explainer and the existing website-handover guide are published and live verified. The handover guide passed content/source/image/internal-link QA before publication. KUR NewsArticle remains draft because no commercially licensed journalistic photo is verified. No additional article was created in this run."
+    "decision": "AKUR adalah satu-satunya konten baru hari ini yang sudah published. Draft lama Ekspor Manufaktur dipublikasikan setelah QA. KUR dan produksi perikanan Jateng tetap draft sampai foto jurnalistik berizin tersedia.",
+    "created_today_article_ids": [
+      "rasio-kewirausahaan-kur-2026",
+      "akur-ekspor-syarat-plafon-cara-daftar",
+      "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026"
+    ],
+    "new_content_published_today": 1,
+    "existing_draft_published_today": 3,
+    "published_today_total": 4,
+    "new_drafts_today": 2
   },
   "no_sensitive_changes": "Tidak ada perubahan backend, login, pembayaran, atau skema database.",
   "new_articles_inserted": 2,
-  "publication_count": 2,
+  "publication_count": 3,
   "research_reused": true,
-  "run_id": "2026-11-30T00:26:53+07:00",
+  "run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
   "timestamp": "2026-11-30T00:26:53+07:00",
   "run_history": [
     {
@@ -707,10 +731,30 @@
         "CTA /kontak/ dikonfigurasi di build-pages tetapi sengaja Disallow di robots.txt; tidak diklaim sebagai URL 200. Dua tautan editorial utama sudah diverifikasi HTTP 200."
       ],
       "publication_count": 1
+    },
+    {
+      "run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
+      "checked_at": "2026-11-30T06:37:34+07:00",
+      "actions": [
+        "Membaca ulang CMS utama, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, dan arsip. Riset 15 klaster yang sudah selesai pukul 00:26 WIB digunakan kembali tanpa pemindaian duplikat.",
+        "Memastikan sumber data CMS: website utama memakai public.bbweb_articles; MediaWeb memakai tabel terpisah public.media_articles. Main CMS berisi 99 artikel, 84 published aktif, 15 draft/nonaktif, tiga dibuat hari ini, dan empat dipublikasikan hari ini.",
+        "Memperbaiki draft lama Ekspor Manufaktur: menambahkan tautan primer Kemenperin 27 November, membedakan periode USD182,83 miliar Januari–September dari USD6,19 miliar triwulan IV, dan mengganti tautan internal yang menuju draft dengan artikel quality-control ekspor yang sudah published.",
+        "QA artikel ekspor lulus: 644 kata isi, 15 paragraf substantif, 1 H1, 7 H2, 7 H3, BlogPosting, canonical self, meta description 144 karakter, dua tautan internal aktif, sumber primer tertaut, CTA, serta cover WebP 800x450 dan metadata alt/caption/kredit/lisensi di CMS.",
+        "Mempublikasikan draft lama ekspor manufaktur yang dibuat 28 November setelah seluruh gerbang QA lulus. Tidak membuat artikel baru pada putaran ini.",
+        "Memperbarui meta description di editorial-seo-map.mjs menjadi 144 karakter. Commit 9a0e92446557cd9de5eb15cb68db9aa55329e22c memicu build dan deployment.",
+        "Main GitHub Pages workflow 46324202478 sukses: npm test, production build, test:output, robots-scope check, upload artifact, dan deploy. Artifact 15335088595 memuat halaman, canonical, schema, sitemap, serta cover.",
+        "OpenSEO audit a28761a4-5c61-45ee-8fbe-8772b045f349 memverifikasi artikel HTTP 200, indexable, masuk sitemap, 1 H1, 22 gambar, nol alt hilang, 46 internal links, dan respons 12 ms. Crawl 10 halaman berhenti pada page limit; 146 URL lain tidak diperiksa.",
+        "Audit MediaWeb menemukan 98 record media_articles, 82 published aktif, 16 draft/nonaktif, dan nol media_original. Semua 98 ID yang diperiksa juga ada di main CMS; halaman mirror tetap noindex,follow dan tidak masuk sitemap. README diperbaiki agar sumber data tabel MediaWeb dijelaskan dengan benar.",
+        "MediaWeb workflow 46324276077 sukses: 82 artikel published dibangun, mirror noindex, homepage indexable, konten demo tidak ikut produksi, dan GitHub Pages deploy berhasil.",
+        "Berita KUR dan produksi perikanan Jawa Tengah tetap draft karena foto jurnalistik dengan izin penggunaan belum terverifikasi. Tiga konten dibuat hari ini, masih di bawah batas lima. Tidak ada perubahan backend, login, pembayaran, atau transaksi."
+      ],
+      "publication_count": 1,
+      "new_articles_created": 0,
+      "published_existing_draft": 1
     }
   ],
-  "last_updated_at": "2026-11-30T04:48:30+07:00",
-  "last_checkpoint_at": "2026-11-30T04:48:30+07:00",
+  "last_updated_at": "2026-11-30T06:37:34+07:00",
+  "last_checkpoint_at": "2026-11-30T06:37:34+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -813,35 +857,41 @@
     }
   ],
   "public_url_verification": {
-    "status": "verified_by_OpenSEO_for_key_editorial_urls",
-    "checked_at": "2026-11-30T04:48:30+07:00",
-    "audit_id": "1b1fe330-1bd5-4d0f-b905-3affb9844bcd",
-    "homepage_http_status": 200,
-    "article_index_http_status": 200,
-    "akur_article_http_status": 200,
-    "checklist_article_http_status": 200,
-    "cover_http_status": 200,
-    "internal_link_targets_http_status": 200,
-    "sitemap_inclusion": true,
-    "robots_scope_build_test": "passed",
-    "issue_counts": {
-      "critical": 0,
-      "warning": 1,
-      "info": 0
-    },
+    "status": "verified_by_OpenSEO_for_new_export_article",
+    "checked_at": "2026-11-30T06:37:34+07:00",
+    "audit_id": "a28761a4-5c61-45ee-8fbe-8772b045f349",
+    "article_url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+    "http_status": 200,
+    "indexable": true,
+    "in_sitemap": true,
+    "canonical": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+    "schema": "BlogPosting",
+    "title": "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
+    "meta_description_length": 144,
+    "h1_count": 1,
+    "h2_count": 7,
+    "h3_count": 7,
+    "images_total": 22,
+    "images_missing_alt": 0,
+    "internal_links": 46,
+    "response_time_ms": 12,
+    "cover_asset_verified_in_build_artifact": true,
+    "cover_format": "WEBP",
+    "cover_dimensions": "800x450",
+    "cover_size_bytes": 42034,
     "warnings": [
-      "Audit dibatasi 10 halaman; 145 URL lain tidak ikut dicrawl pada audit checklist."
-    ],
-    "note": "Key URLs were independently fetched by OpenSEO. Canonical route and BlogPosting schema are generated by build-pages; no canonical-conflict or missing-title/meta/H1/alt issue was reported."
+      "Audit dibatasi 10 halaman; 146 URL lain tidak ikut dicrawl.",
+      "Resolver DNS di container gagal, tetapi crawler eksternal OpenSEO berhasil mengambil URL artikel HTTP 200."
+    ]
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
-  "last_run_id": "2026-11-30T04:00+07:00-editorial",
-  "last_checked_at": "2026-11-30T04:48:30+07:00",
+  "last_run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
+  "last_checked_at": "2026-11-30T06:37:34+07:00",
   "channel_audit": {
-    "checked_at": "2026-11-30T04:48:30+07:00",
+    "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
-    "repository_head": "4bf5a0772d5a1c406477679e14c4e49d37b75b41",
+    "repository_head": "4a5db94462433c81bdc9bb14053a5644e4a844e0",
     "source_file": "content/articles.json",
     "article_count": 9,
     "duplicate_title_or_slug_pairs": 0,
@@ -853,16 +903,29 @@
     ],
     "result": "Sembilan artikel fallback demo; tidak ada duplikasi judul/slug dan tidak ada overlap topik AKUR/KUR.",
     "article_count_role": "demo_fallback_only",
-    "production_source": "bbweb_articles in the main Supabase CMS via publishable key",
+    "production_source": "public.media_articles mirror/editorial table in the same Supabase project; main site separately reads public.bbweb_articles",
     "mirrored_articles_noindex": true,
-    "latest_workflow_run_id": 46311373225,
-    "latest_workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46311373225",
+    "latest_workflow_run_id": 46324276077,
+    "latest_workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46324276077",
     "latest_workflow_status": "success",
     "test_status": "success",
     "production_build_status": "success",
     "publication_validation_status": "success",
     "pages_deploy_status": "success",
-    "live_domain_verification": "verified_by_OpenSEO_for_sampled_urls"
+    "live_domain_verification": "not_verified_by_container_resolver; no claim that the domain is down",
+    "source_table": "public.media_articles",
+    "main_site_table": "public.bbweb_articles",
+    "media_article_count": 98,
+    "published_active": 82,
+    "draft_or_inactive": 16,
+    "media_original_count": 0,
+    "shared_ids_with_main": 98,
+    "production_article_mirror_pages": 82,
+    "mirrored_articles_in_sitemap": false,
+    "demo_fixture_articles": 9,
+    "demo_fixture_note": "content/articles.json is a demo/test fixture only; production build reads media_articles.",
+    "readme_commit": "4a5db94462433c81bdc9bb14053a5644e4a844e0",
+    "readme_corrected_source_table": true
   },
   "additional_source_checks": [
     {
@@ -1017,10 +1080,15 @@
       "key": "2026-11-30T04:00+07:00-editorial",
       "checked_at": "2026-11-30T04:48:30+07:00",
       "status": "AKUR and checklist live verified; checklist published after QA; KUR remains draft for licensed photo; Pages build/deploy success; MediaWeb audit clean"
+    },
+    {
+      "key": "2026-11-30T06:37:34+07:00-editorial-run-04",
+      "checked_at": "2026-11-30T06:37:34+07:00",
+      "status": "existing_export_draft_published_after_QA; main_Pages_deploy_success; OpenSEO_HTTP_200_verified; MediaWeb_mirror_audit_and_README_correction_deployed; two_news_drafts_held"
     }
   ],
   "live_verification": {
-    "checked_at": "2026-11-30T04:48:30+07:00",
+    "checked_at": "2026-11-30T06:37:34+07:00",
     "targets": [
       "https://bisabikinweb.site/",
       "https://bisabikinweb.site/artikel/",
@@ -1029,9 +1097,14 @@
       "https://bisabikinweb.site/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
       "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp",
       "https://bisabikinweb.site/artikel/backup-website-bisnis/",
-      "https://bisabikinweb.site/artikel/keamanan-dashboard-admin-website-umkm/"
+      "https://bisabikinweb.site/artikel/keamanan-dashboard-admin-website-umkm/",
+      "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+      "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
+      "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun",
+      "https://bisabikinweb.site/sitemap.xml",
+      "https://bisabikinweb.site/robots.txt"
     ],
-    "result": "OpenSEO external crawler verified key homepage, index, article, cover and internal-link URLs with HTTP 200; article pages indexable and in sitemap.",
+    "result": "OpenSEO external crawler verified the new article URL HTTP 200, indexable, and in sitemap. Build artifact confirms canonical, BlogPosting schema, 1 H1, 7 H2, 7 H3, 144-character meta description, source link, two published internal links, and the 800x450 WebP cover.",
     "details": {
       "akur": {
         "http": 200,
@@ -1065,6 +1138,28 @@
         "crawler_policy": "robots-disallowed",
         "http_status": null,
         "note": "Not included in the two verified editorial body links."
+      },
+      "export_manufaktur": {
+        "http": 200,
+        "indexable": true,
+        "inSitemap": true,
+        "h1": 1,
+        "h2": 7,
+        "h3": 7,
+        "bodyWords": 644,
+        "metaTitle": "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
+        "metaDescriptionLength": 144,
+        "canonical": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+        "schema": "BlogPosting",
+        "imagesTotal": 22,
+        "imagesMissingAlt": 0,
+        "internalLinks": 46,
+        "responseMs": 12,
+        "coverFormat": "WEBP",
+        "coverWidth": 800,
+        "coverHeight": 450,
+        "coverBytes": 42034,
+        "editorialImageMetadataStoredInCms": true
       }
     },
     "auditIds": [
@@ -1073,9 +1168,10 @@
       "76e20125-b07f-4182-a92f-611dac49e622",
       "d901b0ad-1a3d-44c4-bea6-b8d2241b064e",
       "f4d7d5f2-00de-4e6d-9e2a-71d269a2a16f",
-      "64a669b0-81b0-4bf7-b89d-065d35bc9eb2"
+      "64a669b0-81b0-4bf7-b89d-065d35bc9eb2",
+      "a28761a4-5c61-45ee-8fbe-8772b045f349"
     ],
-    "runtime_note": "Container curl and web fetch could not resolve the domain from this runtime, but OpenSEO's independent external crawler successfully fetched the exact URLs. Do not describe the domain as down."
+    "runtime_note": "Container curl/getent could not resolve the domains from this runtime. OpenSEO external crawler independently returned HTTP 200 for the new article; do not describe the domains as down."
   },
   "scheduling_support": {
     "checked_at": "2026-11-30T04:48:30+07:00",
@@ -1207,16 +1303,54 @@
       "publication_gate": "published after QA; live article and cover verified",
       "cta_url": "https://bisabikinweb.site/kontak/",
       "cta_crawler_policy": "robots.txt explicitly disallows /kontak/; the route is configured in build-pages but is intentionally not crawl-verified or listed as a verified 200 link. The two editorial body links were independently verified HTTP 200."
+    },
+    {
+      "id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm",
+      "article_type": "BlogPosting",
+      "category": "Peluang Usaha",
+      "cms_status": "published",
+      "published_at": "2026-11-30T06:33:14.786247+07:00",
+      "created_on": "2026-11-28",
+      "seo_title": "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
+      "meta_description_length": 144,
+      "canonical": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+      "schema": "BlogPosting",
+      "body_words": 644,
+      "substantive_paragraphs": 15,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 7,
+      "internal_links": 2,
+      "internal_link_targets_verified": [
+        "perbedaan-purchase-order-dan-potensi-transaksi-ekspor",
+        "quality-control-produk-ekspor-inspeksi-sebelum-barang-dikirim"
+      ],
+      "source_url": "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun",
+      "source_published_at": "2026-11-27",
+      "automated_quality_gate": "pass",
+      "publication_gate": "published after source, image, internal-link, metadata and build QA",
+      "image_status": "Original non-news AI illustration; WEBP 800x450 16:9; committed; CMS alt/caption/credit/license metadata present; no embedded EXIF chunk",
+      "live_url_verified": true,
+      "live_audit_id": "a28761a4-5c61-45ee-8fbe-8772b045f349",
+      "page_status": 200,
+      "isIndexable": true,
+      "inSitemap": true,
+      "page_word_count": 1043,
+      "images_total": 22,
+      "images_missing_alt": 0,
+      "internal_link_count": 46,
+      "response_time_ms": 12
     }
   ],
   "cms_status_snapshot": {
-    "checked_at": "2026-11-30T04:48:30+07:00",
-    "total_articles": 98,
-    "published_active": 82,
-    "draft_or_inactive": 16,
-    "created_today_wib": 2,
-    "new_drafts_today_wib": 1,
-    "published_new_today_wib": 2
+    "checked_at": "2026-11-30T06:37:34+07:00",
+    "total_articles": 99,
+    "published_active": 84,
+    "draft_or_inactive": 15,
+    "created_today_wib": 3,
+    "new_drafts_today_wib": 2,
+    "published_new_today_wib": 1,
+    "published_today_wib": 4
   },
   "image_workflow_attempts": [
     {
@@ -1386,6 +1520,103 @@
         "demo_fixture_articles": 9,
         "demo_fixture_note": "content/articles.json is a demo/test fixture; production workflow sets MEDIA_CONTENT_SOURCE=bbweb and validates that demo text is absent."
       }
+    },
+    {
+      "audit_key": "2026-11-30T06:37:34+07:00-editorial-run-04",
+      "run_at": "2026-11-30T06:37:34+07:00",
+      "cms_snapshot": {
+        "total": 99,
+        "published_active": 84,
+        "draft_or_inactive": 15,
+        "created_today_wib": 3,
+        "new_drafts_today_wib": 2,
+        "published_new_today_wib": 1,
+        "published_today_wib": 4
+      },
+      "daily_research": {
+        "status": "complete",
+        "reused_existing_15_cluster_research": true,
+        "research_window_days": 7,
+        "repeated_cluster_research": false
+      },
+      "article_state": {
+        "export_manufaktur": {
+          "id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm",
+          "status": "published",
+          "created_on": "2026-11-28",
+          "published_at": "2026-11-30T06:33:14.786247+07:00",
+          "body_words": 644,
+          "substantive_paragraphs": 15,
+          "cover": "WEBP 800x450, 42034 bytes",
+          "article_type": "BlogPosting",
+          "live_url_verified": true
+        },
+        "kur": {
+          "id": "rasio-kewirausahaan-kur-2026",
+          "status": "draft",
+          "publication_blocker": "Foto jurnalistik dengan izin penggunaan belum terverifikasi."
+        },
+        "fish": {
+          "id": "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+          "status": "draft",
+          "publication_blocker": "Foto jurnalistik dengan izin penggunaan belum terverifikasi."
+        }
+      },
+      "deployment_verification": {
+        "workflow_run_id": 46324202478,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46324202478",
+        "conclusion": "success",
+        "head_sha": "9a0e92446557cd9de5eb15cb68db9aa55329e22c",
+        "artifact_id": 15335088595,
+        "artifact_contains_article_and_cover": true,
+        "article_url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+        "canonical": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+        "schema": "BlogPosting",
+        "robots": "index,follow",
+        "meta_description_length": 144,
+        "h1": 1,
+        "h2": 7,
+        "h3": 7,
+        "in_sitemap": true,
+        "open_seo_audit_id": "a28761a4-5c61-45ee-8fbe-8772b045f349",
+        "open_seo_http": 200,
+        "indexable": true,
+        "images_total": 22,
+        "images_missing_alt": 0,
+        "internal_links": 46,
+        "response_ms": 12,
+        "warning": "Crawl 10 halaman mencapai page limit; 146 URL lain tidak diperiksa."
+      },
+      "media_channel_audit": {
+        "repository": "mejaviskinc/bisabikinweb-media",
+        "head_sha": "4a5db94462433c81bdc9bb14053a5644e4a844e0",
+        "workflow_run_id": 46324276077,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46324276077",
+        "conclusion": "success",
+        "artifact_id": 15335063544,
+        "source_table": "public.media_articles",
+        "main_site_table": "public.bbweb_articles",
+        "media_total": 98,
+        "published_active": 82,
+        "draft_or_inactive": 16,
+        "media_original_true": 0,
+        "shared_ids": 98,
+        "production_articles_built": 82,
+        "mirror_pages": "noindex,follow",
+        "mirror_pages_in_sitemap": false,
+        "demo_fixture_articles": 9,
+        "readme_corrected": true
+      },
+      "publication_changes_this_run": 1,
+      "new_articles_created_this_run": 0,
+      "daily_new_content_limit": 5,
+      "daily_new_content_created": 3,
+      "next_checks": [
+        "Pantau foto jurnalistik berizin untuk dua draft berita.",
+        "GSC/GA4 belum tersambung; jangan membuat klaim kenaikan klik, impresi, atau ranking."
+      ]
     }
-  ]
+  ],
+  "daily_new_content_limit": 5,
+  "daily_new_content_created": 3
 }
