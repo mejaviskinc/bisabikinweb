@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "purpose": "decode-supplied-webp-parts-only",
+  "article_slug": "studi-kasus-srg-bantul-kedelai-modal-petani",
+  "target_path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+  "source_sha256": "0f27a066245bf7aaab7ef038f14e55b35bcdf2235468ba046c60f9ceaef7e27c",
+  "source_format": "WEBP",
+  "source_dimensions": {
+    "width": 512,
+    "height": 288
+  },
+  "source_bytes": 25542,
+  "caption": "Ilustrasi AI orisinal untuk studi kasus Sistem Resi Gudang Bantul; bukan dokumentasi gudang atau peristiwa nyata.",
+  "creator": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+  "generated_on": "2026-11-29",
+  "editorial_status": "draft-only; no publication authorization"
+}
