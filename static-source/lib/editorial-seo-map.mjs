@@ -12,7 +12,7 @@ export const editorialSeoMap = {
   },
   "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm": {
     title: "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
-    description: "Ekspor manufaktur Indonesia mencapai USD182,83 miliar pada Januari–September 2026. Pelajari peluang IKM masuk rantai pasok industri dan syaratnya."
+    description: "Ekspor manufaktur Indonesia mencapai USD182,83 miliar pada Januari–September 2026. Pelajari peluang IKM menjadi pemasok komponen, kemasan, dan jasa industri."
   },
   "ekspor-kayu-manis-jambi-rp275-miliar-2026": {
     title: "Ekspor Kayu Manis Jambi Capai Rp27,5 Miliar",
