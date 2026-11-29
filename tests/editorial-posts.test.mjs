@@ -111,7 +111,11 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'barantin-periksa-ikan-beku-ekspor-tiongkok-2026',
   'knmp-katapiang-layanan-perizinan-kusuka-2026',
   'studi-kasus-srg-bantul-kedelai-modal-petani',
-  'perpres-98-2026-umkm-digitalisasi-akses-pasar'
+  'perpres-98-2026-umkm-digitalisasi-akses-pasar',
+  'brief-website-sebelum-memilih-vendor',
+  'audit-halaman-layanan-seo-lokal',
+  'menghitung-biaya-penawaran-ekspor-per-unit',
+  'prosedur-serah-terima-akses-website'
  ];
  for(const id of ids)assert.ok(editorialSeoMap[id],id+' needs an SEO override');
  assert.ok(Object.keys(editorialSeoMap).length>=ids.length,'Additional published article title overrides are allowed');
