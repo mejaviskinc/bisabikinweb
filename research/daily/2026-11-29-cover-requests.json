@@ -6,36 +6,9 @@
       "title": "Studi Kasus SRG Bantul: Resi Gudang Bantu Petani Menjaga Harga dan Modal",
       "category": "Manajemen Risiko",
       "articleType": "case-study",
-      "imageBrief": "Photorealistic Indonesian agricultural warehouse scene: farmers and a warehouse quality officer inspect soybeans on a sorting table beside sacks, a calibrated scale, drying equipment and storage racks. Generic rural Java warehouse, no identifiable real people, no logos, no readable labels, no staged government event.",
-      "generated_cover": {
-        "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-        "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9712,
-        "sha256": "91002b468ab7fef146e11282d48ff5799856b5721f2c4d68ec1a0e9952c114ff",
-        "status": "committed_pending_public_url"
-      }
-    },
-    {
-      "id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-      "title": "Perpres 98/2026: Apa Dampak Koordinasi Lima Kementerian bagi UMKM?",
-      "category": "Tren & Analisis Pasar",
-      "articleType": "analysis",
-      "imageBrief": "Photorealistic Indonesian small-business owner and logistics coordinator reviewing product data on a tablet at a clean export warehouse, with packaged goods, shelves and a container port in the distance. Generic digital trade readiness and logistics, not an actual government meeting or named company, no official insignia, logos or readable text.",
-      "generated_cover": {
-        "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-        "format": "WebP",
-        "width": 384,
-        "height": 216,
-        "bytes": 9616,
-        "sha256": "2aa548b3bda59bdbec408ece13e8c51c075c8dee3975fe6c90242166f5d410cf",
-        "status": "committed_pending_public_url"
-      }
+      "imageBrief": "Photorealistic original editorial illustration, wide 16:9. A generic Indonesian soybean farmer and female warehouse quality officer inspect soybeans in a wooden sample tray inside a clean rural agricultural warehouse. Show orderly plain sacks, a grain dryer, a calibrated weighing scale and green fields visible through the loading bay. Natural morning light, realistic people and hands, authentic Indonesian setting. Do not depict the actual Bantul facility, named farmers, public officials, a government visit, or documentary evidence. No logos, readable labels, signage, typography or watermark. Caption must identify this as an AI illustration, not event documentation."
     }
   ],
-  "notes": "Restored the two previously validated original AI-generated 384x216 (16:9) WebP covers from known-good commit 53016e6. These are card-size, not full-width hero resolution. CMS cover_image_url remains blank until current public URL verification. News drafts remain without covers pending licensed journalistic photography.",
-  "retry_after_test_update_at": "2026-11-29T00:34:00+07:00",
-  "note": "Integrity repair run 12: replaced invalid cover binaries, updated cache-busting hashes, and preserved draft-only publication policy.",
-  "updated_at": "2026-11-29T06:40:00+07:00"
+  "notes": "Focused regeneration request for the existing non-news CMS draft only. The article remains draft/inactive; no new article or publication is authorized. Workflow must produce and validate a 16:9 WebP before any CMS cover URL change.",
+  "updated_at": "2026-11-29T08:26:30+07:00"
 }
