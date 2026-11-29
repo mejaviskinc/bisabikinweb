@@ -44,6 +44,7 @@ test('cover map preserves CMS image provenance instead of replacing captions',()
 });
 
 test('all 40 Instagram-referenced news have unique locally-hosted SVG covers',async()=>{
+ assert.ok(editorialSeoMap['prosedur-serah-terima-akses-website'].title.length<=30,'Keep the BisaBikinWeb brand suffix on the website handover article title');
  const {readFile}=await import('node:fs/promises');
  const {fileURLToPath}=await import('node:url');
  const titles=new Set();
