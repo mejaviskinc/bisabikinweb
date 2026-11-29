@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Jakarta",
-  "idempotency_key": "2026-11-29-articles",
+  "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-17",
   "research_status": "complete",
   "researched_at": "2026-11-29T00:29:22+07:00",
   "research_window_days": 7,
@@ -1007,9 +1007,11 @@
         "alt": "Ilustrasi AI: petani dan petugas gudang memeriksa biji kedelai di meja sortir di dalam gudang penyimpanan dengan tumpukan karung dan peralatan pengering.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
-        "status": "committed_pending_public_url",
+        "status": "deployed_artifact_verified_cms_url_set_pending_public_dns",
         "public_url_verified": false,
-        "integrity_verified": true
+        "integrity_verified": true,
+        "artifact_verified": true,
+        "deployment_artifact_id": 15286379199
       },
       {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -1024,9 +1026,11 @@
         "alt": "Ilustrasi AI: tiga pelaku usaha kecil meninjau contoh produk, kemasan, dan laptop di ruang kerja pengemasan yang rapi.",
         "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
         "license": "Ilustrasi AI orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
-        "status": "committed_pending_public_url",
+        "status": "deployed_artifact_verified_cms_url_set_pending_public_dns",
         "public_url_verified": false,
-        "integrity_verified": true
+        "integrity_verified": true,
+        "artifact_verified": true,
+        "deployment_artifact_id": 15286379199
       }
     ],
     "image_integrity_repair": {
@@ -1052,11 +1056,13 @@
         }
       ],
       "public_url_verified": false,
-      "artifact_verified": false,
-      "artifact_id": null,
-      "artifact_sha256": null
+      "artifact_verified": true,
+      "artifact_id": 15286379199,
+      "artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c"
     },
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911"
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391911",
+    "latest_cover_workflow_run_id": 46203689474,
+    "latest_cover_workflow_generation": "skipped: OPENAI_API_KEY repository secret unavailable; existing committed covers used"
   },
   "ci": {
     "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
@@ -1064,25 +1070,28 @@
     "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
     "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles.",
     "latest_commit_status": "success",
-    "latest_commit_sha": "797ebe3afa88807f9a83b0fef688fdb80e6070c3",
+    "latest_commit_sha": "bab4cd00238a80ee01ae526fcdc827161b93157e",
     "verified_run_ids": [
       46180391891,
       46180391909,
       46180391911,
-      46180391943
+      46180391943,
+      46203689470,
+      46203689474
     ]
   },
   "deployment": {
-    "workflow_run_id": 46180391891,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46180391891",
+    "workflow_run_id": 46203689470,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46203689470",
     "result": "success",
-    "commit": "797ebe3afa88807f9a83b0fef688fdb80e6070c3",
-    "artifact_id": 15276904646,
-    "artifact_size_bytes": 21138085,
-    "artifact_sha256": "f7577c3e0d81211c1d948ef1c88436c99d374b7c6fc6b34b2636b867fafd00ed",
-    "live_domain_probe": "GitHub Pages artifact is valid; direct HTTPS requests to bisabikinweb.site and both cover URLs remain inaccessible from verification runtime.",
+    "commit": "bab4cd00238a80ee01ae526fcdc827161b93157e",
+    "artifact_id": 15286379199,
+    "artifact_size_bytes": 21138183,
+    "artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c",
+    "live_domain_probe": "Direct HTTPS checks of bisabikinweb.site, www.bisabikinweb.site, media.bisabikinweb.site, and GitHub Pages URL were inaccessible from the verification runtime on 29 November 2026.",
     "latest_status": "success",
-    "public_domain_verified": false
+    "public_domain_verified": false,
+    "artifact_verified": true
   },
   "media_audit": {
     "main_cms_rows": 96,
@@ -1320,9 +1329,44 @@
       "timestamp": "2026-11-29T06:40:00+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
+    },
+    {
+      "run_id": "2026-11-29T07:38:12+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-17",
+      "new_articles_inserted": 0,
+      "daily_cap": 5,
+      "selected_article_ids": [
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar"
+      ],
+      "research_reused": true,
+      "research_updates_added": [],
+      "publication_count": 0,
+      "actions": [
+        "Re-read the 15-cluster daily archive, research README, media image policy, editorial-posts module, build-pages, cover map, and Pages workflow.",
+        "Re-queried the CMS: 96 total articles, 80 published and active, 16 draft/inactive; exactly five records were created on 29 November WIB. The five selected records remain draft and inactive.",
+        "Rechecked the official Kemendag 26 November logistics release and its existing research entry against the existing Logistik Ekspor 2027 CMS draft; the INATRADE-SINSW, electronic-signature, and Single Sign-On details were already incorporated, so no duplicate article or research entry was added.",
+        "Inspected the successful GitHub Pages run 46203689470 for commit bab4cd00238a80ee01ae526fcdc827161b93157e; build and deploy jobs completed successfully.",
+        "Downloaded and inspected Pages artifact 15286379199 (21,138,183 bytes; SHA-256 82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c). Verified the homepage title, meta description, canonical, Open Graph title, and JSON-LD; all five 29 November draft slugs are absent from the deployed HTML.",
+        "Verified three deployed cover files: SRG Bantul WebP 384x216 (9,712 bytes), Perpres 98 WebP 384x216 (9,616 bytes), and Logistik Ekspor WebP 800x450 (27,906 bytes); format, 16:9 dimensions, and SHA-256 checks passed.",
+        "After artifact verification, set the two original AI illustration URLs on the corresponding CMS draft records. Existing alt, caption, credit, and license metadata were retained. Both records remain status=draft, is_active=false, and editorial_checked_at=null.",
+        "Direct access to bisabikinweb.site, www, and media subdomains remains unavailable from the verification runtime; public URL/DNS verification is still pending.",
+        "No new article inserted, no article published, and no backend, login, payment, or database schema changes."
+      ],
+      "timestamp": "2026-11-29T07:38:12+07:00",
+      "deployment_verified": true,
+      "deployment_workflow_run_id": 46203689470,
+      "deployment_commit": "bab4cd00238a80ee01ae526fcdc827161b93157e",
+      "deployment_artifact_id": 15286379199,
+      "deployment_artifact_sha256": "82eafd3b7e8d4df6944033cce0894d6a89bac1412851ce8e60daff65f139ee0c",
+      "artifact_verified": true,
+      "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T06:57:19+07:00",
+  "last_updated_at": "2026-11-29T07:38:12+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1352,6 +1396,11 @@
     {
       "at": "2026-11-29T06:57:19+07:00",
       "action": "verified the five 29 November draft sources against three directly opened official pages and two official search/PDF records; confirmed two adjacent opportunities are already covered by existing drafts; removed incomplete local cover-transfer fragment",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T07:38:12+07:00",
+      "action": "verified the latest successful Pages artifact and its SEO output, confirmed three deployed 16:9 WebP assets, and attached the two non-news cover URLs to their existing draft CMS records; no article count change or publication",
       "article_count_unchanged": true
     }
   ],
