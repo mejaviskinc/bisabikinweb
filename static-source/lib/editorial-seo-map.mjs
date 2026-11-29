@@ -71,4 +71,21 @@ export const editorialSeoMap = {
   "website-travel-booking-online-alur-konfirmasi": { title: "Website Travel: Booking Online dan Konfirmasi" },
 
   "checklist-pengemasan-furniture-sebelum-pengiriman": { title: "Kemasan Furniture Ekspor: Checklist Sebelum Kirim", description: "Panduan mengemas furniture untuk ekspor: pelindung produk, ISPM 15 pada palet kayu, pengamanan kontainer, dan dokumen sebelum pengiriman." },
+
+  "brief-website-sebelum-memilih-vendor": {
+    title: "Brief Website: Panduan Memilih Vendor",
+    description: "Susun brief website sebelum meminta penawaran. Tetapkan tujuan, halaman, fitur, materi, anggaran, kepemilikan aset, dan kriteria penerimaan."
+  },
+  "audit-halaman-layanan-seo-lokal": {
+    title: "Audit SEO Lokal untuk Halaman Layanan",
+    description: "Periksa maksud pencarian, wilayah layanan, bukti kerja, title, heading, tautan, pengalaman ponsel, dan konversi halaman layanan lokal."
+  },
+  "menghitung-biaya-penawaran-ekspor-per-unit": {
+    title: "Menghitung Biaya Ekspor per Unit",
+    description: "Hitung biaya produksi, kemasan, dokumen, logistik, Incoterms, kurs, dan margin agar penawaran ekspor per unit lebih terukur."
+  },
+  "prosedur-serah-terima-akses-website": {
+    title: "Serah Terima Akses Website yang Aman",
+    description: "Checklist serah terima website: domain, hosting, repository, database, backup, MFA, secret, dokumentasi, uji penerimaan, dan pencabutan akses."
+  },
 };
