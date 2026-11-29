@@ -102,4 +102,10 @@ export const editorialSeoMap = {
     title: "Rasio Wirausaha 3,30%, KUR Rp292,9 Triliun",
     description: "Rasio kewirausahaan Indonesia mencapai 3,30 persen pada 2026. Kementerian UMKM mencatat KUR Rp292,9 triliun hingga 24 November untuk 4,55 juta debitur."
   },
+  // 30 November 2026: official AKUR export-financing program explainer.
+  "akur-ekspor-syarat-plafon-cara-daftar": {
+    title: "AKUR Ekspor: Syarat, Plafon Rp500 Juta–Rp2 Miliar",
+    description: "Program AKUR Berorientasi Ekspor menawarkan pembiayaan Rp500 juta–Rp2 miliar bagi UKM alumni KUR. Cek syarat, agunan, tenor, dan cara daftar."
+  },
+
 };
