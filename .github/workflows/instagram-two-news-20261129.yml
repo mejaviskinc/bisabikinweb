@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/instagram-two-news-20261129.yml'
+      - 'scripts/instagram_publish_two_news_20261129.py'
+      - 'social/instagram/requests/2026-11-29-two-carousel-final.json'
 permissions:
   contents: write
 concurrency:
