@@ -93,4 +93,8 @@ export const editorialSeoMap = {
     title: "PO vs Potensi Transaksi Ekspor: Apa Bedanya?",
     description: "Pahami perbedaan purchase order, MoU, LoI, dan potensi transaksi ekspor agar pipeline, pesanan, pembayaran, dan omzet tidak tercampur."
   },
+  "landing-page-konversi-bisnis": {
+    title: "Landing Page Bisnis: Struktur, Bukti Sosial, dan CTA",
+    description: "Pelajari struktur landing page bisnis yang mendorong prospek: pesan utama, manfaat, bukti sosial, formulir singkat, CTA, dan pengukuran konversi."
+  },
 };
