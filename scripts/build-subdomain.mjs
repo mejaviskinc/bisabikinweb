@@ -1,5 +1,5 @@
 import { access, cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { join, resolve, relative, sep } from 'node:path';
 
 const kind = process.argv[2];
 if (!['media','shop'].includes(kind)) throw new Error('Gunakan: node scripts/build-subdomain.mjs media|shop');
@@ -23,43 +23,56 @@ for(const entry of ['assets','brand','favicon.ico','favicon.svg','apple-touch-ic
 }
 if(kind==='media'){
   for(const entry of ['artikel','berita','redaksi'])await copyFromBuild(entry);
-  // Editor dan SEO lama tetap di website utama sampai cutover resmi.
-  const robots='User-agent: *\nAllow: /\n';
-  await writeFile(join(target,'robots.txt'),robots);
+  await writeFile(join(target,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: https://media.bisabikinweb.site/sitemap.xml\n');
 }else{
   for(const entry of ['merch','cart','checkout','track-order','account'])await copyFromBuild(entry);
-  // Toko seller dinamis memakai React client pada URL /toko/:slug.
   await copyFromBuild('index.html');
   await cp(join(source,'index.html'),join(target,'_spa.html'));
-  // Halaman preview memberi noindex pada HTML; robots tidak boleh memblokir crawler membacanya.
   await writeFile(join(target,'robots.txt'),'User-agent: *\nAllow: /\n');
 }
 for(const entry of ['index.html','404.html','_headers','_redirects']){
   await cp(join(local,entry),join(target,entry));
 }
-// Jangan pernah menyalin domain CNAME utama, sitemap utama, serta halaman admin.
 for(const forbidden of ['CNAME','sitemap.xml','news-sitemap.xml','admin','seller','auto-artikel']){
   const contents=await readdir(target);
   if(contents.includes(forbidden))throw new Error('Output subdomain memiliki file terlarang: '+forbidden);
 }
-// Inject conservative noindex across secondary origins until SEO cutover is verified.
-// Do not alter their original canonical URLs (all stay on the main domain).
+async function walkHtml(directory){
+  const found=[];
+  for(const entry of await readdir(directory,{withFileTypes:true})){
+    const file=join(directory,entry.name);
+    if(entry.isDirectory())found.push(...await walkHtml(file));
+    else if(entry.isFile()&&entry.name.endsWith('.html'))found.push(file);
+  }
+  return found;
+}
+await cp(join(root,'subdomains/navigation.js'),join(target,'subdomain-navigation.js'));
 async function prepareHtml(directory){
   for(const entry of await readdir(directory,{withFileTypes:true})){
     const file=join(directory,entry.name);
     if(entry.isDirectory()){await prepareHtml(file);continue;}
     if(!entry.isFile()||!entry.name.endsWith('.html'))continue;
     let html=await readFile(file,'utf8');
-    html=html.replace(/<meta\s+name="robots"[^>]*>/gi,'');
-    html=html.replace(/<meta\s+name="googlebot"[^>]*>/gi,'');
-    // Preview origins are deliberately noindex: keep Google monetization on canonical pages.
     html=html.replace(/<meta\b(?=[^>]*\bname=["']google-adsense-account["'])[^>]*>/gi,'');
-    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
-    html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,nofollow"><meta name="googlebot" content="noindex,nofollow">');
+    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
+    html=html.replace(/(<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
+    html=html.replace(/(<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*\bcontent=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
     html=html.replace(/<\/body>/i,'<script src="/subdomain-navigation.js" defer></script></body>');
     await writeFile(file,html);
   }
 }
-await cp(join(root,'subdomains/navigation.js'),join(target,'subdomain-navigation.js'));
 await prepareHtml(target);
+if(kind==='media'){
+  const htmlFiles=await walkHtml(target);
+  const urls=[];
+  for(const file of htmlFiles){
+    const html=await readFile(file,'utf8');
+    if(/<meta\b[^>]*\bname=["'](?:robots|googlebot)["'][^>]*\bcontent=["'][^"']*noindex/i.test(html))continue;
+    const rel=relative(target,file).split(sep).join('/');
+    const path=rel==='index.html'?'/' : rel.endsWith('/index.html')?'/'+rel.slice(0,-'index.html'.length):'/'+rel.replace(/\.html$/,'');
+    urls.push('  <url><loc>https://media.bisabikinweb.site'+path+'</loc></url>');
+  }
+  const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.join('\n')+'\n</urlset>\n';
+  await writeFile(join(target,'sitemap.xml'),sitemap);
+}
 console.log('Subdomain '+kind+' -> '+target);
