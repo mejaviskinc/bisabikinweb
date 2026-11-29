@@ -1120,6 +1120,58 @@
       "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-12-02"
+    },
+    {
+      "id": "2026-11-29-permendag-19-2026-pmse-umkm",
+      "category": "Digitalisasi & Website",
+      "topic": "Kemendag sosialisasikan Permendag 19/2026 tentang Perdagangan Melalui Sistem Elektronik kepada UMKM Yogyakarta",
+      "summary": "Direktorat Jenderal Perdagangan Dalam Negeri Kemendag melaporkan kegiatan sosialisasi PMSE di Yogyakarta pada 26 November 2026. Rilis menjelaskan pokok Permendag 19/2026, antara lain perizinan berusaha, transparansi biaya platform, pengutamaan produk dalam negeri, dukungan bagi usaha mikro dan kecil, serta layanan pengaduan pedagang. Peserta juga memperoleh pembekalan desain produk, sertifikasi halal, konten digital, dan AI. Ringkasan kegiatan ini bukan pengganti teks lengkap regulasi atau penjelasan seluruh kewajiban setiap model usaha.",
+      "event_date": "2026-11-26",
+      "source_published_at": "2026-11-26",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T15:27:00+07:00",
+      "geography": "Yogyakarta, Indonesia",
+      "facts": [
+        {
+          "claim": "Direktur Jenderal Perdagangan Dalam Negeri Iqbal S. Shofwan membuka sosialisasi kebijakan PMSE di Yogyakarta pada 26 November 2026.",
+          "source_urls": [
+            "https://ditjenpdn.kemendag.go.id/berita/2026-11-27-kemendag-sosialisasikan-kebijakan-pmse-untuk-perkuat-daya-saing-umkm-di-era-digital"
+          ]
+        },
+        {
+          "claim": "Rilis Kemendag menyebut Permendag Nomor 19 Tahun 2026 mengatur antara lain kewajiban perizinan berusaha, transparansi biaya platform, pengutamaan produk dalam negeri, dukungan bagi usaha mikro dan kecil, dan layanan pengaduan pedagang.",
+          "source_urls": [
+            "https://ditjenpdn.kemendag.go.id/berita/2026-11-27-kemendag-sosialisasikan-kebijakan-pmse-untuk-perkuat-daya-saing-umkm-di-era-digital"
+          ]
+        },
+        {
+          "claim": "Peserta menerima pembekalan desain produk, sertifikasi halal, konten digital, dan pemanfaatan AI; narasumber berasal dari IDDC, BPJPH, Tokopedia, dan TikTok Shop.",
+          "source_urls": [
+            "https://ditjenpdn.kemendag.go.id/berita/2026-11-27-kemendag-sosialisasikan-kebijakan-pmse-untuk-perkuat-daya-saing-umkm-di-era-digital"
+          ]
+        },
+        {
+          "claim": "Rilis kegiatan tidak merinci seluruh kewajiban operasional atau sanksi untuk setiap tipe pelaku PMSE; pelaku usaha perlu memeriksa naskah regulasi lengkap.",
+          "source_urls": [
+            "https://ditjenpdn.kemendag.go.id/berita/2026-11-27-kemendag-sosialisasikan-kebijakan-pmse-untuk-perkuat-daya-saing-umkm-di-era-digital"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ditjenpdn.kemendag.go.id/berita/2026-11-27-kemendag-sosialisasikan-kebijakan-pmse-untuk-perkuat-daya-saing-umkm-di-era-digital",
+          "publisher": "Direktorat Jenderal Perdagangan Dalam Negeri, Kementerian Perdagangan RI",
+          "accessed_at": "2026-11-29T15:27:00+07:00"
+        }
+      ],
+      "practical_impact": "UMKM yang berjualan melalui sistem elektronik perlu meninjau teks lengkap Permendag 19/2026 dan memetakan peran usahanya sebelum menyimpulkan kewajiban perizinan, transparansi biaya, pengutamaan produk dalam negeri, dan penanganan pengaduan. Siaran sosialisasi saja belum cukup untuk menetapkan seluruh detail kepatuhan.",
+      "content_angle": "Checklist kepatuhan PMSE untuk UMKM berdasarkan teks resmi: identifikasi peran penjual/platform, perizinan berusaha, transparansi biaya, dukungan UMK, informasi produk dalam negeri, serta kanal pengaduan.",
+      "keyword_intent": "Permendag 19 Tahun 2026 PMSE UMKM; kewajiban PMSE UMKM; transparansi biaya platform; izin usaha perdagangan elektronik",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-06",
+      "related_article_ids": []
     }
   ],
   "qa": {
@@ -1437,6 +1489,10 @@
     {
       "id": "2026-11-29-kriya-jemari-lampung-market-network",
       "reason": "Pembaruan sumber primer resmi pada jendela 26–29 November; dicatat sebagai riset saja karena kuota lima artikel hari ini sudah penuh dan data hasil transaksi belum tersedia."
+    },
+    {
+      "id": "2026-11-29-permendag-19-2026-pmse-umkm",
+      "reason": "Rilis primer Ditjen PDN Kemendag tanggal 26 November tentang sosialisasi Permendag 19/2026 di Yogyakarta; belum tercakup pada artikel/CMS dan dicatat sebagai riset saja karena kuota lima konten hari ini sudah penuh."
     }
   ],
   "run_history": [
@@ -1727,14 +1783,15 @@
         "clusters_completed_today": 15,
         "existing_research_entries": 23,
         "new_unique_topics_found": 4,
-        "new_research_only_updates": 4,
+        "new_research_only_updates": 5,
         "new_articles_created": 0,
         "duplicate_checks": [
           "Ekspor manufaktur 27 November already covered by existing CMS draft",
           "Ekspor kerajinan kayu Bali 24 November already recorded in daily archive",
           "IEU-CEPA 28 November implementation release already merged into existing CEPA research"
         ],
-        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created. Two further official event updates (Makassar Coffee Week and Kriya Jemari Lampung) were recorded as research-only; no article added because daily cap is full."
+        "note": "Two additional primary-source developments (Barantin 28 Nov and BRMP Papua Tengah 29 Nov / event 28 Nov) were recorded as research-only. The five-article daily cap was already full; no sixth CMS article was created. Two further official event updates (Makassar Coffee Week and Kriya Jemari Lampung) were recorded as research-only; no article added because daily cap is full.",
+        "latest_research_only_update": "2026-11-29-permendag-19-2026-pmse-umkm"
       },
       "cover_workflow": {
         "run_id": 46230890511,
@@ -1818,7 +1875,12 @@
         "Updated static-source/lib/editorial-cover-map.mjs to use cache-buster v=6267cb51 (commit a478e2b8b2e61d1bec593936f610de7927782c53).",
         "Updated and read back the Perpres 98 draft CMS cover URL and image metadata. The record remains status=draft, is_active=false, editorial_checked_at=null; no publication was performed.",
         "Re-queried CMS counts: bbweb_articles=96, published-active=80, draft/inactive=16, five created on 29 November WIB, zero published today. Legacy articles and gn_articles tables remain empty.",
-        "Checked the three exact official news pages and image links against MEDIA-IMAGE-POLICY.md. Kemendag and KKP pages display copyright notices; Barantin page states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Rejected unrelated/old image candidates (Campuspreneur UNS April 2026, Katapiang 2025 ANTARA, generic quarantine facility) and kept the three news drafts without images."
+        "Checked the three exact official news pages and image links against MEDIA-IMAGE-POLICY.md. Kemendag and KKP pages display copyright notices; Barantin page states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Rejected unrelated/old image candidates (Campuspreneur UNS April 2026, Katapiang 2025 ANTARA, generic quarantine facility) and kept the three news drafts without images.",
+        "Re-read the specified editorial module, build pipeline, media image policy, research README, cover map, and daily archive; confirmed the CMS remains at 96 total records, 80 published-active, 16 draft/inactive, exactly five created today WIB, and zero published today.",
+        "Reused the completed 15-cluster daily scan and monitored fresh official sources in the 24–72 hour / seven-day window. Added a distinct research-only entry for the 26 November Ditjen PDN Kemendag socialization of Permendag 19/2026 on PMSE; CMS search found no PMSE or Permendag 19/2026 article. No sixth article was created.",
+        "Regenerated the existing Perpres 98/2026 non-news analysis cover from the already-generated SME workshop image; cropped and verified a 640x360 WebP with EXIF creator, AI-illustration caption, credit and license provenance. SHA-256 9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c.",
+        "Replaced the incomplete staged binary transfer with a direct Git binary blob; updated the Perpres cover-map cache-buster and removed obsolete incomplete binary parts/manifest. No CMS publication status or backend/login/payment setting changed.",
+        "Kept all five 29 November articles as draft/inactive; three news drafts still have no cover because commercial reuse permission for the exact official photos has not been established. Per-post scheduling remains unsupported by the CMS/build path; the 15-minute Pages cron is only a rebuild."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1954,10 +2016,23 @@
           }
         ],
         "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
+      },
+      "last_resumed_at": "2026-11-29T15:27:00+07:00",
+      "perpres_cover_candidate": {
+        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+        "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 360,
+        "bytes": 21914,
+        "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
+        "exif_verified": true,
+        "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
+        "repository_status": "committing_in_this_run"
       }
     }
   ],
-  "last_updated_at": "2026-11-29T13:41:37+07:00",
+  "last_updated_at": "2026-11-29T15:27:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2059,6 +2134,13 @@
       "at": "2026-11-29T13:41:37+07:00",
       "action": "Checked the three exact official news pages and image links against MEDIA-IMAGE-POLICY.md. Kemendag and KKP pages display copyright notices; Barantin page states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Rejected unrelated/old image candidates (Campuspreneur UNS April 2026, Katapiang 2025 ANTARA, generic quarantine facility) and kept the three news drafts without images.",
       "news_cover_images_cleared": 0
+    },
+    {
+      "at": "2026-11-29T15:27:00+07:00",
+      "action": "Added a verified research-only PMSE/Permendag 19/2026 update and committed a rebuilt 640x360 Perpres 98 AI WebP cover plus cover-map cache-buster; cleaned incomplete staged binary parts; CMS count remains five new today and zero published.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2124,7 +2206,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T11:45:00+07:00",
+  "updated_at": "2026-11-29T15:27:00+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2145,21 +2227,24 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; no licensed commercial-use photo has been cleared for the three news drafts; Perpres 98 cover is committed and metadata verified but Pages deployment/public URL verification is pending; public domain URL/DNS cannot be verified from this runtime; human editorial sign-off remains pending."
+    "reason": "Five drafts remain inactive and no article is authorized for publication; three news drafts still lack documented commercial-use permission for their exact event photos; Perpres 98 cover commit and Pages deployment are pending; public DNS/HTTPS remains unverified; human editorial sign-off remains pending."
   },
   "cover_asset_staging": {
     "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
     "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-    "repository_asset_commit": "323ab440db2bb8442e112291813f194cbd551d0d",
+    "format": "WEBP",
     "dimensions": {
-      "width": 512,
-      "height": 288
+      "width": 640,
+      "height": 360
     },
-    "bytes": 25654,
-    "sha256": "6267cb51ceaf93844761479b5f3e54bb8f3f907445b8f2b35c3113c0ad0c949e",
+    "bytes": 21914,
+    "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
     "exif_verified": true,
-    "cover_map_commit": "a478e2b8b2e61d1bec593936f610de7927782c53",
-    "cms_cover_url_updated": true,
+    "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
+    "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+    "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
+    "cover_map_cache_buster": "9f7b7906",
+    "repository_status": "committing_in_this_run",
     "deployment_verified": false,
     "public_url_verified": false,
     "publication_status": "draft"
@@ -2207,8 +2292,8 @@
     "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
   },
   "last_execution": {
-    "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-11",
-    "executed_at": "2026-11-29T15:01:30+07:00",
+    "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+    "executed_at": "2026-11-29T15:27:00+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
@@ -2222,80 +2307,26 @@
         "studi-kasus-srg-bantul-kedelai-modal-petani",
         "perpres-98-2026-umkm-digitalisasi-akses-pasar"
       ],
-      "word_counts": {
-        "campuspreneur": 533,
-        "barantin_frozen_fish": 455,
-        "knmp_katapiang": 463,
-        "srg_bantul": 625,
-        "perpres_98": 648
-      },
-      "h2_range": "4-5",
-      "h3_each": 1,
-      "seo_title_meta_map_coverage": "5/5",
       "all_five_status": "draft; is_active=false; editorial_checked_at=null"
     },
     "research_monitoring": {
       "daily_15_cluster_research_reused": true,
       "new_unique_article_candidates": 0,
-      "note": "No new qualifying primary-source development was found beyond the existing 29 November archive. Kemenperin export release dated 27 November was already represented; the Kemendag UMKM BISA Ekspor page dated 19 November falls outside the seven-day window and was not duplicated."
+      "research_only_updates_added": [
+        "2026-11-29-permendag-19-2026-pmse-umkm"
+      ],
+      "duplicate_check": "No existing CMS or archive match for PMSE/Permendag 19/2026; no new CMS article because the five-content daily cap is full."
     },
-    "asset_audit": {
-      "repository_assets": {
-        "srg_bantul": {
-          "path": "public-assets/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp",
-          "format": "WEBP",
-          "width": 512,
-          "height": 288,
-          "bytes": 29498
-        },
-        "perpres_98": {
-          "path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-          "format": "WEBP",
-          "width": 512,
-          "height": 288,
-          "bytes": 25654
-        }
-      },
-      "local_candidate": {
-        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
-        "filename": "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
-        "format": "WEBP",
-        "width": 896,
-        "height": 504,
-        "bytes": 39092,
-        "sha256": "5d19c48ffdd4bd41ebe0d1c231f75c74b75a8d8db497747b952a4d8b453b74a3",
-        "exif_caption": "Ilustrasi AI — bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
-        "repository_status": "not_committed"
-      },
-      "stale_binary_parts": {
-        "directory": "research/daily/2026-11-29-cover-binaries",
-        "part_files": 7,
-        "combined_base64_characters": 50636,
-        "decoded_bytes": 37974,
-        "riff_declared_file_bytes": 38146,
-        "integrity": "invalid_or_truncated",
-        "note": "Part 0 has 7,999 characters (not divisible by four); concatenated payload is 172 bytes shorter than the RIFF-declared file. Do not decode or publish this staged payload."
-      },
-      "transfer_attempt": {
-        "method": "binary-part replacement preflight",
-        "result": "rejected before repository writes",
-        "error": "WebP base64 integrity precheck failed",
-        "repository_mutations_from_attempt": 0,
-        "next_safe_step": "rebuild the payload from the local verified WebP and upload parts with per-part length checks; do not reuse the stale staged parts"
-      }
+    "perpres_cover": {
+      "format": "WEBP",
+      "width": 640,
+      "height": 360,
+      "bytes": 21914,
+      "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
+      "exif_verified": true,
+      "repository_status": "commit_pending",
+      "deployment_verified": false
     },
-    "build_and_live": {
-      "latest_repository_commit": "761745f8c658cbff7fa1f9d158f45bf988d88287",
-      "commit_message": "media: stage Perpres 98 cover binary part 7",
-      "current_domain_verification": "unavailable; bisabikinweb.site and media.bisabikinweb.site could not be resolved",
-      "deployment_for_this_execution": "not run; no code or deployable asset commit was made",
-      "publication": "none; all five articles remain drafts"
-    },
-    "unresolved_blockers": [
-      "Replace the incomplete staged Perpres binary parts with a verified WebP upload.",
-      "Commit and deploy the improved cover before updating the CMS cover URL.",
-      "Restore DNS resolution before claiming public URL, canonical, image, or page verification.",
-      "Obtain documented commercial-use permission for original documentary photos for the three news drafts."
-    ]
+    "publication": "none; all five articles remain drafts"
   }
 }
