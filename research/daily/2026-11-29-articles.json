@@ -2109,7 +2109,9 @@
         "Reused the completed 15-cluster research scan; no repeat scan or new article was created because the five-content daily cap is already full.",
         "Added one idempotent research-only record for Permendag 26/2026 on natural-rubber SIR export requirements, TPP SIR and LoC for China.",
         "Flagged a publication-date discrepancy between JDIH search metadata and the 13 November Kemendag release; the regulation's promulgation/effective date remains unverified pending Berita Negara confirmation.",
-        "Confirmed the five 29 November CMS drafts remain draft/inactive; three news drafts still lack documented commercial photo permissions and the custom-domain cover URLs remain inaccessible to the verification runtime."
+        "Confirmed the five 29 November CMS drafts remain draft/inactive; three news drafts still lack documented commercial photo permissions and the custom-domain cover URLs remain inaccessible to the verification runtime.",
+        "Ran a distinct OpenSEO crawl from the PO-versus-potential-export-transaction article: 50 pages, all HTTP 200, including the new company profile page; the only reported issue was the 50-page crawl limit with 104 URLs still unvisited.",
+        "Confirmed the PO-versus-potential article is 1,242 words in the crawl sample and has its own concise SEO title override; no missing-title, missing-meta, missing-H1, broken-link, or heading-order issue was reported."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2194,7 +2196,7 @@
           "note": "Three changes: TPP SIR, LoC for exports to China, and sample/exhibition allocation. JDIH search metadata shows 29 Nov promulgation while Kemendag release dated 13 Nov already discusses the regulation; verify Berita Negara before stating the effective date."
         }
       ],
-      "last_checkpoint_at": "2026-11-29T22:26:43+07:00",
+      "last_checkpoint_at": "2026-11-29T22:34:15.578+07:00",
       "cover_asset_staging": {
         "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2222,7 +2224,7 @@
         ],
         "finding": "Exact pages display copyright notices or rights-protected footer; no explicit commercial reuse permission found. No photo copied."
       },
-      "last_resumed_at": "2026-11-29T22:26:43+07:00",
+      "last_resumed_at": "2026-11-29T22:34:15.578+07:00",
       "perpres_cover_candidate": {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2462,6 +2464,29 @@
         "cms_metadata_present": true,
         "news_drafts_without_cover": 3,
         "news_photo_rights": "not cleared"
+      },
+      "seoAuditFollowup": {
+        "checked_at": "2026-11-29T22:34:15.578+07:00",
+        "audit_id": "fff778f7-4eb3-411c-ae0f-71ea1f0d4af3",
+        "start_url": "https://bisabikinweb.site/artikel/perbedaan-purchase-order-dan-potensi-transaksi-ekspor/",
+        "pages_crawled": 50,
+        "article_detail_pages": 42,
+        "all_crawled_pages_http_200": true,
+        "missing_titles": 0,
+        "missing_meta_descriptions": 0,
+        "missing_h1": 0,
+        "broken_internal_links": 0,
+        "heading_order_skip": 0,
+        "issue_summary": [
+          {
+            "issueType": "crawl-page-limit",
+            "title": "Crawl stopped early: page limit",
+            "severity": "warning",
+            "count": 1
+          }
+        ],
+        "urls_not_crawled": 104,
+        "note": "The new PO-versus-potential-transaction article and the PT Ghazali Digital Indonesia company page were included in this sample. The crawl reached its 50-page limit; this does not clear the remaining 104 URLs."
       }
     }
   ],
