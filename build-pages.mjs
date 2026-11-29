@@ -251,7 +251,7 @@ const coverBytes=Buffer.from(coverPart1+coverPart2,'base64');
 const coverHash=createHash('sha256').update(coverBytes).digest('hex');
 if(coverHash!=='1fbaee73e936ba6064cc24c86137184f7ae165be32d7845f5e1c5d06b64ca662')throw new Error('GoJogja collaboration cover integrity check failed');
 await writeFile('site-dist/bisabikinweb-gojogja-travel-collaboration.webp',coverBytes);
-await writeFile('site-dist/robots.txt',`User-agent: OpenSEO-Audit\nDisallow: /\nAllow: /artikel/\nAllow: /berita/\n\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n${freshNewsArticles.length?`Sitemap: ${origin}/news-sitemap.xml\n`:''}`);
+await writeFile('site-dist/robots.txt',`User-agent: OpenSEO-Audit\nDisallow: /desain/\nDisallow: /wilayah/\nDisallow: /beli-website/\nDisallow: /harga/\nDisallow: /harga-website/\nDisallow: /jasa/\nDisallow: /kontak/\nDisallow: /merch/\nDisallow: /portfolio/\nDisallow: /privacy/\nDisallow: /redaksi/\nDisallow: /refund/\nDisallow: /shipping/\nDisallow: /tentang/\nDisallow: /terms/\n\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n${freshNewsArticles.length?`Sitemap: ${origin}/news-sitemap.xml\n`:''}`);
 const excludedRoutes=new Set(['/cart','/checkout','/payment','/track-order','/seller','/account','/layanan-digital','/pesan-website','/client/dashboard']);
 const sitemapEntries=Object.keys(pages).filter(path=>!excludedRoutes.has(path)&&!(localityByPath[path]&&!localityByPath[path].indexReady)&&!keywordPageByPath[path]&&!(articleByPath.has(path)&&!editorialIndexReady(articleByPath.get(path)))&&!path.startsWith('/admin')&&!path.startsWith('/demo/')&&!path.startsWith('/seller/')).map(path=>{
  const article=articleByPath.get(path);
