@@ -20,7 +20,7 @@ assert.ok(about.includes('Website resmi BisaBikinWeb'), 'About page must identif
 assert.ok(about.includes('bukan klaim cabang fisik'), 'Avoid misleading physical branch claims');
 assert.ok(robots.includes('Sitemap: '+root+'/sitemap.xml'), 'robots.txt must expose the sitemap');
 assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots), 'Public pages must remain crawlable');
-assert.match(robots, /User-agent: \\*\\s+Allow: \\//, 'Wildcard search crawlers must be allowed');
+assert.ok(robots.includes('User-agent: *') && robots.includes('Allow: /'), 'Wildcard search crawlers must be allowed');
 
 for(const slug of guides){
   const url=root+'/artikel/'+slug+'/';
