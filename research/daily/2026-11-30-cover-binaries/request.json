@@ -20,5 +20,8 @@
     }
   ],
   "asset_upload_mode": "pre-generated-webp",
-  "note": "Decode all supplied WebP part files in this folder; do not generate replacement images."
+  "note": "Decode all supplied WebP part files in this folder; do not generate replacement images.",
+  "retry_attempt": 2,
+  "retry_reason": "Previous run passed decode, normalization, tests and build but failed git push because main advanced concurrently. Retry from latest main.",
+  "updated_at": "2026-11-30T03:49:49+07:00"
 }
