@@ -425,8 +425,8 @@
       "h1": "CMS title",
       "h2_sections": 5,
       "h3_sections": 1,
-      "body_words": 711,
-      "substantive_paragraphs": 16,
+      "body_words": 650,
+      "substantive_paragraphs": 15,
       "5w1h": true,
       "source_dates": {
         "data_cutoff": "2026-11-24",
@@ -452,16 +452,31 @@
     }
   },
   "ci": {
-    "status": "pending",
-    "trigger_paths": [
-      "static-source/lib/editorial-seo-map.mjs",
-      "tests/editorial-posts.test.mjs"
-    ]
+    "status": "success",
+    "pages_workflow_run_id": 46290179904,
+    "pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46290179904",
+    "head_sha": "a7ce2c6a4dd05468c1beb9c6dc153a73295ab896",
+    "npm_test": "success",
+    "production_build": "success",
+    "output_seo_tests": "success",
+    "editorial_crawler_robots_check": "success",
+    "app_build_run_id": 46290179933,
+    "app_build": "success",
+    "subdomain_build_run_id": 46290179916,
+    "subdomain_build": "success",
+    "media_package_build": "success",
+    "shop_package_build": "success",
+    "pages_artifact_id": 15321019016,
+    "pages_artifact_bytes": 21279131
   },
   "deployment": {
-    "status": "pending",
+    "status": "success",
+    "platform": "GitHub Pages",
+    "workflow_run_id": 46290179904,
+    "commit": "a7ce2c6a4dd05468c1beb9c6dc153a73295ab896",
     "public_content_changed": false,
-    "article_published": false
+    "article_published": false,
+    "note": "SEO map and regression test were deployed. The new CMS record remains draft and is intentionally excluded from the public build."
   },
   "media_audit": {
     "bbweb_articles": 97,
@@ -512,18 +527,50 @@
         "Menambahkan satu draft berita KUR berbasis siaran pers primer Kementerian UMKM 27 November 2026.",
         "Memastikan draft kategori Berita Bisnis memiliki 5W1H, H2/H3, dua internal link, sumber resmi, dan metadata SEO; foto jurnalistik belum memiliki izin komersial sehingga artikel tetap draft.",
         "Menandai target 8.000 UMKM dalam PANEN UMKM sebagai research-only karena detail primer belum dapat diverifikasi.",
-        "Memastikan tidak ada duplikasi KUR pada CMS, tidak ada duplikasi MBG, dan tabel legacy articles serta gn_articles kosong."
+        "Memastikan tidak ada duplikasi KUR pada CMS, tidak ada duplikasi MBG, dan tabel legacy articles serta gn_articles kosong.",
+        "Read back the CMS draft and ran the editorial quality-gate calculation: 650 distinct body words, 15 substantive paragraphs, five H2 sections and one H3; source_urls are present and the structural gate passes.",
+        "Added concise SEO title and meta description to editorial-seo-map.mjs and a regression test for metadata lengths plus NewsArticle classification.",
+        "Committed the 30 November daily archive, SEO map and regression test atomically; readback confirmed 15 cluster entries and one additional research-only MBG lead.",
+        "GitHub Pages workflow 46290179904 passed npm test, production build, output SEO tests, robots scope verification, artifact upload and deployment. App and Media/shop subdomain package builds also passed.",
+        "Post-deploy OpenSEO audit 8b2b9bcb-e0a3-4ac5-a577-082baece210d returned homepage and article index HTTP 200; the new draft URL returned 404 as expected because it is not published; nine other sampled routes returned HTTP 200."
       ],
       "publication_count": 0
     }
   ],
-  "last_updated_at": "2026-11-30T00:26:53+07:00",
-  "last_checkpoint_at": "2026-11-30T00:26:53+07:00",
+  "last_updated_at": "2026-11-30T00:34:13+07:00",
+  "last_checkpoint_at": "2026-11-30T00:34:13+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
       "action": "created_daily_archive_and_seo_metadata_for_one_kur_news_draft",
       "idempotency_key": "bisabikinweb-editorial-2026-11-30"
+    },
+    {
+      "at": "2026-11-30T00:34:13+07:00",
+      "action": "verified_pages_build_deploy_and_expected_draft_404",
+      "workflow_run_id": 46290179904,
+      "audit_id": "8b2b9bcb-e0a3-4ac5-a577-082baece210d"
     }
-  ]
+  ],
+  "public_url_verification": {
+    "status": "draft_route_404_expected",
+    "checked_at": "2026-11-30T00:34:13+07:00",
+    "audit_id": "8b2b9bcb-e0a3-4ac5-a577-082baece210d",
+    "pages_crawled": 10,
+    "homepage_http_status": 200,
+    "article_index_http_status": 200,
+    "new_draft_route": "https://bisabikinweb.site/artikel/rasio-kewirausahaan-kur-2026/",
+    "new_draft_route_http_status": 404,
+    "other_crawled_routes_http_200": 9,
+    "issue_counts": {
+      "critical": 0,
+      "warning": 2,
+      "info": 0
+    },
+    "warnings": [
+      "The draft URL returns 404 by design because the CMS record remains draft and inactive.",
+      "The 10-page crawl budget was reached."
+    ],
+    "note": "No public canonical, NewsArticle schema, image, or live URL is claimed for this draft. The SEO title/meta override is staged and regression-tested for a future approved publication."
+  }
 }
