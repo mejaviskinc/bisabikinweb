@@ -1875,7 +1875,7 @@
     {
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
       "automation_run_number": 11,
-      "run_at": "2026-11-29T18:26:10+07:00",
+      "run_at": "2026-11-29T20:33:28+07:00",
       "cms_snapshot": {
         "total": 96,
         "published_active": 80,
@@ -1883,22 +1883,28 @@
         "created_today_wib": 5,
         "all_five_today_status": "draft",
         "all_five_today_is_active": false,
-        "published_today": 0
+        "published_today": 0,
+        "media_tables": {
+          "bbweb_articles": 96,
+          "articles": 0,
+          "gn_articles": 0
+        }
       },
       "daily_cap": 5,
       "research_refresh": {
         "clusters_completed_today": 15,
-        "existing_research_entries": 27,
+        "existing_research_entries": 28,
         "new_unique_topics_found": 0,
-        "new_research_only_updates": 1,
+        "new_research_only_updates": 0,
         "new_articles_created": 0,
         "duplicate_checks": [
-          "Ekspor manufaktur 27 November already covered by existing CMS draft",
-          "Ekspor kerajinan kayu Bali 24 November already recorded in daily archive",
-          "IEU-CEPA 28 November implementation release already merged into existing CEPA research"
+          "28 Nov Kemenko Perpres 98 release already in existing draft",
+          "28 Nov Kemenko IEU-CEPA update already in existing research and draft",
+          "28 Nov Barantin dairy-cattle release already research-only",
+          "27 Nov KKP, Barantin fish and Campuspreneur releases already in the five drafts",
+          "26 Nov SRG release already in existing draft"
         ],
-        "note": "The completed 15-cluster scan was reused. The BI SEKI October 2026 official data release was added as research-only; its ZIP annex was not extracted, so no numeric claim or article was produced.",
-        "latest_research_only_update": "2026-11-29-bi-seki-october-2026"
+        "note": "Daily 15-cluster research was reused; fresh source rechecks found no unique sixth article."
       },
       "cover_workflow": {
         "run_id": 46243955722,
@@ -2179,7 +2185,17 @@
         "knmp-katapiang-layanan-perizinan-kusuka-2026",
         "studi-kasus-srg-bantul-kedelai-modal-petani",
         "perpres-98-2026-umkm-digitalisasi-akses-pasar"
-      ]
+      ],
+      "latest_seo_audit": {
+        "audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
+        "pages_crawled": 50,
+        "urls_not_crawled": 572,
+        "article_detail_pages": 0,
+        "news_detail_pages": 0,
+        "non_editorial_pages_crawled": 35,
+        "issue": "crawl-page-limit",
+        "robots_scope_status": "not effective in observed crawl"
+      }
     }
   ],
   "last_updated_at": "2026-11-29T20:33:28+07:00",
