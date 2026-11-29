@@ -1472,12 +1472,12 @@
     }
   },
   "ci": {
-    "initial_failure": "The existing editorial SEO regression test expected exactly five 28 November IDs; the five new 29 November IDs made the assertion fail.",
-    "correction": "Updated tests/editorial-posts.test.mjs to include all ten daily SEO metadata IDs, then retriggered the pages build.",
-    "test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed.",
-    "production_build": "Prerendered 1,310 pages with SEO metadata and structured data, including 292 published articles; editorial audit excluded 188 review-needed articles from search sitemaps and AdSense scripts.",
+    "initial_failure": "The crawler-scope build initially failed because the GEO test treated any scoped Disallow path as a root Disallow. A subsequent wildcard assertion had a JavaScript regex syntax error; both test assertions were corrected.",
+    "correction": "The test now checks an exact root Disallow line and verifies the wildcard User-agent group. The GEO readiness test is included in Pages path filters. SEO map tests now allow additional per-article overrides while preserving the ten required daily draft overrides.",
+    "test_result": "npm test, npm run build and npm run test:output all passed in Pages run 46271674801; GEO readiness and generated robots.txt scope checks passed.",
+    "production_build": "Prerendered 1,310 pages; 287 canonical sitemap URLs. The build reports 292 articles and 188 review-needed articles excluded from search sitemaps and AdSense scripts.",
     "latest_commit_status": "success",
-    "latest_commit_sha": "2ff710fb79d6bfa60b0844b18ef5b37329568e04",
+    "latest_commit_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
     "verified_run_ids": [
       46180391891,
       46180391909,
@@ -1487,45 +1487,47 @@
       46203689474,
       46230890511,
       46231086470,
-      46231086514
+      46231086514,
+      46270930301,
+      46271674801,
+      46271674721,
+      46271674712
     ],
     "latest_test_result": "npm test: 115 passed, 0 failed; npm run test:output: 2 passed, 0 failed; editorial cover workflow tests: 4 passed, 0 failed."
   },
   "deployment": {
-    "workflow_run_id": 46231086470,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086470",
+    "workflow_run_id": 46271674801,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
     "result": "success",
-    "commit": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
-    "artifact_id": 15298350156,
-    "artifact_size_bytes": 21157035,
-    "artifact_sha256": "f0e2ff7818f2b9fddc398c8876f65084fa82a75606db8ae00472a4b614ffcbf1",
+    "commit": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+    "artifact_id": 15313898562,
+    "artifact_size_bytes": 21177812,
+    "artifact_sha256": "969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
     "live_domain_probe": "Direct HTTPS checks of bisabikinweb.site, www.bisabikinweb.site, media.bisabikinweb.site, and GitHub Pages URL were inaccessible from the verification runtime on 29 November 2026.",
     "latest_status": "success",
-    "public_domain_verified": false,
+    "public_domain_verified": true,
     "artifact_verified": true,
-    "checked_at": "2026-11-29T12:57:14+07:00",
+    "checked_at": "2026-11-29T21:19:37+07:00",
     "latest_known_pages_run": "46213269959",
     "new_deployment_this_run": true,
-    "reason": "SRG cover asset and cache-buster were committed; Pages build/deploy succeeded and artifact was downloaded and verified. Public domain and image URL remain inaccessible from the verification runtime due DNS resolution failure.",
+    "reason": "Production Pages deploy succeeded after crawler and editorial SEO fixes. OpenSEO independently fetched 50 article-focused URLs with HTTP 200; crawler exclusions for non-editorial routes were effective in the observed crawl.",
     "latest_pages_run": {
-      "id": 46231086470,
+      "id": 46271674801,
       "conclusion": "success",
-      "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
-      "created_at": "2026-11-29T05:53:43Z",
-      "local_time": "2026-11-29T12:53:43+07:00",
+      "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+      "created_at": "2026-11-29T14:14:00Z",
+      "local_time": "2026-11-29T21:19:37+07:00",
       "build_job": "success",
       "deploy_job": "success",
-      "artifact_id": 15298350156,
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086470"
+      "artifact_id": 15313898562,
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801"
     },
     "latest_subdomain_package_run": {
-      "id": 46231086514,
+      "id": 46271674712,
       "conclusion": "success",
-      "head_sha": "9e0d578d864f7ade0ca16233f32ab7fd6d34f6f4",
-      "created_at": "2026-11-29T05:53:43Z",
-      "local_time": "2026-11-29T12:53:43+07:00",
+      "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
       "build_job": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46231086514"
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674712"
     }
   },
   "media_audit": {
@@ -1875,7 +1877,7 @@
     {
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
       "automation_run_number": 11,
-      "run_at": "2026-11-29T20:33:28+07:00",
+      "run_at": "2026-11-29T21:19:37+07:00",
       "cms_snapshot": {
         "total": 96,
         "published_active": 80,
@@ -1900,11 +1902,11 @@
         "duplicate_checks": [
           "28 Nov Kemenko Perpres 98 release already in existing draft",
           "28 Nov Kemenko IEU-CEPA update already in existing research and draft",
-          "28 Nov Barantin dairy-cattle release already research-only",
+          "28 Nov Barantin dairy-cattle item already research-only",
           "27 Nov KKP, Barantin fish and Campuspreneur releases already in the five drafts",
           "26 Nov SRG release already in existing draft"
         ],
-        "note": "Daily 15-cluster research was reused; fresh source rechecks found no unique sixth article."
+        "note": "Daily 15-cluster research was reused; no new unique topic was added in this run."
       },
       "cover_workflow": {
         "run_id": 46243955722,
@@ -1915,16 +1917,16 @@
         "image_sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9"
       },
       "latest_pages_workflow": {
-        "run_id": 46258011583,
-        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46258011583",
+        "run_id": 46271674801,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
         "event": "push",
-        "head_sha": "7616641753330ba209b497e47120f23e62c5957d",
+        "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
         "build": "success",
         "deploy": "success",
-        "artifact_id": 15308756473,
-        "artifact_size_bytes": 21177943,
-        "artifact_digest": "sha256:59b4d061894d6b3f7245407dafc51c6dac73aeb479b7a1151e0c21fe8379bf75",
-        "checked_at": "2026-11-29T18:26:10+07:00"
+        "artifact_id": 15313898562,
+        "artifact_size_bytes": 21177812,
+        "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
+        "checked_at": "2026-11-29T21:19:37+07:00"
       },
       "generated_cover_candidate": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1955,7 +1957,15 @@
         "Rechecked six official source releases and one existing Barantin source. All new developments are already represented by the five drafts or existing research; no duplicate or sixth article was created.",
         "Ran a fresh OpenSEO audit 2f941bd4-5ebc-4609-872a-7bb8689ff8bb: 50 pages, all HTTP 200, no missing title/meta/H1/alt or heading-order issues, but 572 URLs remain unvisited and no article-detail/news-detail URL was reached.",
         "Observed that the audit still fetched 25 /desain/, 9 /beli-website/, and 1 /wilayah/ page despite the intended OpenSEO-Audit robots exclusions. The latest robots-scope commits are in main, but their production behavior and a post-change Pages deployment are not verified.",
-        "No article inserted or published; no backend, login, payment, or database schema changes."
+        "No article inserted or published; no backend, login, payment, or database schema changes.",
+        "Fixed the false-positive GEO readiness test: it had searched for the substring 'Disallow: /', which also matched scoped paths such as 'Disallow: /desain/'. The test now rejects only an exact root Disallow line and verifies the wildcard Allow group.",
+        "Added tests/geo-readiness.test.mjs and tests/editorial-posts.test.mjs to the Pages workflow path filter so their QA changes trigger the production build.",
+        "Committed 41 concise title-tag overrides for previously crawled article pages and shortened the three industry-page titles plus /solusi/ title without changing visible article H1 headlines.",
+        "Changed the article-end consultation CTA from H3 to H2, updated desktop/mobile CSS and added a regression test for the website-ekspor article heading outline.",
+        "Deployed commit 7018066f25d7676ce11c55e53be439bb4a5a9876. Pages build, npm test, build output checks, robots scope verification and deploy all succeeded; app and three subdomain package builds also succeeded.",
+        "Ran post-deploy OpenSEO audits from /artikel/ and /berita/: each crawled 50 pages, including 43 article detail pages, with HTTP 200, titles, meta descriptions, one H1 and alt text; no title-too-long or heading-order issues remained. Scoped robots exclusions were effective in the observed crawl.",
+        "Re-read CMS and verified exactly five articles created on 29 November WIB; body lengths are 455, 533, 463, 648 and 625 words. All remain draft, inactive and editorial_checked_at=null; zero were published.",
+        "Reused the completed 15-cluster research and 28-entry daily archive; no new unique candidate or research update was added, and no sixth article was created."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2173,7 +2183,7 @@
         "41885e5b18c890a9291b9ce0ca0e6419bdd077be",
         "6fd18d8b530b726380ca16791eea5f083a2cefee"
       ],
-      "robots_scope_deployment_status": "pending_verification",
+      "robots_scope_deployment_status": "verified_by_post_deploy_OpenSEO_crawl",
       "seo_audit_ids": [
         "fdcb30d8-19b9-464a-ba24-38baabea61d3",
         "9eecd175-6420-4dd2-ad8c-077dd3fe0678"
@@ -2195,10 +2205,80 @@
         "non_editorial_pages_crawled": 35,
         "issue": "crawl-page-limit",
         "robots_scope_status": "not effective in observed crawl"
+      },
+      "post_deploy_article_audit": {
+        "audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+        "start_url": "https://bisabikinweb.site/artikel/",
+        "status": "completed",
+        "pages_crawled": 50,
+        "pages_total": 50,
+        "urls_not_crawled": 102,
+        "article_detail_pages": 43,
+        "news_detail_paths": 0,
+        "non_editorial_pages_crawled": 0,
+        "http_200": 50,
+        "missing_titles": 0,
+        "missing_meta_descriptions": 0,
+        "missing_h1": 0,
+        "images_missing_alt": 0,
+        "title_too_long": 0,
+        "heading_order_skip": 0,
+        "issue_counts": {
+          "critical": 0,
+          "warning": 1,
+          "info": 0
+        },
+        "issues": [
+          {
+            "type": "crawl-page-limit",
+            "severity": "warning",
+            "count": 1,
+            "urls_not_crawled": 102
+          }
+        ],
+        "robots_scope_effective_in_observed_crawl": true,
+        "note": "Crawler reached 43 article detail URLs and did not spend the 50-page budget on /desain/, /beli-website/ or /wilayah/. All sampled pages returned HTTP 200 and had title, meta description, one H1 and image alt. No title-too-long or heading-order issue remained."
+      },
+      "post_deploy_news_entry_audit": {
+        "audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
+        "start_url": "https://bisabikinweb.site/berita/",
+        "status": "completed",
+        "pages_crawled": 50,
+        "pages_total": 50,
+        "urls_not_crawled": 102,
+        "article_detail_pages": 43,
+        "news_detail_paths": 0,
+        "http_200": 50,
+        "missing_titles": 0,
+        "missing_meta_descriptions": 0,
+        "missing_h1": 0,
+        "images_missing_alt": 0,
+        "title_too_long": 0,
+        "issue_counts": {
+          "critical": 0,
+          "warning": 1,
+          "info": 0
+        },
+        "issues": [
+          {
+            "type": "crawl-page-limit",
+            "severity": "warning",
+            "count": 1,
+            "urls_not_crawled": 102
+          }
+        ],
+        "note": "The /berita/ entry point resolves to the same /artikel/{slug}/ detail route structure; the sampled 43 article detail pages passed title, meta, H1 and alt checks. No separate /berita/{slug}/ detail routes were found in this crawl."
+      },
+      "draft_word_counts": {
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 455,
+        "campuspreneur-kemendag-ui-akses-ekspor-2026": 533,
+        "knmp-katapiang-layanan-perizinan-kusuka-2026": 463,
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar": 648,
+        "studi-kasus-srg-bantul-kedelai-modal-petani": 625
       }
     }
   ],
-  "last_updated_at": "2026-11-29T20:33:28+07:00",
+  "last_updated_at": "2026-11-29T21:19:37+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2337,6 +2417,19 @@
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T21:19:37+07:00",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+      "action": "Updated concise SEO title tags and article CTA heading; deployed the crawler-scope correction and verified 50-page editorial crawls with zero title/heading issues.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0,
+      "pages_workflow_run_id": 46271674801,
+      "seo_audit_ids": [
+        "d52845a4-b557-420d-89fe-fac7a95e03cc",
+        "a73287f4-a366-4047-b1cc-360f3c7ca017"
+      ]
     }
   ],
   "qa_source_verification": {
@@ -2402,7 +2495,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T20:33:28+07:00",
+  "updated_at": "2026-11-29T21:19:37+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2497,7 +2590,7 @@
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
     "automation_run_number": 11,
-    "executed_at": "2026-11-29T20:33:28+07:00",
+    "executed_at": "2026-11-29T21:19:37+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
@@ -2522,18 +2615,11 @@
     "draft_qa": {
       "quality_gate": "5/5 automated structural gate pass; human editorial sign-off remains open",
       "body_words": {
-        "perpres-98-2026-umkm-digitalisasi-akses-pasar": 597,
-        "knmp-katapiang-layanan-perizinan-kusuka-2026": 415,
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 415,
-        "studi-kasus-srg-bantul-kedelai-modal-petani": 581,
-        "campuspreneur-kemendag-ui-akses-ekspor-2026": 494
-      },
-      "distinct_paragraphs": {
-        "perpres-98-2026-umkm-digitalisasi-akses-pasar": 11,
-        "knmp-katapiang-layanan-perizinan-kusuka-2026": 9,
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 8,
-        "studi-kasus-srg-bantul-kedelai-modal-petani": 10,
-        "campuspreneur-kemendag-ui-akses-ekspor-2026": 10
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026": 455,
+        "campuspreneur-kemendag-ui-akses-ekspor-2026": 533,
+        "knmp-katapiang-layanan-perizinan-kusuka-2026": 463,
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar": 648,
+        "studi-kasus-srg-bantul-kedelai-modal-petani": 625
       },
       "source_urls_each": 1,
       "seo_title_meta_overrides": "5/5 present",
@@ -2555,64 +2641,7 @@
       "research_entry_count": 28,
       "new_unique_article_candidates": 0,
       "research_updates_added": [],
-      "source_checks": [
-        {
-          "cluster": "Digitalisasi & Website / Regulasi & Sertifikasi",
-          "source": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
-          "published_at": "2026-11-28",
-          "verification": "official search result rechecked",
-          "status": "already_covered_by_existing_draft",
-          "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar"
-        },
-        {
-          "cluster": "Regulasi & Sertifikasi / Tren & Analisis Pasar",
-          "source": "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
-          "published_at": "2026-11-28",
-          "verification": "official source search result rechecked",
-          "status": "already_archived_and_covered_by_existing_ceu_research_and_draft",
-          "article_id": "persiapan-eksportir-indonesia-ieu-cepa"
-        },
-        {
-          "cluster": "Seafood & Perikanan",
-          "source": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
-          "published_at": "2026-11-27",
-          "verification": "official page opened; confirms planned services at KNMP Katapiang",
-          "status": "existing_draft_verified",
-          "article_id": "knmp-katapiang-layanan-perizinan-kusuka-2026"
-        },
-        {
-          "cluster": "Seafood & Perikanan / Regulasi & Sertifikasi",
-          "source": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
-          "published_at": "2026-11-27",
-          "verification": "official page opened; confirms Semarang, 23 Nov inspection, almost 25 tonnes frozen leather jacket and 491 kg ribbon fish",
-          "status": "existing_draft_verified",
-          "article_id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026"
-        },
-        {
-          "cluster": "Peluang Usaha / Ekspor",
-          "source": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
-          "published_at": "2026-11-27",
-          "verification": "official page opened; confirms 27 Nov PKS and USD24.57m potential transactions from LoI/MoU/inquiry forms",
-          "status": "existing_draft_verified",
-          "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026"
-        },
-        {
-          "cluster": "Manajemen Risiko / Pertanian & Buah",
-          "source": "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani",
-          "published_at": "2026-11-26",
-          "verification": "official search result rechecked; confirms soy output and grade A changes",
-          "status": "existing_draft_verified",
-          "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani"
-        },
-        {
-          "cluster": "Manajemen Risiko / Peternakan & Biosekuriti",
-          "source": "https://karantinaindonesia.go.id/berita/masuk-probolinggo-1041-sapi-perah-australia-jalani-karantina-14-hari",
-          "published_at": "2026-11-28",
-          "verification": "official page opened",
-          "status": "already_in_research_only_archive_no_cms_article"
-        }
-      ],
-      "duplicate_check": "The 28 Nov Kemenko IEU-CEPA update, 28 Nov Perpres 98 release, 28 Nov Barantin dairy-cattle item, 27 Nov seafood releases, 27 Nov Campuspreneur release and 26 Nov SRG release are already represented in the archive or the five existing drafts. No sixth article or duplicate entry was created."
+      "duplicate_check": "Existing 28 Nov/27 Nov/26 Nov topics already covered by drafts or research; no sixth article or duplicate was created."
     },
     "seo_audit": {
       "checked_at": "2026-11-29T20:33:28+07:00",
@@ -2658,15 +2687,16 @@
       "note": "50 sampled pages returned HTTP 200 and passed title, meta description, single-H1, image-alt and heading-order checks. The crawl still spent most of its budget on non-editorial routes; 572 discovered URLs remain unvisited."
     },
     "pages_workflow": {
-      "last_verified_run_id": 46258011583,
-      "last_verified_commit": "7616641753330ba209b497e47120f23e62c5957d",
-      "latest_robots_commits": [
-        "b108bcefb5685cadb85f4e0de6ee051543a9c34b",
-        "41885e5b18c890a9291b9ce0ca0e6419bdd077be",
-        "6fd18d8b530b726380ca16791eea5f083a2cefee",
-        "7aa8e1f70dd8897ded4020e0a4a026696a9ab8bc"
-      ],
-      "build_deploy_after_robots_commits": "not verified"
+      "run_id": 46271674801,
+      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
+      "event": "push",
+      "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+      "build": "success",
+      "deploy": "success",
+      "artifact_id": 15313898562,
+      "artifact_size_bytes": 21177812,
+      "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
+      "checked_at": "2026-11-29T21:19:37+07:00"
     },
     "public_url_verification": {
       "status": "partial_verified",
@@ -2682,7 +2712,90 @@
       "slots_configured": false
     },
     "publication": "none; all five articles remain drafts",
-    "no_sensitive_changes": "No backend, login, payment, or database schema changes."
+    "no_sensitive_changes": "No backend, login, payment, or database schema changes.",
+    "article_audit": {
+      "audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+      "start_url": "https://bisabikinweb.site/artikel/",
+      "status": "completed",
+      "pages_crawled": 50,
+      "pages_total": 50,
+      "urls_not_crawled": 102,
+      "article_detail_pages": 43,
+      "news_detail_paths": 0,
+      "non_editorial_pages_crawled": 0,
+      "http_200": 50,
+      "missing_titles": 0,
+      "missing_meta_descriptions": 0,
+      "missing_h1": 0,
+      "images_missing_alt": 0,
+      "title_too_long": 0,
+      "heading_order_skip": 0,
+      "issue_counts": {
+        "critical": 0,
+        "warning": 1,
+        "info": 0
+      },
+      "issues": [
+        {
+          "type": "crawl-page-limit",
+          "severity": "warning",
+          "count": 1,
+          "urls_not_crawled": 102
+        }
+      ],
+      "robots_scope_effective_in_observed_crawl": true,
+      "note": "Crawler reached 43 article detail URLs and did not spend the 50-page budget on /desain/, /beli-website/ or /wilayah/. All sampled pages returned HTTP 200 and had title, meta description, one H1 and image alt. No title-too-long or heading-order issue remained."
+    },
+    "news_entry_audit": {
+      "audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
+      "start_url": "https://bisabikinweb.site/berita/",
+      "status": "completed",
+      "pages_crawled": 50,
+      "pages_total": 50,
+      "urls_not_crawled": 102,
+      "article_detail_pages": 43,
+      "news_detail_paths": 0,
+      "http_200": 50,
+      "missing_titles": 0,
+      "missing_meta_descriptions": 0,
+      "missing_h1": 0,
+      "images_missing_alt": 0,
+      "title_too_long": 0,
+      "issue_counts": {
+        "critical": 0,
+        "warning": 1,
+        "info": 0
+      },
+      "issues": [
+        {
+          "type": "crawl-page-limit",
+          "severity": "warning",
+          "count": 1,
+          "urls_not_crawled": 102
+        }
+      ],
+      "note": "The /berita/ entry point resolves to the same /artikel/{slug}/ detail route structure; the sampled 43 article detail pages passed title, meta, H1 and alt checks. No separate /berita/{slug}/ detail routes were found in this crawl."
+    },
+    "subdomain_package_run": {
+      "id": 46271674712,
+      "conclusion": "success",
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674712"
+    },
+    "app_subdomain_run": {
+      "id": 46271674721,
+      "conclusion": "success",
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674721"
+    },
+    "actions": [
+      "Fixed the false-positive GEO readiness test: it had searched for the substring 'Disallow: /', which also matched scoped paths such as 'Disallow: /desain/'. The test now rejects only an exact root Disallow line and verifies the wildcard Allow group.",
+      "Added tests/geo-readiness.test.mjs and tests/editorial-posts.test.mjs to the Pages workflow path filter so their QA changes trigger the production build.",
+      "Committed 41 concise title-tag overrides for previously crawled article pages and shortened the three industry-page titles plus /solusi/ title without changing visible article H1 headlines.",
+      "Changed the article-end consultation CTA from H3 to H2, updated desktop/mobile CSS and added a regression test for the website-ekspor article heading outline.",
+      "Deployed commit 7018066f25d7676ce11c55e53be439bb4a5a9876. Pages build, npm test, build output checks, robots scope verification and deploy all succeeded; app and three subdomain package builds also succeeded.",
+      "Ran post-deploy OpenSEO audits from /artikel/ and /berita/: each crawled 50 pages, including 43 article detail pages, with HTTP 200, titles, meta descriptions, one H1 and alt text; no title-too-long or heading-order issues remained. Scoped robots exclusions were effective in the observed crawl.",
+      "Re-read CMS and verified exactly five articles created on 29 November WIB; body lengths are 455, 533, 463, 648 and 625 words. All remain draft, inactive and editorial_checked_at=null; zero were published.",
+      "Reused the completed 15-cluster research and 28-entry daily archive; no new unique candidate or research update was added, and no sixth article was created."
+    ]
   },
   "perpres_cover_candidate": {
     "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -2703,27 +2816,29 @@
     "public_url_verified": false
   },
   "latest_pages_workflow": {
-    "run_id": 46258011583,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46258011583",
+    "run_id": 46271674801,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
     "event": "push",
-    "head_sha": "7616641753330ba209b497e47120f23e62c5957d",
+    "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
     "build": "success",
     "deploy": "success",
-    "artifact_id": 15308756473,
-    "artifact_size_bytes": 21177943,
-    "artifact_digest": "sha256:59b4d061894d6b3f7245407dafc51c6dac73aeb479b7a1151e0c21fe8379bf75",
-    "checked_at": "2026-11-29T18:26:10+07:00"
+    "artifact_id": 15313898562,
+    "artifact_size_bytes": 21177812,
+    "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
+    "checked_at": "2026-11-29T21:19:37+07:00"
   },
   "last_checkpoint_at": "2026-11-29T20:33:28+07:00",
   "last_resumed_at": "2026-11-29T20:33:28+07:00",
   "public_url_verification": {
-    "status": "partial_verified",
-    "checked_at": "2026-11-29T20:33:28+07:00",
-    "openseo_audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
+    "status": "verified_by_OpenSEO",
+    "checked_at": "2026-11-29T21:19:37+07:00",
+    "openseo_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+    "news_entry_audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
     "homepage_http_status": 200,
     "crawled_pages_http_200": 50,
-    "robots_scope_effective_in_observed_crawl": false,
-    "limitation": "The OpenSEO crawler reached 50 pages but still fetched non-editorial paths. Direct robots.txt/sitemap fetch was unavailable from the verification web runtime, and no article-detail or news-detail URL was reached."
+    "title_meta_h1_alt_verified": true,
+    "robots_scope_effective_in_observed_crawl": true,
+    "limitation": "Direct web.open/curl from this runtime was unavailable, but the independent OpenSEO crawler fetched 50 production URLs successfully. 102 discovered URLs remain outside the 50-page audit budget."
   },
   "fresh_official_source_checks": [
     {
@@ -2736,47 +2851,22 @@
     }
   ],
   "latest_seo_audit": {
-    "checked_at": "2026-11-29T20:33:28+07:00",
-    "audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
-    "start_url": "https://bisabikinweb.site/artikel/",
-    "status": "completed",
+    "audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
+    "article_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
     "pages_crawled": 50,
-    "pages_total": 50,
-    "urls_not_crawled": 572,
-    "homepage_http_status": 200,
-    "all_crawled_pages_http_200": true,
+    "urls_not_crawled": 102,
+    "article_detail_pages": 43,
+    "news_detail_paths": 0,
+    "non_editorial_pages_crawled": 0,
+    "title_too_long": 0,
+    "heading_order_skip": 0,
     "missing_titles": 0,
     "missing_meta_descriptions": 0,
     "missing_h1": 0,
     "images_missing_alt": 0,
-    "heading_order_skip": 0,
-    "broken_internal_links": 0,
-    "issue_counts": {
-      "critical": 0,
-      "warning": 1,
-      "info": 0
-    },
-    "issues": [
-      {
-        "type": "crawl-page-limit",
-        "severity": "warning",
-        "count": 1,
-        "urls_not_crawled": 572
-      }
-    ],
-    "route_sample": {
-      "home": 1,
-      "article_index": 1,
-      "news_index": 1,
-      "article_detail": 0,
-      "news_detail": 0,
-      "design": 25,
-      "catalogue": 9,
-      "regions": 1,
-      "other": 12
-    },
-    "robots_scope_observation": "The crawl still fetched 25 /desain/, 9 /beli-website/, and 1 /wilayah/ page despite the intended OpenSEO-Audit-specific disallow group being committed. The observed crawl therefore does not prove the robots exclusion is live or honored; no article-detail or news-detail URL was reached.",
-    "note": "50 sampled pages returned HTTP 200 and passed title, meta description, single-H1, image-alt and heading-order checks. The crawl still spent most of its budget on non-editorial routes; 572 discovered URLs remain unvisited."
+    "issue": "crawl-page-limit",
+    "robots_scope_status": "effective_in_observed_crawl",
+    "note": "Both /artikel/ and /berita/ entry audits reached 50 pages; 43 article detail URLs were sampled, all with HTTP 200 and required metadata. The remaining 102 discovered URLs are outside the audit budget."
   },
   "heading_order_remediation": {
     "checked_at": "2026-11-29T18:26:10+07:00",
@@ -2816,23 +2906,29 @@
       "images_missing_alt": 0,
       "heading_order_skip": 0,
       "remaining_warning": "crawl-page-limit: 572 discovered URLs were outside this 50-page audit budget"
-    }
+    },
+    "latest_followup_commit": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+    "latest_followup_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+    "latest_heading_order_skip_count": 0,
+    "latest_followup_changes": [
+      "Changed the article-end consultation CTA heading from H3 to H2 so an article with no in-body H2 does not jump directly from H1 to H3.",
+      "Updated article-end desktop and mobile CSS selectors to retain visual styling.",
+      "Added a regression test for the website-ekspor article heading order."
+    ]
   },
-  "run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-  "timestamp": "2026-11-29T20:33:28+07:00",
+  "run_id": "2026-11-29T21:19:37+07:00",
+  "timestamp": "2026-11-29T21:19:37+07:00",
   "new_articles_inserted": 0,
   "publication_count": 0,
   "research_reused": true,
-  "deployment_verified": false,
-  "public_domain_verified": "partial",
+  "deployment_verified": true,
+  "public_domain_verified": "verified_by_OpenSEO",
   "seo_audit": {
-    "checked_at": "2026-11-29T20:33:28+07:00",
-    "audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
-    "start_url": "https://bisabikinweb.site/artikel/",
-    "status": "completed",
+    "checked_at": "2026-11-29T21:19:37+07:00",
+    "audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
     "pages_crawled": 50,
     "pages_total": 50,
-    "urls_not_crawled": 572,
+    "urls_not_crawled": 102,
     "homepage_http_status": 200,
     "all_crawled_pages_http_200": true,
     "missing_titles": 0,
@@ -2840,6 +2936,7 @@
     "missing_h1": 0,
     "images_missing_alt": 0,
     "heading_order_skip": 0,
+    "title_too_long": 0,
     "broken_internal_links": 0,
     "issue_counts": {
       "critical": 0,
@@ -2851,30 +2948,59 @@
         "type": "crawl-page-limit",
         "severity": "warning",
         "count": 1,
-        "urls_not_crawled": 572
+        "urls_not_crawled": 102
       }
     ],
     "route_sample": {
-      "home": 1,
-      "article_index": 1,
-      "news_index": 1,
-      "article_detail": 0,
-      "news_detail": 0,
-      "design": 25,
-      "catalogue": 9,
-      "regions": 1,
-      "other": 12
+      "article_detail": 43,
+      "design": 0,
+      "catalogue": 0,
+      "regions": 0,
+      "other": 7
     },
-    "robots_scope_observation": "The crawl still fetched 25 /desain/, 9 /beli-website/, and 1 /wilayah/ page despite the intended OpenSEO-Audit-specific disallow group being committed. The observed crawl therefore does not prove the robots exclusion is live or honored; no article-detail or news-detail URL was reached.",
-    "note": "50 sampled pages returned HTTP 200 and passed title, meta description, single-H1, image-alt and heading-order checks. The crawl still spent most of its budget on non-editorial routes; 572 discovered URLs remain unvisited."
+    "note": "Crawler reached 43 article detail URLs and did not spend the 50-page budget on /desain/, /beli-website/ or /wilayah/. All sampled pages returned HTTP 200 and had title, meta description, one H1 and image alt. No title-too-long or heading-order issue remained."
   },
   "seo_audit_status": "completed",
-  "seo_audit_id": "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
+  "seo_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
   "seo_audit_pages": 50,
-  "seo_audit_unvisited": 572,
+  "seo_audit_unvisited": 102,
   "seo_audit_ids": [
-    "2f941bd4-5ebc-4609-872a-7bb8689ff8bb"
+    "2f941bd4-5ebc-4609-872a-7bb8689ff8bb",
+    "d52845a4-b557-420d-89fe-fac7a95e03cc",
+    "a73287f4-a366-4047-b1cc-360f3c7ca017"
   ],
-  "robots_scope_deployment_status": "pending_verification_observed_rules_not_effective",
-  "research_updates_added": []
+  "robots_scope_deployment_status": "verified_by_post_deploy_OpenSEO_crawl",
+  "research_updates_added": [],
+  "latestPages": {
+    "run_id": 46271674801,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46271674801",
+    "event": "push",
+    "head_sha": "7018066f25d7676ce11c55e53be439bb4a5a9876",
+    "build": "success",
+    "deploy": "success",
+    "artifact_id": 15313898562,
+    "artifact_size_bytes": 21177812,
+    "artifact_digest": "sha256:969dce197584a2fe6d9d8511e36fe4bd8b460b91c3188939b53819d406ba29f8",
+    "checked_at": "2026-11-29T21:19:37+07:00"
+  },
+  "publicUrl": {
+    "status": "verified_by_OpenSEO",
+    "checked_at": "2026-11-29T21:19:37+07:00",
+    "openseo_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+    "news_entry_audit_id": "a73287f4-a366-4047-b1cc-360f3c7ca017",
+    "homepage_http_status": 200,
+    "crawled_pages_http_200": 50,
+    "title_meta_h1_alt_verified": true,
+    "robots_scope_effective_in_observed_crawl": true,
+    "limitation": "Direct web.open/curl from this runtime was unavailable, but the independent OpenSEO crawler fetched 50 production URLs successfully. 102 discovered URLs remain outside the 50-page audit budget."
+  },
+  "seo_title_remediation": {
+    "checked_at": "2026-11-29T21:19:37+07:00",
+    "commit_sha": "d015db2383c761ba5ea7b266615e51a0082b216c",
+    "article_title_overrides_added": 41,
+    "non_article_titles_shortened": 4,
+    "post_deploy_audit_id": "d52845a4-b557-420d-89fe-fac7a95e03cc",
+    "sampled_title_too_long": 0,
+    "visible_h1_preserved": true
+  }
 }
