@@ -1322,7 +1322,7 @@
       "public_domain_verified": false
     }
   ],
-  "last_updated_at": "2026-11-29T06:40:00+07:00",
+  "last_updated_at": "2026-11-29T06:57:19+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1348,6 +1348,60 @@
       "at": "2026-11-29T06:40:00+07:00",
       "action": "restored previously validated 384x216 draft cover binaries after 512x288 transfer failed decoder validation; removed failed upload request; kept all five articles as drafts",
       "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T06:57:19+07:00",
+      "action": "verified the five 29 November draft sources against three directly opened official pages and two official search/PDF records; confirmed two adjacent opportunities are already covered by existing drafts; removed incomplete local cover-transfer fragment",
+      "article_count_unchanged": true
     }
-  ]
+  ],
+  "qa_source_verification": {
+    "at": "2026-11-29T06:57:19+07:00",
+    "scope": "five CMS draft articles created for 29 November 2026",
+    "direct_source_opens": [
+      {
+        "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "url": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+        "result": "verified",
+        "notes": "Official publication 27 November 2026; signing in Depok; USD24.57 million is potential transactions from LoI, MoU and inquiry forms, not realized sales."
+      },
+      {
+        "article_id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "url": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+        "result": "verified",
+        "notes": "Official publication 27 November 2026; inspection in Semarang on 23 November; nearly 25 tonnes frozen leather jacket and 491 kg ribbon fish; health certificate is a pre-export step."
+      },
+      {
+        "article_id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "url": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+        "result": "verified",
+        "notes": "Official press release SP.369/SJ.5/XI/2026 dated 27 November; services are being prepared, not confirmed as operational."
+      }
+    ],
+    "official_search_verified": [
+      {
+        "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "url": "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani",
+        "result": "verified_via_official_search_result",
+        "notes": "Official Kemendag result dated 26 November; farmer-reported soybean yield and Grade A changes are presented as reported outcomes, not isolated causal proof. Direct page open timed out."
+      },
+      {
+        "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+        "url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+        "result": "verified_via_official_search_result_and_official_pdf",
+        "notes": "Official Kemenko press release dated 28 November; five ministries, digital/STEM skills, AI credit scoring, logistics, and cybersecurity points align with the draft. Direct HTML open was inaccessible."
+      }
+    ],
+    "duplicate_guard": [
+      {
+        "existing_cms_id": "peluang-ekspor-ikan-haji-umrah-indonesia",
+        "reason": "The 27 November KKP Hajj/Umrah fish-export opportunity is already covered by an older CMS draft; do not create another article."
+      },
+      {
+        "existing_cms_id": "persiapan-eksportir-indonesia-ieu-cepa",
+        "reason": "The 27 November Kemendag EU export-concentration update is already included in the existing I-EU CEPA draft and daily research archive."
+      }
+    ],
+    "publication_decision": "All five 29 November articles remain draft/inactive. No publication, no new article, no CMS content change."
+  }
 }
