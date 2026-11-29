@@ -1409,6 +1409,72 @@
       "timestamp": "2026-11-29T08:30:26+07:00",
       "deployment_verified": false,
       "public_domain_verified": false
+    },
+    {
+      "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+      "automation_run_number": 11,
+      "run_at": "2026-11-29T09:33:41+07:00",
+      "cms_snapshot": {
+        "total": 96,
+        "published_active": 80,
+        "draft_or_inactive": 16,
+        "created_today_wib": 5,
+        "all_five_today_status": "draft",
+        "all_five_today_is_active": false,
+        "published_today": 0
+      },
+      "daily_cap": {
+        "max_new_articles": 5,
+        "already_created_today": 5,
+        "new_articles_created_this_run": 0
+      },
+      "research_refresh": {
+        "clusters_completed_today": 15,
+        "existing_research_entries": 21,
+        "new_unique_topics_found": 0,
+        "duplicate_checks": [
+          "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm"
+        ],
+        "note": "Kemenperin manufacturing-export release 27 November was already archived in 2026-11-28 research and covered by an existing CMS draft; no duplicate article created."
+      },
+      "cover_workflow": {
+        "run_id": 46211409573,
+        "conclusion": "success",
+        "openai_api_key": "missing",
+        "generation_step": "skipped",
+        "normalization_step": "skipped",
+        "commit_images_step": "skipped"
+      },
+      "latest_pages_workflow": {
+        "run_id": 46213269959,
+        "conclusion": "success",
+        "event": "schedule",
+        "head_sha": "37bcdf370fcd6389704e6c8097f214d0c7f4d6be",
+        "build_job": "success",
+        "deploy_job": "success",
+        "note": "Scheduled deployment succeeded before this run; no editorial content was published by this run."
+      },
+      "generated_cover_candidate": {
+        "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+        "generation_id": "1a960af2-f113-4648-b569-e87a20c7dd1d",
+        "file_name": "studi-kasus-srg-bantul-kedelai-modal-petani.webp",
+        "format": "WebP",
+        "width": 1024,
+        "height": 576,
+        "aspect_ratio": "16:9",
+        "bytes": 71194,
+        "sha256": "7a9124e1d5a89950e86d945bedea422771b3f45ec1ebdce1aa34fb790c57b294",
+        "metadata_verified": true,
+        "caption": "Ilustrasi AI — gambaran umum petani dan petugas gudang memeriksa mutu kedelai; bukan dokumentasi kunjungan atau gudang SRG Bantul.",
+        "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
+        "license": "Ilustrasi AI orisinal; tidak menggunakan foto pihak ketiga.",
+        "repository_status": "local_candidate_not_committed",
+        "reason": "Workflow repository tidak menghasilkan aset karena secret OPENAI_API_KEY tidak tersedia; kandidat lokal belum diunggah ke repository."
+      },
+      "publication_gate": {
+        "status": "hold",
+        "reason": "Semua lima artikel masih draft; cover berita berizin belum lengkap; kandidat cover SRG belum masuk repository; domain live belum dapat diverifikasi."
+      }
     }
   ],
   "last_updated_at": "2026-11-29T08:32:03+07:00",
@@ -1537,5 +1603,7 @@
     "canonical_and_schema_generation_in_build": true,
     "human_review_complete": false,
     "publication_allowed": false
-  }
+  },
+  "updated_at": "2026-11-29T09:33:41+07:00",
+  "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11"
 }
