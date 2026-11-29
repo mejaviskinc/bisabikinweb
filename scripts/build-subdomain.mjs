@@ -59,7 +59,7 @@ async function prepareHtml(directory){
       html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,nofollow"><meta name="googlebot" content="noindex,nofollow">');
     }
     html=html.replace(/<meta\b(?=[^>]*\bname=["']google-adsense-account["'])[^>]*>/gi,'');
-    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
+    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
     html=html.replace(/(<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
     html=html.replace(/(<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*\bcontent=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
     html=html.replace(/<\/body>/i,'<script src="/subdomain-navigation.js" defer></script></body>');
