@@ -140,7 +140,7 @@ for(const demo of websiteDemos){
  pages['/demo/'+demo.slug]=['Live Demo Website '+demo.title, 'Demo website interaktif '+demo.title+' untuk contoh desain '+demo.tagline+'. Pilih desain melalui katalog BisaBikinWeb.'];
 }
 for(const [slug,label] of [['studio-umkm','Studio UMKM'],['corporate-grid','Corporate Grid'],['shop-essentials','Shop Essentials'],['global-trade','Global Trade'],['tour-story','Tour Story'],['cafe-menu','Cafe Menu'],['atelier','Atelier'],['campus-info','Campus Info']])pages['/desain/'+slug]=['Konsep Desain Website '+label,'Lihat konsep desain '+label+' untuk menentukan kebutuhan website, fitur, dan paket pembuatan website profesional.'];
-pages['/solusi']=['Solusi Website untuk Bisnis, Industri & Daerah','Temukan layanan website, paket harga, contoh proyek fashion, skincare, travel, dan cakupan layanan online BisaBikinWeb sesuai kebutuhan bisnis Anda.'];
+pages['/solusi']=['Solusi Website Bisnis','Temukan layanan website, paket harga, contoh proyek fashion, skincare, travel, dan cakupan layanan online BisaBikinWeb sesuai kebutuhan bisnis Anda.'];
 for(const page of industryPages){pages[page.path]=[page.title,page.description];}
 for(const item of keywordPages){pages[item.path]=[item.keyword[0].toUpperCase()+item.keyword.slice(1)+' | BisaBikinWeb.id',item.keyword+'. Panduan kebutuhan, fitur, persiapan materi, estimasi biaya, dan konsultasi website online.'];}
 for(const city of cityLandingPages){pages['/wilayah/'+city.slug]=[city.title,city.description];}
