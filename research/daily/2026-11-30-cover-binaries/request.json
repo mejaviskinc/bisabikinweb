@@ -7,15 +7,18 @@
       "title": "Checklist Serah Terima Akses Website yang Aman",
       "category": "Manajemen Risiko",
       "articleType": "guide",
-      "imageBrief": "Ilustrasi AI orisinal: pemilik bisnis Indonesia dan pengembang web meninjau daftar serah terima domain, hosting, repository, database, backup, MFA, dokumentasi dan prosedur pemulihan. Adegan generik, bukan dokumentasi proyek nyata."
+      "source_part": "prosedur-serah-terima-akses-website.webp.part01",
+      "imageBrief": "Ilustrasi AI orisinal: pemilik bisnis dan pengembang meninjau checklist serah terima domain, hosting, repository, database, backup, MFA, dokumentasi dan pemulihan."
+    },
+    {
+      "id": "akur-ekspor-syarat-plafon-cara-daftar",
+      "title": "Program AKUR Berorientasi Ekspor: Syarat, Plafon, dan Cara Daftar",
+      "category": "Peluang Usaha",
+      "articleType": "guide",
+      "source_part": "akur-ekspor-syarat-plafon-cara-daftar.webp.part01",
+      "imageBrief": "Ilustrasi AI orisinal: pelaku UKM Indonesia meninjau sampel produk, kemasan ekspor, dokumen penjualan dan rencana pembiayaan di kantor yang terhubung dengan aktivitas logistik."
     }
   ],
   "asset_upload_mode": "pre-generated-webp",
-  "generated_asset": "public-assets/editorial-covers/prosedur-serah-terima-akses-website.webp",
-  "source_part": "research/daily/2026-11-30-cover-binaries/prosedur-serah-terima-akses-website.webp.part01",
-  "dimensions": "640x360",
-  "format": "WebP",
-  "caption": "Ilustrasi AI — gambaran umum proses serah terima aset digital, bukan dokumentasi proyek tertentu.",
-  "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
-  "note": "Decode the supplied WebP part; do not call image generation for this request."
+  "note": "Decode all supplied WebP part files in this folder; do not generate replacement images."
 }
