@@ -85,6 +85,9 @@ for(const route of privateRoutes){
  assert.ok(!indexedLocations.has(origin+'/'+route+'/'),route+' must not be in sitemap');
  assert.equal(scripts(html).length,0,route+' must not publish marketing/organization schema');
 }
+const exportArticleHtml=await getHtml('artikel/website-ekspor-bisnis-internasional');
+assertHeadingOrder(exportArticleHtml,'website export article detail');
+assert.ok(exportArticleHtml.includes('<h2>Punya ide untuk bisnis kamu?</h2>'),'Article consultation CTA must be a section-level H2');
 for(const route of ['jasa/landing-page','portfolio/berbeda','artikel/website-ekspor-bisnis-internasional']){
  const html=await getHtml(route),url=origin+'/'+route+'/';
  assert.ok(indexedLocations.has(url),route+' detail URL must be retained');

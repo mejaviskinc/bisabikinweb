@@ -113,7 +113,9 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'studi-kasus-srg-bantul-kedelai-modal-petani',
   'perpres-98-2026-umkm-digitalisasi-akses-pasar'
  ];
- assert.deepEqual(Object.keys(editorialSeoMap).sort(),ids.sort());
+ for(const id of ids)assert.ok(editorialSeoMap[id],id+' needs an SEO override');
+ assert.ok(Object.keys(editorialSeoMap).length>=ids.length,'Additional published article title overrides are allowed');
+ for(const [id,seo] of Object.entries(editorialSeoMap))assert.ok(seo.title.length<=60,id+' SEO title must stay concise');
  for(const id of ids){
   const seo=editorialSeoMap[id];
   assert.ok(seo.title.length>=25&&seo.title.length<=60,id+' needs a concise SEO title');
