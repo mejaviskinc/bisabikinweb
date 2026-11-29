@@ -33,3 +33,5 @@ export const editorialCoverMap = {
   "studi-kasus-srg-bantul-kedelai-modal-petani": "https://bisabikinweb.site/editorial-covers/studi-kasus-srg-bantul-kedelai-modal-petani.webp?v=4017cc03",
   "perpres-98-2026-umkm-digitalisasi-akses-pasar": "https://bisabikinweb.site/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp?v=9f7b7906",
 };
+
+// Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
