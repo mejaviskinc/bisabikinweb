@@ -117,7 +117,8 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'audit-halaman-layanan-seo-lokal',
   'menghitung-biaya-penawaran-ekspor-per-unit',
   'prosedur-serah-terima-akses-website',
-  'perbedaan-purchase-order-dan-potensi-transaksi-ekspor'
+  'perbedaan-purchase-order-dan-potensi-transaksi-ekspor',
+  'produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026'
  ];
  for(const id of ids)assert.ok(editorialSeoMap[id],id+' needs an SEO override');
  assert.ok(Object.keys(editorialSeoMap).length>=ids.length,'Additional published article title overrides are allowed');
@@ -143,6 +144,14 @@ test('30 November KUR draft is classified as news and has concise SEO metadata',
  assert.ok(seo.title.length>=25&&seo.title.length<=60);
  assert.ok(seo.description.length>=120&&seo.description.length<=160);
  assert.equal(isNewsArticle({id,category:'Berita Bisnis',author_type:'editorial'}),true);
+});
+
+test('30 November Jateng fisheries draft is classified as NewsArticle with concise SEO metadata',()=>{
+ const seo=editorialSeoMap['produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026'];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ assert.equal(isNewsArticle({id:'produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026',category:'Berita Bisnis',author_type:'editorial'}),true);
 });
 
 test('landing-page guide meets indexability and concise SEO metadata',async()=>{
