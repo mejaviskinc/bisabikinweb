@@ -703,7 +703,8 @@
         "OpenSEO memverifikasi homepage dan indeks artikel HTTP 200; artikel AKUR HTTP 200, indexable, inSitemap; checklist HTTP 200, indexable, inSitemap, 1 H1, 22 gambar, 0 alt hilang, 47 internal links, respons 10 ms; kedua cover HTTP 200.",
         "OpenSEO memverifikasi kedua target internal link checklist: backup-website-bisnis dan keamanan-dashboard-admin-website-umkm masing-masing HTTP 200, indexable dan inSitemap. Audit dibatasi 10 halaman sehingga hanya warning crawl-page-limit yang tersisa.",
         "Audit MediaWeb terpisah: sembilan artikel fallback demo, tidak ada duplikasi judul/slug dan tidak ada overlap topik AKUR/KUR; workflow deploy 46311373225 sukses.",
-        "Berita KUR tetap draft karena belum ada foto jurnalistik dengan izin komersial yang dapat diverifikasi. Tidak membuat artikel tambahan, tidak mengubah backend/login/pembayaran, dan tidak menerapkan slot karena scheduler per-post belum terbukti."
+        "Berita KUR tetap draft karena belum ada foto jurnalistik dengan izin komersial yang dapat diverifikasi. Tidak membuat artikel tambahan, tidak mengubah backend/login/pembayaran, dan tidak menerapkan slot karena scheduler per-post belum terbukti.",
+        "CTA /kontak/ dikonfigurasi di build-pages tetapi sengaja Disallow di robots.txt; tidak diklaim sebagai URL 200. Dua tautan editorial utama sudah diverifikasi HTTP 200."
       ],
       "publication_count": 1
     }
@@ -1058,7 +1059,13 @@
         "backup": 200,
         "securityDashboard": 200
       },
-      "robotsScopeBuildCheck": "passed"
+      "robotsScopeBuildCheck": "passed",
+      "cta": {
+        "url": "https://bisabikinweb.site/kontak/",
+        "crawler_policy": "robots-disallowed",
+        "http_status": null,
+        "note": "Not included in the two verified editorial body links."
+      }
     },
     "auditIds": [
       "7418fa26-558e-42bc-8c89-9d2d70d1223d",
@@ -1197,7 +1204,9 @@
       "images_missing_alt": 0,
       "response_time_ms": 10,
       "internal_link_count": 47,
-      "publication_gate": "published after QA; live article and cover verified"
+      "publication_gate": "published after QA; live article and cover verified",
+      "cta_url": "https://bisabikinweb.site/kontak/",
+      "cta_crawler_policy": "robots.txt explicitly disallows /kontak/; the route is configured in build-pages but is intentionally not crawl-verified or listed as a verified 200 link. The two editorial body links were independently verified HTTP 200."
     }
   ],
   "cms_status_snapshot": {
