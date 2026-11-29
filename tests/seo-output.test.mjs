@@ -7,7 +7,7 @@ const indexable=['','jasa','wilayah','harga','portfolio','merch','tentang','kont
 const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','seller','account','cart','checkout','track-order','layanan-digital'];
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
 const first=(html,re)=>html.match(re)?.[1]||'';
-const scripts=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+const scripts=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>{const value=JSON.parse(m[1]);return Array.isArray(value['@graph'])?value['@graph']: [value]});
 function assertHeadingOrder(html,label){
  const levels=[...html.matchAll(/<h([1-6])\b[^>]*>/gi)].map(match=>Number(match[1]));
  assert.ok(levels.length,label+' should contain headings');
@@ -22,6 +22,12 @@ const searchIntentTargets=[
  '/jasa/ecommerce/','/jasa/kelola-instagram/','/harga/','/portfolio/','/wilayah/'
 ];
 const homeMarkup=await getHtml('');
+assert.equal(first(homeMarkup,/<title>([^<]+)<\\/title>/),'Jasa Pembuatan Website | BisaBikinWeb Indonesia','Homepage title should stay within the recommended 60-character limit');
+assert.ok(first(homeMarkup,/<meta name="description" content="([^"]+)"/).length<=155,'Homepage description should stay within 155 characters');
+assert.ok(homeMarkup.includes('hreflang="id-ID"')&&homeMarkup.includes('hreflang="x-default"'),'Indexable pages need Indonesian and x-default alternates');
+const homeSchemas=scripts(homeMarkup);
+assert.ok(homeSchemas.some(schema=>schema['@type']==='ProfessionalService'&&schema.areaServed?.name==='Indonesia'),'Homepage needs a nationwide ProfessionalService schema');
+assert.ok(homeSchemas.some(schema=>schema['@type']==='FAQPage'),'Homepage FAQ schema must be included in the graph');
 for(const target of searchIntentTargets){
  assert.ok(homeMarkup.includes('href="'+target+'"'),'Homepage should link directly to '+target);
 }
