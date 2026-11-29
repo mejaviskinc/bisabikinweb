@@ -6,12 +6,14 @@ on:
   pull_request:
     paths:
       - 'scripts/instagram_growth.py'
+      - 'scripts/instagram_autopost.py'
       - 'tests/test_instagram_growth.py'
       - '.github/workflows/instagram-growth-audit.yml'
   push:
     branches: [main]
     paths:
       - 'scripts/instagram_growth.py'
+      - 'scripts/instagram_autopost.py'
       - 'tests/test_instagram_growth.py'
       - '.github/workflows/instagram-growth-audit.yml'
 permissions:

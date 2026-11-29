@@ -11,6 +11,35 @@ STATE = "social/instagram/state.json"
 class SafeStop(Exception):
     pass
 
+DAILY_PUBLISH_LIMIT = 5
+WIB = ZoneInfo("Asia/Jakarta")
+
+
+def daily_publish_attempts(entries, now=None):
+    """Count today's claimed/published attempts in WIB; uncertain claims count."""
+    if not isinstance(entries, dict):
+        raise SafeStop("State entries tidak valid untuk batas publikasi harian")
+    now = now or dt.datetime.now(WIB)
+    if now.tzinfo is None:
+        raise SafeStop("Waktu audit harus memiliki timezone")
+    today = now.astimezone(WIB).date().isoformat()
+    attempts = 0
+    for record in entries.values():
+        if not isinstance(record, dict) or record.get("status") not in ("claimed", "published"):
+            continue
+        raw = record.get("claimed_at") or record.get("published_at")
+        try:
+            when = dt.datetime.fromisoformat(raw)
+            if when.tzinfo is None:
+                raise ValueError("timezone missing")
+            if when.astimezone(WIB).date().isoformat() == today:
+                attempts += 1
+        except (TypeError, ValueError):
+            # Fail closed for a same-day record whose claim timestamp is malformed.
+            if record.get("date") == today:
+                attempts += 1
+    return attempts
+
 def media_urls(item):
     """Accept one JPEG or a proper Instagram carousel (2–10 distinct JPEGs)."""
     single = "image_url" in item
@@ -186,6 +215,12 @@ def live_publish(item):
     state, sha = github_state(repo, gh_token)
     if item["id"] in state["entries"]:
         raise SafeStop("Konten pernah diklaim: jangan ulangi; cek state dan Instagram")
+    attempts_today = daily_publish_attempts(state["entries"])
+    if attempts_today >= DAILY_PUBLISH_LIMIT:
+        raise SafeStop(
+            f"Daily publishing cap reached ({attempts_today}/{DAILY_PUBLISH_LIMIT} WIB attempts); "
+            "no new claim or Instagram publication was made"
+        )
     state["entries"][item["id"]] = {
         "status": "claimed", "date": item["date"], "slot": item["slot"],
         "claimed_at": dt.datetime.now(dt.timezone.utc).isoformat(),

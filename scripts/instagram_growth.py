@@ -35,8 +35,10 @@ def stamp(record):
         return None
 
 def audit(entries, now):
-    days = {str(now.date()-dt.timedelta(days=i)): 0 for i in range(7)}
-    groups = collections.Counter()
+    days7 = {str(now.date()-dt.timedelta(days=i)): 0 for i in range(7)}
+    days30 = {str(now.date()-dt.timedelta(days=i)): 0 for i in range(30)}
+    groups7 = collections.Counter()
+    groups30 = collections.Counter()
     today = []
     unknown = 0
     for key, rec in entries.items():
@@ -45,17 +47,37 @@ def audit(entries, now):
         if when is None:
             unknown += 1
             continue
-        if str(when.date()) in days and when <= now:
-            days[str(when.date())] += 1
-            groups[category(key)] += 1
+        date = str(when.date())
+        if date in days7 and when <= now:
+            days7[date] += 1
+            groups7[category(key)] += 1
+        if date in days30 and when <= now:
+            days30[date] += 1
+            groups30[category(key)] += 1
         if when.date() == now.date() and when <= now:
             today.append(when)
-    return {"source":"GitHub publication state; timestamps may be claim times, not verified Meta publish times",
-            "daily_last_7":dict(sorted(days.items())), "format_last_7":dict(groups),
-            "today":len(today), "unknown_timestamp":unknown,
-            "target_daily":5, "remaining_target":max(0,5-len(today)),
-            "recommendation":"Review legacy streams; avoid additional automatic posts today" if len(today)>=5 else "Review approved content for remaining slots",
-            "experimental_slots_wib":list(SLOTS), "enforced":False}
+    total7 = sum(days7.values())
+    total30 = sum(days30.values())
+    return {
+        "source":"GitHub publication state; timestamps may be claim times, not verified Meta publish times",
+        "daily_last_7":dict(sorted(days7.items())),
+        "format_last_7":dict(groups7),
+        "total_last_7":total7,
+        "average_per_day_last_7":round(total7/7,2),
+        "daily_last_30":dict(sorted(days30.items())),
+        "format_last_30":dict(groups30),
+        "total_last_30":total30,
+        "average_per_day_last_30":round(total30/30,2),
+        "active_days_last_30":sum(1 for value in days30.values() if value>0),
+        "today":len(today),
+        "unknown_timestamp":unknown,
+        "target_daily":5,
+        "remaining_target":max(0,5-len(today)),
+        "recommendation":"Daily cap reached; further shared-publisher posts are blocked today" if len(today)>=5 else "Review approved content for remaining slots",
+        "experimental_slots_wib":list(SLOTS),
+        "enforced":True,
+        "cap_scope":"shared live_publish attempts only; exact time/content mix remains advisory"
+    }
 
 class Meta:
     def __init__(self):

@@ -1,9 +1,14 @@
 import datetime as dt
+import datetime as dt
+import os
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+from zoneinfo import ZoneInfo
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from instagram_growth import TZ, audit, rank, numeric_metric, collect
+import instagram_autopost as autopost
 
 class GrowthTests(unittest.TestCase):
     def test_audit_cap_and_claims(self):
@@ -25,6 +30,50 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(rank(rows)[0]["id"],"2")
         self.assertEqual(rank(rows)[0]["views_vs_median"],2)
         self.assertEqual(rank(rows[:2]),[])
+
+    def test_audit_reports_seven_and_thirty_day_windows(self):
+        now=dt.datetime(2026,11,29,8,tzinfo=TZ)
+        entries={
+            "news-today":{"status":"published","claimed_at":"2026-11-29T00:00:00+00:00"},
+            "quote-week":{"status":"published","claimed_at":"2026-11-23T00:00:00+00:00"},
+            "carousel-month":{"status":"published","claimed_at":"2026-10-31T00:00:00+00:00"},
+            "pending":{"status":"claimed","claimed_at":"2026-11-29T00:30:00+00:00"},
+        }
+        result=audit(entries,now)
+        self.assertEqual(result["total_last_7"],2)
+        self.assertEqual(result["total_last_30"],3)
+        self.assertEqual(result["active_days_last_30"],3)
+        self.assertEqual(result["average_per_day_last_30"],0.1)
+
+    def test_daily_cap_counts_claims_and_published_attempts_in_wib(self):
+        now=dt.datetime(2026,11,29,8,tzinfo=TZ)
+        entries={
+            "published":{"status":"published","claimed_at":"2026-11-28T18:00:00+00:00"},
+            "claimed":{"status":"claimed","claimed_at":"2026-11-29T00:30:00+00:00"},
+            "yesterday":{"status":"published","claimed_at":"2026-11-28T16:59:00+00:00"},
+            "pending":{"status":"pending","claimed_at":"2026-11-29T00:30:00+00:00"},
+        }
+        self.assertEqual(autopost.daily_publish_attempts(entries,now),2)
+
+    def test_live_publish_daily_cap_blocks_before_claim_or_media_creation(self):
+        now=dt.datetime.now(TZ)
+        stamp=dt.datetime.now(dt.timezone.utc).isoformat()
+        entries={f"post-{i}":{"status":"published","claimed_at":stamp} for i in range(5)}
+        account_id="123456789012"
+        item={"id":"fresh-approved-post","date":now.date().isoformat(),"slot":"08:00"}
+        env={"IG_AUTOPUBLISH_ENABLED":"true","GITHUB_REF":"refs/heads/main",
+             "IG_ACCESS_TOKEN":"mock-token","IG_USER_ID":account_id,
+             "GITHUB_TOKEN":"mock-gh","GITHUB_REPOSITORY":"mejaviskinc/bisabikinweb"}
+        with patch.dict(os.environ,env,clear=True), \
+             patch.object(autopost,"meta",return_value={"id":account_id,"username":"bisabikinweb.id"}), \
+             patch.object(autopost,"github_state",return_value=({"entries":entries},"sha0")), \
+             patch.object(autopost,"write_state") as write, \
+             patch.object(autopost,"create_media_container") as create:
+            with self.assertRaisesRegex(autopost.SafeStop,"Daily publishing cap reached"):
+                autopost.live_publish(item)
+            write.assert_not_called()
+            create.assert_not_called()
+
     def test_read_only_sample_dedup(self):
         class Fake:
             def verify(self): pass
