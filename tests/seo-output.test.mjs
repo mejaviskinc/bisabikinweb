@@ -8,6 +8,12 @@ const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','sel
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
 const first=(html,re)=>html.match(re)?.[1]||'';
 const scripts=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+function assertHeadingOrder(html,label){
+ const levels=[...html.matchAll(/<h([1-6])\b[^>]*>/gi)].map(match=>Number(match[1]));
+ assert.ok(levels.length,label+' should contain headings');
+ assert.equal(levels[0],1,label+' should begin with one H1');
+ for(let i=1;i<levels.length;i++)assert.ok(levels[i]<=levels[i-1]+1,label+' skips from H'+levels[i-1]+' to H'+levels[i]+' at heading '+(i+1));
+}
 const titleSet=new Set(),descriptionSet=new Set();
 
 // Jalur pencarian dari homepage harus menuju halaman layanan utama yang indexable.
@@ -45,6 +51,7 @@ const indexedLocations=new Set(locations);
 
 for(const route of indexable){
  const html=await getHtml(route);
+ if(['jasa','portfolio','artikel','berita'].includes(route))assertHeadingOrder(html,route);
  const url=origin+'/'+(route?route+'/':'');
  const title=first(html,/<title>([^<]+)<\/title>/);
  const description=first(html,/<meta name="description" content="([^"]+)"/);
