@@ -479,7 +479,7 @@
       "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
       "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
       "metadata_verified": true,
-      "repository_commit_status": "payload_repaired; awaiting workflow decode",
+      "repository_commit_status": "workflow decode and 16:9 normalization passed; commit push rejected (non-fast-forward); retry pending",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft"
     },
@@ -495,7 +495,7 @@
       "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
       "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
       "metadata_verified": true,
-      "repository_commit_status": "payload staged; awaiting workflow decode",
+      "repository_commit_status": "workflow decode and 16:9 normalization passed; commit push rejected (non-fast-forward); retry pending",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft"
     }
@@ -623,10 +623,21 @@
         "Memperbarui metadata SEO dan cover map; tidak mengubah status publish, backend, login, atau pembayaran."
       ],
       "publication_count": 0
+    },
+    {
+      "run_id": "2026-11-30-webp-workflow-non-fast-forward-recovery",
+      "actions": [
+        "Workflow decode kedua cover WebP berhasil dan normalisasi rasio 16:9 berhasil.",
+        "Tes editorial, production build dan output QA lulus.",
+        "Commit image dibuat oleh runner tetapi push ditolak GitHub karena main bergerak setelah checkout; tidak ada gambar final yang masuk branch utama.",
+        "Payload cover serah terima diganti dengan base64 lengkap yang tervalidasi; retry dari latest main disiapkan.",
+        "Artikel AKUR tetap draft nonaktif; tidak ada perubahan publikasi."
+      ],
+      "publication_count": 0
     }
   ],
-  "last_updated_at": "2026-11-30T03:42:59+07:00",
-  "last_checkpoint_at": "2026-11-30T03:42:59+07:00",
+  "last_updated_at": "2026-11-30T03:49:49+07:00",
+  "last_checkpoint_at": "2026-11-30T03:49:49+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -669,6 +680,13 @@
       "idempotency_key": "bisabikinweb-editorial-2026-11-30",
       "articles_added": 1,
       "images_staged": 2
+    },
+    {
+      "at": "2026-11-30T03:49:49+07:00",
+      "action": "record_cover_workflow_non_fast_forward_and_repair_payload",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "workflow_run_id": 46308454283,
+      "retry_pending": true
     }
   ],
   "public_url_verification": {
@@ -763,10 +781,10 @@
       "aspect_ratio": "16:9",
       "file_bytes": 12844,
       "metadata_verified": true,
-      "repository_commit_status": "payload staged; awaiting workflow decode",
+      "repository_commit_status": "workflow decoded and normalized; push rejected due concurrent main-branch commit; retry pending",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft",
-      "blocker": "Menunggu workflow decode, commit final WebP, deployment GitHub Pages, dan verifikasi URL publik."
+      "blocker": "GitHub Actions commit step returned non-fast-forward (fetch first); retry workflow from latest main is required."
     },
     {
       "id": "akur-ekspor-syarat-plafon-cara-daftar",
@@ -776,10 +794,10 @@
       "aspect_ratio": "16:9",
       "file_bytes": 14708,
       "metadata_verified": true,
-      "repository_commit_status": "payload staged; awaiting workflow decode",
+      "repository_commit_status": "workflow decoded and normalized; push rejected due concurrent main-branch commit; retry pending",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft",
-      "blocker": "Menunggu workflow decode, commit final WebP, deployment GitHub Pages, dan verifikasi URL publik."
+      "blocker": "GitHub Actions commit step returned non-fast-forward (fetch first); retry workflow from latest main is required."
     }
   ],
   "run_updates": [
@@ -797,6 +815,11 @@
       "key": "2026-11-30-akur-program-draft-and-cover-repair",
       "checked_at": "2026-11-30T03:42:59+07:00",
       "status": "AKUR draft created; SEO map updated; two WebP payloads staged; decode workflow pending; no publish"
+    },
+    {
+      "key": "2026-11-30-webp-workflow-non-fast-forward-recovery",
+      "checked_at": "2026-11-30T03:49:49+07:00",
+      "status": "decode/normalize/tests/build success; image push failed non-fast-forward; complete payload repaired; retry pending"
     }
   ],
   "live_verification": {
@@ -832,9 +855,9 @@
       "seo_title": "AKUR Ekspor: Syarat, Plafon Rp500 Juta–Rp2 Miliar",
       "meta_description": "Program AKUR Berorientasi Ekspor menawarkan pembiayaan Rp500 juta–Rp2 miliar bagi UKM alumni KUR. Cek syarat, agunan, tenor, dan cara daftar.",
       "canonical": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 1,
-      "internal_links": 3,
+      "internal_links": 4,
       "source_url": "https://smesta.umkm.go.id/service/calendar-event/sudah-lunas-kur-saatnya-usahamu-tembus-pasar-ekspor",
       "source_published_at": null,
       "program_period": "2026-11-21/2027-03-31",
@@ -849,16 +872,40 @@
         "Batch 1 sampai 31 Maret 2027"
       ],
       "automated_quality_gate": "pending build/test; draft remains inactive",
-      "publication_gate": "blocked: final WebP decode/deploy and editorial review not yet complete"
+      "publication_gate": "blocked: image commit/deploy retry and final editorial review pending",
+      "body_words": 803,
+      "substantive_blocks": 18,
+      "summary_chars": 151,
+      "publishable": false
     }
   ],
   "cms_status_snapshot": {
-    "checked_at": "2026-11-30T03:42:59+07:00",
+    "checked_at": "2026-11-30T03:49:49+07:00",
     "total_articles": 98,
     "published_active": 80,
     "draft_or_inactive": 18,
     "created_today_wib": 2,
     "new_drafts_today_wib": 2,
     "published_new_today_wib": 0
-  }
+  },
+  "image_workflow_attempts": [
+    {
+      "run_id": 46308454283,
+      "result": "partial_success",
+      "steps": {
+        "decode_supplied_webp": "success",
+        "normalize_16_9": "success",
+        "editorial_tests": "success",
+        "production_build": "success",
+        "commit_push": "failure"
+      },
+      "exact_error": "git push rejected: main -> main (fetch first); remote contains work not present in workflow checkout.",
+      "generated_files": [
+        "public-assets/editorial-covers/prosedur-serah-terima-akses-website.webp",
+        "public-assets/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp"
+      ],
+      "remote_commit_status": "not_committed",
+      "retry_required": true
+    }
+  ]
 }
