@@ -85,8 +85,8 @@ export const editorialSeoMap = {
     description: "Hitung biaya produksi, kemasan, dokumen, logistik, Incoterms, kurs, dan margin agar penawaran ekspor per unit lebih terukur."
   },
   "prosedur-serah-terima-akses-website": {
-    title: "Serah Terima Akses Website yang Aman",
-    description: "Checklist serah terima website: domain, hosting, repository, database, backup, MFA, secret, dokumentasi, uji penerimaan, dan pencabutan akses."
+    title: "Checklist Serah Terima Website",
+    description: "Checklist serah terima website: domain .id, registrar, DNS, hosting, repository, database, backup, MFA, hak akses, dan uji pemulihan."
   },
 
   "perbedaan-purchase-order-dan-potensi-transaksi-ekspor": {
