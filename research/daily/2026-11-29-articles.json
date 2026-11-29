@@ -1880,7 +1880,9 @@
         "Reused the completed 15-cluster daily scan and monitored fresh official sources in the 24–72 hour / seven-day window. Added a distinct research-only entry for the 26 November Ditjen PDN Kemendag socialization of Permendag 19/2026 on PMSE; CMS search found no PMSE or Permendag 19/2026 article. No sixth article was created.",
         "Regenerated the existing Perpres 98/2026 non-news analysis cover from the already-generated SME workshop image; cropped and verified a 640x360 WebP with EXIF creator, AI-illustration caption, credit and license provenance. SHA-256 9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c.",
         "Replaced the incomplete staged binary transfer with a direct Git binary blob; updated the Perpres cover-map cache-buster and removed obsolete incomplete binary parts/manifest. No CMS publication status or backend/login/payment setting changed.",
-        "Kept all five 29 November articles as draft/inactive; three news drafts still have no cover because commercial reuse permission for the exact official photos has not been established. Per-post scheduling remains unsupported by the CMS/build path; the 15-minute Pages cron is only a rebuild."
+        "Kept all five 29 November articles as draft/inactive; three news drafts still have no cover because commercial reuse permission for the exact official photos has not been established. Per-post scheduling remains unsupported by the CMS/build path; the 15-minute Pages cron is only a rebuild.",
+        "Artifact inspection caught the first direct-binary upload as truncated: the Pages artifact contained a 7,500-byte unreadable WebP. The draft remained unpublished. The replacement 640x360 WebP was split into four bounded base64 parts; concatenation was read back from GitHub blobs and validated as a 18,148-byte RIFF/WEBP file before decoding.",
+        "Staged four bounded base64 parts and a decoder manifest; no CMS cover URL or article publication status changed."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2028,7 +2030,12 @@
         "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
         "exif_verified": true,
         "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
-        "repository_status": "committing_in_this_run"
+        "repository_status": "binary_parts_staged",
+        "expected_dimensions": "640x360",
+        "expected_bytes": 18148,
+        "expected_sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
+        "direct_blob_transfer": "invalid_truncated_in_artifact",
+        "replacement": "four bounded base64 parts read back and validated; workflow decode pending"
       }
     }
   ],
@@ -2141,6 +2148,13 @@
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T15:27:00+07:00",
+      "action": "Detected truncated direct-binary upload in Pages artifact; replaced with four validated base64 parts and a decoder manifest. No CMS cover URL or publication status changed.",
+      "article_count_unchanged": true,
+      "article_count": 5,
+      "published_today": 0
     }
   ],
   "qa_source_verification": {
@@ -2227,7 +2241,7 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five drafts remain inactive and no article is authorized for publication; three news drafts still lack documented commercial-use permission for their exact event photos; Perpres 98 cover commit and Pages deployment are pending; public DNS/HTTPS remains unverified; human editorial sign-off remains pending."
+    "reason": "Five drafts remain inactive; three news drafts still lack documented commercial-use permission; Perpres 98 cover is staged as validated binary parts and awaits decoder workflow; public DNS/HTTPS and human editorial sign-off remain pending."
   },
   "cover_asset_staging": {
     "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -2244,10 +2258,23 @@
     "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
     "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
     "cover_map_cache_buster": "9f7b7906",
-    "repository_status": "committing_in_this_run",
+    "repository_status": "binary_parts_staged",
     "deployment_verified": false,
     "public_url_verified": false,
-    "publication_status": "draft"
+    "publication_status": "draft",
+    "expected_dimensions": {
+      "width": 640,
+      "height": 360
+    },
+    "expected_bytes": 18148,
+    "expected_sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
+    "direct_blob_transfer": "invalid_truncated_in_artifact",
+    "replacement_parts": 4,
+    "workflow_decode_pending": true,
+    "parts_readback_verified": true,
+    "base64_length": 24200,
+    "decoded_bytes": 18148,
+    "riFF_webp_signature_verified": true
   },
   "news_image_rights": {
     "checked_at": "2026-11-29T13:41:37+07:00",
@@ -2321,10 +2348,12 @@
       "format": "WEBP",
       "width": 640,
       "height": 360,
-      "bytes": 21914,
-      "sha256": "9f7b79065dafe12a06d79869b8a077acd6ad758f5f09e84ae770161b950ccd6c",
+      "bytes": 18148,
+      "sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
       "exif_verified": true,
-      "repository_status": "commit_pending",
+      "repository_status": "binary_parts_staged",
+      "parts_readback_verified": true,
+      "workflow_decode_pending": true,
       "deployment_verified": false
     },
     "publication": "none; all five articles remain drafts"

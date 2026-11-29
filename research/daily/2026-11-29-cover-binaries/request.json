@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "purpose": "decode-supplied-webp-parts-only",
+  "generated_on": "2026-11-29",
+  "assets": [
+    {
+      "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+      "target_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
+      "source_sha256": "ea65e4a5b246b0ce9f1cb1c92042d480baf8e2c635f1fedad3b91607b88812c2",
+      "source_format": "WEBP",
+      "source_dimensions": {
+        "width": 640,
+        "height": 360
+      },
+      "source_bytes": 18148,
+      "caption": "Ilustrasi AI — gambaran umum pelaku UMKM menyiapkan katalog dan pesanan digital; bukan dokumentasi rapat pemerintah atau bisnis tertentu.",
+      "creator": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+      "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia",
+      "license": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026; tidak menggunakan foto pihak ketiga.",
+      "editorial_status": "draft-only; no publication authorization",
+      "binary_parts": [
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part0",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part1",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part2",
+        "perpres-98-2026-umkm-digitalisasi-akses-pasar.webp.part3"
+      ]
+    }
+  ]
+}
