@@ -17,11 +17,19 @@
       "articleType": "guide",
       "source_part": "akur-ekspor-syarat-plafon-cara-daftar.webp.part01",
       "imageBrief": "Ilustrasi AI orisinal: pelaku UKM Indonesia meninjau sampel produk, kemasan ekspor, dokumen penjualan dan rencana pembiayaan di kantor yang terhubung dengan aktivitas logistik."
+    },
+    {
+      "id": "audit-halaman-layanan-seo-lokal",
+      "title": "Cara Mengaudit Halaman Layanan untuk SEO Lokal",
+      "category": "Digitalisasi & Website",
+      "articleType": "guide",
+      "source_part": "audit-halaman-layanan-seo-lokal.webp.part0001",
+      "imageBrief": "Ilustrasi AI orisinal: pemilik usaha dan konsultan web membandingkan halaman layanan pada laptop dan ponsel dengan checklist, tanpa teks atau data yang terbaca."
     }
   ],
   "asset_upload_mode": "pre-generated-webp",
   "note": "Decode all supplied WebP part files in this folder; do not generate replacement images.",
   "retry_attempt": 2,
   "retry_reason": "Previous run passed decode, normalization, tests and build but failed git push because main advanced concurrently. Retry from latest main.",
-  "updated_at": "2026-11-30T03:49:49+07:00"
+  "updated_at": "2026-11-30T06:01:48+07:00"
 }
