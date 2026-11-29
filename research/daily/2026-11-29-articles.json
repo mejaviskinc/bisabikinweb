@@ -1875,7 +1875,7 @@
     {
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
       "automation_run_number": 11,
-      "run_at": "2026-11-29T16:34:00+07:00",
+      "run_at": "2026-11-29T18:26:10+07:00",
       "cms_snapshot": {
         "total": 96,
         "published_active": 80,
@@ -1883,9 +1883,7 @@
         "created_today_wib": 5,
         "all_five_today_status": "draft",
         "all_five_today_is_active": false,
-        "published_today": 0,
-        "pmse_duplicate_count": 0,
-        "perpres_cover_url_updated": true
+        "published_today": 0
       },
       "daily_cap": 5,
       "research_refresh": {
@@ -1911,14 +1909,16 @@
         "image_sha256": "5e219e1cfa50030db7907559bf7bb8f879fbdbe3cef80c8bb805be0f705ddef9"
       },
       "latest_pages_workflow": {
-        "run_id": 46244244543,
-        "conclusion": "success",
-        "build_job": "success",
-        "deploy_job": "success",
-        "artifact_id": 15302679757,
-        "artifact_verified": true,
-        "public_url_verified": false,
-        "note": "Both jobs were rechecked successfully. Custom-domain reachability remains unverified from the current runtime."
+        "run_id": 46258011583,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46258011583",
+        "event": "push",
+        "head_sha": "7616641753330ba209b497e47120f23e62c5957d",
+        "build": "success",
+        "deploy": "success",
+        "artifact_id": 15308756473,
+        "artifact_size_bytes": 21177943,
+        "artifact_digest": "sha256:59b4d061894d6b3f7245407dafc51c6dac73aeb479b7a1151e0c21fe8379bf75",
+        "checked_at": "2026-11-29T18:26:10+07:00"
       },
       "generated_cover_candidate": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2146,10 +2146,79 @@
       ],
       "seo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
       "deployment_verified": true,
-      "public_domain_verified": "partial"
+      "public_domain_verified": "partial",
+      "heading_order_remediation": {
+        "checked_at": "2026-11-29T18:26:10+07:00",
+        "baseline_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+        "baseline_heading_order_skip_count": 39,
+        "diagnosis": "Semantic H3 elements were being emitted inside non-interactive website mock previews, and card/step headings were H3 despite being the first section-level headings after the page H1.",
+        "changes": [
+          "Converted the eight IndustrySitePreview mock hero titles from semantic H3 elements to styled non-heading divs; these are decorative website previews, not headings in the BisaBikinWeb page outline.",
+          "Corrected section-level card and step headings on article/news indexes, service cards, portfolio cards, website-store steps, and pricing cards to H2 while preserving typography through matching CSS selectors.",
+          "Added heading-order regression checks for /jasa/, /portfolio/, /artikel/, /berita/, all 60 /desain/ pages, eight /beli-website/ category routes, /beli-website/, and /harga-website/."
+        ],
+        "files_changed": [
+          "static-source/components/IndustrySitePreview.tsx",
+          "static-source/components/industry-site-preview.css",
+          "static-source/features/Studio.tsx",
+          "static-source/styles.css",
+          "static-source/features/WebsiteStore.tsx",
+          "static-source/features/website-store.css",
+          "tests/seo-output.test.mjs",
+          "tests/website-demos-output.test.mjs"
+        ],
+        "commit_sha": "7616641753330ba209b497e47120f23e62c5957d",
+        "regression_tests": "npm test, npm run build, npm run test:output all passed in the GitHub Pages build workflow.",
+        "pages_workflow_run_id": 46258011583,
+        "pages_workflow_status": "success",
+        "pages_artifact_id": 15308756473,
+        "pages_artifact_size_bytes": 21177943,
+        "post_deploy_audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
+        "post_deploy_audit_status": "completed",
+        "post_deploy_sample": {
+          "pages_crawled": 50,
+          "pages_total": 50,
+          "http_200": 50,
+          "missing_titles": 0,
+          "missing_meta_descriptions": 0,
+          "missing_h1": 0,
+          "images_missing_alt": 0,
+          "heading_order_skip": 0,
+          "remaining_warning": "crawl-page-limit: 572 discovered URLs were outside this 50-page audit budget"
+        }
+      },
+      "seo_audit": {
+        "checked_at": "2026-11-29T18:26:10+07:00",
+        "audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
+        "pages_crawled": 50,
+        "pages_total": 50,
+        "crawl_complete_for_budget": true,
+        "homepage_http_status": 200,
+        "all_crawled_pages_http_200": true,
+        "issue_counts": {
+          "critical": 0,
+          "warning": 1,
+          "info": 0
+        },
+        "issues": [
+          {
+            "type": "crawl-page-limit",
+            "severity": "warning",
+            "count": 1,
+            "urls_not_crawled": 572
+          }
+        ],
+        "images_missing_alt": 0,
+        "missing_titles": 0,
+        "missing_meta_descriptions": 0,
+        "missing_h1": 0,
+        "broken_internal_links": 0,
+        "heading_order_skip": 0,
+        "note": "After heading remediation, the independent OpenSEO crawler received HTTP 200 for all 50 sampled pages. All sampled pages had titles, meta descriptions, one H1, and image alt text. No heading-order issues remain in this sample. 572 discovered URLs were not crawled because the audit budget was 50; no Lighthouse run was requested."
+      }
     }
   ],
-  "last_updated_at": "2026-11-29T17:33:24+07:00",
+  "last_updated_at": "2026-11-29T18:26:10+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -2282,9 +2351,9 @@
       "published_today": 0
     },
     {
-      "at": "2026-11-29T17:33:24+07:00",
+      "at": "2026-11-29T18:26:10+07:00",
       "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-      "action": "Reused the completed 15-cluster scan; added one distinct Barantin research-only update on 1,041 Australian dairy cattle arriving in Probolinggo and a 14-day quarantine; verified no CMS duplicate and kept the five-article cap. Rechecked the BI SEKI ZIP attachment and recorded the unsupported application/x-zip-compressed reader response. Ran a fresh 50-page OpenSEO crawl: homepage and all sampled pages returned HTTP 200; no missing title/meta/H1, broken links, or missing image alt were reported; 39 informational heading-order skips and one crawl-limit warning remain. Verified the latest scheduled Pages build/deploy succeeded. GSC has no connected accounts; no publication or backend/login/payment changes.",
+      "action": "Diagnosed and fixed the 39 informational heading-order skips in shared editorial, portfolio, service, website-catalogue, pricing, and demo-preview components. Added regression checks covering core index pages, all 60 design pages, eight catalogue categories, and pricing. Commit 7616641753330ba209b497e47120f23e62c5957d passed npm test, build, and output tests; Pages run 46258011583 deployed successfully. Fresh OpenSEO audit 8de77507-7657-42a6-9062-99cfe0d03c09 crawled 50 pages: 50 HTTP 200, zero missing title/meta/H1/alt, and zero heading-order skips. Only remaining warning is the 50-page crawl budget (572 discovered URLs not crawled). Five daily articles remain drafts; no publication or backend/login/payment change.",
       "article_count_unchanged": true,
       "article_count": 5,
       "published_today": 0
@@ -2353,7 +2422,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T17:33:24+07:00",
+  "updated_at": "2026-11-29T18:26:10+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
@@ -2447,7 +2516,7 @@
   },
   "last_execution": {
     "idempotency_key": "bisabikinweb-editorial-2026-11-29-automation-run-11",
-    "executed_at": "2026-11-29T17:33:24+07:00",
+    "executed_at": "2026-11-29T18:26:10+07:00",
     "cms_readback": {
       "total": 96,
       "published_active": 80,
@@ -2490,27 +2559,25 @@
       }
     },
     "pages_workflow": {
-      "run_id": 46249839256,
-      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46249839256",
-      "event": "schedule",
-      "head_sha": "14bb4f140e9fc947ac9f71fb29ce36bf2cc1d4b8",
+      "run_id": 46258011583,
+      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46258011583",
+      "event": "push",
+      "head_sha": "7616641753330ba209b497e47120f23e62c5957d",
       "build": "success",
       "deploy": "success",
-      "artifact_id": 15306055018,
-      "artifact_size_bytes": 21182480,
-      "completed_at": "2026-11-29T09:57:23Z",
-      "checked_at": "2026-11-29T17:33:24+07:00",
-      "note": "Scheduled GitHub Pages build/deploy after the latest archive commit completed successfully; artifact metadata verified, but this run's artifact binary was not downloaded for a second image hash inspection."
+      "artifact_id": 15308756473,
+      "artifact_size_bytes": 21177943,
+      "artifact_digest": "sha256:59b4d061894d6b3f7245407dafc51c6dac73aeb479b7a1151e0c21fe8379bf75",
+      "checked_at": "2026-11-29T18:26:10+07:00"
     },
     "public_url_verification": {
       "status": "partial_verified",
-      "checked_at": "2026-11-29T17:33:24+07:00",
-      "openseo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "checked_at": "2026-11-29T18:26:10+07:00",
+      "openseo_audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
       "homepage_http_status": 200,
       "crawled_pages_http_200": 50,
-      "note": "OpenSEO's independent crawler accessed the custom domain and received HTTP 200 for all 50 sampled pages. Direct open from this chat's web/runtime resolver still failed to resolve the domain, so this is a resolver-specific discrepancy rather than evidence that the public site is down.",
-      "image_url_status": "not_independently_fetched_in_this_run",
-      "gsc_connected_accounts": 0
+      "title_meta_h1_and_alt_checks": "passed on all 50 sampled pages",
+      "limitation": "This confirms the independent OpenSEO crawler can access the custom domain. It does not independently verify every URL in the 622-URL discovery set or every cover image binary."
     },
     "scheduling": {
       "per_post_supported": false,
@@ -2518,8 +2585,8 @@
     },
     "publication": "none; all five articles remain drafts",
     "seo_audit": {
-      "checked_at": "2026-11-29T17:33:24+07:00",
-      "audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "checked_at": "2026-11-29T18:26:10+07:00",
+      "audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
       "pages_crawled": 50,
       "pages_total": 50,
       "crawl_complete_for_budget": true,
@@ -2528,7 +2595,7 @@
       "issue_counts": {
         "critical": 0,
         "warning": 1,
-        "info": 39
+        "info": 0
       },
       "issues": [
         {
@@ -2536,11 +2603,6 @@
           "severity": "warning",
           "count": 1,
           "urls_not_crawled": 572
-        },
-        {
-          "type": "heading-order-skip",
-          "severity": "info",
-          "count": 39
         }
       ],
       "images_missing_alt": 0,
@@ -2548,7 +2610,48 @@
       "missing_meta_descriptions": 0,
       "missing_h1": 0,
       "broken_internal_links": 0,
-      "note": "Crawl dibatasi 50 URL; tidak mewakili seluruh 622 URL yang ditemukan. Tidak menjalankan Lighthouse."
+      "heading_order_skip": 0,
+      "note": "After heading remediation, the independent OpenSEO crawler received HTTP 200 for all 50 sampled pages. All sampled pages had titles, meta descriptions, one H1, and image alt text. No heading-order issues remain in this sample. 572 discovered URLs were not crawled because the audit budget was 50; no Lighthouse run was requested."
+    },
+    "heading_order_remediation": {
+      "checked_at": "2026-11-29T18:26:10+07:00",
+      "baseline_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+      "baseline_heading_order_skip_count": 39,
+      "diagnosis": "Semantic H3 elements were being emitted inside non-interactive website mock previews, and card/step headings were H3 despite being the first section-level headings after the page H1.",
+      "changes": [
+        "Converted the eight IndustrySitePreview mock hero titles from semantic H3 elements to styled non-heading divs; these are decorative website previews, not headings in the BisaBikinWeb page outline.",
+        "Corrected section-level card and step headings on article/news indexes, service cards, portfolio cards, website-store steps, and pricing cards to H2 while preserving typography through matching CSS selectors.",
+        "Added heading-order regression checks for /jasa/, /portfolio/, /artikel/, /berita/, all 60 /desain/ pages, eight /beli-website/ category routes, /beli-website/, and /harga-website/."
+      ],
+      "files_changed": [
+        "static-source/components/IndustrySitePreview.tsx",
+        "static-source/components/industry-site-preview.css",
+        "static-source/features/Studio.tsx",
+        "static-source/styles.css",
+        "static-source/features/WebsiteStore.tsx",
+        "static-source/features/website-store.css",
+        "tests/seo-output.test.mjs",
+        "tests/website-demos-output.test.mjs"
+      ],
+      "commit_sha": "7616641753330ba209b497e47120f23e62c5957d",
+      "regression_tests": "npm test, npm run build, npm run test:output all passed in the GitHub Pages build workflow.",
+      "pages_workflow_run_id": 46258011583,
+      "pages_workflow_status": "success",
+      "pages_artifact_id": 15308756473,
+      "pages_artifact_size_bytes": 21177943,
+      "post_deploy_audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
+      "post_deploy_audit_status": "completed",
+      "post_deploy_sample": {
+        "pages_crawled": 50,
+        "pages_total": 50,
+        "http_200": 50,
+        "missing_titles": 0,
+        "missing_meta_descriptions": 0,
+        "missing_h1": 0,
+        "images_missing_alt": 0,
+        "heading_order_skip": 0,
+        "remaining_warning": "crawl-page-limit: 572 discovered URLs were outside this 50-page audit budget"
+      }
     }
   },
   "perpres_cover_candidate": {
@@ -2570,29 +2673,27 @@
     "public_url_verified": false
   },
   "latest_pages_workflow": {
-    "run_id": 46249839256,
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46249839256",
-    "event": "schedule",
-    "head_sha": "14bb4f140e9fc947ac9f71fb29ce36bf2cc1d4b8",
+    "run_id": 46258011583,
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46258011583",
+    "event": "push",
+    "head_sha": "7616641753330ba209b497e47120f23e62c5957d",
     "build": "success",
     "deploy": "success",
-    "artifact_id": 15306055018,
-    "artifact_size_bytes": 21182480,
-    "completed_at": "2026-11-29T09:57:23Z",
-    "checked_at": "2026-11-29T17:33:24+07:00",
-    "note": "Scheduled GitHub Pages build/deploy after the latest archive commit completed successfully; artifact metadata verified, but this run's artifact binary was not downloaded for a second image hash inspection."
+    "artifact_id": 15308756473,
+    "artifact_size_bytes": 21177943,
+    "artifact_digest": "sha256:59b4d061894d6b3f7245407dafc51c6dac73aeb479b7a1151e0c21fe8379bf75",
+    "checked_at": "2026-11-29T18:26:10+07:00"
   },
-  "last_checkpoint_at": "2026-11-29T17:33:24+07:00",
-  "last_resumed_at": "2026-11-29T17:33:24+07:00",
+  "last_checkpoint_at": "2026-11-29T18:26:10+07:00",
+  "last_resumed_at": "2026-11-29T18:26:10+07:00",
   "public_url_verification": {
     "status": "partial_verified",
-    "checked_at": "2026-11-29T17:33:24+07:00",
-    "openseo_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+    "checked_at": "2026-11-29T18:26:10+07:00",
+    "openseo_audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
     "homepage_http_status": 200,
     "crawled_pages_http_200": 50,
-    "note": "OpenSEO's independent crawler accessed the custom domain and received HTTP 200 for all 50 sampled pages. Direct open from this chat's web/runtime resolver still failed to resolve the domain, so this is a resolver-specific discrepancy rather than evidence that the public site is down.",
-    "image_url_status": "not_independently_fetched_in_this_run",
-    "gsc_connected_accounts": 0
+    "title_meta_h1_and_alt_checks": "passed on all 50 sampled pages",
+    "limitation": "This confirms the independent OpenSEO crawler can access the custom domain. It does not independently verify every URL in the 622-URL discovery set or every cover image binary."
   },
   "fresh_official_source_checks": [
     {
@@ -2605,8 +2706,8 @@
     }
   ],
   "latest_seo_audit": {
-    "checked_at": "2026-11-29T17:33:24+07:00",
-    "audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+    "checked_at": "2026-11-29T18:26:10+07:00",
+    "audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
     "pages_crawled": 50,
     "pages_total": 50,
     "crawl_complete_for_budget": true,
@@ -2615,7 +2716,7 @@
     "issue_counts": {
       "critical": 0,
       "warning": 1,
-      "info": 39
+      "info": 0
     },
     "issues": [
       {
@@ -2623,11 +2724,6 @@
         "severity": "warning",
         "count": 1,
         "urls_not_crawled": 572
-      },
-      {
-        "type": "heading-order-skip",
-        "severity": "info",
-        "count": 39
       }
     ],
     "images_missing_alt": 0,
@@ -2635,6 +2731,54 @@
     "missing_meta_descriptions": 0,
     "missing_h1": 0,
     "broken_internal_links": 0,
-    "note": "Crawl dibatasi 50 URL; tidak mewakili seluruh 622 URL yang ditemukan. Tidak menjalankan Lighthouse."
-  }
+    "heading_order_skip": 0,
+    "note": "After heading remediation, the independent OpenSEO crawler received HTTP 200 for all 50 sampled pages. All sampled pages had titles, meta descriptions, one H1, and image alt text. No heading-order issues remain in this sample. 572 discovered URLs were not crawled because the audit budget was 50; no Lighthouse run was requested."
+  },
+  "heading_order_remediation": {
+    "checked_at": "2026-11-29T18:26:10+07:00",
+    "baseline_audit_id": "364ad254-e500-4010-aeec-bbb2a3de6c9a",
+    "baseline_heading_order_skip_count": 39,
+    "diagnosis": "Semantic H3 elements were being emitted inside non-interactive website mock previews, and card/step headings were H3 despite being the first section-level headings after the page H1.",
+    "changes": [
+      "Converted the eight IndustrySitePreview mock hero titles from semantic H3 elements to styled non-heading divs; these are decorative website previews, not headings in the BisaBikinWeb page outline.",
+      "Corrected section-level card and step headings on article/news indexes, service cards, portfolio cards, website-store steps, and pricing cards to H2 while preserving typography through matching CSS selectors.",
+      "Added heading-order regression checks for /jasa/, /portfolio/, /artikel/, /berita/, all 60 /desain/ pages, eight /beli-website/ category routes, /beli-website/, and /harga-website/."
+    ],
+    "files_changed": [
+      "static-source/components/IndustrySitePreview.tsx",
+      "static-source/components/industry-site-preview.css",
+      "static-source/features/Studio.tsx",
+      "static-source/styles.css",
+      "static-source/features/WebsiteStore.tsx",
+      "static-source/features/website-store.css",
+      "tests/seo-output.test.mjs",
+      "tests/website-demos-output.test.mjs"
+    ],
+    "commit_sha": "7616641753330ba209b497e47120f23e62c5957d",
+    "regression_tests": "npm test, npm run build, npm run test:output all passed in the GitHub Pages build workflow.",
+    "pages_workflow_run_id": 46258011583,
+    "pages_workflow_status": "success",
+    "pages_artifact_id": 15308756473,
+    "pages_artifact_size_bytes": 21177943,
+    "post_deploy_audit_id": "8de77507-7657-42a6-9062-99cfe0d03c09",
+    "post_deploy_audit_status": "completed",
+    "post_deploy_sample": {
+      "pages_crawled": 50,
+      "pages_total": 50,
+      "http_200": 50,
+      "missing_titles": 0,
+      "missing_meta_descriptions": 0,
+      "missing_h1": 0,
+      "images_missing_alt": 0,
+      "heading_order_skip": 0,
+      "remaining_warning": "crawl-page-limit: 572 discovered URLs were outside this 50-page audit budget"
+    }
+  },
+  "run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
+  "timestamp": "2026-11-29T18:26:10+07:00",
+  "new_articles_inserted": 0,
+  "publication_count": 0,
+  "research_reused": true,
+  "deployment_verified": true,
+  "public_domain_verified": "partial"
 }
