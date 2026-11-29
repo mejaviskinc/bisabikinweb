@@ -451,19 +451,23 @@
       "publication_status": "draft"
     },
     "prosedur-serah-terima-akses-website": {
-      "status": "generated_local_preview_not_committed",
-      "cover_image_url": "",
+      "status": "supplied_webp_pending_workflow_decode",
+      "cover_image_url": "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp",
       "format": "WebP",
-      "width": 800,
-      "height": 450,
-      "bytes": 22758,
-      "caption": "Ilustrasi AI",
-      "license_note": "Original AI-generated editorial illustration for non-news educational draft.",
-      "workflow_run_id": 46295669350,
-      "workflow_status": "success",
-      "generation_step": "skipped",
+      "width": 640,
+      "height": 360,
+      "bytes": 17918,
+      "caption": "Ilustrasi AI — gambaran umum proses serah terima aset digital, bukan dokumentasi proyek tertentu.",
+      "alt": "Dua orang meninjau daftar serah terima akses website di kantor dengan laptop dan dokumen.",
+      "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
+      "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
+      "metadata_verified": true,
+      "source_file": "prosedur-serah-terima-akses-website.webp",
+      "source_path": "research/daily/2026-11-30-cover-binaries/prosedur-serah-terima-akses-website.webp.part01",
+      "repository_commit_status": "base64_part_committed; final_webp_pending_workflow",
+      "cms_cover_image_url_updated": false,
       "publication_status": "draft",
-      "reason": "Workflow image-generation step was skipped; local preview is verified but has not been uploaded to the repository or CMS."
+      "reason": "WebP 16:9 dengan EXIF asal-usul telah diverifikasi secara lokal. Workflow perlu mendekode dan meng-commit file final sebelum URL publik dapat diperiksa."
     }
   },
   "ci": {
@@ -568,10 +572,20 @@
         "Memastikan tidak ada artikel baru atau publikasi tambahan pada putaran ini; batas harian tetap satu artikel baru."
       ],
       "publication_count": 0
+    },
+    {
+      "run_id": "2026-11-30-cover-upload-followup",
+      "actions": [
+        "Mengambil kembali draft CMS prosedur-serah-terima-akses-website dan memverifikasi status draft/inactive; tidak mengubah status publikasi.",
+        "Membuat ulang cover AI orisinal nonberita 640x360 WebP, memverifikasi rasio 16:9, ukuran file, format, dan EXIF asal-usul.",
+        "Menambahkan pemetaan cover ke editorial-cover-map.mjs dan mengirim file WebP sebagai part base64 untuk didekode oleh workflow repository.",
+        "Memperbarui arsip idempoten; menunggu workflow decode/build/commit dan verifikasi URL live sebelum metadata CMS diubah."
+      ],
+      "publication_count": 0
     }
   ],
-  "last_updated_at": "2026-11-30T01:28:08+07:00",
-  "last_checkpoint_at": "2026-11-30T01:28:08+07:00",
+  "last_updated_at": "2026-11-30T01:54:00+07:00",
+  "last_checkpoint_at": "2026-11-30T01:54:00+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -599,6 +613,14 @@
         "format": "WEBP"
       },
       "publication_status": "draft"
+    },
+    {
+      "at": "2026-11-30T01:54:00+07:00",
+      "action": "stage_verified_webp_cover_and_cover_map_for_workflow_decode",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "asset_id": "prosedur-serah-terima-akses-website",
+      "bytes": 17918,
+      "dimensions": "640x360"
     }
   ],
   "public_url_verification": {
@@ -689,14 +711,14 @@
       "image_file": "prosedur-serah-terima-akses-website.webp",
       "image_type": "Ilustrasi AI orisinal untuk artikel nonberita",
       "format": "WebP",
-      "dimensions": "1024x576",
+      "dimensions": "640x360",
       "aspect_ratio": "16:9",
-      "file_bytes": 39134,
+      "file_bytes": 17918,
       "metadata_verified": true,
-      "repository_commit_status": "pending",
+      "repository_commit_status": "base64_part_committed; final_webp_pending_workflow",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft",
-      "blocker": "File tersedia sebagai lampiran lokal, tetapi belum berada di public-assets/editorial-covers dan belum memiliki URL publik. CMS tidak diubah; artikel tetap draft."
+      "blocker": "Menunggu workflow decode, commit final WebP, deploy GitHub Pages, dan verifikasi URL publik."
     }
   ],
   "run_updates": [
@@ -704,6 +726,11 @@
       "key": "2026-11-30-media-audit-cover-followup",
       "checked_at": "2026-11-30T02:40:07+07:00",
       "status": "research_archive_committed; media_audit_done; cover_generated_local_pending_repo_upload; no_publish; live_verification_blocked"
+    },
+    {
+      "key": "2026-11-30-cover-upload-followup",
+      "checked_at": "2026-11-30T01:54:00+07:00",
+      "status": "webp_base64_part_committed; cover_map_updated; workflow_decode_pending; cms_unchanged; no_publish"
     }
   ],
   "live_verification": {
