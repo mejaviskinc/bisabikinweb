@@ -108,4 +108,10 @@ export const editorialSeoMap = {
     description: "Program AKUR Berorientasi Ekspor menawarkan pembiayaan Rp500 juta–Rp2 miliar bagi UKM alumni KUR. Cek syarat, agunan, tenor, dan cara daftar."
   },
 
+  // 30 November 2026: verified Jateng fisheries production and offtaker news draft.
+  "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026": {
+    title: "Perikanan Jateng 1,2 Juta Ton, KKP Siap Serap",
+    description: "Produksi perikanan Jawa Tengah mencapai 1,2 juta ton pada 2025. KKP menyatakan siap menjadi offtaker; simak rincian dan kesiapan pasok."
+  },
+
 };
