@@ -20,7 +20,8 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(result["today"],6)
         self.assertEqual(result["remaining_target"],0)
         self.assertEqual(result["unknown_timestamp"],1)
-        self.assertFalse(result["enforced"])
+        self.assertTrue(result["enforced"])
+        self.assertEqual(result["cap_scope"],"shared live_publish attempts only; exact time/content mix remains advisory")
     def test_missing_is_not_zero(self):
         self.assertIsNone(numeric_metric({"unavailable":"HTTP_400"},"views"))
         self.assertEqual(numeric_metric({"data":[{"name":"views","values":[{"value":0}]}]},"views"),0)
