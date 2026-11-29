@@ -19,7 +19,8 @@ assert.ok(home.includes(root), 'Official website URL missing');
 assert.ok(about.includes('Website resmi BisaBikinWeb'), 'About page must identify official domain');
 assert.ok(about.includes('bukan klaim cabang fisik'), 'Avoid misleading physical branch claims');
 assert.ok(robots.includes('Sitemap: '+root+'/sitemap.xml'), 'robots.txt must expose the sitemap');
-assert.ok(!robots.includes('Disallow: /'), 'Public pages must remain crawlable');
+assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots), 'Public pages must remain crawlable');
+assert.ok(robots.includes('User-agent: *\\nAllow: /'), 'Wildcard search crawlers must be allowed');
 
 for(const slug of guides){
   const url=root+'/artikel/'+slug+'/';
