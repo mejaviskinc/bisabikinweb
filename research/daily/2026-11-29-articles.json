@@ -1817,7 +1817,8 @@
         "GitHub cover decode workflow committed the Perpres 98 WebP asset to public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp (asset commit 323ab440db2bb8442e112291813f194cbd551d0d). The normalized file was re-read from GitHub: RIFF/WEBP, 512x288, 25,654 bytes, SHA-256 6267cb51ceaf93844761479b5f3e54bb8f3f907445b8f2b35c3113c0ad0c949e; EXIF chunk contains AI caption, creator, credit and license text.",
         "Updated static-source/lib/editorial-cover-map.mjs to use cache-buster v=6267cb51 (commit a478e2b8b2e61d1bec593936f610de7927782c53).",
         "Updated and read back the Perpres 98 draft CMS cover URL and image metadata. The record remains status=draft, is_active=false, editorial_checked_at=null; no publication was performed.",
-        "Re-queried CMS counts: bbweb_articles=96, published-active=80, draft/inactive=16, five created on 29 November WIB, zero published today. Legacy articles and gn_articles tables remain empty."
+        "Re-queried CMS counts: bbweb_articles=96, published-active=80, draft/inactive=16, five created on 29 November WIB, zero published today. Legacy articles and gn_articles tables remain empty.",
+        "Checked the three exact official news pages and image links against MEDIA-IMAGE-POLICY.md. Kemendag and KKP pages display copyright notices; Barantin page states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Rejected unrelated/old image candidates (Campuspreneur UNS April 2026, Katapiang 2025 ANTARA, generic quarantine facility) and kept the three news drafts without images."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1911,6 +1912,48 @@
         "deployment_verified": false,
         "public_url_verified": false,
         "publication_status": "draft"
+      },
+      "news_image_rights": {
+        "checked_at": "2026-11-29T13:41:37+07:00",
+        "policy": "MEDIA-IMAGE-POLICY.md requires explicit reuse permission for commercial-site use; attribution alone is not permission.",
+        "candidates": [
+          {
+            "article": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+            "source": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+            "image_url": "https://www.kemendag.go.id/albums/9JodqAc6m2gnA8qk4N1XhtI9ZDoG5aH98b8bTERe.jpg",
+            "finding": "Exact official page includes an image link and a 2026 copyright footer, but no explicit commercial reuse license or permission statement was found. Image download timed out during inspection; not copied.",
+            "decision": "reject_pending_permission"
+          },
+          {
+            "article": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+            "source": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+            "image_url": "https://www.kkp.go.id/storage/Berita/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.jpg",
+            "finding": "Exact official KKP page has a relevant photo but states © Copyright 2026 KKP; no explicit reuse license for commercial sites was found.",
+            "decision": "reject_pending_permission"
+          },
+          {
+            "article": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+            "source": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+            "image_url": "https://karantinaindonesia.go.id/repository/main-web/articles/01M8DB6XS3MSFNT4TKMRKRZK15.jpg",
+            "finding": "Exact official page contains an image collage/infographic showing the inspection and a footer stating Hak Cipta Dilindungi; no explicit commercial reuse license was found.",
+            "decision": "reject_pending_permission"
+          }
+        ],
+        "rejected_mismatches": [
+          {
+            "image": "https://www.kemendag.go.id/albums/527p8gmCJDVhkBRwbt2oqdkYa0sKJtptB867pVzl.jpg",
+            "reason": "Campuspreneur at Universitas Sebelas Maret on 1–2 April 2026, not the UI cooperation announced 27 November 2026."
+          },
+          {
+            "image": "https://cdn.antaranews.com/cache/1200x800/2025/11/13/IMG_7431.jpg.webp",
+            "reason": "Katapiang KNMP documentation from 2025, not the specific 27 November 2026 service-center announcement; third-party agency rights not cleared."
+          },
+          {
+            "image": "https://karantinaindonesia.go.id/_next/image?q=75&url=https%3A%2F%2Fkarantinaindonesia.go.id%2Frepository%2Fmain-web%2Fslides%2F01KHWDC18E1HBC1NHB7MB2NEWH.jpeg&w=3840",
+            "reason": "Generic fish quarantine facility inspection, not the 23 November Semarang shipment described in the article."
+          }
+        ],
+        "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
       }
     }
   ],
@@ -2011,6 +2054,11 @@
       "action": "Perpres 98 WebP committed, SHA-verified, EXIF metadata verified, cover map cache-buster updated, and draft CMS cover metadata updated; waiting for Pages deployment/public URL verification.",
       "article_count_unchanged": true,
       "published_today": 0
+    },
+    {
+      "at": "2026-11-29T13:41:37+07:00",
+      "action": "Checked the three exact official news pages and image links against MEDIA-IMAGE-POLICY.md. Kemendag and KKP pages display copyright notices; Barantin page states Hak Cipta Dilindungi. No explicit commercial reuse permission was found. Rejected unrelated/old image candidates (Campuspreneur UNS April 2026, Katapiang 2025 ANTARA, generic quarantine facility) and kept the three news drafts without images.",
+      "news_cover_images_cleared": 0
     }
   ],
   "qa_source_verification": {
@@ -2097,7 +2145,7 @@
   },
   "publication_gate": {
     "status": "hold",
-    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; three news drafts still lack verified licensed journalistic photos; Perpres 98 cover is committed and metadata verified but Pages deployment/public URL verification is pending; public domain URL/DNS cannot be verified from this runtime; human editorial sign-off remains pending."
+    "reason": "Five daily drafts remain inactive and editorial_checked_at is null; no licensed commercial-use photo has been cleared for the three news drafts; Perpres 98 cover is committed and metadata verified but Pages deployment/public URL verification is pending; public domain URL/DNS cannot be verified from this runtime; human editorial sign-off remains pending."
   },
   "cover_asset_staging": {
     "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
@@ -2115,5 +2163,47 @@
     "deployment_verified": false,
     "public_url_verified": false,
     "publication_status": "draft"
+  },
+  "news_image_rights": {
+    "checked_at": "2026-11-29T13:41:37+07:00",
+    "policy": "MEDIA-IMAGE-POLICY.md requires explicit reuse permission for commercial-site use; attribution alone is not permission.",
+    "candidates": [
+      {
+        "article": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "source": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+        "image_url": "https://www.kemendag.go.id/albums/9JodqAc6m2gnA8qk4N1XhtI9ZDoG5aH98b8bTERe.jpg",
+        "finding": "Exact official page includes an image link and a 2026 copyright footer, but no explicit commercial reuse license or permission statement was found. Image download timed out during inspection; not copied.",
+        "decision": "reject_pending_permission"
+      },
+      {
+        "article": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "source": "https://www.kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+        "image_url": "https://www.kkp.go.id/storage/Berita/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.jpg",
+        "finding": "Exact official KKP page has a relevant photo but states © Copyright 2026 KKP; no explicit reuse license for commercial sites was found.",
+        "decision": "reject_pending_permission"
+      },
+      {
+        "article": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "source": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+        "image_url": "https://karantinaindonesia.go.id/repository/main-web/articles/01M8DB6XS3MSFNT4TKMRKRZK15.jpg",
+        "finding": "Exact official page contains an image collage/infographic showing the inspection and a footer stating Hak Cipta Dilindungi; no explicit commercial reuse license was found.",
+        "decision": "reject_pending_permission"
+      }
+    ],
+    "rejected_mismatches": [
+      {
+        "image": "https://www.kemendag.go.id/albums/527p8gmCJDVhkBRwbt2oqdkYa0sKJtptB867pVzl.jpg",
+        "reason": "Campuspreneur at Universitas Sebelas Maret on 1–2 April 2026, not the UI cooperation announced 27 November 2026."
+      },
+      {
+        "image": "https://cdn.antaranews.com/cache/1200x800/2025/11/13/IMG_7431.jpg.webp",
+        "reason": "Katapiang KNMP documentation from 2025, not the specific 27 November 2026 service-center announcement; third-party agency rights not cleared."
+      },
+      {
+        "image": "https://karantinaindonesia.go.id/_next/image?q=75&url=https%3A%2F%2Fkarantinaindonesia.go.id%2Frepository%2Fmain-web%2Fslides%2F01KHWDC18E1HBC1NHB7MB2NEWH.jpeg&w=3840",
+        "reason": "Generic fish quarantine facility inspection, not the 23 November Semarang shipment described in the article."
+      }
+    ],
+    "outcome": "No news photo is cleared for reuse on a commercial site in this run. Keep all three news drafts without a cover image until explicit permission or a suitable licensed source is obtained. Do not substitute a generative image because the owner's current instruction requires legal journalistic photos for news."
   }
 }
