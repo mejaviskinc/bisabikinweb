@@ -115,7 +115,8 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'brief-website-sebelum-memilih-vendor',
   'audit-halaman-layanan-seo-lokal',
   'menghitung-biaya-penawaran-ekspor-per-unit',
-  'prosedur-serah-terima-akses-website'
+  'prosedur-serah-terima-akses-website',
+  'perbedaan-purchase-order-dan-potensi-transaksi-ekspor'
  ];
  for(const id of ids)assert.ok(editorialSeoMap[id],id+' needs an SEO override');
  assert.ok(Object.keys(editorialSeoMap).length>=ids.length,'Additional published article title overrides are allowed');
