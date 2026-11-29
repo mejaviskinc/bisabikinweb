@@ -526,11 +526,13 @@
     }
   ],
   "publication_gate": {
-    "all_new_content_is_draft": true,
-    "publication_count": 0,
-    "news_photo_rights": "not cleared",
-    "per_post_scheduling_supported": false,
-    "slots_configured": false
+    "checked_at": "2026-11-30T02:40:07+07:00",
+    "new_content_created_today": 1,
+    "selected_article_ids": [
+      "rasio-kewirausahaan-kur-2026"
+    ],
+    "published_new": 0,
+    "decision": "Tidak memublikasikan draft berita KUR tanpa foto jurnalistik berizin. Tidak memublikasikan draft panduan serah-terima karena cover belum committed dan URL publik belum diverifikasi."
   },
   "no_sensitive_changes": "Tidak ada perubahan backend, login, pembayaran, atau skema database.",
   "new_articles_inserted": 1,
@@ -622,5 +624,86 @@
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
-  "last_run_id": "2026-11-30T01:28:08+07:00-website-handover-cover"
+  "last_run_id": "2026-11-30T01:28:08+07:00-website-handover-cover",
+  "last_checked_at": "2026-11-30T02:40:07+07:00",
+  "channel_audit": {
+    "checked_at": "2026-11-30T02:40:07+07:00",
+    "repository": "mejaviskinc/bisabikinweb-media",
+    "repository_head": "008a0a3ff1f7f5d5be5ce401beb4b568e47b18fb",
+    "source_file": "content/articles.json",
+    "source_file_sha": "49c0a762fdbf8883ae4241954ca1d7321f20d10e",
+    "article_count": 9,
+    "exact_topic_overlap": false,
+    "checked_terms": [
+      "rasio kewirausahaan",
+      "KUR",
+      "kredit usaha rakyat",
+      "Rp292,9 triliun"
+    ],
+    "result": "Tidak ada judul, slug, atau isi yang sama dengan draft rasio kewirausahaan/KUR di kanal MediaWeb."
+  },
+  "additional_source_checks": [
+    {
+      "category": "Peluang Usaha",
+      "source_url": "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+      "publisher": "Kementerian Usaha Mikro, Kecil, dan Menengah",
+      "source_published_at": "2026-11-27",
+      "checked_at": "2026-11-30T02:40:07+07:00",
+      "result": "verified",
+      "note": "Siaran pers menegaskan rasio kewirausahaan 3,30 persen, target 3,20 persen, dan realisasi KUR Rp292,9 triliun hingga 24 November 2026; sesuai draft CMS yang sudah ada."
+    },
+    {
+      "category": "Digitalisasi & Website",
+      "source_url": "https://www.ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
+      "publisher": "Kementerian Koordinator Bidang Perekonomian",
+      "source_published_at": "2026-11-28",
+      "checked_at": "2026-11-30T02:40:07+07:00",
+      "result": "already_in_cms",
+      "note": "Topik koordinasi lima kementerian dan Perpres 98/2026 sudah memiliki draft tersendiri; tidak dibuat ulang."
+    },
+    {
+      "category": "Peluang Usaha / MBG",
+      "source_url": "https://umkm.go.id/berita?section=siaran-pers",
+      "publisher": "Kementerian UMKM",
+      "source_published_at": "2026-11-26",
+      "checked_at": "2026-11-30T02:40:07+07:00",
+      "result": "needs_verification",
+      "note": "Daftar siaran pers menampilkan judul tentang fasilitasi 8.000 UMKM ke rantai pasok MBG, tetapi halaman detail dan rincian primer tidak berhasil diverifikasi; tidak dibuat artikel."
+    },
+    {
+      "category": "Tren & Analisis Pasar",
+      "source_url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
+      "publisher": "Bank Indonesia",
+      "source_published_at": "2026-11-23",
+      "checked_at": "2026-11-30T02:40:07+07:00",
+      "result": "context_only",
+      "note": "Tinjauan Kebijakan Moneter November dipakai sebagai konteks tujuh hari, bukan berita baru pada putaran ini."
+    }
+  ],
+  "existing_draft_asset_work": [
+    {
+      "id": "prosedur-serah-terima-akses-website",
+      "title": "Checklist Serah Terima Akses Website yang Aman",
+      "cms_status": "draft",
+      "image_generated": true,
+      "image_file": "prosedur-serah-terima-akses-website.webp",
+      "image_type": "Ilustrasi AI orisinal untuk artikel nonberita",
+      "format": "WebP",
+      "dimensions": "1024x576",
+      "aspect_ratio": "16:9",
+      "file_bytes": 39134,
+      "metadata_verified": true,
+      "repository_commit_status": "pending",
+      "cms_cover_image_url_updated": false,
+      "publication_status": "draft",
+      "blocker": "File tersedia sebagai lampiran lokal, tetapi belum berada di public-assets/editorial-covers dan belum memiliki URL publik. CMS tidak diubah; artikel tetap draft."
+    }
+  ],
+  "run_updates": [
+    {
+      "key": "2026-11-30-media-audit-cover-followup",
+      "checked_at": "2026-11-30T02:40:07+07:00",
+      "status": "completed_with_asset_upload_blocked"
+    }
+  ]
 }
