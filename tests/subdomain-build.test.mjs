@@ -22,7 +22,7 @@ for (const kind of ['media','shop']) {
         cwd:process.cwd(),env:{...process.env,BBWEB_SITE_DIST:source,BBWEB_OUTPUT_DIST:out},stdio:'pipe'
       });
       const entries=await readdir(out);
-      for(const forbidden of ['admin','seller','auto-artikel','portfolio','CNAME','sitemap.xml'])assert.ok(!entries.includes(forbidden),forbidden);
+      for(const forbidden of ['admin','seller','auto-artikel','portfolio','CNAME'])assert.ok(!entries.includes(forbidden),forbidden);
       for(const needed of ['index.html','_headers','_redirects','assets','subdomain-navigation.js'])assert.ok(entries.includes(needed),needed);
       assert.match(await readFile(join(out,'robots.txt'),'utf8'),/Allow: \//);
       assert.doesNotMatch(await readFile(join(out,'robots.txt'),'utf8'),/Disallow:/);
@@ -52,6 +52,7 @@ for (const kind of ['media','shop']) {
         assert.match(html,/content="index,follow/);
         assert.match(html,/subdomain-navigation.js/);
       }else{
+        assert.ok(!entries.includes('sitemap.xml'));
         for(const needed of ['merch','cart','checkout','track-order','account','_spa.html'])assert.ok(entries.includes(needed));
         for(const forbidden of ['artikel','berita','redaksi'])assert.ok(!entries.includes(forbidden));
         assert.match(await readFile(join(out,'_redirects'),'utf8'),/\/toko\/\*/);
