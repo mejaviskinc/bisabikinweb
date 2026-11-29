@@ -3,7 +3,7 @@
   "timezone": "Asia/Jakarta",
   "idempotency_key": "bisabikinweb-editorial-2026-11-29-run-18",
   "research_status": "complete",
-  "researched_at": "2026-11-29T00:29:22+07:00",
+  "researched_at": "2026-11-29T22:26:43+07:00",
   "research_window_days": 7,
   "target_daily_new_content_max": 5,
   "cms_before": {
@@ -1324,6 +1324,69 @@
       "image_status": "original_AI_WebP_staged_for_repository_decode",
       "publication_status": "draft_only",
       "publish_authorization": false
+    },
+    {
+      "id": "2026-11-29-permendag26-karet-sir-loc",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Permendag 26/2026 memperbarui tata cara ekspor karet alam SIR, termasuk TPP SIR dan Letter of Confirmation",
+      "summary": "Siaran pers Kemendag 13 November 2026 menjelaskan tiga area perubahan Permendag 26/2026: penyempurnaan TPP SIR, pengaturan Letter of Confirmation (LoC) sebagai dokumen pendukung ekspor karet alam ke Tiongkok, serta kejelasan alokasi ekspor untuk barang contoh dan pameran. Metadata hasil pencarian JDIH yang diperiksa menampilkan tanggal pengundangan 29 November, sementara rilis Kemendag telah membahas regulasi ini pada 13 November; tanggal pengundangan dan mulai berlaku perlu dicocokkan dengan Berita Negara sebelum dijadikan klaim berita.",
+      "event_date": "2026-11-12",
+      "source_published_at": "2026-11-13",
+      "researcher": "BisaBikinWeb Indonesia Editorial",
+      "researched_at": "2026-11-29T22:26:43+07:00",
+      "geography": "Indonesia; ekspor karet alam ke Republik Rakyat Tiongkok",
+      "facts": [
+        {
+          "claim": "Kemendag menyosialisasikan Permendag 26/2026 pada 12 November 2026; siaran pers 13 November menyebut perubahan atas Permendag 1/2026 tentang ketentuan karet alam spesifikasi teknis yang akan diekspor.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
+          ]
+        },
+        {
+          "claim": "Perubahan TPP SIR mencakup penggunaan kembali kode yang sudah dimiliki eksportir produsen ketika terjadi perubahan kepemilikan akibat pemisahan perusahaan, serta penyempurnaan mekanisme perpanjangan setelah masa berlaku berakhir.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
+          ]
+        },
+        {
+          "claim": "Permendag 26/2026 mengatur penerbitan Letter of Confirmation sebagai dokumen pendukung ekspor karet alam ke Tiongkok dan memperjelas prosedur terkait melalui sistem INATRADE.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
+          ]
+        },
+        {
+          "claim": "Perubahan juga memperjelas ketentuan jumlah atau alokasi ekspor karet alam untuk keperluan barang contoh dan pameran; siaran pers tidak menyebut angka kuota yang dapat digeneralisasi.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
+          ]
+        },
+        {
+          "claim": "Cuplikan metadata JDIH Kemendag yang ditemukan menampilkan tanggal penetapan 22 Oktober dan pengundangan 29 November 2026, sedangkan rilis Kemendag 13 November sudah menyebut Permendag 26/2026; tanggal pengundangan perlu diverifikasi langsung terhadap Berita Negara.",
+          "source_urls": [
+            "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-26-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-1-tahun-2026-tentang-ketentuan-karet-alam-spesifikasi-teknis-yang-akan-diekspor",
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026",
+          "publisher": "Kementerian Perdagangan Republik Indonesia",
+          "accessed_at": "2026-11-29T22:26:43+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-26-tahun-2026-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-1-tahun-2026-tentang-ketentuan-karet-alam-spesifikasi-teknis-yang-akan-diekspor",
+          "publisher": "JDIH Kementerian Perdagangan Republik Indonesia",
+          "accessed_at": "2026-11-29T22:26:43+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir produsen SIR perlu memeriksa status dan identitas TPP SIR, memastikan apakah LoC berlaku untuk negara tujuan dan jenis pengirimannya, serta mengikuti prosedur INATRADE terbaru. Jangan menganggap ketentuan LoC atau alokasi barang contoh/pameran berlaku sama untuk semua produk karet dan semua tujuan ekspor.",
+      "content_angle": "Riset saja pada 29 November. Lima slot artikel harian sudah terisi; tidak membuat artikel keenam. Jika tanggal dan teks peraturan terkonfirmasi pada Berita Negara, topik dapat dipertimbangkan sebagai panduan kepatuhan ekspor karet.",
+      "keyword_intent": "Permendag 26/2026 ekspor karet alam; Letter of Confirmation SIR Tiongkok; TPP SIR INATRADE",
+      "editorial_status": "needs_verification",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-11-30"
     }
   ],
   "qa": {
@@ -1965,9 +2028,9 @@
       "daily_cap": 5,
       "research_refresh": {
         "clusters_completed_today": 15,
-        "existing_research_entries": 29,
+        "existing_research_entries": 30,
         "new_unique_topics_found": 1,
-        "new_research_only_updates": 0,
+        "new_research_only_updates": 1,
         "new_articles_created": 0,
         "duplicate_checks": [
           "28 Nov Kemenko Perpres 98 release already in existing draft",
@@ -1976,7 +2039,10 @@
           "27 Nov KKP, Barantin fish and Campuspreneur releases already in the five drafts",
           "26 Nov SRG release already in existing draft"
         ],
-        "note": "Daily 15-cluster scan was reused; one additional primary-standard research record was added to improve an existing Furniture & Kayu draft. No sixth article was created."
+        "note": "15-cluster scan reused. Added one distinct research-only regulatory note on Permendag 26/2026; publication date metadata is inconsistent and requires Berita Negara verification. Daily article cap remains full at five.",
+        "research_updates_added": [
+          "2026-11-29-permendag26-karet-sir-loc"
+        ]
       },
       "cover_workflow": {
         "run_id": 46243955722,
@@ -2039,7 +2105,11 @@
         "Rechecked both non-news cover files in the repository and confirmed CMS alt, caption, credit and license fields are populated. The three news drafts still have no cover because exact-event commercial photo reuse rights are not documented.",
         "Audited the CMS quality gate for all 96 records: 37 failed the structural minimum before this edit; expanded the existing draft checklist-pengemasan-furniture-sebelum-pengiriman from a short draft to 887 words with 6 H2 sections, 2 H3 sections, a practical checklist, internal links, and four official sources.",
         "Generated an original non-news furniture-export packaging illustration, converted it to 384x216 WebP, verified format/dimensions/byte size locally, and staged base64 parts for the repository cover workflow.",
-        "Kept the furniture article draft-only; no new article was inserted, no article was published, and no backend/login/payment changes were made."
+        "Kept the furniture article draft-only; no new article was inserted, no article was published, and no backend/login/payment changes were made.",
+        "Reused the completed 15-cluster research scan; no repeat scan or new article was created because the five-content daily cap is already full.",
+        "Added one idempotent research-only record for Permendag 26/2026 on natural-rubber SIR export requirements, TPP SIR and LoC for China.",
+        "Flagged a publication-date discrepancy between JDIH search metadata and the 13 November Kemendag release; the regulation's promulgation/effective date remains unverified pending Berita Negara confirmation.",
+        "Confirmed the five 29 November CMS drafts remain draft/inactive; three news drafts still lack documented commercial photo permissions and the custom-domain cover URLs remain inaccessible to the verification runtime."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2114,9 +2184,17 @@
           "url": "https://ppid.lampungprov.go.id/index.php/detail-post/Kriya-Jemari-2026-Jadi-Panggung-UMKM-Lampung-Perluas-Pasar-dan-Tingkatkan-Nilai-Produk",
           "status": "new_primary_source_research_only",
           "summary": "Kriya Jemari 26–29 Nov; 2025 transactions Rp1.3bn, 2026 only projected to rise; buyer network and MICE strategies."
+        },
+        {
+          "id": "2026-11-29-permendag26-karet-sir-loc",
+          "cluster": "Regulasi & Sertifikasi / Ekspor Karet Alam",
+          "published_at": "2026-11-13",
+          "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/kemendag-perkuat-penerapan-standar-teknis-karet-alam-melalui-permendag-26-tahun-2026",
+          "status": "new_primary_source_research_only_needs_date_verification",
+          "note": "Three changes: TPP SIR, LoC for exports to China, and sample/exhibition allocation. JDIH search metadata shows 29 Nov promulgation while Kemendag release dated 13 Nov already discusses the regulation; verify Berita Negara before stating the effective date."
         }
       ],
-      "last_checkpoint_at": "2026-11-29T13:41:37+07:00",
+      "last_checkpoint_at": "2026-11-29T22:26:43+07:00",
       "cover_asset_staging": {
         "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2144,7 +2222,7 @@
         ],
         "finding": "Exact pages display copyright notices or rights-protected footer; no explicit commercial reuse permission found. No photo copied."
       },
-      "last_resumed_at": "2026-11-29T15:50:01+07:00",
+      "last_resumed_at": "2026-11-29T22:26:43+07:00",
       "perpres_cover_candidate": {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
