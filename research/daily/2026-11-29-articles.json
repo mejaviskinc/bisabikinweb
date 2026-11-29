@@ -2275,6 +2275,13 @@
         "riff_declared_file_bytes": 38146,
         "integrity": "invalid_or_truncated",
         "note": "Part 0 has 7,999 characters (not divisible by four); concatenated payload is 172 bytes shorter than the RIFF-declared file. Do not decode or publish this staged payload."
+      },
+      "transfer_attempt": {
+        "method": "binary-part replacement preflight",
+        "result": "rejected before repository writes",
+        "error": "WebP base64 integrity precheck failed",
+        "repository_mutations_from_attempt": 0,
+        "next_safe_step": "rebuild the payload from the local verified WebP and upload parts with per-part length checks; do not reuse the stale staged parts"
       }
     },
     "build_and_live": {
