@@ -1124,16 +1124,34 @@
     "latest_status": "success",
     "public_domain_verified": false,
     "artifact_verified": true,
-    "checked_at": "2026-11-29T11:26:41+07:00",
+    "checked_at": "2026-11-29T11:42:00+07:00",
     "latest_known_pages_run": "46213269959",
     "new_deployment_this_run": false,
-    "reason": "Only the daily research archive was updated; no website source or published article changed."
+    "reason": "Only the research archive and one inactive CMS draft paragraph changed after the last successful deployment; no public website source or published article changed.",
+    "latest_pages_run": {
+      "id": 46218569996,
+      "conclusion": "success",
+      "head_sha": "d4e1faa35daa66c67ee639505c187d9b256c0df9",
+      "created_at": "2026-11-29T03:03:03Z",
+      "local_time": "2026-11-29T10:03:03+07:00",
+      "build_job": "success",
+      "deploy_job": "success",
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46218569996"
+    },
+    "latest_subdomain_package_run": {
+      "id": 46218570112,
+      "conclusion": "success",
+      "head_sha": "d4e1faa35daa66c67ee639505c187d9b256c0df9",
+      "created_at": "2026-11-29T03:03:03Z",
+      "build_job": "success",
+      "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46218570112"
+    }
   },
   "media_audit": {
     "main_cms_rows": 96,
     "legacy_public_articles_rows": 0,
     "legacy_public_gn_articles_rows": 0,
-    "subdomain_build_workflow_run_id": 46203689480,
+    "subdomain_build_workflow_run_id": 46218570112,
     "subdomain_build_result": "success",
     "media_package_build_step": "success",
     "media_subdomain_probe": "https://media.bisabikinweb.site/ was not accessible from the verification runtime; public DNS/HTTPS verification remains pending.",
@@ -1141,7 +1159,7 @@
     "latest_check_at": "2026-11-29T08:30:26+07:00",
     "public_media_domain_verified": false,
     "note": "Separate legacy tables remain empty; media-domain DNS/HTTPS is unresolved.",
-    "checked_at": "2026-11-29T11:39:30+07:00",
+    "checked_at": "2026-11-29T11:42:00+07:00",
     "tables": {
       "bbweb_articles": 96,
       "articles": 0,
@@ -1525,7 +1543,9 @@
         "Fresh official-source scan did not identify a distinct, non-duplicate topic worth creating as a sixth article. The five-article daily cap remains full; no new CMS record or publication was made.",
         "Editorial copy correction applied to the Campuspreneur draft: the TEI 2026 training details are now explicitly attributed only to businesses selected for the 2026 booth, avoiding an implication that every future Campuspreneur participant automatically receives the same training.",
         "Verified all seven internal article links used by the five drafts against Supabase; all seven target records exist and are status=published, is_active=true. Static editorial-posts.mjs does not contain these slugs because these pages are served from the CMS.",
-        "Rechecked CMS after the copy correction: 96 total, 80 published-active, 16 draft/inactive, five created today WIB, zero published today, and all five today's records still have editorial_checked_at=null. No article was activated or published."
+        "Rechecked CMS after the copy correction: 96 total, 80 published-active, 16 draft/inactive, five created today WIB, zero published today, and all five today's records still have editorial_checked_at=null. No article was activated or published.",
+        "Checked GitHub Actions directly: latest Deploy GitHub Pages run 46218569996 completed successfully at 10:03 WIB on head d4e1faa35daa66c67ee639505c187d9b256c0df9; both build and deploy jobs succeeded. This deployment predates the current archive commit and CMS draft correction, so it is not evidence that those later changes were deployed.",
+        "Checked the latest three-subdomain package workflow 46218570112; its build job succeeded on the same earlier head. This confirms package build only, not public reachability of media.bisabikinweb.site."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -1563,7 +1583,7 @@
       ]
     }
   ],
-  "last_updated_at": "2026-11-29T11:39:30+07:00",
+  "last_updated_at": "2026-11-29T11:42:00+07:00",
   "update_log": [
     {
       "at": "2026-11-29T04:50:45+07:00",
@@ -1623,6 +1643,11 @@
     {
       "at": "2026-11-29T11:39:30+07:00",
       "action": "corrected one source-scope overgeneralization in Campuspreneur draft, verified seven CMS-backed internal links, and reconfirmed daily cap and draft status",
+      "article_count_unchanged": true
+    },
+    {
+      "at": "2026-11-29T11:42:00+07:00",
+      "action": "verified latest GitHub Pages build and deploy jobs succeeded on prior commit; updated deployment evidence without claiming the later draft/archive edits are live",
       "article_count_unchanged": true
     }
   ],
@@ -1689,7 +1714,7 @@
     "editorial_signoff": "pending",
     "editorial_checked_at": "null for all five"
   },
-  "updated_at": "2026-11-29T11:39:30+07:00",
+  "updated_at": "2026-11-29T11:42:00+07:00",
   "current_run_id": "bisabikinweb-editorial-2026-11-29-automation-run-11",
   "latest_editorial_corrections": {
     "checked_at": "2026-11-29T11:39:30+07:00",
