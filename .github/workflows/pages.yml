@@ -31,6 +31,8 @@ on:
       - 'static-source/lib/locality-editorial.mjs'
       - 'static-source/lib/editorial-cover-map.mjs'
       - 'public-assets/editorial-covers/**'
+      # Root verification files such as IndexNow keys must deploy immediately.
+      - 'public-assets/*.txt'
       - 'static-source/lib/published-*.mjs'
       - 'public-assets/berita-covers/**'
       # Showcase/shop changes deploy immediately without waiting for the 15-minute content batch.
