@@ -449,6 +449,21 @@
       "format": "none",
       "reason": "Tidak menggunakan foto ANTARA atau foto pihak lain tanpa izin penggunaan komersial yang dapat dibuktikan; tidak mengganti foto berita dengan AI.",
       "publication_status": "draft"
+    },
+    "prosedur-serah-terima-akses-website": {
+      "status": "generated_local_preview_not_committed",
+      "cover_image_url": "",
+      "format": "WebP",
+      "width": 800,
+      "height": 450,
+      "bytes": 22758,
+      "caption": "Ilustrasi AI",
+      "license_note": "Original AI-generated editorial illustration for non-news educational draft.",
+      "workflow_run_id": 46295669350,
+      "workflow_status": "success",
+      "generation_step": "skipped",
+      "publication_status": "draft",
+      "reason": "Workflow image-generation step was skipped; local preview is verified but has not been uploaded to the repository or CMS."
     }
   },
   "ci": {
@@ -467,7 +482,12 @@
     "media_package_build": "success",
     "shop_package_build": "success",
     "pages_artifact_id": 15321019016,
-    "pages_artifact_bytes": 21279131
+    "pages_artifact_bytes": 21279131,
+    "cover_workflow_run_id": 46295669350,
+    "cover_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46295669350",
+    "cover_workflow_status": "success",
+    "cover_generation_step": "skipped",
+    "cover_generation_commit_created": false
   },
   "deployment": {
     "status": "success",
@@ -535,10 +555,21 @@
         "Post-deploy OpenSEO audit 8b2b9bcb-e0a3-4ac5-a577-082baece210d returned homepage and article index HTTP 200; the new draft URL returned 404 as expected because it is not published; nine other sampled routes returned HTTP 200."
       ],
       "publication_count": 0
+    },
+    {
+      "run_id": "2026-11-30T01:28:08+07:00-website-handover-cover",
+      "actions": [
+        "Membaca ulang CMS, editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md dan arsip harian; riset 15 klaster hari ini digunakan kembali agar tidak mengulang pemindaian.",
+        "Memeriksa draft prosedur-serah-terima-akses-website: 746 kata, belum memiliki cover, sudah memiliki SEO override, dan slug tidak ditemukan dalam editorial-posts.mjs.",
+        "Membuat permintaan cover khusus draft di research/daily/2026-11-30-cover-requests.json; workflow 46295669350 berjalan dan seluruh test serta production build lulus, tetapi langkah generate cover dilewati dan tidak ada image commit.",
+        "Membuat preview ilustrasi AI non-berita 800x450 WebP secara lokal; format, rasio 16:9 dan file berhasil diverifikasi. File belum diunggah ke repository atau CMS sehingga draft tetap tidak aktif.",
+        "Memastikan tidak ada artikel baru atau publikasi tambahan pada putaran ini; batas harian tetap satu artikel baru."
+      ],
+      "publication_count": 0
     }
   ],
-  "last_updated_at": "2026-11-30T00:34:13+07:00",
-  "last_checkpoint_at": "2026-11-30T00:34:13+07:00",
+  "last_updated_at": "2026-11-30T01:28:08+07:00",
+  "last_checkpoint_at": "2026-11-30T01:28:08+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -550,6 +581,22 @@
       "action": "verified_pages_build_deploy_and_expected_draft_404",
       "workflow_run_id": 46290179904,
       "audit_id": "8b2b9bcb-e0a3-4ac5-a577-082baece210d"
+    },
+    {
+      "at": "2026-11-30T01:28:08+07:00",
+      "action": "requested_draft_cover_and_verified_local_preview",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
+      "workflow_run_id": 46295669350,
+      "workflow_conclusion": "success",
+      "image_generation_step": "skipped",
+      "local_webp": {
+        "width": 800,
+        "height": 450,
+        "bytes": 22758,
+        "format": "WEBP"
+      },
+      "publication_status": "draft"
     }
   ],
   "public_url_verification": {
@@ -572,5 +619,8 @@
       "The 10-page crawl budget was reached."
     ],
     "note": "No public canonical, NewsArticle schema, image, or live URL is claimed for this draft. The SEO title/meta override is staged and regression-tested for a future approved publication."
-  }
+  },
+  "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
+  "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
+  "last_run_id": "2026-11-30T01:28:08+07:00-website-handover-cover"
 }
