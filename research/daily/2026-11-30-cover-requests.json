@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Jakarta",
+  "articles": [
+    {
+      "id": "prosedur-serah-terima-akses-website",
+      "title": "Checklist Serah Terima Akses Website yang Aman",
+      "category": "Manajemen Risiko",
+      "articleType": "edukasi",
+      "imageBrief": "Fotorealistic editorial cover for a practical guide about secure website handover. Show an Indonesian small-business owner and a web developer seated together in a modest modern office, reviewing a printed asset-transfer checklist beside an open laptop and a closed password manager notebook. The laptop screen must be abstract and unreadable, with no visible passwords, API keys, private data, brand logos, company names or real people. Convey clear ownership transfer, documentation, backup and secure access without depicting a breach or a real client. Natural window light, realistic Indonesian office details, professional documentary-style business photography, clean composition, horizontal landscape suitable for a 16:9 center crop. No typography, labels, watermark or graphic overlay."
+    }
+  ]
+}
