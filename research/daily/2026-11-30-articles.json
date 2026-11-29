@@ -23,7 +23,8 @@
     "all_new_content_is_draft": true
   },
   "selected_article_ids": [
-    "rasio-kewirausahaan-kur-2026"
+    "rasio-kewirausahaan-kur-2026",
+    "akur-ekspor-syarat-plafon-cara-daftar"
   ],
   "duplicate_policy": "Memeriksa 96 judul CMS, slug/id, arsip 29 November, serta pencarian repo utama. Tidak ditemukan duplikat topik KUR/rasio kewirausahaan. Draft MBG tidak dibuat karena detail sumber primer belum dapat diverifikasi.",
   "entries": [
@@ -243,7 +244,23 @@
       "content_status": "drafted",
       "published_url": null,
       "recheck_after": "2026-12-01",
-      "related_article_ids": []
+      "related_article_ids": [],
+      "additional_verified_candidates": [
+        {
+          "id": "akur-ekspor-syarat-plafon-cara-daftar",
+          "topic": "Program AKUR Berorientasi Ekspor: plafon Rp500 juta–Rp2 miliar, bunga 6% per tahun, kriteria dan pendaftaran Batch 1",
+          "source": "SMEsta Kementerian UMKM",
+          "source_url": "https://smesta.umkm.go.id/service/calendar-event/sudah-lunas-kur-saatnya-usahamu-tembus-pasar-ekspor",
+          "source_published_at": null,
+          "program_period_start": "2026-11-21",
+          "program_period_end": "2027-03-31",
+          "batch_1_deadline": "2027-03-31",
+          "checked_at": "2026-11-30T03:42:59+07:00",
+          "verification": "Halaman program primer memuat plafon, bunga, tenor, 10 kriteria, alur SAPA UMKM/LPEI dan batas pendaftaran.",
+          "content_status": "drafted",
+          "duplicate_check": "Tidak ditemukan artikel CMS dengan istilah AKUR sebagai kata utuh; artikel KUR 3,30% adalah topik berbeda."
+        }
+      ]
     },
     {
       "id": "2026-11-30-pertanian-buah-no-update",
@@ -456,18 +473,31 @@
       "format": "WebP",
       "width": 640,
       "height": 360,
-      "bytes": 17918,
+      "bytes": 12844,
       "caption": "Ilustrasi AI — gambaran umum proses serah terima aset digital, bukan dokumentasi proyek tertentu.",
       "alt": "Dua orang meninjau daftar serah terima akses website di kantor dengan laptop dan dokumen.",
       "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
       "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
       "metadata_verified": true,
-      "source_file": "prosedur-serah-terima-akses-website.webp",
-      "source_path": "research/daily/2026-11-30-cover-binaries/prosedur-serah-terima-akses-website.webp.part01",
-      "repository_commit_status": "base64_part_committed; final_webp_pending_workflow",
+      "repository_commit_status": "payload_repaired; awaiting workflow decode",
       "cms_cover_image_url_updated": false,
-      "publication_status": "draft",
-      "reason": "WebP 16:9 dengan EXIF asal-usul telah diverifikasi secara lokal. Workflow perlu mendekode dan meng-commit file final sebelum URL publik dapat diperiksa."
+      "publication_status": "draft"
+    },
+    "akur-ekspor-syarat-plafon-cara-daftar": {
+      "status": "supplied_webp_pending_workflow_decode",
+      "cover_image_url": "https://bisabikinweb.site/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
+      "format": "WebP",
+      "width": 640,
+      "height": 360,
+      "bytes": 14708,
+      "caption": "Ilustrasi AI — pelaku UKM meninjau sampel produk dan dokumen ekspor untuk persiapan pembiayaan.",
+      "alt": "Dua pelaku usaha meninjau sampel produk, kemasan, dan dokumen ekspor di kantor.",
+      "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
+      "license_note": "Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
+      "metadata_verified": true,
+      "repository_commit_status": "payload staged; awaiting workflow decode",
+      "cms_cover_image_url_updated": false,
+      "publication_status": "draft"
     }
   },
   "ci": {
@@ -582,10 +612,21 @@
         "Memperbarui arsip idempoten; menunggu workflow decode/build/commit dan verifikasi URL live sebelum metadata CMS diubah."
       ],
       "publication_count": 0
+    },
+    {
+      "run_id": "2026-11-30-akur-program-draft-and-cover-repair",
+      "actions": [
+        "Menemukan halaman primer SMEsta Kementerian UMKM untuk Program AKUR Berorientasi Ekspor dengan periode 21 November 2026–31 Maret 2027.",
+        "Memastikan tidak ada duplikasi AKUR di CMS; menulis artikel explainer baru sebagai draft BlogPosting, bukan NewsArticle.",
+        "Menyimpan ringkasan, syarat, plafon, bunga, tenor, agunan, alur SAPA UMKM/LPEI, tiga tautan internal dan CTA.",
+        "Memperbaiki payload WebP draft serah terima yang sebelumnya terpotong 19.999 karakter, serta menambahkan cover AKUR; menyiapkan dua asset untuk workflow decode.",
+        "Memperbarui metadata SEO dan cover map; tidak mengubah status publish, backend, login, atau pembayaran."
+      ],
+      "publication_count": 0
     }
   ],
-  "last_updated_at": "2026-11-30T01:54:00+07:00",
-  "last_checkpoint_at": "2026-11-30T01:54:00+07:00",
+  "last_updated_at": "2026-11-30T03:42:59+07:00",
+  "last_checkpoint_at": "2026-11-30T03:42:59+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -621,6 +662,13 @@
       "asset_id": "prosedur-serah-terima-akses-website",
       "bytes": 17918,
       "dimensions": "640x360"
+    },
+    {
+      "at": "2026-11-30T03:42:59+07:00",
+      "action": "add_akur_export_program_draft_and_repair_two_webp_payloads",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "articles_added": 1,
+      "images_staged": 2
     }
   ],
   "public_url_verification": {
@@ -713,12 +761,25 @@
       "format": "WebP",
       "dimensions": "640x360",
       "aspect_ratio": "16:9",
-      "file_bytes": 17918,
+      "file_bytes": 12844,
       "metadata_verified": true,
-      "repository_commit_status": "base64_part_committed; final_webp_pending_workflow",
+      "repository_commit_status": "payload staged; awaiting workflow decode",
       "cms_cover_image_url_updated": false,
       "publication_status": "draft",
-      "blocker": "Menunggu workflow decode, commit final WebP, deploy GitHub Pages, dan verifikasi URL publik."
+      "blocker": "Menunggu workflow decode, commit final WebP, deployment GitHub Pages, dan verifikasi URL publik."
+    },
+    {
+      "id": "akur-ekspor-syarat-plafon-cara-daftar",
+      "image_generated": true,
+      "format": "WebP",
+      "dimensions": "640x360",
+      "aspect_ratio": "16:9",
+      "file_bytes": 14708,
+      "metadata_verified": true,
+      "repository_commit_status": "payload staged; awaiting workflow decode",
+      "cms_cover_image_url_updated": false,
+      "publication_status": "draft",
+      "blocker": "Menunggu workflow decode, commit final WebP, deployment GitHub Pages, dan verifikasi URL publik."
     }
   ],
   "run_updates": [
@@ -731,6 +792,11 @@
       "key": "2026-11-30-cover-upload-followup",
       "checked_at": "2026-11-30T01:54:00+07:00",
       "status": "webp_base64_part_committed; cover_map_updated; workflow_decode_pending; cms_unchanged; no_publish"
+    },
+    {
+      "key": "2026-11-30-akur-program-draft-and-cover-repair",
+      "checked_at": "2026-11-30T03:42:59+07:00",
+      "status": "AKUR draft created; SEO map updated; two WebP payloads staged; decode workflow pending; no publish"
     }
   ],
   "live_verification": {
@@ -756,5 +822,43 @@
     "future_published_at_filter_in_build": false,
     "slots_applied": [],
     "decision": "Tidak menjadwalkan slot 08.30/11.30/14.30/17.30/20.30 karena mekanisme jadwal per-post belum terbukti; build hanya mengambil status published dan is_active."
+  },
+  "editorial_qa": [
+    {
+      "id": "akur-ekspor-syarat-plafon-cara-daftar",
+      "article_type": "BlogPosting",
+      "category": "Peluang Usaha",
+      "h1": "Program AKUR Berorientasi Ekspor: Syarat, Plafon, dan Cara Daftar",
+      "seo_title": "AKUR Ekspor: Syarat, Plafon Rp500 Juta–Rp2 Miliar",
+      "meta_description": "Program AKUR Berorientasi Ekspor menawarkan pembiayaan Rp500 juta–Rp2 miliar bagi UKM alumni KUR. Cek syarat, agunan, tenor, dan cara daftar.",
+      "canonical": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+      "h2_count": 5,
+      "h3_count": 1,
+      "internal_links": 3,
+      "source_url": "https://smesta.umkm.go.id/service/calendar-event/sudah-lunas-kur-saatnya-usahamu-tembus-pasar-ekspor",
+      "source_published_at": null,
+      "program_period": "2026-11-21/2027-03-31",
+      "verified_facts": [
+        "plafon Rp500 juta–Rp2 miliar",
+        "bunga 6% p.a.",
+        "investasi/refinancing hingga 7 tahun",
+        "modal kerja hingga 3 tahun",
+        "revolving hingga 1 tahun",
+        "10 kriteria calon peserta",
+        "pendaftaran melalui SAPA UMKM dan seleksi LPEI",
+        "Batch 1 sampai 31 Maret 2027"
+      ],
+      "automated_quality_gate": "pending build/test; draft remains inactive",
+      "publication_gate": "blocked: final WebP decode/deploy and editorial review not yet complete"
+    }
+  ],
+  "cms_status_snapshot": {
+    "checked_at": "2026-11-30T03:42:59+07:00",
+    "total_articles": 98,
+    "published_active": 80,
+    "draft_or_inactive": 18,
+    "created_today_wib": 2,
+    "new_drafts_today_wib": 2,
+    "published_new_today_wib": 0
   }
 }
