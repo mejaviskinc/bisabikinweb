@@ -21,6 +21,7 @@ on:
       - 'tests/instagram-studio.test.mjs'
       - 'portfolio-demos/template01/index.html'
       - 'tests/seo-output.test.mjs'
+      - 'tests/geo-readiness.test.mjs'
       - 'static-source/lib/editorial-posts.mjs'
       - 'static-source/lib/editorial-*.mjs'
       - 'static-source/lib/seo-cluster*.mjs'
