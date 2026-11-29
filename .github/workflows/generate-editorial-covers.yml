@@ -36,6 +36,8 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -162,4 +164,21 @@ jobs:
             exit 0
           fi
           git commit -m "media: refresh photorealistic editorial photo covers"
-          git push
+          # Other editorial automations may commit queue claims to main while images are built.
+          # Rebase this isolated asset commit on the newest main before pushing, with bounded retries.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Unable to rebase generated covers on origin/main."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Generated covers pushed after syncing with latest main."
+              exit 0
+            fi
+            echo "Remote main advanced during push; retrying after rebase (attempt $attempt/5)."
+            sleep $((attempt * 3))
+          done
+          echo "::error::Unable to push generated covers after five rebase attempts."
+          exit 1
