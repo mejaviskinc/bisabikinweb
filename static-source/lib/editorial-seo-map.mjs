@@ -86,7 +86,7 @@ export const editorialSeoMap = {
   },
   "prosedur-serah-terima-akses-website": {
     title: "Checklist Serah Terima Website",
-    description: "Panduan serah terima website untuk pemilik bisnis: domain .id, registrar, DNS, hosting, repository, database, backup, MFA, dan uji pemulihan."
+    description: "Panduan serah terima website: domain .id, registrar, DNS, hosting, repository, database, backup, MFA, akses vendor, dan uji pemulihan."
   },
 
   "perbedaan-purchase-order-dan-potensi-transaksi-ekspor": {
