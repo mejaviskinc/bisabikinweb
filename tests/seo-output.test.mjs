@@ -3,7 +3,7 @@ import {serviceSeoById} from '../static-source/lib/service-seo.mjs';
 import {readFile} from 'node:fs/promises';
 
 const origin='https://bisabikinweb.site';
-const indexable=['','jasa','wilayah','harga','portfolio','merch','tentang','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
+const indexable=['','jasa','wilayah','harga','portfolio','merch','tentang','perusahaan/pt-ghazali-digital-indonesia','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
 const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','seller','account','cart','checkout','track-order','layanan-digital'];
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
 const first=(html,re)=>html.match(re)?.[1]||'';
@@ -35,6 +35,15 @@ assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebut
 const serviceMarkup=await getHtml('jasa');
 assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
+const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
+assert.match(companyMarkup,/<title>PT Ghazali Digital Indonesia \| Profil Perusahaan/);
+assert.match(companyMarkup,/<h1>PT GHAZALI<br\s*\/?><span|<h1>PT GHAZALI/);
+assert.match(companyMarkup,/Bondan Bani Ghazali/,'Company page must identify the founder');
+assert.match(companyMarkup,/Toko Online &amp; Sistem Pemesanan|Toko Online & Sistem Pemesanan/);
+assert.match(companyMarkup,/SEO dan Optimasi GEO/);
+assert.match(companyMarkup,/Jl Jogja Purworejo km 5/);
+const companySchemas=scripts(companyMarkup);
+assert.ok(companySchemas.some(schema=>schema['@type']==='Corporation'&&schema.legalName==='PT GHAZALI DIGITAL INDONESIA'&&schema.founder?.name==='Bondan Bani Ghazali'),'Company page needs Corporation and founder structured data');
 const contactMarkup=await getHtml('kontak');
 assert.match(contactMarkup,/<h1>Konsultasi pembuatan/,'Contact page should have a descriptive H1');
 assert.match(contactMarkup,/perkiraan anggaran, dan target waktu/,'Contact page should explain what to prepare');
