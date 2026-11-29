@@ -148,8 +148,8 @@ def main():
 
     state, _ = github_state(REPO, gh)
     attempts = daily_publish_attempts(state["entries"], now)
-    if attempts >= 5:
-        raise SafeStop(f"Daily publish cap reached ({attempts}/5); no new content claimed")
+    # Stage designs even when the account-level daily publishing guard is full.
+    # Publishing remains blocked until the existing guard allows it.
 
     # Skip any ID already claimed or published. Uncertain prior attempts are never retried.
     pending = [t for t in topics if t.get("id") not in state["entries"]]
@@ -186,6 +186,12 @@ def main():
         if len(urls) != 5 or len(set(urls)) != 5:
             raise SafeStop("Carousel must contain five distinct staged JPEGs")
         prepared.append((topic, urls))
+
+    if attempts >= 5:
+        for topic, urls in prepared:
+            print("STAGED_ONLY_DAILY_CAP", topic["id"], "slides=5", "urls=" + ",".join(urls), flush=True)
+        print(f"NO_INSTAGRAM_PUBLICATION: daily guard is already at {attempts}/5 WIB attempts", flush=True)
+        return
 
     for index, (topic, urls) in enumerate(prepared):
         if not quota_available(token, user_id):
