@@ -2113,7 +2113,10 @@
         "Ran a distinct OpenSEO crawl from the PO-versus-potential-export-transaction article: 50 pages, all HTTP 200, including the new company profile page; the only reported issue was the 50-page crawl limit with 104 URLs still unvisited.",
         "Confirmed the PO-versus-potential article is 1,242 words in the crawl sample and has its own concise SEO title override; no missing-title, missing-meta, missing-H1, broken-link, or heading-order issue was reported.",
         "Verified the existing furniture-packaging cover as a 17,558-byte 384x216 WebP (16:9) in the repository and confirmed its public URL returned HTTP 200 in OpenSEO audit 6fb2ac2c-16ef-427e-bd55-769bf6c5b97c.",
-        "Filled the existing furniture draft's CMS cover URL, alt text, AI-illustration caption, credit and license metadata; confirmed the article remains draft, inactive and editorial_checked_at=null."
+        "Filled the existing furniture draft's CMS cover URL, alt text, AI-illustration caption, credit and license metadata; confirmed the article remains draft, inactive and editorial_checked_at=null.",
+        "Re-queried the CMS after cover metadata updates: 96 total records, 80 published active, 16 draft/inactive, exactly five created on 29 November WIB, zero published today; all five daily drafts remain inactive and editorial_checked_at=null.",
+        "Audited the separate media channel again: bbweb_articles=96, legacy public.articles=0 and public.gn_articles=0.",
+        "Verified all three existing non-news editorial cover URLs through OpenSEO: SRG Bantul, Perpres 98 and furniture packaging each returned HTTP 200; the furniture file is 384x216 WebP (16:9) and its CMS alt/caption/credit/license fields are now populated."
       ],
       "uploaded_cover_reverification": {
         "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
@@ -2198,7 +2201,7 @@
           "note": "Three changes: TPP SIR, LoC for exports to China, and sample/exhibition allocation. JDIH search metadata shows 29 Nov promulgation while Kemendag release dated 13 Nov already discusses the regulation; verify Berita Negara before stating the effective date."
         }
       ],
-      "last_checkpoint_at": "2026-11-29T22:35:55.341+07:00",
+      "last_checkpoint_at": "2026-11-29T22:37:15.999+07:00",
       "cover_asset_staging": {
         "article_slug": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2226,7 +2229,7 @@
         ],
         "finding": "Exact pages display copyright notices or rights-protected footer; no explicit commercial reuse permission found. No photo copied."
       },
-      "last_resumed_at": "2026-11-29T22:35:55.341+07:00",
+      "last_resumed_at": "2026-11-29T22:37:15.999+07:00",
       "perpres_cover_candidate": {
         "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
         "repository_path": "public-assets/editorial-covers/perpres-98-2026-umkm-digitalisasi-akses-pasar.webp",
@@ -2521,7 +2524,31 @@
           "editorial_checked_at": null
         },
         "publication_status": "draft"
-      }
+      },
+      "cover_audit_results": [
+        {
+          "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+          "audit_id": "6fb2ac2c-16ef-427e-bd55-769bf6c5b97c",
+          "asset_http_status": 200,
+          "format": "WebP",
+          "dimensions": "384x216",
+          "aspect_ratio": "16:9",
+          "bytes": 17558,
+          "cms_metadata_complete": true
+        },
+        {
+          "article_id": "studi-kasus-srg-bantul-kedelai-modal-petani",
+          "audit_id": "24766416-dfcd-40d2-a064-4180381477d6",
+          "asset_http_status": 200,
+          "repository_verified": true
+        },
+        {
+          "article_id": "perpres-98-2026-umkm-digitalisasi-akses-pasar",
+          "audit_id": "29d8d37d-c7a0-466d-8d3b-408bfb44442c",
+          "asset_http_status": 200,
+          "repository_verified": true
+        }
+      ]
     }
   ],
   "last_updated_at": "2026-11-29T21:33:35+07:00",
