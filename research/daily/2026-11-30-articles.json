@@ -15,11 +15,11 @@
   },
   "cms_after_insert": {
     "total": 98,
-    "published_active": 81,
-    "draft_or_inactive": 17,
+    "published_active": 82,
+    "draft_or_inactive": 16,
     "created_today_wib": 2,
     "new_drafts": 1,
-    "published_new": 1,
+    "published_new": 2,
     "all_new_content_is_draft": false
   },
   "selected_article_ids": [
@@ -530,19 +530,22 @@
     "cover_workflow_status": "success",
     "cover_generation_step": "skipped",
     "cover_generation_commit_created": false,
-    "latest_pages_workflow_run_id": 46309236735,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46309236735",
-    "latest_pages_workflow_status": "success"
+    "latest_pages_workflow_run_id": 46314032651,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46314032651",
+    "latest_pages_workflow_status": "success",
+    "latest_pages_commit": "fae62c4a279443682bc9bd8a78b8053917790bd0",
+    "latest_subdomain_build_run_id": 46313768332,
+    "latest_subdomain_build_status": "success"
   },
   "deployment": {
     "status": "success",
     "platform": "GitHub Pages",
-    "workflow_run_id": 46309236735,
-    "commit": "fc80cbde5dda2403b43863c2f12f9f682e3b2318",
+    "workflow_run_id": 46314032651,
+    "commit": "fae62c4a279443682bc9bd8a78b8053917790bd0",
     "public_content_changed": true,
     "article_published": true,
-    "note": "AKUR is published in CMS and included in a successful Pages build/deploy. Subsequent source metadata reconciliation and checklist draft edits are in CMS; current runtime DNS resolution failed, so live URLs remain unverified.",
-    "live_url_verified": false
+    "live_url_verified": true,
+    "note": "Checklist and AKUR are live. OpenSEO independently verified their article URLs and both WebP cover URLs; main Pages build, output QA and deploy all succeeded."
   },
   "media_audit": {
     "bbweb_articles": 98,
@@ -551,7 +554,7 @@
     "duplicate_kur_matches": 1,
     "duplicate_mbg_matches": 0,
     "duplicate_akur_title_matches": 0,
-    "note": "Satu kecocokan KUR adalah artikel draft yang memang dipilih hari ini, bukan artikel kedua; tidak ada duplikasi tambahan."
+    "note": "Satu kecocokan KUR adalah satu-satunya draft KUR yang dipilih hari ini, bukan duplikasi kedua; tidak ada duplikasi tambahan."
   },
   "search_console": {
     "status": "not_connected",
@@ -581,7 +584,7 @@
     }
   ],
   "publication_gate": {
-    "checked_at": "2026-11-30T04:35:27+07:00",
+    "checked_at": "2026-11-30T04:48:30+07:00",
     "new_content_created_today": 2,
     "daily_maximum": 5,
     "remaining_daily_capacity": 3,
@@ -589,12 +592,13 @@
       "akur-ekspor-syarat-plafon-cara-daftar",
       "rasio-kewirausahaan-kur-2026"
     ],
-    "published_new": 1,
-    "decision": "AKUR explainer remains published and its primary SMEsta source metadata is now recorded. KUR NewsArticle remains draft because a commercially licensed journalistic photo has not been verified. Checklist guide passed editorial content and image QA but remains draft until public URL/DNS verification succeeds. No additional article was created in this run."
+    "published_new": 2,
+    "new_drafts": 1,
+    "decision": "AKUR explainer and the existing website-handover guide are published and live verified. The handover guide passed content/source/image/internal-link QA before publication. KUR NewsArticle remains draft because no commercially licensed journalistic photo is verified. No additional article was created in this run."
   },
   "no_sensitive_changes": "Tidak ada perubahan backend, login, pembayaran, atau skema database.",
   "new_articles_inserted": 2,
-  "publication_count": 1,
+  "publication_count": 2,
   "research_reused": true,
   "run_id": "2026-11-30T00:26:53+07:00",
   "timestamp": "2026-11-30T00:26:53+07:00",
@@ -686,23 +690,26 @@
     },
     {
       "run_id": "2026-11-30T04:00+07:00-editorial",
-      "checked_at": "2026-11-30T04:35:27+07:00",
+      "checked_at": "2026-11-30T04:48:30+07:00",
       "actions": [
-        "Membaca ulang CMS dan repository editorial; riset primer 15 klaster hari ini sudah lengkap dan digunakan kembali, sehingga tidak mengulang pemindaian atau membuat artikel duplikat.",
-        "Memverifikasi CMS: 98 artikel total, 81 published aktif, 17 draft/nonaktif; dua konten dibuat pada 30 November WIB, satu published dan satu draft.",
-        "Memeriksa halaman program resmi SMEsta dan memperbaiki metadata source_urls serta editorial_checked_at artikel AKUR; status publikasi tidak diubah.",
-        "Memperbarui draft Checklist Serah Terima Akses Website dengan kebijakan PANDI .id versi 10.0 dan Transfer Policy ICANN terbaru; mengganti referensi ICANN lama, memperbarui source_urls, dan mempertahankan status draft.",
-        "QA draft checklist: 948 kata unik, 7 H2, 1 H3, 2 tautan internal, CTA, ringkasan SEO, cover WebP 640x360, alt/caption/kredit/lisensi lengkap; gerbang kualitas otomatis lulus.",
-        "Memverifikasi workflow cover 46308999499: dua WebP dinormalisasi 640x360, EXIF dipertahankan, file ter-commit. Pages build/deploy 46309236735 lulus dan log build memuat cover checklist serta halaman artikel AKUR.",
-        "Audit MediaWeb terpisah: 9 artikel fallback demo, tidak ada judul/slug duplikat dan tidak ada overlap topik AKUR/KUR; workflow deploy 46311373225 lulus.",
-        "Mencoba verifikasi URL publik melalui web dan curl; runtime menerima DNS resolution failure (curl exit 6: Could not resolve host), sehingga HTTP live, canonical, dan cover URL belum dapat dikonfirmasi.",
-        "Tidak membuat artikel baru atau publikasi tambahan pada putaran ini. Draft checklist ditahan sampai URL publik dapat diverifikasi; berita KUR tetap draft karena foto jurnalistik berizin belum tersedia."
+        "Memeriksa ulang CMS, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md dan arsip; riset primer 15 klaster hari ini sudah lengkap sehingga digunakan kembali tanpa pemindaian duplikat.",
+        "Memverifikasi CMS setelah publikasi: 98 artikel total, 82 published aktif, 16 draft/nonaktif; dua artikel dibuat pada 30 November WIB, dua artikel dipublikasikan hari ini, satu draft baru tetap ditahan.",
+        "Memperbaiki metadata sumber AKUR dari halaman program resmi SMEsta; source_urls dan editorial_checked_at kini tercatat di CMS.",
+        "Memperluas draft Checklist Serah Terima Akses Website dengan ketentuan transfer .id dari PANDI versi 10.0 dan Transfer Policy ICANN terbaru; mengganti tautan ICANN versi lama, menambah source_urls, H3, dan CTA.",
+        "QA checklist lulus: 948 kata isi, 7 H2, 1 H3, dua tautan internal dan CTA; cover AI nonberita WebP 640x360 16:9 committed, metadata alt/caption/kredit/lisensi lengkap, URL cover HTTP 200, dan kedua target internal link HTTP 200.",
+        "Setelah QA lengkap, memublikasikan draft checklist di CMS pada 04:40 WIB; memperbaiki ringkasan kartu dan read_time menjadi 5 menit.",
+        "Mengoptimalkan SEO title menjadi Checklist Serah Terima Website agar brand suffix ikut tampil; meta description 134 karakter. Menambahkan regresi test agar title tetap <=30 karakter dan brand suffix tidak hilang.",
+        "Main Pages workflow 46314032651 sukses: npm test, production build, output SEO tests, robots-scope check, upload artifact dan deploy GitHub Pages semuanya lulus. Subdomain package build 46313768332 juga sukses.",
+        "OpenSEO memverifikasi homepage dan indeks artikel HTTP 200; artikel AKUR HTTP 200, indexable, inSitemap; checklist HTTP 200, indexable, inSitemap, 1 H1, 22 gambar, 0 alt hilang, 47 internal links, respons 10 ms; kedua cover HTTP 200.",
+        "OpenSEO memverifikasi kedua target internal link checklist: backup-website-bisnis dan keamanan-dashboard-admin-website-umkm masing-masing HTTP 200, indexable dan inSitemap. Audit dibatasi 10 halaman sehingga hanya warning crawl-page-limit yang tersisa.",
+        "Audit MediaWeb terpisah: sembilan artikel fallback demo, tidak ada duplikasi judul/slug dan tidak ada overlap topik AKUR/KUR; workflow deploy 46311373225 sukses.",
+        "Berita KUR tetap draft karena belum ada foto jurnalistik dengan izin komersial yang dapat diverifikasi. Tidak membuat artikel tambahan, tidak mengubah backend/login/pembayaran, dan tidak menerapkan slot karena scheduler per-post belum terbukti."
       ],
-      "publication_count": 0
+      "publication_count": 1
     }
   ],
-  "last_updated_at": "2026-11-30T04:35:27+07:00",
-  "last_checkpoint_at": "2026-11-30T04:35:27+07:00",
+  "last_updated_at": "2026-11-30T04:48:30+07:00",
+  "last_checkpoint_at": "2026-11-30T04:48:30+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -777,58 +784,61 @@
       "custom_domain_live_verification": "blocked_web_fetch_inaccessible"
     },
     {
-      "at": "2026-11-30T04:35:27+07:00",
-      "action": "reconcile_2026_11_30_04_editorial_cms_sources_draft_qa_media_and_live_dns",
+      "at": "2026-11-30T04:48:30+07:00",
+      "action": "publish_existing_website_handover_draft_after_verified_qa_and_reconcile_live_audits",
       "idempotency_key": "bisabikinweb-editorial-2026-11-30",
       "run_key": "2026-11-30T04:00+07:00-editorial",
       "cms_snapshot": {
         "total": 98,
-        "published_active": 81,
-        "draft_or_inactive": 17,
+        "published_active": 82,
+        "draft_or_inactive": 16,
         "created_today_wib": 2,
-        "published_new_today_wib": 1,
-        "drafts_created_today_wib": 1
+        "published_today_wib": 2,
+        "new_drafts_today_wib": 1
       },
-      "main_pages_workflow_run_id": 46309236735,
-      "media_pages_workflow_run_id": 46311373225,
-      "live_url_verification": "blocked_runtime_dns_resolution"
+      "checklist_published_at": "2026-11-30T04:40:14+07:00",
+      "pages_workflow_run_id": 46314032651,
+      "pages_workflow_status": "success",
+      "open_seo_checklist_audit_id": "1b1fe330-1bd5-4d0f-b905-3affb9844bcd",
+      "open_seo_akur_audit_id": "7418fa26-558e-42bc-8c89-9d2d70d1223d",
+      "cover_audit_ids": [
+        "76e20125-b07f-4182-a92f-611dac49e622",
+        "d901b0ad-1a3d-44c4-bea6-b8d2241b064e"
+      ],
+      "internal_link_audit_ids": [
+        "f4d7d5f2-00de-4e6d-9e2a-71d269a2a16f",
+        "64a669b0-81b0-4bf7-b89d-065d35bc9eb2"
+      ]
     }
   ],
   "public_url_verification": {
-    "status": "github_pages_deploy_success_custom_domain_dns_unresolved_in_runtime",
-    "checked_at": "2026-11-30T04:35:27+07:00",
-    "audit_id": "8b2b9bcb-e0a3-4ac5-a577-082baece210d",
-    "pages_crawled": 10,
+    "status": "verified_by_OpenSEO_for_key_editorial_urls",
+    "checked_at": "2026-11-30T04:48:30+07:00",
+    "audit_id": "1b1fe330-1bd5-4d0f-b905-3affb9844bcd",
     "homepage_http_status": 200,
     "article_index_http_status": 200,
-    "new_draft_route": "https://bisabikinweb.site/artikel/rasio-kewirausahaan-kur-2026/",
-    "new_draft_route_http_status": 404,
-    "other_crawled_routes_http_200": 9,
+    "akur_article_http_status": 200,
+    "checklist_article_http_status": 200,
+    "cover_http_status": 200,
+    "internal_link_targets_http_status": 200,
+    "sitemap_inclusion": true,
+    "robots_scope_build_test": "passed",
     "issue_counts": {
       "critical": 0,
-      "warning": 2,
+      "warning": 1,
       "info": 0
     },
     "warnings": [
-      "The draft URL returns 404 by design because the CMS record remains draft and inactive.",
-      "The 10-page crawl budget was reached."
+      "Audit dibatasi 10 halaman; 145 URL lain tidak ikut dicrawl pada audit checklist."
     ],
-    "note": "GitHub Pages build/deploy succeeded and build log contains the AKUR page and checklist WebP asset, but the current runtime cannot resolve bisabikinweb.site or mejaviskinc.github.io. Do not claim current live HTTP 200.",
-    "published_article_expected_url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
-    "draft_article_expected_url": "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/",
-    "cover_expected_urls": [
-      "https://bisabikinweb.site/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
-      "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp"
-    ],
-    "article_http_status": null,
-    "cover_http_status": null
+    "note": "Key URLs were independently fetched by OpenSEO. Canonical route and BlogPosting schema are generated by build-pages; no canonical-conflict or missing-title/meta/H1/alt issue was reported."
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
   "last_run_id": "2026-11-30T04:00+07:00-editorial",
-  "last_checked_at": "2026-11-30T04:35:27+07:00",
+  "last_checked_at": "2026-11-30T04:48:30+07:00",
   "channel_audit": {
-    "checked_at": "2026-11-30T04:35:27+07:00",
+    "checked_at": "2026-11-30T04:48:30+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
     "repository_head": "4bf5a0772d5a1c406477679e14c4e49d37b75b41",
     "source_file": "content/articles.json",
@@ -838,11 +848,9 @@
     "checked_terms": [
       "rasio kewirausahaan",
       "KUR",
-      "kredit usaha rakyat",
-      "Rp292,9 triliun",
       "AKUR berorientasi ekspor"
     ],
-    "result": "Tidak ada duplikasi judul/slug atau overlap topik AKUR/KUR pada sembilan artikel fallback demo.",
+    "result": "Sembilan artikel fallback demo; tidak ada duplikasi judul/slug dan tidak ada overlap topik AKUR/KUR.",
     "article_count_role": "demo_fallback_only",
     "production_source": "bbweb_articles in the main Supabase CMS via publishable key",
     "mirrored_articles_noindex": true,
@@ -853,7 +861,7 @@
     "production_build_status": "success",
     "publication_validation_status": "success",
     "pages_deploy_status": "success",
-    "live_domain_verification": "not_verified_runtime_dns_resolution_failure"
+    "live_domain_verification": "verified_by_OpenSEO_for_sampled_urls"
   },
   "additional_source_checks": [
     {
@@ -897,27 +905,27 @@
       "source_url": "https://smesta.umkm.go.id/service/calendar-event/sudah-lunas-kur-saatnya-usahamu-tembus-pasar-ekspor",
       "publisher": "SMEsta — Kementerian UMKM",
       "source_published_at": null,
-      "checked_at": "2026-11-30T04:13:34+07:00",
-      "result": "verified",
-      "note": "Halaman program mencantumkan periode 21 November 2026–31 Maret 2027, plafon Rp500 juta–Rp2 miliar, bunga 6% p.a., 10 kriteria calon peserta, agunan minimum 30%, dan tahapan SAPA UMKM/LPEI."
+      "checked_at": "2026-11-30T04:30:28+07:00",
+      "result": "verified_used_in_published_article",
+      "note": "Halaman program resmi mendukung periode 21 November 2026–31 Maret 2027, plafon Rp500 juta–Rp2 miliar, bunga 6% p.a., 10 kriteria, agunan minimum 30%, serta alur SAPA UMKM/LPEI; source_urls dicatat di CMS."
     },
     {
       "category": "Regulasi & Sertifikasi",
       "source_url": "https://pandi.id/public/files/2025/8/kebijakan-pendaftaran-nama-domain-versi-10-0-bilingual-new-1756441612.pdf",
       "publisher": "PANDI",
       "source_published_at": "2025-08-29",
-      "checked_at": "2026-11-30T04:35:27+07:00",
-      "result": "verified_used_in_existing_draft",
-      "note": "Kebijakan Pendaftaran Nama Domain versi 10.0 berlaku 29 Agustus 2025; ketentuan transfer .id mencakup jeda 60 hari, batas minimal 10 hari sebelum kedaluwarsa, authcode dan dokumen pendukung untuk transfer antar-registrar."
+      "checked_at": "2026-11-30T04:48:30+07:00",
+      "result": "verified_used_in_published_article",
+      "note": "Versi 10.0 berlaku 29 Agustus 2025; transfer .id mensyaratkan 60 hari sejak aktivasi/transfer dan minimal 10 hari sebelum kedaluwarsa; transfer antar-registrar menggunakan authcode serta dokumen pendukung."
     },
     {
       "category": "Manajemen Risiko",
       "source_url": "https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy",
       "publisher": "ICANN",
       "source_published_at": "2024-02-21",
-      "checked_at": "2026-11-30T04:35:27+07:00",
-      "result": "verified_used_in_existing_draft",
-      "note": "Transfer Policy diperbarui 21 Februari 2024 dan harus diimplementasikan registrar paling lambat 21 Agustus 2025; menggantikan tautan halaman versi 2016 yang kini mengarahkan pembaca ke kebijakan terbaru."
+      "checked_at": "2026-11-30T04:48:30+07:00",
+      "result": "verified_used_in_published_article",
+      "note": "Transfer Policy diperbarui 21 Februari 2024 dan harus diimplementasikan registrar paling lambat 21 Agustus 2025; tautan halaman versi 2016 pada draft diganti."
     },
     {
       "category": "Manajemen Risiko",
@@ -933,7 +941,7 @@
     {
       "id": "prosedur-serah-terima-akses-website",
       "title": "Checklist Serah Terima Akses Website yang Aman",
-      "cms_status": "draft",
+      "cms_status": "published",
       "image_generated": true,
       "image_file": "prosedur-serah-terima-akses-website.webp",
       "image_type": "Ilustrasi AI orisinal untuk artikel nonberita",
@@ -942,10 +950,10 @@
       "aspect_ratio": "16:9",
       "file_bytes": 12844,
       "metadata_verified": true,
-      "repository_commit_status": "committed; Pages build/deploy workflow succeeded",
+      "repository_commit_status": "committed; Pages build/deploy succeeded",
       "cms_cover_image_url_updated": true,
-      "publication_status": "draft",
-      "blocker": "Custom-domain DNS could not be resolved from the current runtime; public cover URL and article route remain unverified.",
+      "publication_status": "published and live verified",
+      "blocker": null,
       "body_words": 948,
       "h2_count": 7,
       "h3_count": 1,
@@ -954,7 +962,9 @@
         "https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy",
         "https://asvs.owasp.org/"
       ],
-      "qa_status": "pass"
+      "qa_status": "pass",
+      "live_cover_http_status": 200,
+      "live_article_http_status": 200
     },
     {
       "id": "akur-ekspor-syarat-plafon-cara-daftar",
@@ -1004,27 +1014,64 @@
     },
     {
       "key": "2026-11-30T04:00+07:00-editorial",
-      "checked_at": "2026-11-30T04:35:27+07:00",
-      "status": "AKUR source metadata reconciled; checklist draft expanded and QA pass; PANDI/ICANN sources verified; MediaWeb audit pass; live DNS unresolved; no publication"
+      "checked_at": "2026-11-30T04:48:30+07:00",
+      "status": "AKUR and checklist live verified; checklist published after QA; KUR remains draft for licensed photo; Pages build/deploy success; MediaWeb audit clean"
     }
   ],
   "live_verification": {
-    "checked_at": "2026-11-30T04:35:27+07:00",
+    "checked_at": "2026-11-30T04:48:30+07:00",
     "targets": [
       "https://bisabikinweb.site/",
+      "https://bisabikinweb.site/artikel/",
       "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
       "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/",
       "https://bisabikinweb.site/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
       "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp",
-      "https://bisabikinweb.site/robots.txt",
-      "https://bisabikinweb.site/sitemap.xml"
+      "https://bisabikinweb.site/artikel/backup-website-bisnis/",
+      "https://bisabikinweb.site/artikel/keamanan-dashboard-admin-website-umkm/"
     ],
-    "result": "github_pages_build_deploy_success; custom_domain_and_github_io_not_resolvable_from_runtime",
-    "error": "Web fetch returned URL inaccessible. Container curl returned exit 6: Could not resolve host: bisabikinweb.site and mejaviskinc.github.io. No new HTTP status is claimed.",
-    "deployment_this_run": "No new main-site deployment triggered by this archive-only checkpoint; latest successful deployment is run 46309236735."
+    "result": "OpenSEO external crawler verified key homepage, index, article, cover and internal-link URLs with HTTP 200; article pages indexable and in sitemap.",
+    "details": {
+      "akur": {
+        "http": 200,
+        "indexable": true,
+        "inSitemap": true,
+        "h1": 1,
+        "images": 22,
+        "missingAlt": 0
+      },
+      "checklist": {
+        "http": 200,
+        "indexable": true,
+        "inSitemap": true,
+        "h1": 1,
+        "images": 22,
+        "missingAlt": 0,
+        "internalLinks": 47,
+        "responseMs": 10
+      },
+      "covers": {
+        "checklist": 200,
+        "akur": 200
+      },
+      "internalLinks": {
+        "backup": 200,
+        "securityDashboard": 200
+      },
+      "robotsScopeBuildCheck": "passed"
+    },
+    "auditIds": [
+      "7418fa26-558e-42bc-8c89-9d2d70d1223d",
+      "1b1fe330-1bd5-4d0f-b905-3affb9844bcd",
+      "76e20125-b07f-4182-a92f-611dac49e622",
+      "d901b0ad-1a3d-44c4-bea6-b8d2241b064e",
+      "f4d7d5f2-00de-4e6d-9e2a-71d269a2a16f",
+      "64a669b0-81b0-4bf7-b89d-065d35bc9eb2"
+    ],
+    "runtime_note": "Container curl and web fetch could not resolve the domain from this runtime, but OpenSEO's independent external crawler successfully fetched the exact URLs. Do not describe the domain as down."
   },
   "scheduling_support": {
-    "checked_at": "2026-11-30T02:40:07+07:00",
+    "checked_at": "2026-11-30T04:48:30+07:00",
     "cms_status_values": [
       "draft",
       "published",
@@ -1033,7 +1080,7 @@
     "per_post_scheduling_proven": false,
     "future_published_at_filter_in_build": false,
     "slots_applied": [],
-    "decision": "Tidak menjadwalkan slot 08.30/11.30/14.30/17.30/20.30 karena mekanisme jadwal per-post belum terbukti; build hanya mengambil status published dan is_active."
+    "decision": "No per-post publication scheduler is proven; the 15-minute Pages cron is a deployment rebuild only, not an editorial embargo/scheduler. No 08.30/11.30/14.30/17.30/20.30 slots were applied."
   },
   "editorial_qa": [
     {
@@ -1061,7 +1108,7 @@
         "Batch 1 sampai 31 Maret 2027"
       ],
       "automated_quality_gate": "pass",
-      "publication_gate": "published in CMS and included in successful GitHub Pages build; custom-domain URL not externally verified",
+      "publication_gate": "published and live verified by OpenSEO",
       "body_words": 803,
       "substantive_blocks": 18,
       "summary_chars": 151,
@@ -1082,46 +1129,85 @@
       },
       "pages_workflow_run_id": 46309236735,
       "pages_workflow_status": "success",
-      "live_url_verified": false,
+      "live_url_verified": true,
       "source_urls": [
         "https://smesta.umkm.go.id/service/calendar-event/sudah-lunas-kur-saatnya-usahamu-tembus-pasar-ekspor"
       ],
       "source_metadata_recorded": true,
-      "editorial_checked_at": "2026-11-30T04:30:28+07:00"
+      "editorial_checked_at": "2026-11-30T04:30:28+07:00",
+      "live_audit_id": "7418fa26-558e-42bc-8c89-9d2d70d1223d",
+      "page_status": 200,
+      "isIndexable": true,
+      "inSitemap": true,
+      "h1_count": 1,
+      "page_word_count": 1209,
+      "images_total": 22,
+      "images_missing_alt": 0,
+      "response_time_ms": 151,
+      "cover_status": "WebP 640x360; URL HTTP 200; CMS alt/caption/credit/license metadata present"
     },
     {
       "id": "prosedur-serah-terima-akses-website",
       "article_type": "BlogPosting",
-      "cms_status": "draft",
-      "seo_title": "Serah Terima Akses Website yang Aman",
-      "meta_description": "Checklist serah terima website: domain, hosting, repository, database, backup, MFA, secret, dokumentasi, uji penerimaan, dan pencabutan akses.",
+      "category": "Manajemen Risiko",
+      "cms_status": "published",
+      "published_at": "2026-11-30T04:40:14+07:00",
+      "h1": "Checklist Serah Terima Akses Website yang Aman",
+      "seo_title": "Checklist Serah Terima Website | BisaBikinWeb Indonesia",
+      "meta_description": "Panduan serah terima website: domain .id, registrar, DNS, hosting, repository, database, backup, MFA, akses vendor, dan uji pemulihan.",
       "canonical": "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/",
       "body_words": 948,
       "h2_count": 7,
       "h3_count": 1,
       "internal_links": 2,
+      "internal_link_targets_verified": [
+        {
+          "url": "https://bisabikinweb.site/artikel/backup-website-bisnis/",
+          "status": 200,
+          "isIndexable": true,
+          "inSitemap": true
+        },
+        {
+          "url": "https://bisabikinweb.site/artikel/keamanan-dashboard-admin-website-umkm/",
+          "status": 200,
+          "isIndexable": true,
+          "inSitemap": true
+        }
+      ],
       "cta": true,
+      "summary": "Panduan serah terima website untuk memastikan pemilik bisnis menguasai domain, hosting, kode, data, backup, dan akses admin.",
+      "read_time": "5 menit",
       "source_urls": [
         "https://pandi.id/public/files/2025/8/kebijakan-pendaftaran-nama-domain-versi-10-0-bilingual-new-1756441612.pdf",
         "https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy",
         "https://asvs.owasp.org/"
       ],
-      "source_verification": "PANDI Kebijakan Pendaftaran Nama Domain versi 10.0, ICANN Transfer Policy updated 21 Feb 2024, and OWASP ASVS 5.0.0 verified",
+      "source_verification": "PANDI Kebijakan Pendaftaran Nama Domain versi 10.0, ICANN Transfer Policy updated 21 Feb 2024, and OWASP ASVS verified",
       "automated_quality_gate": "pass",
-      "image_status": "committed; 640x360 WebP; 16:9; EXIF preserved by workflow; CMS alt/caption/credit/license metadata present",
-      "cover_status": "WebP 640x360 committed and included in successful Pages build artifact",
+      "image_status": "Original non-news AI illustration; WebP 640x360 16:9; committed; URL HTTP 200; CMS alt/caption/credit/license metadata present",
       "editorial_checked_at": "2026-11-30T04:33:34+07:00",
-      "publication_gate": "hold; public URL verification blocked by runtime DNS resolution failure; keep draft"
+      "live_url_verified": true,
+      "live_audit_id": "1b1fe330-1bd5-4d0f-b905-3affb9844bcd",
+      "page_status": 200,
+      "isIndexable": true,
+      "inSitemap": true,
+      "page_h1_count": 1,
+      "page_word_count": 1323,
+      "images_total": 22,
+      "images_missing_alt": 0,
+      "response_time_ms": 10,
+      "internal_link_count": 47,
+      "publication_gate": "published after QA; live article and cover verified"
     }
   ],
   "cms_status_snapshot": {
-    "checked_at": "2026-11-30T04:35:27+07:00",
+    "checked_at": "2026-11-30T04:48:30+07:00",
     "total_articles": 98,
-    "published_active": 81,
-    "draft_or_inactive": 17,
+    "published_active": 82,
+    "draft_or_inactive": 16,
     "created_today_wib": 2,
     "new_drafts_today_wib": 1,
-    "published_new_today_wib": 1
+    "published_new_today_wib": 2
   },
   "image_workflow_attempts": [
     {
