@@ -46,3 +46,6 @@ export const editorialCoverMap = {
 
 // 30 November 2026: local SEO guide cover decoded, normalized to 480x270 WebP and committed.
 // SHA-256: 633503f130e54e0bae0a3cd89247d4d966c354947df861a1e50183ec7fce1931.
+
+// 30 November 2026: CMS publication approved after source, internal-link, image and metadata QA.
+// Published article: /artikel/audit-halaman-layanan-seo-lokal/.
