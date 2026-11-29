@@ -40,7 +40,7 @@ for (const kind of ['media','shop']) {
       }
       if(kind==='media'){
         const home=await readFile(join(out,'index.html'),'utf8');
-        assert.match(home,/Media Web \| Portal Informasi/);
+        assert.match(home,/BisaBikinWeb Media/);
         assert.doesNotMatch(home,/http-equiv="refresh"|location\.replace/);
         const sitemap=await readFile(join(out,'sitemap.xml'),'utf8');
         assert.match(sitemap,/https:\/\/media\.bisabikinweb\.site\/artikel\//);
