@@ -241,7 +241,7 @@ assert.match(nationwideHome,/href="https:\/\/media\.bisabikinweb\.site\/">Media<
 assert.match(nationwideHome,/<section class="section faq-section" id="faq">/,'FAQ should target the homepage FAQ anchor');
 assert.equal(sitelinkTargets.length,10,'Homepage should expose ten intent-focused service destinations');
 assert.equal(new Set(sitelinkTargets.map(item=>item.href)).size,sitelinkTargets.length,'Sitelink URLs must be unique');
-assert.ok(nationwideHome.includes('<title>Jasa Pembuatan Website &amp; Bikin Web | BisaBikinWeb Indonesia</title>'),'Homepage title must prioritize service keywords and selected brand');
+assert.ok(nationwideHome.includes('<title>Jasa Pembuatan Website | BisaBikinWeb Indonesia</title>'),'Homepage title must prioritize service keywords, selected brand, and stay concise');
 assert.match(nationwideHome,/<meta property="og:site_name" content="BisaBikinWeb Indonesia"\/>/,'Open Graph site name should use the chosen brand');
 assert.match(nationwideHome,/<meta name="application-name" content="BisaBikinWeb Indonesia"\/>/,'Application name should use the chosen brand');
 assert.equal(scripts(nationwideHome).find(s=>s['@type']==='WebSite')?.name,'BisaBikinWeb Indonesia','Google WebSite structured data should use the chosen site name');
