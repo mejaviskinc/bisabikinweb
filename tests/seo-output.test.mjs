@@ -106,8 +106,8 @@ for(const route of ['','jasa','harga','portfolio','kontak']){
 }
 await assert.rejects(getHtml('en'),{code:'ENOENT'},'Standalone /en/ must not be published');
 const robots=await readFile('site-dist/robots.txt','utf8');
-assert.match(robots,/User-agent: OpenSEO-Audit\\nDisallow: \/\\nAllow: \/artikel\\/\\nAllow: \/berita\\//,'OpenSEO audit must focus on editorial routes without restricting public search crawlers');
-assert.match(robots,/User-agent: \\*\\nAllow: \\/,'Public search crawlers must retain full access');
+assert.match(robots,/User-agent: OpenSEO-Audit\nDisallow: \/\nAllow: \/artikel\/\nAllow: \/berita\//,'OpenSEO audit must focus on editorial routes without restricting public search crawlers');
+assert.match(robots,/User-agent: \*\nAllow: \//,'Public search crawlers must retain full access');
 assert.match(robots,/Allow: \//);
 assert.doesNotMatch(robots,/Disallow: \/(admin|seller|account|cart|checkout|track-order)\//,'Do not hide noindex from crawlers');
 assert.ok(robots.includes('Sitemap: '+origin+'/sitemap.xml'));
