@@ -1350,6 +1350,14 @@
             "/robots.txt",
             "/sitemap.xml"
           ]
+        },
+        "sitemap_checks": {
+          "sitemap_entry_count": 292,
+          "akur_article_in_sitemap": true,
+          "website_handover_article_in_sitemap": true,
+          "kur_draft_absent_from_sitemap": true,
+          "robots_public_allow": true,
+          "robots_sitemap_reference": true
         }
       },
       "publication_changes_this_run": 0,
@@ -1359,7 +1367,25 @@
       "next_checks": [
         "Verifikasi DNS dan HTTPS custom domain sebelum menyatakan URL live.",
         "Pertahankan draft KUR sampai foto jurnalistik legal atau alternatif berlabel yang diizinkan tersedia."
-      ]
+      ],
+      "media_channel_audit": {
+        "repository": "mejaviskinc/bisabikinweb-media",
+        "head_sha": "299415d28e8fec762026a179545e9511324f0c8b",
+        "deploy_run_id": 46315055069,
+        "deploy_conclusion": "success",
+        "artifact_id": 15331052572,
+        "production_article_mirror_pages": 82,
+        "homepage_indexable": true,
+        "article_mirrors": "noindex,follow",
+        "article_mirrors_in_sitemap": false,
+        "demo_content_visible": false,
+        "admin_route_present": true,
+        "custom_domain_cname": "media.bisabikinweb.site",
+        "live_custom_domain_status": "not_verified",
+        "live_error": "curl: (6) Could not resolve host: media.bisabikinweb.site",
+        "demo_fixture_articles": 9,
+        "demo_fixture_note": "content/articles.json is a demo/test fixture; production workflow sets MEDIA_CONTENT_SOURCE=bbweb and validates that demo text is absent."
+      }
     }
   ]
 }
