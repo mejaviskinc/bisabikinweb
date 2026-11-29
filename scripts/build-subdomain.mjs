@@ -54,8 +54,8 @@ async function prepareHtml(directory){
     if(!entry.isFile()||!entry.name.endsWith('.html'))continue;
     let html=await readFile(file,'utf8');
     if(kind==='shop'){
-      html=html.replace(/<meta\\s+name="robots"[^>]*>/gi,'');
-      html=html.replace(/<meta\\s+name="googlebot"[^>]*>/gi,'');
+      html=html.replace(/<meta\s+name="robots"[^>]*>/gi,'');
+      html=html.replace(/<meta\s+name="googlebot"[^>]*>/gi,'');
       html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,nofollow"><meta name="googlebot" content="noindex,nofollow">');
     }
     html=html.replace(/<meta\b(?=[^>]*\bname=["']google-adsense-account["'])[^>]*>/gi,'');
