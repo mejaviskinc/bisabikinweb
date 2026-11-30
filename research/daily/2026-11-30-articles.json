@@ -107,8 +107,8 @@
       "content_angle": "Analisis berbasis sumber primer yang memisahkan pertumbuhan akseptasi QRIS dari dampak kebijakan MDR; tidak menyimpulkan bahwa pertumbuhan transaksi otomatis menaikkan omzet setiap merchant.",
       "keyword_intent": "MDR QRIS 0% 2026; batas MDR QRIS UMKM; tarif MDR QRIS 2026; jumlah merchant QRIS Oktober 2026",
       "editorial_status": "verified",
-      "content_status": "scheduled",
-      "published_url": null,
+      "content_status": "live",
+      "published_url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
       "recheck_after": "2026-12-01",
       "initial_assessment": {
         "id": "2026-11-30-digitalisasi-website-no-update",
@@ -120,8 +120,25 @@
       },
       "article_id": "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
       "cms_status": "published",
-      "deployment_status": "pending",
-      "research_note": "Pembaruan inkremental pada pemeriksaan lanjutan. Riset 15 klaster awal pukul 00:26 WIB dipertahankan; 14 klaster lain tidak diulang."
+      "deployment_status": "success",
+      "research_note": "Pembaruan inkremental pada pemeriksaan lanjutan. Riset 15 klaster awal pukul 00:26 WIB dipertahankan; 14 klaster lain tidak diulang.",
+      "live_verification": {
+        "audit_id": "9a83ec79-5fc0-41ab-a19b-7587910f9dc9",
+        "verified_at": "2026-11-30T10:06:00+07:00",
+        "http_status": 200,
+        "indexable": true,
+        "in_sitemap": true,
+        "title": "QRIS 2026: 51,3 Juta Merchant & MDR 0%",
+        "meta_description": "Bank Indonesia mencatat 51,3 juta merchant QRIS pada Oktober 2026. Pahami batas MDR 0%, tarif di atas ambang, dan langkah praktis bagi UMKM.",
+        "h1_count": 1,
+        "word_count": 1561,
+        "images_total": 22,
+        "images_missing_alt": 0,
+        "internal_link_count": 47,
+        "schema_type": "BlogPosting",
+        "canonical_rule": "Self-canonical emitted by build-pages.mjs; no canonical conflict reported in this crawl."
+      },
+      "google_index_status": "URL is unknown to Google at the 10:06 WIB inspection; indexing is not claimed."
     },
     {
       "id": "2026-11-30-furniture-kayu-no-update",
@@ -2148,17 +2165,26 @@
     "d2b1ac45-7a8e-4453-8ab6-d13229e50f72"
   ],
   "media_channel_audit": {
-    "checked_at": "2026-11-30T08:07:31+07:00",
-    "main_cms_total": 99,
-    "media_total": 98,
-    "media_published_active": 82,
-    "media_draft_or_inactive": 16,
-    "media_original_true": 0,
-    "furniture_published_duplicate": 0,
-    "note": "Tidak ada duplikasi published untuk artikel furniture pada kanal MediaWeb. Record mirror yang sama masih draft/nonaktif.",
-    "akur_published_mirror_records": 1,
-    "kur_draft_mirror_records": 1,
-    "furniture_draft_mirror_records": 1
+    "cms": {
+      "total": 98,
+      "published_active": 82,
+      "media_original": 0,
+      "qris_duplicate_found": false
+    },
+    "repository": {
+      "name": "mejaviskinc/bisabikinweb-media",
+      "head": "78ddf59c4c6a67518e5f1bb52917fa13a5455f2a",
+      "demo_fixture_articles": 9
+    },
+    "latest_deploy": {
+      "run_id": 46340730508,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_step": "Test V2 functionality without production data",
+      "error": "src/contributors-admin.js:31 — SyntaxError: Invalid or unexpected token"
+    },
+    "production_notes": "Produksi MediaWeb membaca public.media_articles secara terpisah. Artikel mirror tetap noindex,follow; 9 artikel demo adalah fixture dan bukan konten produksi.",
+    "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
     "Pantau ulang empat URL di Search Console setelah Google menemukan atau merayapi URL; jangan menyatakan terindeks sebelum verdict PASS.",
@@ -2246,16 +2272,17 @@
     "caveat": "Visible query rows do not represent every search; anonymized or low-volume queries may be omitted."
   },
   "indexnow_submission": {
-    "submitted_at": "2026-11-30T08:14:31+07:00",
+    "submitted_at": "2026-11-30T10:05:45+07:00",
     "status": "submitted",
     "host": "bisabikinweb.site",
     "urls": [
       "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
       "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
       "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
-      "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/"
+      "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/",
+      "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/"
     ],
-    "url_count": 4,
+    "url_count": 5,
     "key_file": "public-assets/5e5a5851665444579e8dc044ed87ecec.txt",
     "key_file_present": true,
     "key_file_in_build_artifact": true,
@@ -2286,9 +2313,18 @@
       "category": "Digitalisasi & Website",
       "editorial_status": "verified",
       "cms_status": "published",
-      "deployment_status": "pending",
-      "note": "Menambahkan analisis QRIS berdasarkan dokumen BI PTBI 2026 bertanggal 27 November dan panduan MDR BI. Tidak mengulang 15 klaster."
+      "deployment_status": "success",
+      "note": "Menambahkan analisis QRIS berdasarkan dokumen BI PTBI 2026 bertanggal 27 November dan panduan MDR BI. Tidak mengulang 15 klaster.",
+      "content_status": "live",
+      "published_url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
+      "google_index_status": "URL is unknown to Google at the 10:06 WIB inspection."
     }
   ],
-  "updated_at": "2026-11-30T10:01:39+07:00"
+  "updated_at": "2026-11-30T10:06:00+07:00",
+  "live_deployment": {
+    "commit": "5bd30886e774bcad1bd9aa3d7318939b2e5c3824",
+    "run_id": 46344665069,
+    "status": "success",
+    "verified_at": "2026-11-30T10:06:00+07:00"
+  }
 }
