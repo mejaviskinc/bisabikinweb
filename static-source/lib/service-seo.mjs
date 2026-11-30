@@ -45,9 +45,9 @@ export const serviceSeoById = Object.freeze({
   },
   maintenance: {
     title: 'Jasa Maintenance Website Bulanan',
-    description: 'Rawat website bisnis dengan update konten, backup, perbaikan bug, pemeriksaan keamanan, dan optimasi performa. Pilih maintenance sesuai kebutuhan.',
+    description: 'Butuh jasa maintenance website bulanan? Jaga website bisnis melalui backup, pembaruan, pemeriksaan keamanan, perbaikan bug, dan pemantauan performa dengan ruang lingkup yang jelas.'
     heading: 'Jasa Maintenance Website Bulanan',
-    introduction: 'Jasa maintenance website adalah perawatan berkala setelah website terbit. Layanan ini cocok untuk bisnis yang memerlukan pembaruan konten, backup, pengecekan bug, atau pemantauan performa tanpa mengelola semuanya sendiri. Biaya bulanan bergantung pada teknologi website, frekuensi pembaruan, akses teknis, dan cakupan pekerjaan yang disepakati. Sebelum meminta penawaran, siapkan alamat website dan daftar kendala atau kebutuhan rutin.',
-    related: [{href:'/artikel/biaya-website-bisnis-domain-hosting-maintenance/',label:'Panduan biaya maintenance'}, {href:'/harga/',label:'Bandingkan paket perawatan'}, {href:'/kontak/',label:'Diskusikan kebutuhan rutin'}]
+    introduction: 'Jasa maintenance website bulanan membantu menjaga website yang sudah online tetap aman, berfungsi, dan mudah digunakan. Pemeriksaan dapat mencakup pembaruan CMS, plugin atau dependensi; backup berkala; uji pemulihan; pemeriksaan SSL dan formulir; pemantauan halaman penting; serta perbaikan bug sesuai prioritas. Untuk website toko online, ruang lingkup dapat mencakup uji alur katalog, keranjang, checkout, dan notifikasi tanpa mengubah transaksi produksi tanpa persetujuan. Biaya ditentukan oleh teknologi, jumlah halaman, frekuensi perubahan, tingkat dukungan, serta kebutuhan pemulihan. Siapkan URL website, daftar kendala, dan jadwal dukungan yang dibutuhkan sebelum meminta penawaran.',
+    related: [{href:'/artikel/biaya-website-umkm-domain-hosting-maintenance/',label:'Panduan biaya website dan maintenance'}, {href:'/artikel/backup-website-bisnis/',label:'Panduan backup dan pemulihan website'}, {href:'/harga/',label:'Bandingkan paket perawatan'}, {href:'/kontak/',label:'Diskusikan kebutuhan rutin'}]
   }
 });
