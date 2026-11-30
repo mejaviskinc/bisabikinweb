@@ -66,7 +66,7 @@ jobs:
             exit 0
           fi
           mkdir -p public-assets/editorial-covers
-          targets="$(printf '%s\\n' "${parts[@]}" | sed -E 's/\\.part[0-9]+$//' | sort -u)"
+          targets="$(printf '%s\n' "${parts[@]}" | sed -E 's/\.part[0-9]+$//' | sort -u)"
           while IFS= read -r source_base; do
             [ -n "$source_base" ] || continue
             combined="${source_base}.b64"
