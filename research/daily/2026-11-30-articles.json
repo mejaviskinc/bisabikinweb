@@ -1868,7 +1868,11 @@
         "published_active": 82,
         "draft_or_inactive": 16,
         "media_original_true": 0,
-        "furniture_published_duplicate": 0
+        "furniture_published_duplicate": 0,
+        "akur_published_mirror_records": 1,
+        "kur_draft_mirror_records": 1,
+        "furniture_draft_mirror_records": 1,
+        "note": "MediaWeb mirror record AKUR published/noindex; KUR and furniture draft/nonactive; no new published duplicate."
       },
       "image_workflow": {
         "cover_request_revision": 2,
