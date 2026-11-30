@@ -1596,7 +1596,54 @@
         "Memperkuat halaman layanan /jasa/maintenance/ berdasarkan intent komersial GSC: menampilkan dua paket yang telah ada di sumber harga, Website Care Rp299.000/bulan dan Business Care Rp699.000/bulan, batas jam dukungan/pembaruan, CTA konsultasi, FAQ harga/kompatibilitas, serta tautan ke checklist maintenance yang sudah published.",
         "Memperbarui title dan meta description halaman maintenance untuk menyatakan harga masuk yang terverifikasi; menambahkan tes output untuk harga, batas scope, FAQ, dan internal link.",
         "Audit MediaWeb terpisah: 98 record, 82 published aktif, 0 artikel original, 98 ID tumpang tindih dengan CMS utama, 82 pasangan mirror published. Homepage MediaWeb PASS dan terindeks; /artikel/ masih URL tidak dikenal Google."
-      ]
+      ],
+      "deployment": {
+        "status": "success",
+        "commit": "d028f320656250f79d97ecf07398f75849a190c9",
+        "workflow_run_id": 46354214846,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46354214846",
+        "artifact_id": 15346939854,
+        "steps": [
+          "npm test",
+          "npm run build",
+          "npm run test:output",
+          "robots scope verification",
+          "GitHub Pages deploy"
+        ],
+        "first_attempt_failure_corrected": true
+      },
+      "live_page_verification": {
+        "method": "Supadata direct scrape",
+        "url": "https://bisabikinweb.site/jasa/maintenance/",
+        "title": "Jasa Maintenance Website Bulanan Mulai Rp299.000 | BisaBikinWeb Indonesia",
+        "meta_description": "Jasa maintenance website mulai Rp299.000/bulan. Pilih backup, monitoring, pembaruan konten, dan dukungan sesuai paket serta ruang lingkup.",
+        "visible_package_prices": [
+          "Website Care Rp299.000/bulan",
+          "Business Care Rp699.000/bulan"
+        ],
+        "visible_features": [
+          "maksimal 1 jam/bulan untuk perubahan kecil",
+          "maksimal 3 jam/bulan untuk pembaruan konten Business Care"
+        ],
+        "cta_links_verified": true,
+        "internal_checklist_link_verified": true,
+        "fetch_note": "Supadata fetched live page content and metadata; direct web/runner DNS resolution was unavailable."
+      },
+      "gsc_after_deploy": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots": "ALLOWED",
+        "google_canonical": "https://bisabikinweb.site/jasa/maintenance/",
+        "user_canonical": "https://bisabikinweb.site/jasa/maintenance/",
+        "last_crawl": "2026-11-29T23:42:15Z",
+        "note": "Google's last crawl predates this deployment; the page was already indexed, but the updated title has not yet been confirmed by a post-deploy Google crawl."
+      },
+      "open_seo_audit": {
+        "audit_id": "34c748ac-fd4c-417e-a2b1-d9cb7ab9a63e",
+        "status": "completed",
+        "pages_crawled": 10,
+        "warning": "Crawler hit page limit and did not include the target maintenance URL in its 10-page sample; direct Supadata scrape verified the target page instead."
+      }
     }
   ],
   "live_verification": {
@@ -2477,8 +2524,36 @@
         "article_category_unknown_to_google": true
       },
       "deployment": {
-        "status": "pending",
-        "note": "Pages workflow will run after commit; no success claim until Actions and live URL are checked."
+        "status": "success",
+        "commit": "d028f320656250f79d97ecf07398f75849a190c9",
+        "workflow_run_id": 46354214846,
+        "artifact_id": 15346939854
+      },
+      "live_verification": {
+        "method": "Supadata direct scrape",
+        "url": "https://bisabikinweb.site/jasa/maintenance/",
+        "title": "Jasa Maintenance Website Bulanan Mulai Rp299.000 | BisaBikinWeb Indonesia",
+        "meta_description": "Jasa maintenance website mulai Rp299.000/bulan. Pilih backup, monitoring, pembaruan konten, dan dukungan sesuai paket serta ruang lingkup.",
+        "visible_package_prices": [
+          "Website Care Rp299.000/bulan",
+          "Business Care Rp699.000/bulan"
+        ],
+        "visible_features": [
+          "maksimal 1 jam/bulan untuk perubahan kecil",
+          "maksimal 3 jam/bulan untuk pembaruan konten Business Care"
+        ],
+        "cta_links_verified": true,
+        "internal_checklist_link_verified": true,
+        "fetch_note": "Supadata fetched live page content and metadata; direct web/runner DNS resolution was unavailable."
+      },
+      "gsc_after_deploy": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots": "ALLOWED",
+        "google_canonical": "https://bisabikinweb.site/jasa/maintenance/",
+        "user_canonical": "https://bisabikinweb.site/jasa/maintenance/",
+        "last_crawl": "2026-11-29T23:42:15Z",
+        "note": "Google's last crawl predates this deployment; the page was already indexed, but the updated title has not yet been confirmed by a post-deploy Google crawl."
       }
     }
   ],
@@ -2512,13 +2587,12 @@
     "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
-    "Re-run npm test, build, and test:output after correcting the expected branded title; deploy only if all tests pass.",
-    "Verify live /jasa/maintenance/ title, meta, price cards, canonical, schema, sitemap, and HTTP status after successful deployment.",
-    "Monitor the GSC maintenance query after a fresh data window; no ranking improvement is claimed from this content change yet.",
-    "The existing checklist-maintenance article remains unknown to Google at the latest inspection; do not claim indexing.",
-    "MediaWeb still has zero original articles approved for indexing; retain mirror noindex policy."
+    "Pantau ulang GSC setelah Google melakukan crawl pascadeploy; halaman layanan sudah terindeks sebelum perubahan, tetapi title baru belum tercermin dalam crawl Google.",
+    "Pantau query 'jasa maintenance website' pada rentang data berikutnya; baseline saat ini 18 impresi, 0 klik, posisi 30,4.",
+    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; evaluasi internal linking dan status crawl tanpa mengklaim indeks.",
+    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan mirror noindex dan siapkan liputan original dengan sumber dan foto legal."
   ],
-  "archive_readback_at": "2026-11-30T08:17:44+07:00",
+  "archive_readback_at": "2026-11-30T11:26:04+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
   "gsc_inspections": {
     "connected": true,
@@ -2663,10 +2737,11 @@
   ],
   "updated_at": "2026-11-30T11:26:04+07:00",
   "live_deployment": {
-    "commit": "5bd30886e774bcad1bd9aa3d7318939b2e5c3824",
-    "run_id": 46344665069,
+    "commit": "d028f320656250f79d97ecf07398f75849a190c9",
+    "run_id": 46354214846,
     "status": "success",
-    "verified_at": "2026-11-30T10:06:00+07:00"
+    "verified_at": "2026-11-30T11:26:04+07:00",
+    "artifact_id": 15346939854
   },
   "cms_latest_snapshot": {
     "table": "public.bbweb_articles",
@@ -2687,13 +2762,16 @@
       "workflow_run_id": 46354079128,
       "conclusion": "failure",
       "failed_step": "test:output / tests/seo-output.test.mjs",
-      "error": "Title assertion omitted the standard ' | BisaBikinWeb Indonesia' suffix; generated page title was correct.",
+      "error": "Test assertion omitted the automatic site-brand suffix; generated title was correct.",
       "scope": "Test expectation only; production build completed and generated 1,317 prerendered pages, but deployment was skipped because the test failed."
     },
     "correction": {
       "file": "tests/seo-output.test.mjs",
       "change": "Updated expected title to include the site-brand suffix.",
-      "status": "committed_pending_retest"
+      "status": "success",
+      "commit": "d028f320656250f79d97ecf07398f75849a190c9",
+      "workflow_run_id": 46354214846,
+      "conclusion": "success"
     }
   }
 }
