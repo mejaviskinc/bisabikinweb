@@ -70,7 +70,7 @@ export const editorialSeoMap = {
   "website-skincare-komposisi-legalitas-klaim-produk": { title: "Website Skincare: Komposisi, Legalitas & Klaim" },
   "website-travel-booking-online-alur-konfirmasi": { title: "Website Travel: Booking Online dan Konfirmasi" },
 
-  "checklist-pengemasan-furniture-sebelum-pengiriman": { title: "Kemasan Furniture Ekspor: Checklist Sebelum Kirim", description: "Panduan mengemas furniture untuk ekspor: pelindung produk, ISPM 15 pada palet kayu, pengamanan kontainer, dan dokumen sebelum pengiriman." },
+  "checklist-pengemasan-furniture-sebelum-pengiriman": { title: "Kemasan Furniture Ekspor: Checklist Sebelum Kirim", description: "Checklist kemasan furniture ekspor: lindungi finishing, bedakan produk dari palet kayu, cek ISPM 15, amankan kontainer, dan dokumentasikan pengiriman." },
 
   "brief-website-sebelum-memilih-vendor": {
     title: "Brief Website: Panduan Memilih Vendor",
