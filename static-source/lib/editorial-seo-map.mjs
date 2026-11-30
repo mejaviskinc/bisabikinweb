@@ -118,4 +118,11 @@ export const editorialSeoMap = {
     title: "Maintenance Website: Checklist Bulanan untuk Bisnis",
     description: "Checklist maintenance website untuk bisnis: periksa backup dan pemulihan, keamanan, formulir, transaksi, performa, SEO, dan laporan vendor."
   },
+
+  // 30 November 2026: QRIS merchant adoption and MDR policy analysis.
+  "qris-2026-51-juta-merchant-aturan-mdr-0-umkm": {
+    title: "QRIS 2026: 51,3 Juta Merchant & MDR 0%",
+    description: "Bank Indonesia mencatat 51,3 juta merchant QRIS pada Oktober 2026. Pahami batas MDR 0%, tarif di atas ambang, dan langkah praktis bagi UMKM."
+  },
+
 };

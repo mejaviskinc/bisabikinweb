@@ -52,22 +52,76 @@
     {
       "id": "2026-11-30-digitalisasi-website-no-update",
       "category": "Digitalisasi & Website",
-      "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
-      "summary": "Tidak ada perkembangan primer baru yang berbeda dari riset Perpres 98/2026, Permendag 19/2026, dan transaksi pembayaran digital yang sudah tercatat pada 29 November.",
+      "topic": "Akseptasi QRIS Oktober 2026 mencapai 51,3 juta merchant; perluasan MDR 0% berlaku sejak 1 Oktober 2026",
+      "summary": "Dokumen Pertemuan Tahunan Bank Indonesia 2026 bertanggal 27 November mencatat 71,9 juta pengguna dan 51,3 juta merchant QRIS hingga Oktober 2026; 96,9% merchant merupakan UMKM. Volume transaksi tumbuh 71% yoy. Kebijakan MDR 0% berlaku untuk UMI hingga Rp500.000 dan seluruh kategori merchant hingga Rp100.000; tarif normal berlaku di atas ambang.",
       "event_date": null,
-      "source_published_at": null,
+      "source_published_at": "2026-11-27",
       "researcher": "BisaBikinWeb Indonesia Editorial",
-      "researched_at": "2026-11-30T00:26:53+07:00",
+      "researched_at": "2026-11-30T10:01:39+07:00",
       "geography": "Indonesia",
-      "facts": [],
-      "sources": [],
-      "practical_impact": "Tidak ada perubahan keputusan bisnis atau kepatuhan baru yang dapat dipastikan dari hasil pemantauan hari ini.",
-      "content_angle": "Pertahankan riset sebelumnya dan jangan membuat artikel hanya untuk memenuhi kuota.",
-      "keyword_intent": "",
-      "editorial_status": "no_meaningful_update",
-      "content_status": "research_only",
+      "facts": [
+        {
+          "claim": "Hingga Oktober 2026, QRIS memiliki 71,9 juta pengguna dan 51,3 juta merchant; 96,9% dari total merchant merupakan UMKM.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/pidato-dewan-gubernur/Documents/Pidato_PTBI_2026.pdf"
+          ]
+        },
+        {
+          "claim": "Volume transaksi QRIS pada Oktober 2026 tumbuh 71% secara tahunan.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/pidato-dewan-gubernur/Documents/Pidato_PTBI_2026.pdf"
+          ]
+        },
+        {
+          "claim": "Sejak 1 Oktober 2026, MDR 0% berlaku bagi merchant UMI untuk transaksi sampai Rp500.000 dan seluruh kategori merchant untuk transaksi sampai Rp100.000; tarif di atas ambang mengikuti kategori merchant.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2815926.aspx"
+          ]
+        },
+        {
+          "claim": "MDR ditanggung merchant dan tidak boleh dibebankan kepada konsumen.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/pidato-dewan-gubernur/Documents/Pidato_PTBI_2026.pdf",
+          "publisher": "Bank Indonesia — Pidato Gubernur pada Pertemuan Tahunan Bank Indonesia 2026, 27 November 2026",
+          "accessed_at": "2026-11-30T10:01:39+07:00"
+        },
+        {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx",
+          "publisher": "Bank Indonesia — MDR QRIS bagi Merchant: Kategorisasi dan Simulasi, 13 Oktober 2026",
+          "accessed_at": "2026-11-30T10:01:39+07:00"
+        },
+        {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2815926.aspx",
+          "publisher": "Bank Indonesia — Siaran Pers No. 28/159/DKom, 17 Agustus 2026",
+          "accessed_at": "2026-11-30T10:01:39+07:00"
+        }
+      ],
+      "practical_impact": "Pemilik usaha perlu memeriksa kategori merchant, nilai transaksi, dan rincian settlement. MDR 0% tidak berlaku untuk semua nominal; biaya tetap ditanggung merchant dan tidak boleh dipindahkan ke konsumen.",
+      "content_angle": "Analisis berbasis sumber primer yang memisahkan pertumbuhan akseptasi QRIS dari dampak kebijakan MDR; tidak menyimpulkan bahwa pertumbuhan transaksi otomatis menaikkan omzet setiap merchant.",
+      "keyword_intent": "MDR QRIS 0% 2026; batas MDR QRIS UMKM; tarif MDR QRIS 2026; jumlah merchant QRIS Oktober 2026",
+      "editorial_status": "verified",
+      "content_status": "scheduled",
       "published_url": null,
-      "recheck_after": "2026-12-01"
+      "recheck_after": "2026-12-01",
+      "initial_assessment": {
+        "id": "2026-11-30-digitalisasi-website-no-update",
+        "topic": "Tidak ada pembaruan primer baru yang layak menjadi artikel mandiri pada 30 November",
+        "summary": "Tidak ada perkembangan primer baru yang berbeda dari riset Perpres 98/2026, Permendag 19/2026, dan transaksi pembayaran digital yang sudah tercatat pada 29 November.",
+        "editorial_status": "no_meaningful_update",
+        "content_status": "research_only",
+        "researched_at": "2026-11-30T00:26:53+07:00"
+      },
+      "article_id": "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
+      "cms_status": "published",
+      "deployment_status": "pending",
+      "research_note": "Pembaruan inkremental pada pemeriksaan lanjutan. Riset 15 klaster awal pukul 00:26 WIB dipertahankan; 14 klaster lain tidak diulang."
     },
     {
       "id": "2026-11-30-furniture-kayu-no-update",
@@ -2209,5 +2263,32 @@
     "google_uses_indexnow": false,
     "note": "IndexNow memberi tahu Bing, Yandex dan mesin pencari yang mendukung; bukan mekanisme indexing Google.",
     "verified_key_file_at": "2026-11-30T08:17:44+07:00"
-  }
+  },
+  "incremental_article_ids": [
+    "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+  ],
+  "cms_current_after_qris_publish": {
+    "total": 100,
+    "published_active": 86,
+    "draft_or_inactive": 14,
+    "created_today_wib": 4,
+    "new_drafts_today_wib": 2,
+    "published_new_today_wib": 2,
+    "published_today_wib": 6,
+    "target_daily_new_content_max": 5,
+    "remaining_new_content_capacity": 1
+  },
+  "incremental_research_updates": [
+    {
+      "id": "2026-11-30-qris-mdr-analysis",
+      "article_id": "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
+      "researched_at": "2026-11-30T10:01:39+07:00",
+      "category": "Digitalisasi & Website",
+      "editorial_status": "verified",
+      "cms_status": "published",
+      "deployment_status": "pending",
+      "note": "Menambahkan analisis QRIS berdasarkan dokumen BI PTBI 2026 bertanggal 27 November dan panduan MDR BI. Tidak mengulang 15 klaster."
+    }
+  ],
+  "updated_at": "2026-11-30T10:01:39+07:00"
 }
