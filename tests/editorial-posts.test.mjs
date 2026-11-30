@@ -167,3 +167,14 @@ test('landing-page guide meets indexability and concise SEO metadata',async()=>{
  assert.ok(seo.title.length>=25&&seo.title.length<=60);
  assert.ok(seo.description.length>=120&&seo.description.length<=160);
 });
+
+
+test('article detail cover reserves a 16:9 layout for verified editorial WebP assets',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile('static-source/features/Studio.tsx','utf8');
+ const start=ui.indexOf('className="article-detail-cover"');
+ assert.ok(start>=0,'article detail cover image must exist');
+ const imageMarkup=ui.slice(start,start+420);
+ assert.match(imageMarkup,/width="1200" height="675"/);
+ assert.doesNotMatch(imageMarkup,/height="750"/);
+});
