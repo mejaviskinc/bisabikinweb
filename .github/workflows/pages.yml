@@ -16,6 +16,7 @@ on:
       - 'static-source/main.tsx'
       - 'tests/public-route-code-splitting.test.mjs'
       - 'static-source/lib/service-seo.mjs'
+      - 'static-source/features/ServiceGuidance.tsx'
       - 'public-assets/instagram-studio/**'
       - 'public-assets/assets/instagram-studio.*'
       - 'tests/instagram-studio.test.mjs'
