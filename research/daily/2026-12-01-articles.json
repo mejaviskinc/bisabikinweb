@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Jakarta",
+  "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+  "run_id": "2026-12-01-editorial-run-11",
+  "researched_at": "2026-12-01T03:34:54+07:00",
+  "research_window_days": 7,
+  "research_window_description": "Prioritas 24–72 jam terakhir, diperluas hingga tujuh hari untuk sumber primer yang masih relevan.",
+  "target_daily_new_content_max": 5,
+  "cms_before": {
+    "total": 101,
+    "published_active": 87,
+    "draft_or_inactive": 14,
+    "created_today_wib": 0
+  },
+  "cms_after_insert": {
+    "total": 102,
+    "published_active": 87,
+    "draft_or_inactive": 15,
+    "created_today_wib": 1,
+    "new_drafts_today_wib": 1,
+    "published_new_today_wib": 0
+  },
+  "entries": [
+    {
+      "id": "2026-12-01-briket-energi",
+      "category": "Briket & Energi",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Pemantauan ESDM dan sumber resmi energi dalam tujuh hari terakhir tidak menemukan perubahan spesifik briket atau biomassa yang layak dijadikan artikel baru.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-digitalisasi-website",
+      "category": "Digitalisasi & Website",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Ada sinyal sinergi Kemendag–BI untuk UMKM pada 30 November, tetapi sumber yang diperiksa tidak memuat program website atau digitalisasi yang cukup rinci.",
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemendag dan Bank Indonesia memperpanjang sinergi pengembangan UMKM dan perluasan pasar; rincian program digitalisasi website tidak tersedia dalam sumber yang diperiksa.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Relevan sebagai konteks ekosistem UMKM, belum cukup untuk panduan digitalisasi yang dapat ditindaklanjuti.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "needs_verification",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-furniture-kayu-hpe",
+      "category": "Furniture & Kayu",
+      "topic": "HPE Desember 2026 untuk produk kayu berubah berbeda menurut bentuk, jenis, dan ukuran.",
+      "summary": "Kemendag menyebut kenaikan HPE pada beberapa kelompok meranti, jati, sengon, karet, balsa dan eukaliptus; beberapa veneer, lembaran kemasan, chips dan kelompok lain turun atau tetap.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "HPE produk kayu periode Desember 2026 bervariasi menurut klasifikasi produk, jenis kayu dan ukuran penampang.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+            "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1",
+          "publisher": "JDIH Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir harus mencocokkan spesies, bentuk, ukuran penampang dan kode HS sebelum memakai HPE.",
+      "content_angle": "Bagian analisis HPE Desember 2026; berbeda dari artikel peluang ekspor kerajinan kayu Bali.",
+      "keyword_intent": "HPE kayu Desember 2026; harga patokan ekspor kayu",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-kakao-coklat-hpe",
+      "category": "Kakao & Coklat",
+      "topic": "HR dan HPE biji kakao untuk Desember 2026 turun.",
+      "summary": "HR biji kakao ditetapkan US$5.331,54/MT dan HPE US$4.960/MT; Kemendag menyebut BK dan PE masing-masing 7,5 persen.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "HR biji kakao turun 5,02 persen dan HPE turun 5,38 persen untuk periode Desember 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+            "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1",
+          "publisher": "JDIH Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu memeriksa tarif, dasar pungutan, kontrak dan margin; penurunan HPE bukan otomatis penurunan harga beli petani.",
+      "content_angle": "Bagian analisis HPE Desember 2026; artikel lama kakao membahas pilihan komoditas/produk, bukan acuan bulanan.",
+      "keyword_intent": "HPE kakao Desember 2026; harga referensi kakao",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-kelapa-turunan",
+      "category": "Kelapa & Turunannya",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Tidak ditemukan pembaruan primer baru yang spesifik pada kelapa, kopra, VCO atau produk turunannya.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "HR CPO tidak disamakan dengan komoditas kelapa karena CPO berasal dari kelapa sawit; keduanya tidak boleh dicampur.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-kopi",
+      "category": "Kopi",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Rilis I-EU CEPA 30 November relevan untuk eksportir secara umum, tetapi tidak memuat rincian baru khusus kopi dan topik CEPA sudah dibahas pada artikel yang ada.",
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemendag menyampaikan target implementasi I-EU CEPA 1 Januari 2027 dan target penyelesaian ratifikasi/regulasi pendukung pada akhir Desember 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir kopi dapat memantau aturan asal barang dan jadwal tarif, tetapi tidak perlu artikel baru yang mengulang pembahasan CEPA.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "needs_verification",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-logistik-pengiriman",
+      "category": "Logistik & Pengiriman",
+      "topic": "Rilis Kemendag tentang efisiensi logistik ekspor 2027 sudah dibahas artikel yang terbit sebelumnya.",
+      "summary": "Rilis 26 November menekankan biaya total, ketepatan waktu, integrasi dokumen dan transparansi logistik; artikel logistik-ekspor-2027-biaya-keandalan-integrasi sudah mencakup sudut tersebut.",
+      "event_date": "2026-11-26",
+      "source_published_at": "2026-11-26",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemendag menerbitkan siaran pers Logistik Efisien Perkuat Daya Saing Ekspor 2027 pada 26 November 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Gunakan artikel yang ada; pantau hanya bila ada data tarif, jadwal, rute atau integrasi baru.",
+      "content_angle": "Tidak membuat duplikat artikel logistik.",
+      "keyword_intent": "logistik ekspor 2027",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-04"
+    },
+    {
+      "id": "2026-12-01-manajemen-risiko-ieu-cepa",
+      "category": "Manajemen Risiko",
+      "topic": "Peralihan fasilitas tarif UE pada awal 2027 perlu dipantau eksportir.",
+      "summary": "Kemendag menargetkan implementasi I-EU CEPA mulai 1 Januari 2027 dan penyelesaian regulasi pendukung akhir Desember; artikel risiko transisi CEPA sudah tersedia.",
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia dan Uni Eropa",
+      "facts": [
+        {
+          "claim": "Kemendag menyampaikan target implementasi I-EU CEPA 1 Januari 2027 dan target ratifikasi/regulasi pendukung selesai akhir Desember 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu memeriksa kode HS, aturan asal barang, jadwal penerapan dan tarif tujuan sebelum menandatangani kontrak.",
+      "content_angle": "Pantau perubahan ratifikasi resmi; jangan menggandakan artikel I-EU CEPA yang sudah ada.",
+      "keyword_intent": "risiko tarif ekspor UE 2027; I-EU CEPA",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-peluang-usaha-umkm",
+      "category": "Peluang Usaha",
+      "topic": "Kemendag dan BI memperpanjang sinergi pengembangan UMKM dan akses pasar.",
+      "summary": "Penandatanganan MoU pada 30 November disertai agenda UMKM Go Global; rincian syarat pendaftaran atau alokasi program baru belum diverifikasi.",
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Kemendag dan BI memperpanjang nota kesepahaman sinergi untuk pengembangan UMKM dan perluasan pasar.",
+          "source_urls": [
+            "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "UMKM dapat memantau fasilitasi pasar dan pembiayaan, tetapi MoU tidak otomatis berarti pendaftaran program sedang dibuka.",
+      "content_angle": "Riset lanjutan menunggu panduan program, syarat, jadwal dan alokasi resmi.",
+      "keyword_intent": "program UMKM ekspor; Kemendag BI UMKM",
+      "editorial_status": "needs_verification",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-04"
+    },
+    {
+      "id": "2026-12-01-pertanian-buah",
+      "category": "Pertanian & Buah",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Tidak ditemukan rilis primer baru dalam tujuh hari terakhir yang cukup spesifik untuk artikel mandiri tentang buah atau hortikultura.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-regulasi-sertifikasi",
+      "category": "Regulasi & Sertifikasi",
+      "topic": "Kepmendag 2181/2026 dan 2182/2026 menetapkan acuan serta daftar merek untuk periode Desember.",
+      "summary": "Kepmendag 2181/2026 menjadi dasar HR/HPE produk pertanian dan kehutanan; Kepmendag 2182/2026 memuat daftar merek RBD palm olein bermerek dalam kemasan tertentu.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Keputusan 2181/2026 menetapkan HR/HPE periode Desember; keputusan 2182/2026 memuat daftar merek RBD palm olein bermerek dengan neto paling banyak 25 kg.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+            "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1",
+            "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2182-tahun-2026-tentang-daftar-merek-refined-bleached-and-deodorized-palm-olein-dalam-kemasan-bermerek-dan-dikemas-dengan-berat-netto-kurang-atau-sama-dengan-25-kg"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2181-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertanian-dan-kehutanan-yang-dikenakan-bea-keluar-dan-tarif-layanan-badan-layanan-umum-1",
+          "publisher": "JDIH Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2182-tahun-2026-tentang-daftar-merek-refined-bleached-and-deodorized-palm-olein-dalam-kemasan-bermerek-dan-dikemas-dengan-berat-netto-kurang-atau-sama-dengan-25-kg",
+          "publisher": "JDIH Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu membaca lampiran dan mengidentifikasi produk sebelum menerapkan nilai acuan atau tarif.",
+      "content_angle": "Bagian regulasi pada analisis HPE Desember 2026.",
+      "keyword_intent": "Kepmendag 2181 2026; HPE Desember 2026",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-rempah-minyak-atsiri",
+      "category": "Rempah & Minyak Atsiri",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Tidak ditemukan pembaruan primer baru yang cukup kuat pada rempah atau minyak atsiri dalam jendela tujuh hari.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-sarang-burung-walet",
+      "category": "Sarang Burung Walet",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Tidak ditemukan perubahan persyaratan ekspor atau data primer baru yang dapat diverifikasi dalam tujuh hari terakhir.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-seafood-perikanan",
+      "category": "Seafood & Perikanan",
+      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
+      "summary": "Pemantauan KKP dan Barantin tidak menemukan rilis tujuh hari terakhir yang mengubah syarat ekspor atau data komoditas secara material.",
+      "event_date": null,
+      "source_published_at": null,
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia",
+      "facts": [],
+      "sources": [],
+      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
+      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
+      "keyword_intent": "",
+      "editorial_status": "no_meaningful_update",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-03"
+    },
+    {
+      "id": "2026-12-01-tren-analisis-pasar",
+      "category": "Tren & Analisis Pasar",
+      "topic": "Snapshot pasar harian Ekoves 30 November 2026.",
+      "summary": "Laporan Kemenko Perekonomian memuat IHSG 5.394,30, rupiah sekitar Rp18.390 per dolar AS, yield SBN 10 tahun 7,74 persen, Brent US$96,03/barel dan batu bara US$147,80/MMBtu pada pembaruan 30 November pukul 11.00 WIB.",
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T03:34:54+07:00",
+      "geography": "Indonesia dan pasar global",
+      "facts": [
+        {
+          "claim": "Snapshot pasar 30 November 2026 mencatat indikator pasar dan komoditas sebagaimana diterbitkan pada laporan harian Ekoves.",
+          "source_urls": [
+            "https://d2.ekon.go.id/pasar"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://d2.ekon.go.id/pasar",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian — Ekoves",
+          "accessed_at": "2026-12-01T03:34:54+07:00"
+        }
+      ],
+      "practical_impact": "Dapat menjadi konteks pemantauan kurs dan komoditas, tetapi satu snapshot tidak cukup untuk menyimpulkan tren atau membuat prediksi.",
+      "content_angle": "Riset-only sampai tersedia seri waktu atau data primer tambahan.",
+      "keyword_intent": "pasar Indonesia 30 November 2026; kurs rupiah dan komoditas",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-02"
+    }
+  ],
+  "selected_article_ids": [
+    "hpe-desember-2026-cpo-kakao-getah-pinus-kayu"
+  ],
+  "article_record": {
+    "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+    "title": "HPE Desember 2026: CPO dan Kakao Turun, Getah Pinus Naik",
+    "category": "Tren & Analisis Pasar",
+    "type": "analysis",
+    "status": "draft",
+    "active": false,
+    "body_blocks": 40,
+    "source_count": 3,
+    "internal_links": 4,
+    "answer_first": true,
+    "h1_h2_h3_present": true,
+    "seo_title": "HPE Ekspor Desember 2026: CPO, Kakao & Getah Pinus",
+    "meta_description": "Kemendag menurunkan acuan CPO dan kakao untuk Desember 2026, sementara HPE getah pinus naik. Simak angka, dasar keputusan, dan checklist eksportir.",
+    "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
+    "schema_strategy": "BlogPosting",
+    "published_url": null,
+    "publication_gate": "Menunggu cover WebP di-commit dan dideploy, metadata gambar sinkron, build lulus, serta QA URL/SEO final."
+  },
+  "duplicate_check": {
+    "main_cms": true,
+    "media_cms": true,
+    "static_editorial_posts": true,
+    "duplicate_found": false,
+    "distinction": "Artikel lama tentang kakao membahas pilihan komoditas/produk olahan; draft baru membahas HR/HPE resmi Desember 2026 dan implikasi BK/PE."
+  },
+  "media_channel_audit": {
+    "total": 98,
+    "published_active": 93,
+    "draft_or_inactive": 5,
+    "original_total": 5,
+    "original_published": 0,
+    "note": "Lima artikel original tetap draft setelah audit visual sebelumnya; tidak ada duplikasi judul HPE/CPO/getah pinus yang ditemukan."
+  },
+  "image": {
+    "generated_by": "OpenAI Image Generation",
+    "local_path": "/mnt/data/analisis-hpe-desember-2026.webp",
+    "format": "WEBP",
+    "dimensions": "512x288",
+    "aspect_ratio": "16:9",
+    "bytes": 13386,
+    "exif_bytes": 0,
+    "caption": "Ilustrasi AI — visualisasi komoditas dan bahan baku, bukan dokumentasi peristiwa.",
+    "alt": "Ilustrasi AI — minyak sawit, biji kakao, getah pinus, dan produk kayu sebagai komoditas ekspor Indonesia.",
+    "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
+    "license": "Ilustrasi AI orisinal untuk penggunaan editorial dan komersial; bukan foto pihak ketiga atau dokumentasi peristiwa.",
+    "status": "generated_and_verified_locally_not_uploaded_to_repository"
+  },
+  "daily_new_content_created": 1,
+  "new_articles_created_this_run": 1,
+  "new_articles_published_this_run": 0,
+  "publication_count": 0,
+  "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
+  "no_sensitive_changes": true,
+  "last_updated_at": "2026-12-01T03:40:23+07:00"
+}
