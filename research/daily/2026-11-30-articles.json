@@ -857,7 +857,7 @@
   "publication_count": 5,
   "research_reused": true,
   "run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "timestamp": "2026-11-30T16:58:57+07:00",
+  "timestamp": "2026-11-30T17:12:32+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1061,7 +1061,8 @@
         "Mengaudit MediaWeb terpisah: 98 record, 98 published aktif, 5 media_original dan 93 mirror. Sitemap serta News Sitemap memuat lima original; GSC belum mengenali kelima URL.",
         "Memeriksa kelima ID original MediaWeb pada CMS utama: salinan dengan ID sama masih draft/inactive di bbweb_articles, tidak ada duplikasi published pada website utama. Salinan tersebut tidak dipublikasikan.",
         "Mencatat review kebijakan visual MediaWeb: lima berita original memakai SVG ilustrasi grafis internal, bukan foto jurnalistik dokumenter. Tidak mengklaimnya sebagai foto; perlu review editorial terhadap standar foto berita.",
-        "Tidak mengubah backend, login, pembayaran, transaksi, atau jadwal publikasi. Scheduler per-post belum terbukti tersedia."
+        "Tidak mengubah backend, login, pembayaran, transaksi, atau jadwal publikasi. Scheduler per-post belum terbukti tersedia.",
+        "Memperbarui README MediaWeb agar aturan sitemap/news-sitemap dan snapshot CMS tidak lagi menyatakan 0 artikel original; commit 398d2164f9ce7994989b8d8c8c1f6df8fb810261. Workflow MediaWeb 46397603089 lulus tes, build, validasi publikasi dan deploy."
       ],
       "publication_count": 0,
       "new_articles_created": 0,
@@ -1069,8 +1070,8 @@
       "new_articles_created_this_run": 0
     }
   ],
-  "last_updated_at": "2026-11-30T16:58:57+07:00",
-  "last_checkpoint_at": "2026-11-30T16:58:57+07:00",
+  "last_updated_at": "2026-11-30T17:12:32+07:00",
+  "last_checkpoint_at": "2026-11-30T17:12:32+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1342,9 +1343,9 @@
     }
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
-  "cover_request_commit_sha": "5a97a411dd5c56922d35c64b15ad30a00b22f10b",
+  "cover_request_commit_sha": "4b8416164da50ea48f350c1acf752420ff265779",
   "last_run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "last_checked_at": "2026-11-30T16:58:57+07:00",
+  "last_checked_at": "2026-11-30T17:12:32+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -1988,12 +1989,17 @@
         "all_five_in_news_sitemap": true,
         "gsc_status": "All five inspected URLs are URL is unknown to Google",
         "main_cms_same_ids": "All five matching main CMS rows are draft/inactive; none published on main.",
-        "visual_review": "Five original MediaWeb news currently use original SVG editorial graphics, not documentary photojournalism."
+        "visual_review": "Five original MediaWeb news currently use original SVG editorial graphics, not documentary photojournalism.",
+        "latest_deploy_run_id": 46397603089,
+        "readme_commit": "398d2164f9ce7994989b8d8c8c1f6df8fb810261",
+        "readme_deployment_run_id": 46397603089
       },
       "scheduling": {
         "per_post_supported": false,
         "decision": "Do not apply the requested time slots until scheduler support is demonstrated."
-      }
+      },
+      "cover_request_commit": "4b8416164da50ea48f350c1acf752420ff265779",
+      "cover_request_workflow_run_id": 46397417838
     }
   ],
   "live_verification": {
@@ -2990,14 +2996,14 @@
     },
     "repository": {
       "name": "mejaviskinc/bisabikinweb-media",
-      "latest_deploy_run_id": 46392550149,
+      "latest_deploy_run_id": 46397603089,
       "demo_fixture_articles": 9
     },
     "latest_deploy": {
-      "run_id": 46392550149,
+      "run_id": 46397603089,
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46392550149"
+      "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46397603089"
     },
     "production_notes": "Produksi MediaWeb membaca public.media_articles secara terpisah. Artikel mirror tetap noindex,follow; sembilan artikel demo adalah fixture dan bukan konten produksi.",
     "scope_note": "Tidak mengubah kode kontributor, rekening, honor, payout, backend atau autentikasi pada putaran ini.",
@@ -3022,7 +3028,9 @@
     },
     "visual_policy_review": "Five original news entries use original SVG editorial graphics rather than documentary photographs. They are labeled as illustrations in CMS, not as photojournalistic images; review against the current news-image policy before claiming photo-documentary compliance.",
     "mirror_published": 93,
-    "duplicate_check_note": "Five media-original IDs overlap with main CMS only as draft/inactive records; no published duplicate on the main website."
+    "duplicate_check_note": "Five media-original IDs overlap with main CMS only as draft/inactive records; no published duplicate on the main website.",
+    "readme_commit": "398d2164f9ce7994989b8d8c8c1f6df8fb810261",
+    "readme_deployment_run_id": 46397603089
   },
   "next_checks": [
     "Pantau ulang inspeksi GSC artikel Bali setelah Google mengenali URL; saat ini status masih URL is unknown to Google. IndexNow yang dikirim hanya memberi tahu mesin pencari pendukung, bukan Google.",
@@ -3032,8 +3040,8 @@
     "Tinjau kebijakan visual lima berita original MediaWeb karena aset yang dipakai adalah SVG ilustrasi grafis, bukan foto jurnalistik dokumenter.",
     "Periksa kembali title/canonical/schema live setelah crawl Google berikutnya; halaman Bali sudah ada di sitemap dan dibangun sebagai BlogPosting."
   ],
-  "archive_readback_at": "2026-11-30T16:58:57+07:00",
-  "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
+  "archive_readback_at": "2026-11-30T17:12:32+07:00",
+  "archive_commit_before_readback": "ee49303d5384a427e12f31d260f85d4a561eca5e",
   "gsc_inspections": {
     "connected": true,
     "site_url": "sc-domain:bisabikinweb.site",
@@ -3188,7 +3196,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T16:58:57+07:00",
+  "updated_at": "2026-11-30T17:12:32+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
@@ -3297,7 +3305,10 @@
     "sitemap_included": 5,
     "news_sitemap_included": 5,
     "gsc_status": "All five URLs unknown to Google",
-    "deployment_run_id": 46392550149
+    "deployment_run_id": 46397603089,
+    "readme_commit": "398d2164f9ce7994989b8d8c8c1f6df8fb810261"
   },
-  "archive_readback_pending": true
+  "archive_readback_pending": false,
+  "cover_request_workflow_run_id": 46397417838,
+  "cover_request_workflow_status": "success"
 }
