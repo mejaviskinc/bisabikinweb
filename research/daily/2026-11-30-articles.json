@@ -609,13 +609,13 @@
     "note": "Build, tes, sitemap dan deploy berhasil. Artifact berisi halaman artikel, canonical, BlogPosting, robots index,follow dan cover WebP. OpenSEO eksternal memverifikasi HTTP 200, indexable dan inSitemap."
   },
   "media_audit": {
-    "bbweb_articles": 98,
+    "bbweb_articles": 99,
     "legacy_public_articles": 0,
     "gn_articles": 0,
     "duplicate_kur_matches": 1,
     "duplicate_mbg_matches": 0,
     "duplicate_akur_title_matches": 0,
-    "note": "MediaWeb tetap memakai public.media_articles terpisah. Record furniture dengan ID sama masih draft/nonaktif dan media_original=false; tidak ada publikasi duplikat aktif.",
+    "note": "MediaWeb memakai public.media_articles terpisah. AKUR memiliki satu mirror published/non-original yang tetap noindex; KUR dan furniture masing-masing hanya draft/nonaktif; tidak ada duplicate media_original atau duplikasi published yang baru.",
     "main_cms_table": "public.bbweb_articles",
     "main_cms_total": 99,
     "main_cms_published_active": 85,
@@ -626,7 +626,10 @@
     "media_draft_or_inactive": 16,
     "media_original_true": 0,
     "shared_ids": 98,
-    "furniture_published_duplicate": 0
+    "furniture_published_duplicate": 0,
+    "akur_published_mirror_records": 1,
+    "kur_draft_mirror_records": 1,
+    "furniture_draft_mirror_records": 1
   },
   "search_console": {
     "status": "not_connected",
@@ -1901,7 +1904,10 @@
     "media_draft_or_inactive": 16,
     "media_original_true": 0,
     "furniture_published_duplicate": 0,
-    "note": "Tidak ada duplikasi published untuk artikel furniture pada kanal MediaWeb. Record mirror yang sama masih draft/nonaktif."
+    "note": "Tidak ada duplikasi published untuk artikel furniture pada kanal MediaWeb. Record mirror yang sama masih draft/nonaktif.",
+    "akur_published_mirror_records": 1,
+    "kur_draft_mirror_records": 1,
+    "furniture_draft_mirror_records": 1
   },
   "next_checks": [
     "Regenerasi cover 16:9 resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
