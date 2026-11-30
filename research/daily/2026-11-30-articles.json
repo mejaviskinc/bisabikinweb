@@ -14,17 +14,18 @@
     "created_today_wib": 0
   },
   "cms_after_insert": {
-    "total": 98,
-    "published_active": 82,
-    "draft_or_inactive": 16,
-    "created_today_wib": 2,
-    "new_drafts": 1,
-    "published_new": 2,
-    "all_new_content_is_draft": false
+    "total": 99,
+    "published_active": 85,
+    "draft_or_inactive": 14,
+    "created_today_wib": 3,
+    "new_drafts_today_wib": 2,
+    "published_new_today_wib": 1,
+    "published_today_wib": 5
   },
   "selected_article_ids": [
+    "akur-ekspor-syarat-plafon-cara-daftar",
     "rasio-kewirausahaan-kur-2026",
-    "akur-ekspor-syarat-plafon-cara-daftar"
+    "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026"
   ],
   "duplicate_policy": "Memeriksa 96 judul CMS, slug/id, arsip 29 November, serta pencarian repo utama. Tidak ditemukan duplikat topik KUR/rasio kewirausahaan. Draft MBG tidak dibuat karena detail sumber primer belum dapat diverifikasi.",
   "entries": [
@@ -459,6 +460,39 @@
       "editorial_checked_at": null,
       "publishable": false,
       "block_reason": "Foto jurnalistik legal untuk peristiwa belum ditemukan; cover_image_url tetap kosong; final editorial sign-off belum dilakukan."
+    },
+    "checklist-pengemasan-furniture-sebelum-pengiriman": {
+      "article_type": "BlogPosting",
+      "category": "Furniture & Kayu",
+      "title": "Checklist Pengemasan Furniture Sebelum Pengiriman",
+      "seo_title": "Kemasan Furniture Ekspor: Checklist Sebelum Kirim",
+      "seo_title_characters": 49,
+      "meta_description": "Panduan kemasan furniture ekspor: lindungi finishing, pahami ISPM 15 untuk palet kayu, amankan kontainer, dan siapkan dokumen.",
+      "meta_description_characters": 141,
+      "canonical_target": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+      "h1": "CMS title",
+      "h2_sections": 8,
+      "h3_sections": 2,
+      "rendered_h1": 1,
+      "rendered_h2": 10,
+      "rendered_h3": 4,
+      "body_words": 866,
+      "substantive_paragraphs": 18,
+      "internal_links_in_body": 2,
+      "source_count": 5,
+      "sources": [
+        "IPPC ISPM 15",
+        "FAO ISPM 15 section 2.1",
+        "Badan Karantina Indonesia 2026-09-07",
+        "USDA APHIS updated 2026-11-24",
+        "IMO/ILO/UNECE CTU Code"
+      ],
+      "automated_structural_gate": "pass",
+      "fact_verification": "Primary IPPC/FAO/Barantin/APHIS/IMO sources checked; distinction between furniture product and qualifying wood packaging retained.",
+      "editorial_checked_at": "2026-11-30T08:07:31+07:00",
+      "publishable": true,
+      "published_at": "2026-11-30T08:06:36+07:00",
+      "publication_status": "published"
     }
   },
   "media_assets": {
@@ -508,49 +542,71 @@
       "pages_workflow_run_id": 46309236735,
       "pages_workflow_status": "success",
       "live_url_verified": false
+    },
+    "checklist-pengemasan-furniture-sebelum-pengiriman": {
+      "status": "committed_and_published_after_QA",
+      "cover_image_url": "https://bisabikinweb.site/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp?v=fc9d5704",
+      "format": "WebP",
+      "width": 384,
+      "height": 216,
+      "bytes": 17558,
+      "aspect_ratio": "16:9",
+      "caption": "Ilustrasi AI — gambaran umum perlindungan furnitur sebelum pengiriman; bukan dokumentasi pengiriman atau fasilitas eksportir tertentu.",
+      "alt": "Ilustrasi AI proses pengemasan furnitur untuk pengiriman ekspor di area gudang.",
+      "credit": "OpenAI Image Generation, dibuat khusus untuk BisaBikinWeb Indonesia pada 29 November 2026.",
+      "license_note": "Ilustrasi AI orisinal; dibuat khusus untuk BisaBikinWeb Indonesia; tidak menggunakan foto pihak ketiga.",
+      "cms_metadata_verified": true,
+      "exif_metadata_present": false,
+      "repository_file_committed": true,
+      "repository_path": "public-assets/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp",
+      "cms_cover_image_url_updated": true,
+      "publication_status": "published",
+      "high_resolution_regeneration": "blocked",
+      "high_resolution_block_reason": "Repository secret OPENAI_API_KEY belum dikonfigurasi; workflow cover melewati langkah generasi. Cover yang ada tetap WebP 16:9 dan metadata hak/atribusi tersedia di CMS."
     }
   },
   "ci": {
     "status": "success",
-    "pages_workflow_run_id": 46290179904,
-    "pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46290179904",
-    "head_sha": "a7ce2c6a4dd05468c1beb9c6dc153a73295ab896",
+    "pages_workflow_run_id": 46332900595,
+    "pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46332900595",
+    "head_sha": "e8af5d9c676b088b5055cab8fb41b5721248e9b9",
     "npm_test": "success",
     "production_build": "success",
     "output_seo_tests": "success",
     "editorial_crawler_robots_check": "success",
-    "app_build_run_id": 46290179933,
+    "app_build_run_id": 46332900526,
     "app_build": "success",
-    "subdomain_build_run_id": 46290179916,
+    "subdomain_build_run_id": 46332900556,
     "subdomain_build": "success",
     "media_package_build": "success",
     "shop_package_build": "success",
-    "pages_artifact_id": 15321019016,
-    "pages_artifact_bytes": 21279131,
+    "pages_artifact_id": 15339045664,
+    "pages_artifact_bytes": 21398102,
     "cover_workflow_run_id": 46295669350,
     "cover_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46295669350",
     "cover_workflow_status": "success",
     "cover_generation_step": "skipped",
     "cover_generation_commit_created": false,
-    "latest_pages_workflow_run_id": 46314032651,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46314032651",
+    "latest_pages_workflow_run_id": 46332900595,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46332900595",
     "latest_pages_workflow_status": "success",
-    "latest_pages_commit": "fae62c4a279443682bc9bd8a78b8053917790bd0",
+    "latest_pages_commit": "e8af5d9c676b088b5055cab8fb41b5721248e9b9",
     "latest_subdomain_build_run_id": 46313768332,
     "latest_subdomain_build_status": "success"
   },
   "deployment": {
     "status": "success",
     "platform": "GitHub Pages",
-    "workflow_run_id": 46324202478,
-    "commit": "9a0e92446557cd9de5eb15cb68db9aa55329e22c",
+    "workflow_run_id": 46332900595,
+    "commit": "e8af5d9c676b088b5055cab8fb41b5721248e9b9",
     "public_content_changed": true,
     "article_published": true,
     "live_url_verified": true,
-    "note": "Build, tes, dan deploy berhasil. OpenSEO eksternal memverifikasi artikel HTTP 200; resolver container gagal melakukan DNS lookup, tetapi itu bukan bukti domain publik down.",
-    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46324202478",
-    "artifact_id": 15335088595,
-    "article_url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/"
+    "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46332900595",
+    "artifact_id": 15339045664,
+    "artifact_bytes": 21398102,
+    "article_url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+    "note": "Build, tes, sitemap dan deploy berhasil. Artifact berisi halaman artikel, canonical, BlogPosting, robots index,follow dan cover WebP. OpenSEO eksternal memverifikasi HTTP 200, indexable dan inSitemap."
   },
   "media_audit": {
     "bbweb_articles": 98,
@@ -559,21 +615,23 @@
     "duplicate_kur_matches": 1,
     "duplicate_mbg_matches": 0,
     "duplicate_akur_title_matches": 0,
-    "note": "MediaWeb is a separate mirror/editorial table. Current 98 records all share IDs with main CMS and media_original=true is zero; published mirror pages remain noindex,follow and excluded from Media sitemap.",
+    "note": "MediaWeb tetap memakai public.media_articles terpisah. Record furniture dengan ID sama masih draft/nonaktif dan media_original=false; tidak ada publikasi duplikat aktif.",
     "main_cms_table": "public.bbweb_articles",
     "main_cms_total": 99,
-    "main_cms_published_active": 84,
-    "main_cms_draft_or_inactive": 15,
+    "main_cms_published_active": 85,
+    "main_cms_draft_or_inactive": 14,
     "media_cms_table": "public.media_articles",
     "media_total": 98,
     "media_published_active": 82,
     "media_draft_or_inactive": 16,
     "media_original_true": 0,
-    "shared_ids": 98
+    "shared_ids": 98,
+    "furniture_published_duplicate": 0
   },
   "search_console": {
     "status": "not_connected",
-    "connect_url": "https://app.openseo.so/p/de655600-454a-4a03-a321-919adcc94d75/search-performance"
+    "checked_at": "2026-11-30T08:07:31+07:00",
+    "result": "OpenSEO inspect_urls returned not_connected. HTTP/indexability verification is from OpenSEO crawler, not Google Search Console."
   },
   "fresh_official_source_checks": [
     {
@@ -599,32 +657,33 @@
     }
   ],
   "publication_gate": {
-    "checked_at": "2026-11-30T06:37:34+07:00",
+    "checked_at": "2026-11-30T08:07:31+07:00",
     "new_content_created_today": 3,
     "daily_maximum": 5,
     "remaining_daily_capacity": 2,
     "selected_article_ids": [
       "akur-ekspor-syarat-plafon-cara-daftar",
-      "rasio-kewirausahaan-kur-2026"
+      "rasio-kewirausahaan-kur-2026",
+      "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026"
     ],
     "published_new": 1,
     "new_drafts": 2,
-    "decision": "AKUR adalah satu-satunya konten baru hari ini yang sudah published. Draft lama Ekspor Manufaktur dipublikasikan setelah QA. KUR dan produksi perikanan Jateng tetap draft sampai foto jurnalistik berizin tersedia.",
+    "decision": "Tiga konten dibuat hari ini: AKUR published; berita KUR dan produksi perikanan tetap draft karena foto jurnalistik berizin belum tersedia. Empat draft lama dipublikasikan setelah QA, termasuk panduan pengemasan furniture. Tidak ada artikel baru tambahan pada putaran ini.",
     "created_today_article_ids": [
-      "rasio-kewirausahaan-kur-2026",
       "akur-ekspor-syarat-plafon-cara-daftar",
+      "rasio-kewirausahaan-kur-2026",
       "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026"
     ],
     "new_content_published_today": 1,
-    "existing_draft_published_today": 3,
-    "published_today_total": 4,
+    "existing_draft_published_today": 4,
+    "published_today_total": 5,
     "new_drafts_today": 2
   },
-  "no_sensitive_changes": "Tidak ada perubahan backend, login, pembayaran, atau skema database.",
-  "new_articles_inserted": 2,
-  "publication_count": 3,
+  "no_sensitive_changes": true,
+  "new_articles_inserted": 3,
+  "publication_count": 5,
   "research_reused": true,
-  "run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
+  "run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
   "timestamp": "2026-11-30T00:26:53+07:00",
   "run_history": [
     {
@@ -751,10 +810,31 @@
       "publication_count": 1,
       "new_articles_created": 0,
       "published_existing_draft": 1
+    },
+    {
+      "run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
+      "checked_at": "2026-11-30T08:07:31+07:00",
+      "actions": [
+        "Membaca ulang CMS, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md dan arsip harian; riset primer 15 klaster yang selesai 00:26 WIB digunakan kembali tanpa pemindaian duplikat.",
+        "Memverifikasi CMS: 99 artikel total, 85 published aktif, 14 draft/nonaktif; tiga konten dibuat pada 30 November WIB, lima artikel dipublikasikan hari ini, dua konten baru tetap draft.",
+        "Meningkatkan draft Checklist Pengemasan Furniture dengan rujukan FAO/ISPM 15 dan sumber primer; read_time diperbaiki menjadi lima menit, metadata SEO dipersingkat menjadi 141 karakter.",
+        "QA artikel furniture lulus: 866 kata isi, 18 paragraf substantif, lima sumber resmi, dua internal link editorial, satu H1, delapan H2 dan dua H3 pada body; cover WebP 384x216 16:9 serta alt/caption/kredit/lisensi CMS diverifikasi.",
+        "Memublikasikan draft lama furniture packaging setelah gerbang QA lulus; artikel tidak dihitung sebagai konten baru tanggal ini.",
+        "Memperbaiki workflow cover agar multipart base64 yang invalid dikarantina dan tidak menghentikan generasi draft lain; menambahkan dukungan overwrite per artikel dan dokumentasi README.",
+        "Menemukan repository secret OPENAI_API_KEY tidak dikonfigurasi; regenerasi cover resolusi lebih tinggi dilewati tanpa memanggil API. Cover existing tetap valid 16:9 WebP dan metadata hak tersimpan di CMS.",
+        "Main Pages workflow 46332900595 sukses: npm test, production build, output SEO tests, robots-scope check, artifact upload dan deploy; app checks dan tiga paket subdomain juga sukses.",
+        "Artifact Pages memuat halaman furniture, canonical self, BlogPosting, robots index,follow, satu H1, sepuluh H2, empat H3, dan cover WebP. Sitemap berisi 295 URL dan artikel furniture tercantum.",
+        "OpenSEO audit d2b1ac45-7a8e-4453-8ab6-d13229e50f72 memverifikasi artikel HTTP 200, indexable, inSitemap, 22 gambar, nol alt hilang, 46 internal links dan respons 16 ms; crawl dibatasi 10 halaman dengan 147 URL belum diperiksa.",
+        "Search Console belum terhubung; hasil crawler bukan bukti status indeks Google. MediaWeb dicek terpisah dan tidak memiliki duplikasi published untuk artikel furniture.",
+        "Tidak membuat artikel baru tambahan, tidak menerapkan slot karena scheduler per-post belum terbukti, dan tidak mengubah backend, login atau pembayaran."
+      ],
+      "publication_count": 1,
+      "new_articles_created": 0,
+      "published_existing_draft": 1
     }
   ],
-  "last_updated_at": "2026-11-30T06:37:34+07:00",
-  "last_checkpoint_at": "2026-11-30T06:37:34+07:00",
+  "last_updated_at": "2026-11-30T08:07:31+07:00",
+  "last_checkpoint_at": "2026-11-30T08:07:31+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -854,40 +934,64 @@
         "f4d7d5f2-00de-4e6d-9e2a-71d269a2a16f",
         "64a669b0-81b0-4bf7-b89d-065d35bc9eb2"
       ]
+    },
+    {
+      "at": "2026-11-30T08:07:31+07:00",
+      "action": "publish_existing_furniture_packaging_draft_after_verified_QA_and_deploy",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30",
+      "previous_run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
+      "cms_snapshot": {
+        "total": 99,
+        "published_active": 85,
+        "draft_or_inactive": 14,
+        "created_today_wib": 3,
+        "new_drafts_today_wib": 2,
+        "published_new_today_wib": 1,
+        "published_today_wib": 5
+      },
+      "cover_workflow_fix_commit": "0951ea31f2aea61940d7e67a0fe8bfd543831958",
+      "cover_request_commit": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
+      "pages_workflow_run_id": 46332900595,
+      "open_seo_audit_id": "d2b1ac45-7a8e-4453-8ab6-d13229e50f72",
+      "article_url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/"
     }
   ],
   "public_url_verification": {
-    "status": "verified_by_OpenSEO_for_new_export_article",
-    "checked_at": "2026-11-30T06:37:34+07:00",
-    "audit_id": "a28761a4-5c61-45ee-8fbe-8772b045f349",
-    "article_url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+    "status": "verified_by_OpenSEO_external_crawler",
+    "checked_at": "2026-11-30T08:07:31+07:00",
+    "audit_id": "d2b1ac45-7a8e-4453-8ab6-d13229e50f72",
+    "article_url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
     "http_status": 200,
     "indexable": true,
     "in_sitemap": true,
-    "canonical": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+    "canonical": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
     "schema": "BlogPosting",
-    "title": "Ekspor Manufaktur: Peluang bagi IKM Indonesia",
-    "meta_description_length": 144,
+    "title": "Kemasan Furniture Ekspor: Checklist Sebelum Kirim",
+    "meta_description_length": 141,
     "h1_count": 1,
-    "h2_count": 7,
-    "h3_count": 7,
+    "h2_count": 10,
+    "h3_count": 4,
+    "page_word_count": 1301,
+    "cms_body_words": 866,
     "images_total": 22,
     "images_missing_alt": 0,
     "internal_links": 46,
-    "response_time_ms": 12,
+    "response_time_ms": 16,
     "cover_asset_verified_in_build_artifact": true,
     "cover_format": "WEBP",
-    "cover_dimensions": "800x450",
-    "cover_size_bytes": 42034,
+    "cover_dimensions": "384x216",
+    "cover_size_bytes": 17558,
+    "cover_cms_metadata_verified": true,
+    "cover_exif_present": false,
     "warnings": [
-      "Audit dibatasi 10 halaman; 146 URL lain tidak ikut dicrawl.",
-      "Resolver DNS di container gagal, tetapi crawler eksternal OpenSEO berhasil mengambil URL artikel HTTP 200."
+      "Audit dibatasi 10 halaman; 147 URL lain tidak diperiksa.",
+      "Google Search Console belum terhubung sehingga status indeks Google belum dapat diperiksa."
     ]
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
-  "cover_request_commit_sha": "47423826b9b7fc2753a9e5125df0262ab665c667",
-  "last_run_id": "2026-11-30T06:37:34+07:00-editorial-run-04",
-  "last_checked_at": "2026-11-30T06:37:34+07:00",
+  "cover_request_commit_sha": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
+  "last_run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
+  "last_checked_at": "2026-11-30T08:07:31+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -1085,10 +1189,15 @@
       "key": "2026-11-30T06:37:34+07:00-editorial-run-04",
       "checked_at": "2026-11-30T06:37:34+07:00",
       "status": "existing_export_draft_published_after_QA; main_Pages_deploy_success; OpenSEO_HTTP_200_verified; MediaWeb_mirror_audit_and_README_correction_deployed; two_news_drafts_held"
+    },
+    {
+      "key": "2026-11-30T08:07:31+07:00-editorial-run-05",
+      "checked_at": "2026-11-30T08:07:31+07:00",
+      "status": "existing_furniture_packaging_draft_published_after_QA; cover_workflow_fixed_but_regeneration_blocked_missing_secret; Pages_deploy_success; OpenSEO_HTTP200_indexable_in_sitemap; GSC_not_connected"
     }
   ],
   "live_verification": {
-    "checked_at": "2026-11-30T06:37:34+07:00",
+    "checked_at": "2026-11-30T08:07:31+07:00",
     "targets": [
       "https://bisabikinweb.site/",
       "https://bisabikinweb.site/artikel/",
@@ -1102,9 +1211,11 @@
       "https://bisabikinweb.site/editorial-covers/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm.webp",
       "https://ikm.kemenperin.go.id/ekspor-manufaktur-sumbang-8264-persen-menperin-sarmuji-lepas-ekspor-senilai-rp11228-triliun",
       "https://bisabikinweb.site/sitemap.xml",
-      "https://bisabikinweb.site/robots.txt"
+      "https://bisabikinweb.site/robots.txt",
+      "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+      "https://bisabikinweb.site/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp?v=fc9d5704"
     ],
-    "result": "OpenSEO external crawler verified the new article URL HTTP 200, indexable, and in sitemap. Build artifact confirms canonical, BlogPosting schema, 1 H1, 7 H2, 7 H3, 144-character meta description, source link, two published internal links, and the 800x450 WebP cover.",
+    "result": "OpenSEO external crawler verified furniture packaging article HTTP 200, indexable and in sitemap; downloaded Pages artifact confirmed self-canonical, BlogPosting, index,follow and WebP cover. Google Search Console integration remains not connected.",
     "details": {
       "akur": {
         "http": 200,
@@ -1160,6 +1271,31 @@
         "coverHeight": 450,
         "coverBytes": 42034,
         "editorialImageMetadataStoredInCms": true
+      },
+      "furniture_packaging": {
+        "http": 200,
+        "indexable": true,
+        "inSitemap": true,
+        "canonical": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+        "schema": "BlogPosting",
+        "metaTitle": "Kemasan Furniture Ekspor: Checklist Sebelum Kirim",
+        "metaDescriptionLength": 141,
+        "h1": 1,
+        "h2": 10,
+        "h3": 4,
+        "bodyWords": 866,
+        "pageWords": 1301,
+        "imagesTotal": 22,
+        "imagesMissingAlt": 0,
+        "internalLinks": 46,
+        "responseMs": 16,
+        "coverHttpNotIndependentlyProbed": true,
+        "coverInBuildArtifact": true,
+        "coverFormat": "WEBP",
+        "coverDimensions": "384x216",
+        "coverBytes": 17558,
+        "cmsAltCaptionCreditLicenseVerified": true,
+        "exifMetadataPresent": false
       }
     },
     "auditIds": [
@@ -1174,7 +1310,7 @@
     "runtime_note": "Container curl/getent could not resolve the domains from this runtime. OpenSEO external crawler independently returned HTTP 200 for the new article; do not describe the domains as down."
   },
   "scheduling_support": {
-    "checked_at": "2026-11-30T04:48:30+07:00",
+    "checked_at": "2026-11-30T08:07:31+07:00",
     "cms_status_values": [
       "draft",
       "published",
@@ -1183,7 +1319,7 @@
     "per_post_scheduling_proven": false,
     "future_published_at_filter_in_build": false,
     "slots_applied": [],
-    "decision": "No per-post publication scheduler is proven; the 15-minute Pages cron is a deployment rebuild only, not an editorial embargo/scheduler. No 08.30/11.30/14.30/17.30/20.30 slots were applied."
+    "decision": "No per-post publication scheduler is proven; 15-minute Pages cron is deployment rebuild only. No editorial slots applied."
   },
   "editorial_qa": [
     {
@@ -1343,14 +1479,14 @@
     }
   ],
   "cms_status_snapshot": {
-    "checked_at": "2026-11-30T06:37:34+07:00",
-    "total_articles": 99,
-    "published_active": 84,
-    "draft_or_inactive": 15,
+    "checked_at": "2026-11-30T08:07:31+07:00",
+    "total": 99,
+    "published_active": 85,
+    "draft_or_inactive": 14,
     "created_today_wib": 3,
     "new_drafts_today_wib": 2,
     "published_new_today_wib": 1,
-    "published_today_wib": 4
+    "published_today_wib": 5
   },
   "image_workflow_attempts": [
     {
@@ -1401,6 +1537,46 @@
         "public-assets/editorial-covers/prosedur-serah-terima-akses-website.webp",
         "public-assets/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp"
       ]
+    },
+    {
+      "run_id": 46329833893,
+      "result": "failure",
+      "steps": {
+        "decode_supplied_webp": "failure"
+      },
+      "exact_error": "base64: invalid input while decoding the existing persiapan-eksportir-indonesia-ieu-cepa WebP parts."
+    },
+    {
+      "run_id": 46332408557,
+      "result": "failure",
+      "steps": {
+        "decode_supplied_webp": "failure"
+      },
+      "exact_error": "Incorrectly escaped printf newline grouped all multipart paths into one filename; workflow shell escaping corrected."
+    },
+    {
+      "run_id": 46332497512,
+      "result": "success_with_quarantine",
+      "steps": {
+        "decode_supplied_webp": "success",
+        "editorial_tests": "success",
+        "production_build": "success",
+        "commit_push": "success",
+        "draft_cover_generation": "skipped"
+      },
+      "commit_sha": "c4e65ebf38d9f7a4d692342346ccf218e2f385e9",
+      "note": "Invalid supplied parts moved into research/daily/2026-11-30-cover-binaries/failed/ so they no longer block other cover requests."
+    },
+    {
+      "run_id": 46332568151,
+      "result": "success_generation_skipped",
+      "steps": {
+        "decode_supplied_webp": "success",
+        "editorial_tests": "success",
+        "production_build": "success",
+        "draft_cover_generation": "skipped"
+      },
+      "exact_error": "OPENAI_API_KEY is not configured; GitHub Actions skipped draft-specific image generation without calling the image API."
     }
   ],
   "execution_audits": [
@@ -1615,8 +1791,122 @@
         "Pantau foto jurnalistik berizin untuk dua draft berita.",
         "GSC/GA4 belum tersambung; jangan membuat klaim kenaikan klik, impresi, atau ranking."
       ]
+    },
+    {
+      "audit_key": "2026-11-30T08:07:31+07:00-editorial-run-05",
+      "run_at": "2026-11-30T08:07:31+07:00",
+      "cms_snapshot": {
+        "total": 99,
+        "published_active": 85,
+        "draft_or_inactive": 14,
+        "created_today_wib": 3,
+        "new_drafts_today_wib": 2,
+        "published_new_today_wib": 1,
+        "published_today_wib": 5
+      },
+      "daily_research": {
+        "status": "complete",
+        "reused_existing_15_cluster_research": true,
+        "research_window_days": 7,
+        "repeated_cluster_research": false
+      },
+      "article_state": {
+        "checklist-pengemasan-furniture-sebelum-pengiriman": {
+          "status": "published",
+          "created_on": "2026-11-25",
+          "published_at": "2026-11-30T08:06:36+07:00",
+          "body_words": 866,
+          "substantive_paragraphs": 18,
+          "source_count": 5,
+          "article_type": "BlogPosting",
+          "canonical": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+          "cover": "WEBP 384x216, 17558 bytes",
+          "cover_metadata": "CMS alt/caption/credit/license present; EXIF absent",
+          "media_duplicate_published": false
+        }
+      },
+      "deployment_verification": {
+        "workflow_run_id": 46332900595,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46332900595",
+        "conclusion": "success",
+        "head_sha": "e8af5d9c676b088b5055cab8fb41b5721248e9b9",
+        "artifact_id": 15339045664,
+        "artifact_contains_article_and_cover": true,
+        "sitemap_urls": 295,
+        "article_in_sitemap": true,
+        "robots_public_allow": true,
+        "article_checks": {
+          "canonical": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+          "robots": "index,follow",
+          "schema": "BlogPosting",
+          "h1": 1,
+          "h2": 10,
+          "h3": 4,
+          "meta_description_length": 141,
+          "body_words": 866,
+          "cover_format": "WEBP",
+          "cover_dimensions": "384x216"
+        }
+      },
+      "open_seo": {
+        "audit_id": "d2b1ac45-7a8e-4453-8ab6-d13229e50f72",
+        "http": 200,
+        "indexable": true,
+        "in_sitemap": true,
+        "images_total": 22,
+        "images_missing_alt": 0,
+        "internal_links": 46,
+        "response_ms": 16,
+        "page_limit": 10,
+        "urls_not_crawled": 147
+      },
+      "media_channel_audit": {
+        "media_total": 98,
+        "published_active": 82,
+        "draft_or_inactive": 16,
+        "media_original_true": 0,
+        "furniture_published_duplicate": 0
+      },
+      "image_workflow": {
+        "cover_request_revision": 2,
+        "overwrite_per_article_supported": true,
+        "invalid_parts_quarantined": true,
+        "repository_secret_available": false,
+        "regeneration_skipped": true
+      },
+      "publication_changes_this_run": 1,
+      "new_articles_created_this_run": 0,
+      "daily_new_content_limit": 5,
+      "daily_new_content_created": 3,
+      "next_checks": [
+        "Regenerasi cover 16:9 resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
+        "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
+        "Hubungkan Google Search Console sebelum mengklaim status indeks Google.",
+        "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
+      ]
     }
   ],
   "daily_new_content_limit": 5,
-  "daily_new_content_created": 3
+  "daily_new_content_created": 3,
+  "publication_changes_this_run": 1,
+  "new_articles_created_this_run": 0,
+  "auditIds": [
+    "d2b1ac45-7a8e-4453-8ab6-d13229e50f72"
+  ],
+  "media_channel_audit": {
+    "checked_at": "2026-11-30T08:07:31+07:00",
+    "main_cms_total": 99,
+    "media_total": 98,
+    "media_published_active": 82,
+    "media_draft_or_inactive": 16,
+    "media_original_true": 0,
+    "furniture_published_duplicate": 0,
+    "note": "Tidak ada duplikasi published untuk artikel furniture pada kanal MediaWeb. Record mirror yang sama masih draft/nonaktif."
+  },
+  "next_checks": [
+    "Regenerasi cover 16:9 resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
+    "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
+    "Hubungkan Google Search Console sebelum mengklaim status indeks Google.",
+    "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
+  ]
 }
