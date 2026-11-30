@@ -777,8 +777,8 @@
   "new_articles_inserted": 3,
   "publication_count": 5,
   "research_reused": true,
-  "run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
-  "timestamp": "2026-11-30T00:26:53+07:00",
+  "run_id": "2026-11-30T11:26:04+07:00-editorial-run-08",
+  "timestamp": "2026-11-30T11:26:04+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1152,7 +1152,7 @@
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
-  "last_run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
+  "last_run_id": "2026-11-30T11:26:04+07:00-editorial-run-08",
   "last_checked_at": "2026-11-30T11:26:04+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
@@ -2512,11 +2512,11 @@
     "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
-    "Jalankan npm test, npm run build, dan npm run test:output pada commit optimasi maintenance; deploy hanya setelah seluruh pemeriksaan lulus.",
-    "Verifikasi title, meta description, harga paket, CTA, canonical, schema, sitemap, dan HTTP live pada /jasa/maintenance/.",
-    "Pantau GSC untuk query maintenance; bandingkan performa setelah data baru tersedia, tanpa menjanjikan kenaikan posisi.",
-    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; jangan mengklaim sudah diindeks.",
-    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan artikel mirror noindex dan jangan mengklaim kesiapan Google News."
+    "Re-run npm test, build, and test:output after correcting the expected branded title; deploy only if all tests pass.",
+    "Verify live /jasa/maintenance/ title, meta, price cards, canonical, schema, sitemap, and HTTP status after successful deployment.",
+    "Monitor the GSC maintenance query after a fresh data window; no ranking improvement is claimed from this content change yet.",
+    "The existing checklist-maintenance article remains unknown to Google at the latest inspection; do not claim indexing.",
+    "MediaWeb still has zero original articles approved for indexing; retain mirror noindex policy."
   ],
   "archive_readback_at": "2026-11-30T08:17:44+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
@@ -2681,5 +2681,19 @@
       "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
       "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
     ]
+  },
+  "ci_recovery": {
+    "first_attempt": {
+      "workflow_run_id": 46354079128,
+      "conclusion": "failure",
+      "failed_step": "test:output / tests/seo-output.test.mjs",
+      "error": "Title assertion omitted the standard ' | BisaBikinWeb Indonesia' suffix; generated page title was correct.",
+      "scope": "Test expectation only; production build completed and generated 1,317 prerendered pages, but deployment was skipped because the test failed."
+    },
+    "correction": {
+      "file": "tests/seo-output.test.mjs",
+      "change": "Updated expected title to include the site-brand suffix.",
+      "status": "committed_pending_retest"
+    }
   }
 }
