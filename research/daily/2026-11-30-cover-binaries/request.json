@@ -11,5 +11,20 @@
   "caption": "Ilustrasi AI — gambaran umum persiapan eksportir dan pertemuan buyer, bukan dokumentasi peristiwa atau pertemuan nyata.",
   "alt": "Ilustrasi AI: dua pelaku usaha Indonesia meninjau dokumen dan sampel kopi, kakao, rempah, serta kerajinan anyaman dalam persiapan ekspor ke pasar Eropa.",
   "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
-  "license": "Ilustrasi AI generatif orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga."
+  "license": "Ilustrasi AI generatif orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga.",
+  "additional_assets": [
+    {
+      "article_id": "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+      "title": "Ekspor Kerajinan Kayu Bali US$32,72 Juta: Peluang IKM",
+      "output": "public-assets/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+      "format": "WEBP",
+      "dimensions": "640x360",
+      "aspect_ratio": "16:9",
+      "generation": "OpenAI Image Generation",
+      "caption": "Ilustrasi AI — suasana ilustratif perajin mengerjakan produk kriya kayu; bukan dokumentasi peristiwa.",
+      "alt": "Tiga perajin mengerjakan ukiran dan produk dekorasi kayu di bengkel kerajinan bernuansa Bali.",
+      "credit": "OpenAI Image Generation / BisaBikinWeb Indonesia, 30 November 2026.",
+      "license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga."
+    }
+  ]
 }
