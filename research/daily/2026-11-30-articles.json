@@ -754,7 +754,15 @@
     "artifact_id": 15339045664,
     "artifact_bytes": 21398102,
     "article_url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
-    "note": "Build, tes, sitemap dan deploy berhasil. Artifact berisi halaman artikel, canonical, BlogPosting, robots index,follow dan cover WebP. OpenSEO eksternal memverifikasi HTTP 200, indexable dan inSitemap."
+    "note": "Build, tes, sitemap dan deploy berhasil. Artifact berisi halaman artikel, canonical, BlogPosting, robots index,follow dan cover WebP. OpenSEO eksternal memverifikasi HTTP 200, indexable dan inSitemap.",
+    "latest_editorial_link_fix": {
+      "commit": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af",
+      "run_id": 46401713373,
+      "status": "success",
+      "build_job_id": 141789819991,
+      "deploy_job_id": 141790203354,
+      "verified_at": "2026-11-30T17:40:34+07:00"
+    }
   },
   "media_audit": {
     "bbweb_articles": 99,
@@ -857,7 +865,7 @@
   "publication_count": 5,
   "research_reused": true,
   "run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
-  "timestamp": "2026-11-30T17:37:12+07:00",
+  "timestamp": "2026-11-30T17:40:34+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1071,7 +1079,7 @@
     },
     {
       "run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
-      "checked_at": "2026-11-30T17:37:12+07:00",
+      "checked_at": "2026-11-30T17:40:34+07:00",
       "actions": [
         "Membaca ulang CMS public.bbweb_articles dan public.media_articles, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, serta arsip harian. Riset primer 15 klaster yang sudah selesai hari ini digunakan kembali tanpa mengulang riset.",
         "Memverifikasi langsung melalui Supabase bahwa tepat lima artikel dibuat pada 30 November WIB; CMS utama berisi 101 record, 87 published aktif dan 14 draft/nonaktif. Batas harian tercapai; tidak membuat artikel keenam dan tidak mengubah status publikasi.",
@@ -1081,7 +1089,9 @@
         "Memperbarui tiga artikel published di CMS dengan tautan kontekstual: checklist furniture ke analisis Bali; analisis ekspor manufaktur ke artikel Bali dan panduan AKUR; transformasi digital UMKM ke analisis QRIS. Sintaks Markdown lama pada dua artikel dinormalisasi menjadi URL yang kompatibel dengan renderer.",
         "Memverifikasi ulang database: tiga artikel memiliki tautan target yang benar, dan dua artikel yang dinormalisasi tidak lagi menyimpan markup Markdown yang tidak didukung renderer.",
         "Mengirim tiga URL artikel yang diperbarui melalui IndexNow; endpoint menerima seluruh tiga URL. Pengiriman ini ditujukan kepada mesin pencari pendukung dan bukan permintaan indexing Google.",
-        "Mendorong perubahan UI melalui commit Studio.tsx yang termasuk path pemicu workflow GitHub Pages. Status CI belum mengembalikan check context pada saat arsip ini disimpan; deployment live belum diklaim."
+        "Mendorong perubahan UI melalui commit Studio.tsx yang termasuk path pemicu workflow GitHub Pages. Status CI belum mengembalikan check context pada saat arsip ini disimpan; deployment live belum diklaim.",
+        "Memverifikasi GitHub Pages run 46401713373: job build dan deploy sama-sama completed/success; Security checks and build, upload artifact, dan Deploy to GitHub Pages lulus. Durasi 1 menit 28 detik; tiga anotasi Node.js 20/deploy timeout bersifat non-blocking.",
+        "Melakukan scrape live terhadap artikel Bali, checklist furniture, ekspor manufaktur, dan transformasi digital. Metadata title/description/og:image terbaca; tiga tautan kontekstual dari CMS muncul pada halaman live."
       ],
       "publication_count": 0,
       "new_articles_created": 0,
@@ -1089,8 +1099,8 @@
       "new_articles_created_this_run": 0
     }
   ],
-  "last_updated_at": "2026-11-30T17:37:12+07:00",
-  "last_checkpoint_at": "2026-11-30T17:37:12+07:00",
+  "last_updated_at": "2026-11-30T17:40:34+07:00",
+  "last_checkpoint_at": "2026-11-30T17:40:34+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1365,7 +1375,19 @@
         "test_commit": "b3a38f7f0102c123f6f4eab37ee608262793d618",
         "ui_commit": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af",
         "local_node_tests": "3 passed",
-        "github_actions": "triggered_by_Studio.tsx_path; no check context returned at archive time"
+        "github_actions": {
+          "run_id": 46401713373,
+          "status": "completed",
+          "conclusion": "success",
+          "build_job_id": 141789819991,
+          "deploy_job_id": 141790203354,
+          "duration": "1m 28s",
+          "annotations": [
+            "Node.js 20 deprecation warning on actions",
+            "deploy timeout value exceeded allowed maximum and was clamped"
+          ],
+          "non_blocking": true
+        }
       },
       "indexnow": {
         "status": "submitted",
@@ -1413,7 +1435,82 @@
       },
       "publication_changes_this_run": 0,
       "new_articles_created_this_run": 0,
-      "deployment_status": "pending_verification"
+      "deployment_status": "success",
+      "pages_workflow_run_id": 46401713373,
+      "build_job_id": 141789819991,
+      "deploy_job_id": 141790203354,
+      "live_verification": {
+        "method": "Supadata scrape",
+        "verified_at": "2026-11-30T17:40:34+07:00",
+        "pages": [
+          {
+            "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+            "title": "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
+            "description": "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer.",
+            "og_image": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+            "title": "Kemasan Furniture Ekspor: Checklist Sebelum Kirim",
+            "description": "Panduan kemasan furniture ekspor: lindungi finishing, pahami ISPM 15 untuk palet kayu, amankan kontainer, dan siapkan dokumen.",
+            "og_image": "https://bisabikinweb.site/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp?v=fc9d5704",
+            "new_internal_link_to_bali": true
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+            "new_internal_links_to": [
+              "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+              "akur-ekspor-syarat-plafon-cara-daftar"
+            ]
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/transformasi-digital-umkm-indonesia/",
+            "new_internal_link_to": "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+          }
+        ]
+      },
+      "gsc_inspection_after_deploy": {
+        "checked_at": "2026-11-30T17:40:34+07:00",
+        "results": [
+          {
+            "url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+            "coverage": "Discovered - currently not indexed",
+            "sitemap": true
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
+            "coverage": "URL is unknown to Google"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+            "coverage": "URL is unknown to Google"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+            "coverage": "Discovered - currently not indexed",
+            "sitemap": true
+          },
+          {
+            "url": "https://bisabikinweb.site/jasa/maintenance/",
+            "coverage": "Submitted and indexed",
+            "canonical_match": true,
+            "robots": "ALLOWED",
+            "rich_results": "PASS"
+          },
+          {
+            "url": "https://bisabikinweb.site/",
+            "coverage": "Submitted and indexed",
+            "canonical_match": true,
+            "robots": "ALLOWED"
+          }
+        ]
+      },
+      "live_deployment": {
+        "status": "success",
+        "commit": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af",
+        "workflow_run_id": 46401713373,
+        "verified_at": "2026-11-30T17:40:34+07:00"
+      }
     }
   ],
   "public_url_verification": {
@@ -1457,7 +1554,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "4b8416164da50ea48f350c1acf752420ff265779",
   "last_run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
-  "last_checked_at": "2026-11-30T17:37:12+07:00",
+  "last_checked_at": "2026-11-30T17:40:34+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -2285,6 +2382,14 @@
       "schema": "BlogPosting",
       "robots": "index,follow",
       "gsc_status": "URL is unknown to Google"
+    },
+    "editorial_link_fix": {
+      "verified_at": "2026-11-30T17:40:34+07:00",
+      "method": "Supadata scrape",
+      "pages_verified": 4,
+      "metadata_verified": true,
+      "cover_urls_verified": 2,
+      "internal_links_verified": 3
     }
   },
   "scheduling_support": {
@@ -3153,8 +3258,8 @@
     "Periksa kembali title/canonical/schema live setelah crawl Google berikutnya; halaman Bali sudah ada di sitemap dan dibangun sebagai BlogPosting.",
     "Verifikasi workflow GitHub Pages yang dipicu perubahan Studio.tsx; setelah deploy, scrape tiga artikel yang diperbarui untuk memastikan anchor berlabel tampil. Periksa ulang GSC setelah Google merayapi URL; status unknown/discovered bukan bukti indexed."
   ],
-  "archive_readback_at": "2026-11-30T17:12:32+07:00",
-  "archive_commit_before_readback": "ee49303d5384a427e12f31d260f85d4a561eca5e",
+  "archive_readback_at": "2026-11-30T17:40:34+07:00",
+  "archive_commit_before_readback": "fae249672888281b3b887fa8c9df0b8847bc5420",
   "gsc_inspections": {
     "connected": true,
     "site_url": "sc-domain:bisabikinweb.site",
@@ -3309,7 +3414,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T17:37:12+07:00",
+  "updated_at": "2026-11-30T17:40:34+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
@@ -3426,7 +3531,7 @@
     "deployment_run_id": 46397603089,
     "readme_commit": "398d2164f9ce7994989b8d8c8c1f6df8fb810261"
   },
-  "archive_readback_pending": true,
+  "archive_readback_pending": false,
   "cover_request_workflow_run_id": 46397417838,
   "cover_request_workflow_status": "success",
   "internal_linking_optimization": {
@@ -3454,7 +3559,9 @@
     ],
     "verification": "Supabase readback confirmed all three target links; no duplicate append on rerun.",
     "indexnow_status": "submitted",
-    "deployment_status": "pending_verification"
+    "deployment_status": "success",
+    "deployment_run_id": 46401713373,
+    "live_verified_at": "2026-11-30T17:40:34+07:00"
   },
   "editorial_link_rendering_fix": {
     "helper": "static-source/lib/editorial-links.mjs",
@@ -3462,19 +3569,30 @@
     "tests": "tests/editorial-links.test.mjs",
     "commits": {
       "helper": "2bb6b4df1bcffb3e85f44d3efae2660f51b4f3cd",
-      "tests": "b3a38f7f0102c123f6e4f4eaf1f4e4e5b3b0",
+      "tests": "b3a38f7f0102c123f6f4eab37ee608262793d618",
       "ui": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af"
     },
     "local_node_tests": "3 passed",
-    "ci_status": "not_returned_at_17_37_WIB"
+    "ci_status": "not_returned_at_17_37_WIB",
+    "github_actions": {
+      "run_id": 46401713373,
+      "status": "completed",
+      "conclusion": "success",
+      "build_job_id": 141789819991,
+      "deploy_job_id": 141790203354,
+      "duration": "1m 28s",
+      "local_node_tests": "3 passed"
+    },
+    "live_verified": true
   },
   "gsc_latest_inspection": {
-    "checked_at": "2026-11-30T17:37:12+07:00",
+    "checked_at": "2026-11-30T17:40:34+07:00",
     "site_url": "sc-domain:bisabikinweb.site",
     "results": [
       {
         "url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
-        "coverage": "URL is unknown to Google"
+        "coverage": "Discovered - currently not indexed",
+        "sitemap": true
       },
       {
         "url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
@@ -3493,7 +3611,8 @@
         "url": "https://bisabikinweb.site/jasa/maintenance/",
         "coverage": "Submitted and indexed",
         "canonical_match": true,
-        "robots": "ALLOWED"
+        "robots": "ALLOWED",
+        "rich_results": "PASS"
       },
       {
         "url": "https://bisabikinweb.site/",
