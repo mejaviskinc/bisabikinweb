@@ -484,7 +484,8 @@
     "draft_or_inactive": 5,
     "original_total": 5,
     "original_published": 0,
-    "note": "Lima artikel original tetap draft setelah audit visual sebelumnya; tidak ada duplikasi judul HPE/CPO/getah pinus yang ditemukan."
+    "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi.",
+    "last_checked_at": "2026-12-01T04:46:00+07:00"
   },
   "image": {
     "generated_by": "OpenAI Image Generation",
@@ -513,7 +514,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T04:44:40+07:00",
+  "last_updated_at": "2026-12-01T04:46:00+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -564,6 +565,26 @@
       "run_id": "2026-12-01-editorial-run-11-asset-finalize",
       "timestamp": "2026-12-01T04:44:40+07:00",
       "action": "Verified the Pages build artifact contains the exact WebP SHA-256; GitHub Pages build and deploy both succeeded; synchronized the draft CMS cover URL and provenance metadata; left article unpublished because direct public URL verification remains blocked by DNS resolution in this environment."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-11-content-qa",
+      "timestamp": "2026-12-01T04:46:00+07:00",
+      "action": "Read back CMS body and source fields: 40 blocks, answer-first opening, six H2, eleven H3, four internal links, CTA, and three primary sources. Article remains draft; final live QA is not complete."
     }
-  ]
+  ],
+  "content_qa": {
+    "checked_at": "2026-12-01T04:46:00+07:00",
+    "cms_body_blocks": 40,
+    "h2_headings": 6,
+    "h3_headings": 11,
+    "internal_links_verified": 4,
+    "cta_present": true,
+    "answer_first": true,
+    "primary_sources": 3,
+    "article_type": "analysis",
+    "source_date_and_effective_period_verified": true,
+    "editorial_checked_at": null,
+    "final_qa_complete": false,
+    "reason_pending": "The asset is present in the successful Pages artifact and CMS metadata is synchronized, but the public image URL could not be resolved from this execution environment. The article page is intentionally absent from the build and sitemap while status=draft and is_active=false."
+  }
 }
