@@ -856,8 +856,8 @@
   "new_articles_inserted": 3,
   "publication_count": 5,
   "research_reused": true,
-  "run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "timestamp": "2026-11-30T17:12:32+07:00",
+  "run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
+  "timestamp": "2026-11-30T17:37:12+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1068,10 +1068,29 @@
       "new_articles_created": 0,
       "publication_changes_this_run": 0,
       "new_articles_created_this_run": 0
+    },
+    {
+      "run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
+      "checked_at": "2026-11-30T17:37:12+07:00",
+      "actions": [
+        "Membaca ulang CMS public.bbweb_articles dan public.media_articles, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, serta arsip harian. Riset primer 15 klaster yang sudah selesai hari ini digunakan kembali tanpa mengulang riset.",
+        "Memverifikasi langsung melalui Supabase bahwa tepat lima artikel dibuat pada 30 November WIB; CMS utama berisi 101 record, 87 published aktif dan 14 draft/nonaktif. Batas harian tercapai; tidak membuat artikel keenam dan tidak mengubah status publikasi.",
+        "Memeriksa GSC untuk enam URL: artikel AKUR, QRIS, dan Bali masih URL is unknown to Google; checklist furniture berstatus Discovered - currently not indexed dan tercatat di sitemap; halaman maintenance serta homepage berstatus Submitted and indexed.",
+        "Menemukan bahwa komponen EditorialText sebelumnya hanya mengubah URL HTTPS polos menjadi anchor dan tidak memproses sintaks Markdown [label](URL). Akibatnya label tautan editorial tampil sebagai teks mentah meski URL-nya menjadi tautan.",
+        "Menambahkan tokenizer editorial yang hanya menerima HTTPS, menolak URL berkredensial, mempertahankan label tautan, dan membuka tautan internal pada tab yang sama. Menambahkan tiga tes unit untuk tautan internal, tautan eksternal, tanda baca, dan URL tidak aman.",
+        "Memperbarui tiga artikel published di CMS dengan tautan kontekstual: checklist furniture ke analisis Bali; analisis ekspor manufaktur ke artikel Bali dan panduan AKUR; transformasi digital UMKM ke analisis QRIS. Sintaks Markdown lama pada dua artikel dinormalisasi menjadi URL yang kompatibel dengan renderer.",
+        "Memverifikasi ulang database: tiga artikel memiliki tautan target yang benar, dan dua artikel yang dinormalisasi tidak lagi menyimpan markup Markdown yang tidak didukung renderer.",
+        "Mengirim tiga URL artikel yang diperbarui melalui IndexNow; endpoint menerima seluruh tiga URL. Pengiriman ini ditujukan kepada mesin pencari pendukung dan bukan permintaan indexing Google.",
+        "Mendorong perubahan UI melalui commit Studio.tsx yang termasuk path pemicu workflow GitHub Pages. Status CI belum mengembalikan check context pada saat arsip ini disimpan; deployment live belum diklaim."
+      ],
+      "publication_count": 0,
+      "new_articles_created": 0,
+      "publication_changes_this_run": 0,
+      "new_articles_created_this_run": 0
     }
   ],
-  "last_updated_at": "2026-11-30T17:12:32+07:00",
-  "last_checkpoint_at": "2026-11-30T17:12:32+07:00",
+  "last_updated_at": "2026-11-30T17:37:12+07:00",
+  "last_checkpoint_at": "2026-11-30T17:37:12+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1302,6 +1321,99 @@
       "article_url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
       "indexnow_status": "submitted",
       "media_original_count": 5
+    },
+    {
+      "at": "2026-11-30T17:37:12+07:00",
+      "action": "fix_editorial_markdown_links_and_strengthen_internal_link_graph",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-12",
+      "cms_updates": [
+        {
+          "id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+          "links_to": [
+            "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
+          ],
+          "body_blocks": 34
+        },
+        {
+          "id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm",
+          "links_to": [
+            "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+            "akur-ekspor-syarat-plafon-cara-daftar"
+          ],
+          "body_blocks": 26
+        },
+        {
+          "id": "transformasi-digital-umkm-indonesia",
+          "links_to": [
+            "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+          ],
+          "body_blocks": 11
+        }
+      ],
+      "markdown_link_normalization": {
+        "articles": [
+          "checklist-pengemasan-furniture-sebelum-pengiriman",
+          "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm"
+        ],
+        "verified_no_legacy_markdown": true
+      },
+      "ui_fix": {
+        "helper": "static-source/lib/editorial-links.mjs",
+        "component": "static-source/features/Studio.tsx",
+        "tests": "tests/editorial-links.test.mjs",
+        "helper_commit": "2bb6b4df1bcffb3e85f44d3efae2660f51b4f3cd",
+        "test_commit": "b3a38f7f0102c123f6f4eab37ee608262793d618",
+        "ui_commit": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af",
+        "local_node_tests": "3 passed",
+        "github_actions": "triggered_by_Studio.tsx_path; no check context returned at archive time"
+      },
+      "indexnow": {
+        "status": "submitted",
+        "url_count": 3,
+        "urls": [
+          "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+          "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+          "https://bisabikinweb.site/artikel/transformasi-digital-umkm-indonesia/"
+        ],
+        "google_uses_indexnow": false
+      },
+      "gsc_inspection": {
+        "checked_at": "2026-11-30T17:37:12+07:00",
+        "urls": [
+          {
+            "url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+            "status": "URL is unknown to Google"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
+            "status": "URL is unknown to Google"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+            "status": "URL is unknown to Google"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+            "status": "Discovered - currently not indexed",
+            "sitemap": true
+          },
+          {
+            "url": "https://bisabikinweb.site/jasa/maintenance/",
+            "status": "Submitted and indexed",
+            "canonical_match": true,
+            "robots": "ALLOWED"
+          },
+          {
+            "url": "https://bisabikinweb.site/",
+            "status": "Submitted and indexed",
+            "canonical_match": true,
+            "robots": "ALLOWED"
+          }
+        ]
+      },
+      "publication_changes_this_run": 0,
+      "new_articles_created_this_run": 0,
+      "deployment_status": "pending_verification"
     }
   ],
   "public_url_verification": {
@@ -1344,8 +1456,8 @@
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "4b8416164da50ea48f350c1acf752420ff265779",
-  "last_run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "last_checked_at": "2026-11-30T17:12:32+07:00",
+  "last_run_id": "2026-11-30T17:37:12+07:00-editorial-automation-run-12",
+  "last_checked_at": "2026-11-30T17:37:12+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -3038,7 +3150,8 @@
     "Pertahankan lima salinan main-CMS yang sama dengan artikel original MediaWeb dalam status draft/inactive; jangan menerbitkannya pada domain utama.",
     "Tinjau lima artikel original MediaWeb: semuanya sudah ada di sitemap dan News Sitemap, tetapi GSC masih belum mengenali URL. Jangan klaim Google News atau indexing sebelum ada bukti.",
     "Tinjau kebijakan visual lima berita original MediaWeb karena aset yang dipakai adalah SVG ilustrasi grafis, bukan foto jurnalistik dokumenter.",
-    "Periksa kembali title/canonical/schema live setelah crawl Google berikutnya; halaman Bali sudah ada di sitemap dan dibangun sebagai BlogPosting."
+    "Periksa kembali title/canonical/schema live setelah crawl Google berikutnya; halaman Bali sudah ada di sitemap dan dibangun sebagai BlogPosting.",
+    "Verifikasi workflow GitHub Pages yang dipicu perubahan Studio.tsx; setelah deploy, scrape tiga artikel yang diperbarui untuk memastikan anchor berlabel tampil. Periksa ulang GSC setelah Google merayapi URL; status unknown/discovered bukan bukti indexed."
   ],
   "archive_readback_at": "2026-11-30T17:12:32+07:00",
   "archive_commit_before_readback": "ee49303d5384a427e12f31d260f85d4a561eca5e",
@@ -3196,7 +3309,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T17:12:32+07:00",
+  "updated_at": "2026-11-30T17:37:12+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
@@ -3219,7 +3332,9 @@
       "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
       "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
       "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
-    ]
+    ],
+    "target_daily_new_content_max": 5,
+    "remaining_new_content_capacity": 0
   },
   "ci_recovery": {
     "first_attempt": {
@@ -3285,12 +3400,15 @@
     "image_provenance_caveat": "CMS records OpenAI generation; the cover workflow decoded supplied WebP and verified format/dimensions/EXIF preservation but skipped the generation API step."
   },
   "latest_indexnow_submission": {
-    "submitted_at": "2026-11-30T16:58:57+07:00",
+    "submitted_at": "2026-11-30T17:37:12+07:00",
     "status": "submitted",
     "host": "bisabikinweb.site",
     "urls": [
-      "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/"
+      "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+      "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+      "https://bisabikinweb.site/artikel/transformasi-digital-umkm-indonesia/"
     ],
+    "url_count": 3,
     "google_uses_indexnow": false
   },
   "latest_media_audit": {
@@ -3308,7 +3426,81 @@
     "deployment_run_id": 46397603089,
     "readme_commit": "398d2164f9ce7994989b8d8c8c1f6df8fb810261"
   },
-  "archive_readback_pending": false,
+  "archive_readback_pending": true,
   "cover_request_workflow_run_id": 46397417838,
-  "cover_request_workflow_status": "success"
+  "cover_request_workflow_status": "success",
+  "internal_linking_optimization": {
+    "checked_at": "2026-11-30T17:37:12+07:00",
+    "changes": [
+      {
+        "article_id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+        "added_links": [
+          "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
+        ]
+      },
+      {
+        "article_id": "ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm",
+        "added_links": [
+          "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+          "akur-ekspor-syarat-plafon-cara-daftar"
+        ]
+      },
+      {
+        "article_id": "transformasi-digital-umkm-indonesia",
+        "added_links": [
+          "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+        ]
+      }
+    ],
+    "verification": "Supabase readback confirmed all three target links; no duplicate append on rerun.",
+    "indexnow_status": "submitted",
+    "deployment_status": "pending_verification"
+  },
+  "editorial_link_rendering_fix": {
+    "helper": "static-source/lib/editorial-links.mjs",
+    "component": "static-source/features/Studio.tsx",
+    "tests": "tests/editorial-links.test.mjs",
+    "commits": {
+      "helper": "2bb6b4df1bcffb3e85f44d3efae2660f51b4f3cd",
+      "tests": "b3a38f7f0102c123f6e4f4eaf1f4e4e5b3b0",
+      "ui": "c83f78b77b1612cdb70b5e6876e89ec74f64d2af"
+    },
+    "local_node_tests": "3 passed",
+    "ci_status": "not_returned_at_17_37_WIB"
+  },
+  "gsc_latest_inspection": {
+    "checked_at": "2026-11-30T17:37:12+07:00",
+    "site_url": "sc-domain:bisabikinweb.site",
+    "results": [
+      {
+        "url": "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+        "coverage": "URL is unknown to Google"
+      },
+      {
+        "url": "https://bisabikinweb.site/artikel/qris-2026-51-juta-merchant-aturan-mdr-0-umkm/",
+        "coverage": "URL is unknown to Google"
+      },
+      {
+        "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+        "coverage": "URL is unknown to Google"
+      },
+      {
+        "url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+        "coverage": "Discovered - currently not indexed",
+        "sitemap": true
+      },
+      {
+        "url": "https://bisabikinweb.site/jasa/maintenance/",
+        "coverage": "Submitted and indexed",
+        "canonical_match": true,
+        "robots": "ALLOWED"
+      },
+      {
+        "url": "https://bisabikinweb.site/",
+        "coverage": "Submitted and indexed",
+        "canonical_match": true,
+        "robots": "ALLOWED"
+      }
+    ]
+  }
 }
