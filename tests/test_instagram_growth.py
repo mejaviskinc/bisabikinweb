@@ -1,5 +1,4 @@
 import datetime as dt
-import datetime as dt
 import os
 import sys
 import unittest
@@ -45,6 +44,11 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(result["total_last_30"],3)
         self.assertEqual(result["active_days_last_30"],3)
         self.assertEqual(result["average_per_day_last_30"],0.1)
+        self.assertEqual(result["github_published_records"],3)
+        self.assertEqual(result["records_with_meta_media_id"],0)
+        self.assertEqual(result["unique_meta_media_ids"],0)
+        self.assertEqual(result["duplicate_meta_media_ids"],0)
+        self.assertEqual(result["timestamp_basis_counts"],{"claimed_at":3})
 
     def test_daily_cap_counts_claims_and_published_attempts_in_wib(self):
         now=dt.datetime(2026,11,29,8,tzinfo=TZ)
