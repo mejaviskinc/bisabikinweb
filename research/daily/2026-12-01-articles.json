@@ -2,8 +2,8 @@
   "date": "2026-12-01",
   "timezone": "Asia/Jakarta",
   "idempotency_key": "2026-12-01-bisabikinweb-editorial",
-  "run_id": "2026-12-01-editorial-run-11",
-  "researched_at": "2026-12-01T03:34:54+07:00",
+  "run_id": "2026-12-01-editorial-run-12",
+  "researched_at": "2026-12-01T05:26:50+07:00",
   "research_window_days": 7,
   "research_window_description": "Prioritas 24–72 jam terakhir, diperluas hingga tujuh hari untuk sumber primer yang masih relevan.",
   "target_daily_new_content_max": 5,
@@ -14,11 +14,11 @@
     "created_today_wib": 0
   },
   "cms_after_insert": {
-    "total": 102,
+    "total": 103,
     "published_active": 87,
-    "draft_or_inactive": 15,
-    "created_today_wib": 1,
-    "new_drafts_today_wib": 1,
+    "draft_or_inactive": 16,
+    "created_today_wib": 2,
+    "new_drafts_today_wib": 2,
     "published_new_today_wib": 0
   },
   "entries": [
@@ -357,7 +357,84 @@
       "editorial_status": "verified",
       "content_status": "drafted",
       "published_url": null,
-      "recheck_after": "2026-12-02"
+      "recheck_after": "2026-12-02",
+      "additional_findings": [
+        {
+          "id": "2026-12-01-i-ca-cepa",
+          "topic": "I-CA CEPA mulai berlaku 1 Desember 2026; fokus praktis eksportir adalah jadwal tarif, rules of origin, dokumen asal, dan standar Kanada.",
+          "summary": "Pusat FTA Kemendag dan Pemerintah Kanada mengonfirmasi tanggal efektif 1 Desember 2026. Kemendag menyebut liberalisasi 90,55% pos tarif Kanada untuk produk Indonesia. Data Kemenko Perekonomian 14 November mencatat perdagangan bilateral Januari–September 2026 sebesar US$4,03 miliar.",
+          "event_date": "2026-12-01",
+          "source_published_at": "2026-11-14; 2026-10-22; 2025-12",
+          "researched_at": "2026-12-01T05:26:50+07:00",
+          "geography": "Indonesia–Kanada",
+          "facts": [
+            {
+              "claim": "I-CA CEPA ditandatangani di Ottawa pada 24 September 2025, diratifikasi melalui Perpres 57/2026, dan mulai berlaku pada 1 Desember 2026.",
+              "source_urls": [
+                "https://ftasupportcenter.kemendag.go.id/i-ca-cepa",
+                "https://ditjenppi.kemendag.go.id/bilateral/amerika/kanada",
+                "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/international-free-trade-agreements/internationals-ftas-canada-indonesia.html"
+              ]
+            },
+            {
+              "claim": "Kemendag menyatakan Kanada meliberalisasi 90,55 persen pos tarif bagi produk Indonesia dan mengingatkan eksportir memeriksa jadwal liberalisasi, rules of origin, serta persyaratan teknis.",
+              "source_urls": [
+                "https://www.kemendag.go.id/index.php/berita/siaran-pers/implementasi-indonesia-canada-cepa-pada-1-desember-2026-mendag-busan-optimistis-ekspor-ke-kanada-menguat"
+              ]
+            },
+            {
+              "claim": "Setelah implementasi penuh, penilaian dampak Kanada menyebut penghapusan bea pada 90,5 persen pos tarif Kanada yang mewakili 92 persen perdagangan impor Kanada dari Indonesia; Indonesia menghapus atau menurunkan bea pada 85,9 persen pos tarif yang mewakili 97 persen perdagangan impor dari Kanada.",
+              "source_urls": [
+                "https://international.canada.ca/en/global-affairs/corporate/reports/impact-assessments/2025-12-indonesia-economic"
+              ]
+            },
+            {
+              "claim": "Kemenko Perekonomian pada 14 November 2026 mencatat total perdagangan bilateral Januari–September 2026 US$4,03 miliar, naik 19,76 persen; ekspor Indonesia US$1,29 miliar dan impor US$2,73 miliar.",
+              "source_urls": [
+                "https://ekon.go.id/publikasi/detail/7226/menko-airlangga-optimis-ica-cepa-bisa-dongkrak-perdagangan-ri-kanada-hingga-dua-kali-lipat"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://ftasupportcenter.kemendag.go.id/i-ca-cepa",
+              "publisher": "Pusat FTA, Ditjen PPI Kementerian Perdagangan RI",
+              "accessed_at": "2026-12-01T05:26:50+07:00"
+            },
+            {
+              "url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/implementasi-indonesia-canada-cepa-pada-1-desember-2026-mendag-busan-optimistis-ekspor-ke-kanada-menguat",
+              "publisher": "Kementerian Perdagangan RI",
+              "source_published_at": "2026-10-22",
+              "accessed_at": "2026-12-01T05:26:50+07:00"
+            },
+            {
+              "url": "https://ekon.go.id/publikasi/detail/7226/menko-airlangga-optimis-ica-cepa-bisa-dongkrak-perdagangan-ri-kanada-hingga-dua-kali-lipat",
+              "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+              "source_published_at": "2026-11-14",
+              "accessed_at": "2026-12-01T05:26:50+07:00"
+            },
+            {
+              "url": "https://international.canada.ca/en/global-affairs/corporate/reports/impact-assessments/2025-12-indonesia-economic",
+              "publisher": "Global Affairs Canada",
+              "source_published_at": "2025-12",
+              "accessed_at": "2026-12-01T05:26:50+07:00"
+            },
+            {
+              "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/international-free-trade-agreements/internationals-ftas-canada-indonesia.html",
+              "publisher": "Immigration, Refugees and Citizenship Canada",
+              "source_published_at": "2026-11-30",
+              "accessed_at": "2026-12-01T05:26:50+07:00"
+            }
+          ],
+          "practical_impact": "Eksportir perlu memastikan kode HS, jadwal tarif bertahap, product-specific rules of origin, bukti asal, kepatuhan SPS/TBT, dan landed cost. Preferensi tidak otomatis berlaku untuk semua produk.",
+          "content_angle": "Analisis kebijakan dan checklist tujuh langkah untuk eksportir Indonesia yang menargetkan buyer Kanada.",
+          "keyword_intent": "I-CA CEPA 2026; ekspor Indonesia ke Kanada; rules of origin Kanada; jadwal tarif CEPA",
+          "editorial_status": "verified",
+          "content_status": "drafted",
+          "published_url": null,
+          "recheck_after": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "2026-12-01-rempah-minyak-atsiri",
@@ -450,7 +527,8 @@
     }
   ],
   "selected_article_ids": [
-    "hpe-desember-2026-cpo-kakao-getah-pinus-kayu"
+    "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+    "ica-cepa-berlaku-eksportir-indonesia-kanada-2026"
   ],
   "article_record": {
     "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -536,13 +614,13 @@
       "reason": "The Pages build artifact contains the asset with the expected SHA-256 and the deploy job succeeded, but direct bisabikinweb.site URL verification was blocked because the execution environment could not resolve the domain."
     }
   },
-  "daily_new_content_created": 1,
+  "daily_new_content_created": 2,
   "new_articles_created_this_run": 1,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T04:49:00+07:00",
+  "last_updated_at": "2026-12-01T05:26:50+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -576,7 +654,13 @@
       "path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
       "size_bytes": 11932,
       "sha256": "23d7781e2144249f7d0ef028356f39bc58446d0baafe09f11cacbb6c506f625f"
-    }
+    },
+    "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
+    "latest_pages_workflow_run_id": 46528149100,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46528149100",
+    "latest_build_conclusion": "success",
+    "latest_deploy_conclusion": "success",
+    "new_article_slug_absent_from_sitemap_expected": true
   },
   "run_history": [
     {
@@ -613,6 +697,46 @@
       "run_id": "2026-12-01-editorial-run-11-seo-map",
       "timestamp": "2026-12-01T04:49:00+07:00",
       "action": "Verified the article's editorial SEO map entry and build template: custom SEO title/description, self-canonical and BlogPosting schema will be generated when the draft is approved and published; not claimed as live metadata yet."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-fresh-development",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Detected the I-CA CEPA entry into force on 1 December 2026 from official Kemendag FTA Support Center and Government of Canada sources; refreshed the existing Regulasi & Sertifikasi cluster rather than repeating the daily 15-cluster research."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-duplicate-check",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Checked main CMS, MediaWeb CMS, and static editorial code for I-CA CEPA/Canada duplicates; none found. The existing I-EU CEPA draft is a distinct agreement."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-article-draft",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Created one idempotent 44-block, approximately 1,490-word analysis draft in the main CMS. It includes seven H2, seven H3, six primary/official sources, four verified internal links to published active articles, answer-first summary, and no publication flag."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-current-trade-data",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Updated the bilateral trade context to the latest official Kemenko Perekonomian figures published 14 November 2026: January–September trade US$4.03 billion, up 19.76%, exports US$1.29 billion and imports US$2.73 billion; replaced older January–August figures."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-seo-map",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Added custom SEO title and meta description to static-source/lib/editorial-seo-map.mjs. Canonical and BlogPosting are generated by build-pages.mjs when the draft is published."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-image",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Generated a unique realistic 16:9 WebP editorial illustration and verified its local dimensions, file size, SHA-256, and EXIF provenance. Binary upload to the repository was not completed; CMS cover URL remains empty and the article stays draft."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-media-audit",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Audited MediaWeb separately: 93 published records, five inactive original drafts, five originals total, and zero published originals. No I-CA CEPA duplicate found; no image or publication status changed."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-build",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Verified GitHub Actions triggered by the SEO map commit: Pages deployment and related build workflows completed successfully. The CMS article remains draft and is intentionally absent from the sitemap."
     }
   ],
   "content_qa": {
@@ -642,5 +766,95 @@
     "canonical_strategy_verified_in_builder": true,
     "schema_type_when_published": "BlogPosting",
     "live_page_metadata_verified": false
-  }
+  },
+  "additional_article_records": [
+    {
+      "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "title": "I-CA CEPA Mulai Berlaku 1 Desember 2026: Checklist Eksportir Indonesia ke Kanada",
+      "category": "Regulasi & Sertifikasi",
+      "type": "analysis",
+      "status": "draft",
+      "active": false,
+      "body_blocks": 44,
+      "word_count": 1490,
+      "source_count": 6,
+      "internal_links": 4,
+      "internal_link_targets": [
+        "roadmap-90-hari-mempersiapkan-ekspor-pertama-untuk-bisnis-indonesia",
+        "traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor",
+        "checklist-kesiapan-ekspor-makanan-olahan-umkm",
+        "marketplace-b2b-untuk-ekspor-menulis-profil-supplier-yang-kredibel"
+      ],
+      "answer_first": true,
+      "h1_h2_h3_present": true,
+      "h2_count": 7,
+      "h3_count": 7,
+      "seo_title": "I-CA CEPA Berlaku: Checklist Ekspor Indonesia ke Kanada",
+      "meta_description": "I-CA CEPA mulai berlaku 1 Desember 2026. Cek jadwal tarif, HS code, rules of origin, dokumen asal barang, dan standar Kanada sebelum ekspor.",
+      "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
+      "schema_strategy": "BlogPosting",
+      "published_url": null,
+      "publication_gate": "Keep draft: CMS cover_image_url is empty. An original AI illustration was generated locally but not committed to the repository or deployed; do not publish until the WebP is committed, publicly fetchable, and the article page, canonical, metadata, BlogPosting schema, image and sitemap pass live QA."
+    }
+  ],
+  "additional_duplicate_checks": [
+    {
+      "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "main_cms": true,
+      "media_cms": true,
+      "static_editorial_posts": true,
+      "duplicate_found": false,
+      "distinction": "No I-CA CEPA/Canada match in main CMS, MediaWeb CMS, or static editorial repository; the existing I-EU CEPA draft concerns a different bilateral agreement."
+    }
+  ],
+  "additional_images": [
+    {
+      "article_id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "generated_by": "OpenAI Image Generation",
+      "local_path": "/mnt/data/ica-cepa-q24.webp",
+      "format": "WEBP",
+      "dimensions": "512x288",
+      "aspect_ratio": "16:9",
+      "bytes": 10820,
+      "exif_description": "Ilustrasi AI - bukan dokumentasi peristiwa atau fasilitas ekspor tertentu.",
+      "software": "OpenAI Image Generation",
+      "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
+      "license": "Ilustrasi AI orisinal untuk penggunaan editorial dan komersial; bukan foto pihak ketiga atau dokumentasi peristiwa.",
+      "status": "generated_locally_not_committed",
+      "repository_path": null,
+      "asset_url": null,
+      "sha256": "4c58051e8261f2160428643b6437902b5b377bd93873cd4ecd1b31ca47e3898b",
+      "public_url_verification": {
+        "verified": false,
+        "reason": "Aset WebP sudah dibuat dan metadata diperiksa secara lokal, tetapi belum masuk repository sehingga belum memiliki URL publik."
+      }
+    }
+  ],
+  "additional_content_qa": [
+    {
+      "article_id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "checked_at": "2026-12-01T05:26:50+07:00",
+      "body_blocks": 44,
+      "word_count": 1490,
+      "h2_headings": 7,
+      "h3_headings": 7,
+      "internal_links_verified": 4,
+      "all_internal_targets_published_active": true,
+      "primary_sources": 6,
+      "summary_characters": 238,
+      "answer_first": true,
+      "article_type": "analysis",
+      "source_date_and_effective_period_verified": true,
+      "seo_map_entry_verified": true,
+      "seo_title_verified": "I-CA CEPA Berlaku: Checklist Ekspor Indonesia ke Kanada",
+      "meta_description_verified": "I-CA CEPA mulai berlaku 1 Desember 2026. Cek jadwal tarif, HS code, rules of origin, dokumen asal barang, dan standar Kanada sebelum ekspor.",
+      "canonical_strategy_verified_in_builder": true,
+      "schema_type_when_published": "BlogPosting",
+      "structural_quality_gate_passes": true,
+      "final_qa_complete": false,
+      "cover_image_url_set": false,
+      "image_url_live_verified": false,
+      "reason_pending": "Cover WebP generated locally but not committed or publicly deployed; publication remains blocked."
+    }
+  ]
 }
