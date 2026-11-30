@@ -865,7 +865,7 @@
   "publication_count": 5,
   "research_reused": true,
   "run_id": "2026-11-30T18:33:37+07:00-editorial-automation-run-13",
-  "timestamp": "2026-11-30T18:33:37+07:00",
+  "timestamp": "2026-11-30T18:39:58+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1101,7 +1101,7 @@
     },
     {
       "run_id": "2026-11-30T18:33:37+07:00-editorial-automation-run-13",
-      "checked_at": "2026-11-30T18:33:37+07:00",
+      "checked_at": "2026-11-30T18:39:58+07:00",
       "actions": [
         "Membaca ulang CMS utama dan MediaWeb, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md serta arsip harian. Riset primer 15 klaster yang sudah lengkap hari ini digunakan kembali tanpa mengulang pemindaian.",
         "Memverifikasi melalui Supabase bahwa CMS utama tetap 101 record: 87 published aktif dan 14 draft/nonaktif. Tepat lima artikel dibuat pada 30 November WIB; tiga baru published dan dua tetap draft. Tidak membuat artikel keenam.",
@@ -1111,20 +1111,30 @@
         "Menambahkan helper isCompliantNewsImage pada build MediaWeb. Indexability berita kini memerlukan WebP, HTTPS source, kredit/lisensi, dan label foto dokumentasi dengan izin atau pengecualian AI dengan label wajib pada alt dan caption. SVG dan foto stok konteks umum tidak lolos.",
         "Menambahkan empat tes untuk foto dokumentasi berizin, foto stok konteks umum, SVG grafis, dan pengecualian ilustrasi AI. CI, build produksi, validasi sitemap, dan deployment MediaWeb run 46410348953 selesai sukses.",
         "Memeriksa sitemap MediaWeb live melalui scrape: hanya halaman unik, kebijakan, dan kategori yang tercantum; tidak ada URL artikel berita. Halaman AKUR mirror berhasil diambil, tetapi scraper tidak mengekspos meta robots; kebijakan build menetapkan noindex,follow untuk mirror.",
-        "Tidak mengubah backend, login, autentikasi, pembayaran, transaksi, atau data kontributor. Tidak membuat artikel baru dan tidak mengubah status publikasi."
+        "Tidak mengubah backend, login, autentikasi, pembayaran, transaksi, atau data kontributor. Tidak membuat artikel baru dan tidak mengubah status publikasi.",
+        "Mengaudit ulang public.media_articles dan menemukan kelima artikel original berita masih memakai SVG grafis internal, bukan foto dokumentasi dan bukan pengecualian AI berlabel. Sesuai instruksi tidak memublikasikan sebelum QA, kelima record dikembalikan ke status draft dan is_active=false; media_original=true dipertahankan.",
+        "Readback CMS setelah penahanan visual: MediaWeb 98 record total, 93 published aktif (semua mirror), 5 draft/nonaktif (semua original), 0 original published. Website utama tetap 101 record, 87 published aktif, 14 draft/nonaktif, dan tepat lima konten baru hari ini.",
+        "Memperbarui README MediaWeb dengan snapshot QA 18:36 WIB; commit 086e981661cccb2ac14d7b106858d62672fd3eab. Deployment run 46410872525 sukses.",
+        "Memeriksa artifact deployment MediaWeb run 46410872525: halaman mirror AKUR memiliki meta robots noindex,follow dan canonical self; lima halaman original yang ditahan tidak dibuat dalam artifact; sitemap.xml tidak memuat URL artikel dan news-sitemap.xml kosong.",
+        "Memperbaiki atribut dimensi cover artikel utama dari 1200x750 menjadi 1200x675 agar placeholder layout sesuai rasio WebP 16:9 640x360. Menambahkan tes regresi pada tests/editorial-posts.test.mjs; commit 2c63b3861c82d8c0128e7aa8b84be2a32ac62061.",
+        "Memverifikasi GitHub Pages run 46411286030 sukses: npm test, build, output tests, robots checks, upload artifact, dan deploy lulus. Artifact final mengonfirmasi robots index,follow, canonical self, schema BlogPosting, OG image, alt text AI yang jelas, dan cover WebP 640x360 52.568 byte.",
+        "Melakukan scrape live ulang artikel Bali setelah deployment: title, meta description, OG image, alt text dan caption Ilustrasi AI terbaca. Angka ekspor dan tanggal workshop tetap sesuai rilis Kemenperin 24 November 2026.",
+        "Workflow cover 46410638438 selesai success tetapi langkah generasi gambar dilewati karena secret OPENAI_API_KEY tidak tersedia. Tiga request cover nonberita lain tetap menunggu; dua draft berita baru tetap draft dan tidak diberi gambar generatif.",
+        "Tidak melakukan pemeriksaan GSC baru pada putaran ini. Tidak ada klaim bahwa artikel Bali atau MediaWeb sudah diindeks Google atau Google News."
       ],
       "publication_count": 0,
       "new_articles_created": 0,
       "published_existing_draft": 0,
-      "publication_changes_this_run": 0,
+      "publication_changes_this_run": 5,
       "new_articles_created_this_run": 0,
       "deployment_status": "success",
-      "media_deployment_run_id": 46410348953,
-      "media_deployment_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9"
+      "media_deployment_run_id": 46410872525,
+      "media_deployment_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+      "main_pages_deployment_run_id": 46411286030
     }
   ],
-  "last_updated_at": "2026-11-30T18:33:37+07:00",
-  "last_checkpoint_at": "2026-11-30T18:33:37+07:00",
+  "last_updated_at": "2026-11-30T18:39:58+07:00",
+  "last_checkpoint_at": "2026-11-30T18:39:58+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1552,8 +1562,8 @@
       }
     },
     {
-      "at": "2026-11-30T18:33:37+07:00",
-      "action": "align_bali_cover_metadata_and_enforce_media_news_image_gate",
+      "at": "2026-11-30T18:39:58+07:00",
+      "action": "align_bali_image_metadata_hold_media_news_without_compliant_visual_and_verify_deployments",
       "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-13",
       "main_cms": {
         "total": 101,
@@ -1580,24 +1590,106 @@
         "cms_metadata_aligned": true
       },
       "media_audit": {
+        "checked_at": "2026-11-30T18:39:58+07:00",
+        "original_ids": [
+          "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+          "rasio-kewirausahaan-kur-2026",
+          "knmp-katapiang-layanan-perizinan-kusuka-2026",
+          "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+          "campuspreneur-kemendag-ui-akses-ekspor-2026"
+        ],
+        "sitemap_included": 0,
+        "news_sitemap_included": 0,
+        "gsc_status": "No fresh GSC query in this run. The prior 17:41 WIB check found the five original URLs unknown to Google; all five are now draft and absent from the public build.",
+        "deployment_run_id": 46410872525,
+        "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
         "repository": "mejaviskinc/bisabikinweb-media",
-        "total": 98,
-        "published_active": 98,
-        "media_original_published": 5,
-        "mirror_published": 93,
-        "original_news_with_noncompliant_svg": 5,
-        "indexable_originals_after_gate": 0,
-        "mirror_akur": {
-          "published": true,
-          "media_original": false,
-          "robots_policy": "noindex,follow"
+        "cms": {
+          "table": "public.media_articles",
+          "total": 98,
+          "published_active": 93,
+          "draft_or_inactive": 5,
+          "media_original_published": 0,
+          "media_original_draft": 5,
+          "mirror_published": 93
         },
-        "sitemap_live_scrape": "No article URLs; unique pages, policies, and categories only.",
-        "workflow_run_id": 46410348953,
-        "workflow_conclusion": "success",
-        "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9"
+        "cross_channel_overlap": {
+          "id": "akur-ekspor-syarat-plafon-cara-daftar",
+          "main_cms": {
+            "status": "published",
+            "is_active": true
+          },
+          "media_cms": {
+            "status": "published",
+            "is_active": true,
+            "media_original": false
+          },
+          "media_policy": "noindex,follow; excluded from Media sitemap",
+          "artifact_verified": true,
+          "note": "Mirror of the main-site original, not a second original publication."
+        },
+        "duplicate_check": {
+          "bali_woodcraft_on_media": false,
+          "qris_analysis_on_media": false,
+          "akur_same_id_published_mirror": true,
+          "akur_media_original": false,
+          "no_new_media_original_created": true
+        },
+        "policy_source": {
+          "repository": "mejaviskinc/bisabikinweb-media",
+          "build_file": "scripts/build.mjs",
+          "helper": "scripts/editorial-image-policy.mjs",
+          "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
+          "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+          "rule": "News indexability requires compliant WebP image metadata and documentary permission or the exact labeled AI exception; mirror records remain noindex."
+        },
+        "indexable_originals": 0,
+        "visual_gate": {
+          "original_news_count": 5,
+          "noncompliant_svg_count": 5,
+          "status": "held_as_draft",
+          "reason": "All five original news records used internal SVG editorial graphics, not documentary photographs and not the explicitly labeled AI-WebP exception.",
+          "publication_effect": "All five set to status=draft and is_active=false while media_original=true is retained. They are absent from public article pages and both sitemaps until compliant licensed visual QA."
+        },
+        "deployment_status": "success",
+        "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+        "live_verification": {
+          "artifact_run_id": 46410872525,
+          "akur_mirror_robots": "noindex,follow",
+          "akur_mirror_canonical": "self",
+          "held_original_pages_absent": true,
+          "sitemap_article_urls": 0,
+          "news_sitemap_urls": 0
+        }
       },
-      "no_sensitive_changes": true
+      "no_sensitive_changes": true,
+      "main_site_deployment": {
+        "checked_at": "2026-11-30T18:39:58+07:00",
+        "repository": "mejaviskinc/bisabikinweb",
+        "commit": "2c63b3861c82d8c0128e7aa8b84be2a32ac62061",
+        "workflow_run_id": 46411286030,
+        "status": "success",
+        "build_and_deploy": "success",
+        "cover_ratio_fix": {
+          "file": "static-source/features/Studio.tsx",
+          "before": "1200x750",
+          "after": "1200x675",
+          "test": "tests/editorial-posts.test.mjs"
+        }
+      },
+      "cover_generation_status": {
+        "workflow_run_id": 46410638438,
+        "conclusion": "success",
+        "generation_step": "skipped",
+        "reason": "OPENAI_API_KEY is not configured in repository secrets; no image-generation API call was made.",
+        "pending_nonnews_cover_ids": [
+          "prosedur-serah-terima-akses-website",
+          "audit-halaman-layanan-seo-lokal",
+          "checklist-pengemasan-furniture-sebelum-pengiriman"
+        ]
+      },
+      "publication_changes_this_run": 5,
+      "new_articles_created_this_run": 0
     }
   ],
   "public_url_verification": {
@@ -1641,7 +1733,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "4b8416164da50ea48f350c1acf752420ff265779",
   "last_run_id": "2026-11-30T18:33:37+07:00-editorial-automation-run-13",
-  "last_checked_at": "2026-11-30T18:33:37+07:00",
+  "last_checked_at": "2026-11-30T18:39:58+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -3284,13 +3376,13 @@
   ],
   "daily_new_content_limit": 5,
   "daily_new_content_created": 5,
-  "publication_changes_this_run": 0,
+  "publication_changes_this_run": 5,
   "new_articles_created_this_run": 0,
   "auditIds": [
     "d2b1ac45-7a8e-4453-8ab6-d13229e50f72"
   ],
   "media_channel_audit": {
-    "checked_at": "2026-11-30T18:33:37+07:00",
+    "checked_at": "2026-11-30T18:39:58+07:00",
     "original_ids": [
       "ekspor-kayu-manis-jambi-rp275-miliar-2026",
       "rasio-kewirausahaan-kur-2026",
@@ -3300,15 +3392,17 @@
     ],
     "sitemap_included": 0,
     "news_sitemap_included": 0,
-    "gsc_status": "No new GSC inspection in this run; previous inspection at 17:41 WIB reported all five original URLs unknown to Google.",
-    "deployment_run_id": 46410348953,
-    "readme_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+    "gsc_status": "No fresh GSC query in this run. The prior 17:41 WIB check found the five original URLs unknown to Google; all five are now draft and absent from the public build.",
+    "deployment_run_id": 46410872525,
+    "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
     "repository": "mejaviskinc/bisabikinweb-media",
     "cms": {
       "table": "public.media_articles",
       "total": 98,
-      "published_active": 98,
-      "media_original_published": 5,
+      "published_active": 93,
+      "draft_or_inactive": 5,
+      "media_original_published": 0,
+      "media_original_draft": 5,
       "mirror_published": 93
     },
     "cross_channel_overlap": {
@@ -3323,7 +3417,8 @@
         "media_original": false
       },
       "media_policy": "noindex,follow; excluded from Media sitemap",
-      "note": "Mirror of main-site original, not a second original publication."
+      "artifact_verified": true,
+      "note": "Mirror of the main-site original, not a second original publication."
     },
     "duplicate_check": {
       "bali_woodcraft_on_media": false,
@@ -3334,19 +3429,30 @@
     },
     "policy_source": {
       "repository": "mejaviskinc/bisabikinweb-media",
-      "file": "README.md",
-      "blob_sha": "895ce6c7e6dec1ad0167238488a2fc27d11362bd",
-      "rule": "media_original=false articles remain noindex,follow; only qualifying media_original=true articles may enter sitemap/news-sitemap"
+      "build_file": "scripts/build.mjs",
+      "helper": "scripts/editorial-image-policy.mjs",
+      "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
+      "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+      "rule": "News indexability requires compliant WebP image metadata and documentary permission or the exact labeled AI exception; mirror records remain noindex."
     },
     "indexable_originals": 0,
     "visual_gate": {
       "original_news_count": 5,
       "noncompliant_svg_count": 5,
-      "reason": "All five original news records use internal SVG editorial graphics. They are not documentary photographs and do not carry the explicit AI-exception labels required by policy.",
-      "publication_effect": "Pages remain readable but noindex,follow and excluded from sitemap.xml and news-sitemap.xml until a compliant licensed documentary WebP or explicitly labeled AI WebP exception is approved."
+      "status": "held_as_draft",
+      "reason": "All five original news records used internal SVG editorial graphics, not documentary photographs and not the explicitly labeled AI-WebP exception.",
+      "publication_effect": "All five set to status=draft and is_active=false while media_original=true is retained. They are absent from public article pages and both sitemaps until compliant licensed visual QA."
     },
     "deployment_status": "success",
-    "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9"
+    "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+    "live_verification": {
+      "artifact_run_id": 46410872525,
+      "akur_mirror_robots": "noindex,follow",
+      "akur_mirror_canonical": "self",
+      "held_original_pages_absent": true,
+      "sitemap_article_urls": 0,
+      "news_sitemap_urls": 0
+    }
   },
   "next_checks": [
     "Pantau ulang inspeksi GSC artikel Bali setelah Google mengenali URL; saat ini status masih URL is unknown to Google. IndexNow yang dikirim hanya memberi tahu mesin pencari pendukung, bukan Google.",
@@ -3513,7 +3619,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T18:33:37+07:00",
+  "updated_at": "2026-11-30T18:39:58+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
@@ -3587,7 +3693,7 @@
     ]
   },
   "bali_article_completion": {
-    "checked_at": "2026-11-30T18:33:37+07:00",
+    "checked_at": "2026-11-30T18:39:58+07:00",
     "id": "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
     "cms_status": "published",
     "published_at": "2026-11-30T14:22:33+07:00",
@@ -3601,9 +3707,14 @@
     "sitemap_included": true,
     "gsc_status": "URL is unknown to Google",
     "indexnow_status": "submitted",
-    "image_provenance_caveat": "EXIF chunk inspected directly from the committed WebP; it records OpenAI Image Generation and conversion by BisaBikinWeb Indonesia on 30 November 2026. EXIF is self-declared metadata, not cryptographic attestation. CMS cover URL, alt, caption, credit, license, and source now match the committed asset.",
+    "image_provenance_caveat": "EXIF chunk inspected directly; it records OpenAI Image Generation and conversion by BisaBikinWeb Indonesia. This is self-declared metadata, not cryptographic attestation. CMS fields and live page alt/caption now match the asset.",
     "cms_metadata_updated_at": "2026-11-30T18:26:00+07:00",
-    "cms_metadata_aligned": true
+    "cms_metadata_aligned": true,
+    "schema": "BlogPosting",
+    "robots": "index,follow",
+    "canonical": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+    "og_image": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+    "final_deployment_run_id": 46411286030
   },
   "latest_indexnow_submission": {
     "submitted_at": "2026-11-30T17:37:12+07:00",
@@ -3618,7 +3729,7 @@
     "google_uses_indexnow": false
   },
   "latest_media_audit": {
-    "checked_at": "2026-11-30T18:33:37+07:00",
+    "checked_at": "2026-11-30T18:39:58+07:00",
     "original_ids": [
       "ekspor-kayu-manis-jambi-rp275-miliar-2026",
       "rasio-kewirausahaan-kur-2026",
@@ -3628,15 +3739,17 @@
     ],
     "sitemap_included": 0,
     "news_sitemap_included": 0,
-    "gsc_status": "No new GSC inspection in this run; previous inspection at 17:41 WIB reported all five original URLs unknown to Google.",
-    "deployment_run_id": 46410348953,
-    "readme_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+    "gsc_status": "No fresh GSC query in this run. The prior 17:41 WIB check found the five original URLs unknown to Google; all five are now draft and absent from the public build.",
+    "deployment_run_id": 46410872525,
+    "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
     "repository": "mejaviskinc/bisabikinweb-media",
     "cms": {
       "table": "public.media_articles",
       "total": 98,
-      "published_active": 98,
-      "media_original_published": 5,
+      "published_active": 93,
+      "draft_or_inactive": 5,
+      "media_original_published": 0,
+      "media_original_draft": 5,
       "mirror_published": 93
     },
     "cross_channel_overlap": {
@@ -3651,7 +3764,8 @@
         "media_original": false
       },
       "media_policy": "noindex,follow; excluded from Media sitemap",
-      "note": "Mirror of main-site original, not a second original publication."
+      "artifact_verified": true,
+      "note": "Mirror of the main-site original, not a second original publication."
     },
     "duplicate_check": {
       "bali_woodcraft_on_media": false,
@@ -3662,19 +3776,30 @@
     },
     "policy_source": {
       "repository": "mejaviskinc/bisabikinweb-media",
-      "file": "README.md",
-      "blob_sha": "895ce6c7e6dec1ad0167238488a2fc27d11362bd",
-      "rule": "media_original=false articles remain noindex,follow; only qualifying media_original=true articles may enter sitemap/news-sitemap"
+      "build_file": "scripts/build.mjs",
+      "helper": "scripts/editorial-image-policy.mjs",
+      "readme_commit": "086e981661cccb2ac14d7b106858d62672fd3eab",
+      "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+      "rule": "News indexability requires compliant WebP image metadata and documentary permission or the exact labeled AI exception; mirror records remain noindex."
     },
     "indexable_originals": 0,
     "visual_gate": {
       "original_news_count": 5,
       "noncompliant_svg_count": 5,
-      "reason": "All five original news records use internal SVG editorial graphics. They are not documentary photographs and do not carry the explicit AI-exception labels required by policy.",
-      "publication_effect": "Pages remain readable but noindex,follow and excluded from sitemap.xml and news-sitemap.xml until a compliant licensed documentary WebP or explicitly labeled AI WebP exception is approved."
+      "status": "held_as_draft",
+      "reason": "All five original news records used internal SVG editorial graphics, not documentary photographs and not the explicitly labeled AI-WebP exception.",
+      "publication_effect": "All five set to status=draft and is_active=false while media_original=true is retained. They are absent from public article pages and both sitemaps until compliant licensed visual QA."
     },
     "deployment_status": "success",
-    "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9"
+    "code_commit": "ab3f6da03f8e3b4d6be8056c4579c2dd4c1faac9",
+    "live_verification": {
+      "artifact_run_id": 46410872525,
+      "akur_mirror_robots": "noindex,follow",
+      "akur_mirror_canonical": "self",
+      "held_original_pages_absent": true,
+      "sitemap_article_urls": 0,
+      "news_sitemap_urls": 0
+    }
   },
   "archive_readback_pending": false,
   "cover_request_workflow_run_id": 46397417838,
@@ -3731,7 +3856,7 @@
     "live_verified": true
   },
   "gsc_latest_inspection": {
-    "checked_at": "2026-11-30T17:40:34+07:00",
+    "checked_at": "2026-11-30T18:39:58+07:00",
     "site_url": "sc-domain:bisabikinweb.site",
     "results": [
       {
@@ -3767,6 +3892,33 @@
       }
     ],
     "mediaweb_visual_gate_checked_at": "2026-11-30T18:33:37+07:00",
-    "mediaweb_note": "No fresh GSC query available in this run. MediaWeb article URLs were removed from sitemaps by the image-compliance gate; do not infer indexing status from sitemap membership."
+    "mediaweb_note": "No fresh GSC query available in this run. MediaWeb article URLs were removed from sitemaps by the image-compliance gate; do not infer indexing status from sitemap membership.",
+    "status": "not_rechecked",
+    "note": "No Search Console query in this run. Do not infer indexing from successful build, live page availability, or sitemap submission."
+  },
+  "main_site_latest_deployment": {
+    "checked_at": "2026-11-30T18:39:58+07:00",
+    "repository": "mejaviskinc/bisabikinweb",
+    "commit": "2c63b3861c82d8c0128e7aa8b84be2a32ac62061",
+    "workflow_run_id": 46411286030,
+    "status": "success",
+    "build_and_deploy": "success",
+    "cover_ratio_fix": {
+      "file": "static-source/features/Studio.tsx",
+      "before": "1200x750",
+      "after": "1200x675",
+      "test": "tests/editorial-posts.test.mjs"
+    }
+  },
+  "cover_generation_status": {
+    "workflow_run_id": 46410638438,
+    "conclusion": "success",
+    "generation_step": "skipped",
+    "reason": "OPENAI_API_KEY is not configured in repository secrets; no image-generation API call was made.",
+    "pending_nonnews_cover_ids": [
+      "prosedur-serah-terima-akses-website",
+      "audit-halaman-layanan-seo-lokal",
+      "checklist-pengemasan-furniture-sebelum-pengiriman"
+    ]
   }
 }
