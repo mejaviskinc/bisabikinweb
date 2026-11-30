@@ -85,8 +85,12 @@ def download_photo(photo):
         raise SafeStop("Foto sumber melebihi batas ukuran")
     try:
         with Image.open(io.BytesIO(raw)) as image:
+            print(
+                f"PHOTO_SOURCE_QC file={name} format={image.format} size={image.size}",
+                flush=True,
+            )
             if image.format != "JPEG" or min(image.size) < 700:
-                raise SafeStop("Foto sumber bukan JPEG layak atau resolusinya terlalu kecil")
+                raise SafeStop("Foto sumber bukan JPEG layak atau resolusinya terlalu kecil: " + name)
             return ImageOps.exif_transpose(image).convert("RGB")
     except (OSError, ValueError):
         raise SafeStop("Foto sumber tidak dapat dibaca") from None
