@@ -12,9 +12,11 @@ class SafeStop(Exception):
     pass
 
 # Owner-approved growth target: up to 25 total daily attempts, reserving two slots for news.
-DAILY_PUBLISH_LIMIT = 25
+# Planned maximum: 72 quote slots (20-minute cadence) + 24 carousel slots (hourly) + 2 news slots.
+# Keep two posts below Meta's commonly enforced 100-publish rolling 24h ceiling.
+DAILY_PUBLISH_LIMIT = 98
 DAILY_NEWS_LIMIT = 2
-DAILY_OTHER_LIMIT = 23
+DAILY_OTHER_LIMIT = 96
 NEWS_ID_PREFIX = "bbweb-news-"
 WIB = ZoneInfo("Asia/Jakarta")
 
