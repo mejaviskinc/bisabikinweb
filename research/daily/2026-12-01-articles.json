@@ -542,7 +542,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T04:48:00+07:00",
+  "last_updated_at": "2026-12-01T04:49:00+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -608,6 +608,11 @@
       "run_id": "2026-12-01-editorial-run-11-media-audit",
       "timestamp": "2026-12-01T04:48:00+07:00",
       "action": "Rechecked MediaWeb originals in CMS: all five remain inactive drafts with generic SVG illustrations; no legal documentary-photo evidence was recorded, so no image was promoted and no news item was published."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-11-seo-map",
+      "timestamp": "2026-12-01T04:49:00+07:00",
+      "action": "Verified the article's editorial SEO map entry and build template: custom SEO title/description, self-canonical and BlogPosting schema will be generated when the draft is approved and published; not claimed as live metadata yet."
     }
   ],
   "content_qa": {
@@ -630,6 +635,12 @@
     "automatic_quality_gate_passes": true,
     "automatic_quality_gate_issues": [],
     "automatic_index_gate_passes": true,
-    "image_url_live_verified": false
+    "image_url_live_verified": false,
+    "seo_map_entry_verified": true,
+    "seo_title_verified": "HPE Ekspor Desember 2026: CPO, Kakao & Getah Pinus",
+    "meta_description_verified": "Kemendag menetapkan acuan ekspor Desember 2026: HR CPO dan kakao turun, HPE getah pinus naik, sementara produk kayu bervariasi.",
+    "canonical_strategy_verified_in_builder": true,
+    "schema_type_when_published": "BlogPosting",
+    "live_page_metadata_verified": false
   }
 }
