@@ -1326,6 +1326,151 @@
       "key": "2026-11-30T08:07:31+07:00-editorial-run-05",
       "checked_at": "2026-11-30T08:07:31+07:00",
       "status": "existing_furniture_packaging_draft_published_after_QA; Pages_deploy_success; OpenSEO_HTTP200_indexable_in_sitemap; GSC_connected_homepage_indexed_four_articles_not_yet_recognized; IndexNow_submitted_4_urls; cover_regeneration_blocked_missing_secret"
+    },
+    {
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-7",
+      "executed_at": "2026-11-30T10:34:46+07:00",
+      "content_decision": {
+        "created_today_wib": 4,
+        "daily_max": 5,
+        "new_article_created_this_run": 0,
+        "reason": "Empat artikel telah dibuat pada tanggal WIB ini. Riset 15 klaster sudah complete; tidak ada kandidat tambahan yang berbeda dan cukup terverifikasi untuk memakai slot kelima tanpa duplikasi."
+      },
+      "cms_latest_snapshot": {
+        "table": "public.bbweb_articles",
+        "total": 100,
+        "published_active": 86,
+        "draft_or_inactive": 14,
+        "created_today_wib": 4,
+        "published_today_wib": 6,
+        "created_today_ids": [
+          "rasio-kewirausahaan-kur-2026",
+          "akur-ekspor-syarat-plafon-cara-daftar",
+          "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+          "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+        ]
+      },
+      "repository_review": {
+        "editorial_posts": {
+          "path": "static-source/lib/editorial-posts.mjs",
+          "sha": "f2cf468f723c3e359e6bc173fbcd4de077e0e80c",
+          "result": "static fallback and legacy editorial entries inspected; no changes required"
+        },
+        "build_pages": {
+          "path": "build-pages.mjs",
+          "sha": "7c79508a9acc09e6d947c67d38e5f3cd4a2f8fc4",
+          "result": "confirmed live published CMS query, editorial readiness gate, canonical and BlogPosting/NewsArticle selection"
+        },
+        "media_image_policy": {
+          "path": "MEDIA-IMAGE-POLICY.md",
+          "sha": "fdf4aa23747c6147ae77c5891f0ad821bd66b5f1",
+          "result": "checked; no unlicensed news photo or unlabeled AI cover added"
+        },
+        "research_readme": {
+          "path": "research/README.md",
+          "sha": "1ffd209b8839a7895daadbda1f0f418d35e29298",
+          "result": "15-cluster and idempotent archive rules followed"
+        }
+      },
+      "main_site": {
+        "audit_id": "d68b6a6a-1633-43e7-b214-63229391c012",
+        "audit_status": "completed",
+        "pages_crawled": 50,
+        "issues": [
+          {
+            "type": "crawl-page-limit",
+            "severity": "warning",
+            "count": 1
+          }
+        ],
+        "gsc": {
+          "property": "sc-domain:bisabikinweb.site",
+          "date_range": "2026-10-31..2026-11-27",
+          "homepage": {
+            "clicks": 41,
+            "impressions": 143,
+            "ctr": 0.2867,
+            "average_position": 2.8
+          },
+          "homepage_index_status": "Submitted and indexed",
+          "qris_article_index_status": "URL is unknown to Google at inspection",
+          "qris_article_indexnow": "Previously submitted; IndexNow does not submit to Google"
+        }
+      },
+      "media_web": {
+        "cms": {
+          "total": 98,
+          "published_active": 82,
+          "draft_or_inactive": 16,
+          "media_original_true": 0,
+          "id_overlap_with_main": 98
+        },
+        "syntax_fix": {
+          "file": "src/contributors-admin.js",
+          "commit": "81cc8551b2c51afc469eb0f178a3a6f5f764d49c",
+          "change": "replaced one literal escaped newline between declarations with a real newline; no auth, bank, honor, payout, or database logic changed"
+        },
+        "workflow": {
+          "run_id": 46348117410,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46348117410"
+        },
+        "audit": {
+          "audit_id": "97881da0-d7f5-44e4-990e-6ce510b0f71c",
+          "status": "completed",
+          "pages_crawled": 50,
+          "issues_summary": [
+            {
+              "type": "thin-content",
+              "severity": "warning",
+              "count": 2
+            },
+            {
+              "type": "crawl-page-limit",
+              "severity": "warning",
+              "count": 1
+            },
+            {
+              "type": "noindex-page",
+              "severity": "info",
+              "count": 35
+            },
+            {
+              "type": "title-too-long",
+              "severity": "info",
+              "count": 24
+            },
+            {
+              "type": "meta-description-too-short",
+              "severity": "info",
+              "count": 23
+            },
+            {
+              "type": "heading-order-skip",
+              "severity": "info",
+              "count": 18
+            },
+            {
+              "type": "meta-description-too-long",
+              "severity": "info",
+              "count": 9
+            }
+          ]
+        },
+        "gsc": {
+          "property": "sc-domain:media.bisabikinweb.site",
+          "homepage_index_status": "Submitted and indexed",
+          "article_category_status": "URL is unknown to Google",
+          "mirrored_qris_article_status": "URL is unknown to Google; mirrors are intentionally noindex",
+          "clicks_and_impressions": "No rows returned for 2026-10-31..2026-11-27"
+        }
+      },
+      "deployment_note": {
+        "main_site_last_successful_build_before_archive_update": 46344936752,
+        "latest_main_workflow_failure": 46345763944,
+        "failure_scope": "publish_one_carousel job; not the website build/deploy job"
+      }
     }
   ],
   "live_verification": {
@@ -2326,5 +2471,19 @@
     "run_id": 46344665069,
     "status": "success",
     "verified_at": "2026-11-30T10:06:00+07:00"
+  },
+  "cms_latest_snapshot": {
+    "table": "public.bbweb_articles",
+    "total": 100,
+    "published_active": 86,
+    "draft_or_inactive": 14,
+    "created_today_wib": 4,
+    "published_today_wib": 6,
+    "created_today_ids": [
+      "rasio-kewirausahaan-kur-2026",
+      "akur-ekspor-syarat-plafon-cara-daftar",
+      "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+      "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+    ]
   }
 }
