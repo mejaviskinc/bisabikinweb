@@ -85,7 +85,8 @@ async function requestedDraftPosts(path){
   title:String(p.title||''),
   category:String(p.category||'Bisnis dan Ekspor'),
   articleType:String(p.articleType||p.article_type||'analisis bisnis'),
-  imageBrief:String(p.imageBrief||p.image_brief||'')
+  imageBrief:String(p.imageBrief||p.image_brief||''),
+  overwrite:Boolean(p.overwrite)
  }));
 }
 const posts=draftRequests?await requestedDraftPosts(draftRequests):await allPublishedPosts();
@@ -98,7 +99,7 @@ for(const post of batch){
  if(!post.title){errors.push(id+':missing title');continue;}
  const name=id+'.webp',file=join(dir,name),url='https://bisabikinweb.site/editorial-covers/'+name;
  let exists=false;try{await access(file);exists=true}catch{}
- if(exists&&!overwrite){map[id]=url;skipped++;continue}
+ if(exists&&!overwrite&&!post.overwrite){map[id]=url;skipped++;continue}
  try{
   const data=await generate(post);
   if(data.length<1000)throw new Error('Image payload too small');

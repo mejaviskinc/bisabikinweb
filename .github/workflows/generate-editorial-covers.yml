@@ -59,7 +59,6 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          shopt -s nullglob
           parts=(research/daily/*-cover-binaries/*.webp.part*)
           if [ ${#parts[@]} -eq 0 ]; then
             echo "decoded=false" >> "$GITHUB_OUTPUT"
@@ -67,16 +66,24 @@ jobs:
             exit 0
           fi
           mkdir -p public-assets/editorial-covers
-          targets="$(printf '%s\n' "${parts[@]}" | sed -E 's/\.part[0-9]+$//' | sort -u)"
+          targets="$(printf '%s\\n' "${parts[@]}" | sed -E 's/\\.part[0-9]+$//' | sort -u)"
           while IFS= read -r source_base; do
             [ -n "$source_base" ] || continue
             combined="${source_base}.b64"
+            decoded="${source_base}.decoded.tmp"
             cat "${source_base}".part* > "$combined"
             target="public-assets/editorial-covers/$(basename "$source_base")"
-            base64 --decode "$combined" > "$target"
-            file "$target" | grep -qi 'Web/P image'
-            rm "${source_base}".part* "$combined"
-            echo "Decoded $target"
+            if base64 --decode "$combined" > "$decoded" 2>/dev/null && file "$decoded" | grep -qi 'Web/P image'; then
+              mv "$decoded" "$target"
+              rm -f "${source_base}".part* "$combined"
+              echo "Decoded $target"
+            else
+              failed_dir="$(dirname "$source_base")/failed"
+              mkdir -p "$failed_dir"
+              mv "${source_base}".part* "$failed_dir/"
+              rm -f "$combined" "$decoded"
+              echo "::warning::Invalid WebP upload for $(basename "$source_base"); parts moved to failed/ and other cover requests will continue."
+            fi
           done <<< "$targets"
           echo "decoded=true" >> "$GITHUB_OUTPUT"
       - name: Generate draft-specific covers from request file

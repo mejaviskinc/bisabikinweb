@@ -15,6 +15,14 @@
       "category": "Digitalisasi & Website",
       "articleType": "edukasi",
       "imageBrief": "Create a realistic editorial photograph for a practical guide about auditing a local service business website. Show an Indonesian small-business owner and a web consultant sitting at a desk in a modest, authentic Indonesian office, reviewing a service landing page on a laptop and a smartphone. The laptop display should show a clean but completely unreadable abstract website layout, with no legible text, business names, logos, addresses, maps, personal data, rankings, or fake customer reviews. A paper checklist and a neutral notebook can be on the desk. Convey accurate service-area information, clear page structure, proof of work, mobile usability, and an easy inquiry path. Do not depict a fabricated branch, storefront, Google interface, or real client. Natural daylight, believable people and hands, refined documentary-style business photography, photorealistic materials, horizontal 16:9 composition, no typography, labels, watermark, or graphic overlays."
+    },
+    {
+      "id": "checklist-pengemasan-furniture-sebelum-pengiriman",
+      "title": "Checklist Pengemasan Furniture Sebelum Pengiriman",
+      "category": "Furniture & Kayu",
+      "articleType": "edukasi",
+      "overwrite": true,
+      "imageBrief": "Create a photorealistic editorial cover for an Indonesian business guide about safely packing wooden furniture for export. Show two Indonesian warehouse workers carefully wrapping a wooden dining chair and a small table with protective foam corner guards and bubble wrap in a tidy furniture workshop. Include wooden pallets and a sturdy export crate in the background, but do not show readable IPPC stamps, certification marks, brand names, labels, customer details, or any claim that this is a specific certified facility. The image illustrates product protection and careful handling only; ISPM 15 applies to qualifying raw-wood packaging materials, not automatically to the furniture itself. Natural daylight, realistic Indonesian workshop, documentary-style business photography, believable hands and materials, horizontal wide landscape, no text, no logo, no watermark."
     }
   ]
 }
