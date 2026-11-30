@@ -12,19 +12,22 @@ class SafeStop(Exception):
     pass
 
 DAILY_PUBLISH_LIMIT = 5
+DAILY_NEWS_LIMIT = 2
+DAILY_OTHER_LIMIT = 3
+NEWS_ID_PREFIX = "bbweb-news-"
 WIB = ZoneInfo("Asia/Jakarta")
 
 
-def daily_publish_attempts(entries, now=None):
-    """Count today's claimed/published attempts in WIB; uncertain claims count."""
+def daily_publish_counts(entries, now=None):
+    """Count all attempts and the reserved news/other shares in WIB."""
     if not isinstance(entries, dict):
         raise SafeStop("State entries tidak valid untuk batas publikasi harian")
     now = now or dt.datetime.now(WIB)
     if now.tzinfo is None:
         raise SafeStop("Waktu audit harus memiliki timezone")
     today = now.astimezone(WIB).date().isoformat()
-    attempts = 0
-    for record in entries.values():
+    counts = {"total": 0, "news": 0, "other": 0}
+    for content_id, record in entries.items():
         if not isinstance(record, dict) or record.get("status") not in ("claimed", "published"):
             continue
         raw = record.get("claimed_at") or record.get("published_at")
@@ -32,13 +35,21 @@ def daily_publish_attempts(entries, now=None):
             when = dt.datetime.fromisoformat(raw)
             if when.tzinfo is None:
                 raise ValueError("timezone missing")
-            if when.astimezone(WIB).date().isoformat() == today:
-                attempts += 1
+            same_day = when.astimezone(WIB).date().isoformat() == today
         except (TypeError, ValueError):
-            # Fail closed for a same-day record whose claim timestamp is malformed.
-            if record.get("date") == today:
-                attempts += 1
-    return attempts
+            # Fail closed for same-day records with malformed timestamps.
+            same_day = record.get("date") == today
+        if same_day:
+            counts["total"] += 1
+            if str(content_id).startswith(NEWS_ID_PREFIX):
+                counts["news"] += 1
+            else:
+                counts["other"] += 1
+    return counts
+
+
+def daily_publish_attempts(entries, now=None):
+    return daily_publish_counts(entries, now)["total"]
 
 def media_urls(item):
     """Accept one JPEG or a proper Instagram carousel (2–10 distinct JPEGs)."""
@@ -215,12 +226,25 @@ def live_publish(item):
     state, sha = github_state(repo, gh_token)
     if item["id"] in state["entries"]:
         raise SafeStop("Konten pernah diklaim: jangan ulangi; cek state dan Instagram")
-    attempts_today = daily_publish_attempts(state["entries"])
-    if attempts_today >= DAILY_PUBLISH_LIMIT:
+    counts = daily_publish_counts(state["entries"])
+    if counts["total"] >= DAILY_PUBLISH_LIMIT:
         raise SafeStop(
-            f"Daily publishing cap reached ({attempts_today}/{DAILY_PUBLISH_LIMIT} WIB attempts); "
+            f"Daily publishing cap reached ({counts['total']}/{DAILY_PUBLISH_LIMIT} WIB attempts); "
             "no new claim or Instagram publication was made"
         )
+    is_news = item["id"].startswith(NEWS_ID_PREFIX)
+    if is_news and counts["news"] >= DAILY_NEWS_LIMIT:
+        raise SafeStop(f"Daily news reservation already used ({counts['news']}/{DAILY_NEWS_LIMIT})")
+    if not is_news and counts["other"] >= DAILY_OTHER_LIMIT:
+        raise SafeStop(
+            f"Non-news daily share used ({counts['other']}/{DAILY_OTHER_LIMIT}); "
+            "two daily slots are reserved for news carousels"
+        )
+    print(
+        f"DAILY_CAP total={counts['total']}/{DAILY_PUBLISH_LIMIT} "
+        f"news={counts['news']}/{DAILY_NEWS_LIMIT} other={counts['other']}/{DAILY_OTHER_LIMIT}",
+        flush=True,
+    )
     state["entries"][item["id"]] = {
         "status": "claimed", "date": item["date"], "slot": item["slot"],
         "claimed_at": dt.datetime.now(dt.timezone.utc).isoformat(),
