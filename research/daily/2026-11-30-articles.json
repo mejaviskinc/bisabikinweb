@@ -835,7 +835,7 @@
     }
   ],
   "publication_gate": {
-    "checked_at": "2026-11-30T12:42:00+07:00",
+    "checked_at": "2026-11-30T16:58:57+07:00",
     "new_content_created_today": 5,
     "daily_maximum": 5,
     "remaining_daily_capacity": 0,
@@ -846,27 +846,18 @@
       "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
       "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
     ],
-    "published_new": 2,
-    "new_drafts": 3,
-    "decision": "Slot kelima digunakan untuk analisis ekspor kerajinan kayu Bali sebagai draft. Tidak dipublikasikan karena cover unik 16:9 belum tersedia dan metadata visual belum dapat diverifikasi.",
-    "created_today_article_ids": [
-      "rasio-kewirausahaan-kur-2026",
-      "akur-ekspor-syarat-plafon-cara-daftar",
-      "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
-      "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
-      "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
-    ],
-    "new_content_published_today": 2,
+    "published_new_today": 3,
+    "new_drafts_today": 2,
     "existing_draft_published_today": 4,
-    "published_today_total": 6,
-    "new_drafts_today": 3
+    "published_today_total": 7,
+    "decision": "Kuota lima konten baru telah tercapai. Bali woodcraft analysis sudah published setelah cover QA; jangan buat konten keenam."
   },
   "no_sensitive_changes": true,
   "new_articles_inserted": 3,
   "publication_count": 5,
   "research_reused": true,
   "run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "timestamp": "2026-11-30T12:42:00+07:00",
+  "timestamp": "2026-11-30T16:58:57+07:00",
   "run_history": [
     {
       "run_id": "2026-11-30T00:26:53+07:00",
@@ -1055,10 +1046,31 @@
       "publication_count": 0,
       "new_articles_created": 1,
       "published_existing_draft": 0
+    },
+    {
+      "run_id": "2026-11-30T16:58:57+07:00-editorial-run-11",
+      "checked_at": "2026-11-30T16:58:57+07:00",
+      "actions": [
+        "Membaca ulang CMS utama, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, cover request dan arsip harian; 15 klaster yang sudah lengkap digunakan kembali tanpa riset ulang.",
+        "Memastikan CMS utama berisi 101 artikel, 87 published aktif, 14 draft/nonaktif; tepat lima konten dibuat pada tanggal WIB ini, dua masih draft, tiga konten baru sudah published, dan tujuh artikel total diterbitkan hari ini termasuk empat draft lama.",
+        "Menemukan bahwa draft analisis Ekspor Kerajinan Kayu Bali US$32,72 Juta sudah dipublikasikan pada 14:22 WIB setelah cover tersedia; tidak membuat artikel keenam.",
+        "Memverifikasi cover commit c510fbdb446a68788c19b306dbb8bf01ce4b088b dan workflow 46372674341: multipart WebP didekode, dinormalisasi ke 640x360 WebP 16:9, EXIF dipertahankan, tes dan build lulus. Langkah generate API dilewati; asal generasi tidak dikonfirmasi oleh workflow tersebut.",
+        "Memverifikasi deployment Pages run 46373295263 sukses setelah waktu publikasi; Supadata mengambil halaman artikel, title, meta description, cover URL, alt text dan caption. Sitemap utama memuat URL artikel.",
+        "Memeriksa schema generator: artikel nonberita memakai BlogPosting, self-canonical, robots index,follow bila lolos quality gate. GSC masih mengembalikan URL is unknown to Google untuk artikel Bali.",
+        "Mengirim URL Bali melalui IndexNow; endpoint menerima satu URL untuk mesin pencari pendukung. IndexNow bukan mekanisme indexing Google.",
+        "Mengaudit MediaWeb terpisah: 98 record, 98 published aktif, 5 media_original dan 93 mirror. Sitemap serta News Sitemap memuat lima original; GSC belum mengenali kelima URL.",
+        "Memeriksa kelima ID original MediaWeb pada CMS utama: salinan dengan ID sama masih draft/inactive di bbweb_articles, tidak ada duplikasi published pada website utama. Salinan tersebut tidak dipublikasikan.",
+        "Mencatat review kebijakan visual MediaWeb: lima berita original memakai SVG ilustrasi grafis internal, bukan foto jurnalistik dokumenter. Tidak mengklaimnya sebagai foto; perlu review editorial terhadap standar foto berita.",
+        "Tidak mengubah backend, login, pembayaran, transaksi, atau jadwal publikasi. Scheduler per-post belum terbukti tersedia."
+      ],
+      "publication_count": 0,
+      "new_articles_created": 0,
+      "publication_changes_this_run": 0,
+      "new_articles_created_this_run": 0
     }
   ],
-  "last_updated_at": "2026-11-30T12:46:00+07:00",
-  "last_checkpoint_at": "2026-11-30T12:46:00+07:00",
+  "last_updated_at": "2026-11-30T16:58:57+07:00",
+  "last_checkpoint_at": "2026-11-30T16:58:57+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1278,6 +1290,17 @@
       },
       "ci_status": "no_check_contexts_returned",
       "deployment_status": "not_verified_for_new_commits"
+    },
+    {
+      "at": "2026-11-30T16:58:57+07:00",
+      "action": "reconcile_published_bali_article_cover_deployment_gsc_and_media_originals",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-11",
+      "cover_commit": "c510fbdb446a68788c19b306dbb8bf01ce4b088b",
+      "cover_workflow_run_id": 46372674341,
+      "pages_workflow_run_id": 46373295263,
+      "article_url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+      "indexnow_status": "submitted",
+      "media_original_count": 5
     }
   ],
   "public_url_verification": {
@@ -1321,7 +1344,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "5a97a411dd5c56922d35c64b15ad30a00b22f10b",
   "last_run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "last_checked_at": "2026-11-30T12:46:00+07:00",
+  "last_checked_at": "2026-11-30T16:58:57+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -1865,6 +1888,112 @@
         "asset_exists": false,
         "latest_known_blocker": "OPENAI_API_KEY not configured in last verified workflow"
       }
+    },
+    {
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-11",
+      "executed_at": "2026-11-30T16:58:57+07:00",
+      "content_decision": {
+        "created_today_wib": 5,
+        "daily_max": 5,
+        "remaining_capacity": 0,
+        "new_article_created_this_run": 0,
+        "reason": "Batas lima konten baru telah tercapai. Artikel Bali yang sebelumnya draft kini terbit setelah cover dan QA selesai; tidak ada artikel keenam."
+      },
+      "main_cms": {
+        "table": "public.bbweb_articles",
+        "total": 101,
+        "published_active": 87,
+        "draft_or_inactive": 14,
+        "created_today_wib": 5,
+        "new_drafts_today_wib": 2,
+        "new_articles_published_today_wib": 3,
+        "published_today_wib": 7,
+        "created_today_ids": [
+          "rasio-kewirausahaan-kur-2026",
+          "akur-ekspor-syarat-plafon-cara-daftar",
+          "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+          "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
+          "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
+        ]
+      },
+      "bali_article": {
+        "id": "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+        "status": "published",
+        "published_at": "2026-11-30T14:22:33+07:00",
+        "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+        "source_url": "https://ikm.kemenperin.go.id/ekspor-kerajinan-kayu-tembus-usd-32-juta-kemenperin-poles-inovasi-ikm-kriya-bali",
+        "cover_url": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+        "cover": {
+          "format": "WEBP",
+          "width": 640,
+          "height": 360,
+          "bytes": 52568,
+          "exif": "preserved by workflow"
+        },
+        "title_tag": "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
+        "meta_description": "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer.",
+        "schema": "BlogPosting",
+        "canonical": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+        "robots": "index,follow",
+        "sitemap": true,
+        "live_fetch": "Supadata successfully fetched the article page and its visible image reference; no HTTP status inferred from this scrape.",
+        "google_index_status": "URL is unknown to Google at 16:58 WIB"
+      },
+      "image_workflow": {
+        "run_id": 46372674341,
+        "conclusion": "success",
+        "commit": "c510fbdb446a68788c19b306dbb8bf01ce4b088b",
+        "decoded_supplied_webp": true,
+        "normalized_dimensions": "640x360",
+        "format": "WEBP",
+        "exif": "preserved",
+        "api_generation_step": "skipped",
+        "provenance_note": "CMS metadata attributes OpenAI Image Generation; this workflow verified the supplied asset and normalization, not the origin of generation."
+      },
+      "deployment": {
+        "run_id": 46373295263,
+        "conclusion": "success",
+        "url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46373295263",
+        "article_live": true,
+        "sitemap_live": true
+      },
+      "gsc": {
+        "project": "BisaBikinWeb Indonesia",
+        "property": "sc-domain:bisabikinweb.site",
+        "article_status": "URL is unknown to Google",
+        "inspection_url": "https://search.google.com/search-console/inspect?resource_id=sc-domain:bisabikinweb.site"
+      },
+      "indexnow": {
+        "status": "submitted",
+        "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+        "hosts": [
+          "bisabikinweb.site"
+        ],
+        "note": "IndexNow is not used by Google."
+      },
+      "media_channel": {
+        "total": 98,
+        "published_active": 98,
+        "draft_or_inactive": 0,
+        "original_published": 5,
+        "mirror_published": 93,
+        "original_ids": [
+          "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+          "rasio-kewirausahaan-kur-2026",
+          "knmp-katapiang-layanan-perizinan-kusuka-2026",
+          "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+          "campuspreneur-kemendag-ui-akses-ekspor-2026"
+        ],
+        "all_five_in_sitemap": true,
+        "all_five_in_news_sitemap": true,
+        "gsc_status": "All five inspected URLs are URL is unknown to Google",
+        "main_cms_same_ids": "All five matching main CMS rows are draft/inactive; none published on main.",
+        "visual_review": "Five original MediaWeb news currently use original SVG editorial graphics, not documentary photojournalism."
+      },
+      "scheduling": {
+        "per_post_supported": false,
+        "decision": "Do not apply the requested time slots until scheduler support is demonstrated."
+      }
     }
   ],
   "live_verification": {
@@ -2020,7 +2149,25 @@
       "64a669b0-81b0-4bf7-b89d-065d35bc9eb2",
       "a28761a4-5c61-45ee-8fbe-8772b045f349"
     ],
-    "runtime_note": "Container curl/getent could not resolve the domains from this runtime. OpenSEO external crawler independently returned HTTP 200 for the new article; do not describe the domains as down."
+    "runtime_note": "Container curl/getent could not resolve the domains from this runtime. OpenSEO external crawler independently returned HTTP 200 for the new article; do not describe the domains as down.",
+    "bali_article": {
+      "checked_at": "2026-11-30T16:58:57+07:00",
+      "url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+      "page_fetch": "Supadata successfully fetched page content and metadata",
+      "title": "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
+      "meta_description": "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer.",
+      "image_url": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+      "image_alt": "Ilustrasi AI tiga perajin mengerjakan ukiran dan produk dekorasi kayu di bengkel kerajinan.",
+      "image_caption": "Ilustrasi AI — suasana ilustratif pengerjaan produk kriya kayu; bukan dokumentasi perajin atau workshop tertentu.",
+      "image_dimensions": "640x360",
+      "image_format": "WEBP",
+      "image_bytes": 52568,
+      "sitemap_included": true,
+      "canonical": "self-canonical generated by build-pages.mjs",
+      "schema": "BlogPosting",
+      "robots": "index,follow",
+      "gsc_status": "URL is unknown to Google"
+    }
   },
   "scheduling_support": {
     "checked_at": "2026-11-30T08:07:31+07:00",
@@ -2828,51 +2975,64 @@
   "daily_new_content_limit": 5,
   "daily_new_content_created": 5,
   "publication_changes_this_run": 0,
-  "new_articles_created_this_run": 1,
+  "new_articles_created_this_run": 0,
   "auditIds": [
     "d2b1ac45-7a8e-4453-8ab6-d13229e50f72"
   ],
   "media_channel_audit": {
     "cms": {
       "total": 98,
-      "published_active": 82,
-      "media_original": 0,
-      "qris_duplicate_found": false,
-      "draft_or_inactive": 16,
-      "media_original_published": 0,
-      "bali_woodcraft_matches": 0
+      "published_active": 98,
+      "draft_or_inactive": 0,
+      "media_original_total": 5,
+      "media_original_published": 5,
+      "mirror_published": 93
     },
     "repository": {
       "name": "mejaviskinc/bisabikinweb-media",
-      "head": "81cc8551b2c51afc469eb0f178a3a6f5f764d49c",
+      "latest_deploy_run_id": 46392550149,
       "demo_fixture_articles": 9
     },
     "latest_deploy": {
-      "run_id": 46348117410,
+      "run_id": 46392550149,
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46348117410"
+      "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46392550149"
     },
     "production_notes": "Produksi MediaWeb membaca public.media_articles secara terpisah. Artikel mirror tetap noindex,follow; sembilan artikel demo adalah fixture dan bukan konten produksi.",
     "scope_note": "Tidak mengubah kode kontributor, rekening, honor, payout, backend atau autentikasi pada putaran ini.",
-    "checked_at": "2026-11-30T12:44:00+07:00",
+    "checked_at": "2026-11-30T16:58:57+07:00",
     "table": "public.media_articles",
     "total": 98,
-    "published_active": 82,
-    "draft_or_inactive": 16,
-    "media_original_total": 0,
-    "media_original_published": 0,
+    "published_active": 98,
+    "draft_or_inactive": 0,
+    "media_original_total": 5,
+    "media_original_published": 5,
     "bali_woodcraft_matches": 0,
-    "duplicate_check": "No matching Bali woodcraft export title in MediaWeb CMS; no mirror or original article created."
+    "duplicate_check": {
+      "matching_ids_in_main_cms": 5,
+      "main_status": "all five matching rows are draft/inactive",
+      "main_published_duplicates": 0
+    },
+    "indexing": {
+      "sitemap_urls": 5,
+      "news_sitemap_urls": 5,
+      "gsc_inspected_urls": 5,
+      "gsc_unknown_to_google": 5
+    },
+    "visual_policy_review": "Five original news entries use original SVG editorial graphics rather than documentary photographs. They are labeled as illustrations in CMS, not as photojournalistic images; review against the current news-image policy before claiming photo-documentary compliance.",
+    "mirror_published": 93,
+    "duplicate_check_note": "Five media-original IDs overlap with main CMS only as draft/inactive records; no published duplicate on the main website."
   },
   "next_checks": [
-    "Pantau ulang GSC setelah Google melakukan crawl pascadeploy; halaman layanan sudah terindeks sebelum perubahan, tetapi title baru belum tercermin dalam crawl Google.",
-    "Pantau query 'jasa maintenance website' pada rentang data berikutnya; baseline saat ini 18 impresi, 0 klik, posisi 30,4.",
-    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; evaluasi internal linking dan status crawl tanpa mengklaim indeks.",
-    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan mirror noindex dan siapkan liputan original dengan sumber dan foto legal.",
-    "Artikel analisis ekspor kerajinan kayu Bali masih draft: buat/commit cover 16:9 WebP yang berizin, isi alt/caption/kredit/lisensi CMS, lalu tes/build, verifikasi canonical, BlogPosting, gambar dan URL live sebelum publish."
+    "Pantau ulang inspeksi GSC artikel Bali setelah Google mengenali URL; saat ini status masih URL is unknown to Google. IndexNow yang dikirim hanya memberi tahu mesin pencari pendukung, bukan Google.",
+    "Jangan publikasikan dua draft KUR dan produksi perikanan sebelum QA gambar jurnalistik dan pemeriksaan duplikasi terhadap MediaWeb.",
+    "Pertahankan lima salinan main-CMS yang sama dengan artikel original MediaWeb dalam status draft/inactive; jangan menerbitkannya pada domain utama.",
+    "Tinjau lima artikel original MediaWeb: semuanya sudah ada di sitemap dan News Sitemap, tetapi GSC masih belum mengenali URL. Jangan klaim Google News atau indexing sebelum ada bukti.",
+    "Tinjau kebijakan visual lima berita original MediaWeb karena aset yang dipakai adalah SVG ilustrasi grafis, bukan foto jurnalistik dokumenter.",
+    "Periksa kembali title/canonical/schema live setelah crawl Google berikutnya; halaman Bali sudah ada di sitemap dan dibangun sebagai BlogPosting."
   ],
-  "archive_readback_at": "2026-11-30T12:46:00+07:00",
+  "archive_readback_at": "2026-11-30T16:58:57+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
   "gsc_inspections": {
     "connected": true,
@@ -3028,7 +3188,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T12:46:00+07:00",
+  "updated_at": "2026-11-30T16:58:57+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
@@ -3039,10 +3199,12 @@
   "cms_latest_snapshot": {
     "table": "public.bbweb_articles",
     "total": 101,
-    "published_active": 86,
-    "draft_or_inactive": 15,
+    "published_active": 87,
+    "draft_or_inactive": 14,
     "created_today_wib": 5,
-    "published_today_wib": 6,
+    "new_drafts_today_wib": 2,
+    "newly_published_today_wib": 3,
+    "published_today_wib": 7,
     "created_today_ids": [
       "rasio-kewirausahaan-kur-2026",
       "akur-ekspor-syarat-plafon-cara-daftar",
@@ -3079,5 +3241,63 @@
     "target_daily_new_content_max": 5,
     "remaining_new_content_capacity": 0
   },
-  "latest_editorial_seo_map_commit": "108ead0078af06d7e4046968b5250e832ac128ac"
+  "latest_editorial_seo_map_commit": "108ead0078af06d7e4046968b5250e832ac128ac",
+  "cms_current_after_bali_publication": {
+    "table": "public.bbweb_articles",
+    "total": 101,
+    "published_active": 87,
+    "draft_or_inactive": 14,
+    "created_today_wib": 5,
+    "new_drafts_today_wib": 2,
+    "newly_published_today_wib": 3,
+    "published_today_wib": 7,
+    "created_today_ids": [
+      "rasio-kewirausahaan-kur-2026",
+      "akur-ekspor-syarat-plafon-cara-daftar",
+      "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+      "qris-2026-51-juta-merchant-aturan-mdr-0-umkm",
+      "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm"
+    ]
+  },
+  "bali_article_completion": {
+    "checked_at": "2026-11-30T16:58:57+07:00",
+    "id": "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm",
+    "cms_status": "published",
+    "published_at": "2026-11-30T14:22:33+07:00",
+    "cover_workflow_run_id": 46372674341,
+    "cover_commit": "c510fbdb446a68788c19b306dbb8bf01ce4b088b",
+    "deployment_workflow_run_id": 46373295263,
+    "cover_dimensions": "640x360",
+    "cover_format": "WEBP",
+    "cover_bytes": 52568,
+    "live_url": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
+    "sitemap_included": true,
+    "gsc_status": "URL is unknown to Google",
+    "indexnow_status": "submitted",
+    "image_provenance_caveat": "CMS records OpenAI generation; the cover workflow decoded supplied WebP and verified format/dimensions/EXIF preservation but skipped the generation API step."
+  },
+  "latest_indexnow_submission": {
+    "submitted_at": "2026-11-30T16:58:57+07:00",
+    "status": "submitted",
+    "host": "bisabikinweb.site",
+    "urls": [
+      "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/"
+    ],
+    "google_uses_indexnow": false
+  },
+  "latest_media_audit": {
+    "checked_at": "2026-11-30T16:58:57+07:00",
+    "original_ids": [
+      "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+      "rasio-kewirausahaan-kur-2026",
+      "knmp-katapiang-layanan-perizinan-kusuka-2026",
+      "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+      "campuspreneur-kemendag-ui-akses-ekspor-2026"
+    ],
+    "sitemap_included": 5,
+    "news_sitemap_included": 5,
+    "gsc_status": "All five URLs unknown to Google",
+    "deployment_run_id": 46392550149
+  },
+  "archive_readback_pending": true
 }
