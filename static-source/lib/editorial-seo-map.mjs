@@ -114,4 +114,8 @@ export const editorialSeoMap = {
     description: "Produksi perikanan Jawa Tengah mencapai 1,2 juta ton pada 2025. KKP menyatakan siap menjadi offtaker; simak rincian dan kesiapan pasok."
   },
 
+  "checklist-maintenance-website-bisnis-bulanan": {
+    title: "Maintenance Website: Checklist Bulanan untuk Bisnis",
+    description: "Checklist maintenance website untuk bisnis: periksa backup dan pemulihan, keamanan, formulir, transaksi, performa, SEO, dan laporan vendor."
+  },
 };
