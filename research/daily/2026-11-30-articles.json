@@ -836,7 +836,7 @@
       "published_existing_draft": 1
     }
   ],
-  "last_updated_at": "2026-11-30T08:07:31+07:00",
+  "last_updated_at": "2026-11-30T08:14:31+07:00",
   "last_checkpoint_at": "2026-11-30T08:07:31+07:00",
   "update_log": [
     {
@@ -957,6 +957,18 @@
       "pages_workflow_run_id": 46332900595,
       "open_seo_audit_id": "d2b1ac45-7a8e-4453-8ab6-d13229e50f72",
       "article_url": "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/"
+    },
+    {
+      "at": "2026-11-30T08:14:31+07:00",
+      "action": "final_archive_readback_and_media_mirror_reconciliation",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-run-05",
+      "verified_commit": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
+      "checks": [
+        "CMS snapshot",
+        "publication status",
+        "OpenSEO live verification",
+        "MediaWeb mirror statuses"
+      ]
     }
   ],
   "public_url_verification": {
@@ -994,7 +1006,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
   "last_run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
-  "last_checked_at": "2026-11-30T08:07:31+07:00",
+  "last_checked_at": "2026-11-30T08:14:31+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -1918,5 +1930,7 @@
     "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
     "Hubungkan Google Search Console sebelum mengklaim status indeks Google.",
     "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
-  ]
+  ],
+  "archive_readback_at": "2026-11-30T08:14:31+07:00",
+  "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa"
 }
