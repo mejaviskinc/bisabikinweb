@@ -1057,8 +1057,8 @@
       "published_existing_draft": 0
     }
   ],
-  "last_updated_at": "2026-11-30T12:44:00+07:00",
-  "last_checkpoint_at": "2026-11-30T12:44:00+07:00",
+  "last_updated_at": "2026-11-30T12:46:00+07:00",
+  "last_checkpoint_at": "2026-11-30T12:46:00+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1321,7 +1321,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "5a97a411dd5c56922d35c64b15ad30a00b22f10b",
   "last_run_id": "2026-11-30T12:42:00+07:00-editorial-run-09",
-  "last_checked_at": "2026-11-30T12:44:00+07:00",
+  "last_checked_at": "2026-11-30T12:46:00+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -2197,13 +2197,13 @@
       "cms_status": "draft",
       "created_at": "2026-11-30T05:34:27.211124Z",
       "seo_title": "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
-      "seo_title_length": 49,
+      "seo_title_length": 46,
       "meta_description": "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer.",
-      "meta_description_length": 144,
+      "meta_description_length": 143,
       "canonical_expected": "https://bisabikinweb.site/artikel/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm/",
       "schema": "BlogPosting",
       "body_words": 1206,
-      "substantive_paragraphs": 20,
+      "substantive_paragraphs": 21,
       "h1_count": 1,
       "h2_count": 7,
       "h3_count": 4,
@@ -2872,7 +2872,7 @@
     "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan mirror noindex dan siapkan liputan original dengan sumber dan foto legal.",
     "Artikel analisis ekspor kerajinan kayu Bali masih draft: buat/commit cover 16:9 WebP yang berizin, isi alt/caption/kredit/lisensi CMS, lalu tes/build, verifikasi canonical, BlogPosting, gambar dan URL live sebelum publish."
   ],
-  "archive_readback_at": "2026-11-30T12:44:00+07:00",
+  "archive_readback_at": "2026-11-30T12:46:00+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
   "gsc_inspections": {
     "connected": true,
@@ -3028,7 +3028,7 @@
       "note": "Artikel analisis 1.206 kata disimpan sebagai draft; menunggu cover berizin, metadata gambar, build dan QA live."
     }
   ],
-  "updated_at": "2026-11-30T12:44:00+07:00",
+  "updated_at": "2026-11-30T12:46:00+07:00",
   "live_deployment": {
     "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
     "run_id": 46354613815,
