@@ -1,35 +1,15 @@
 {
   "date": "2026-11-30",
-  "timezone": "Asia/Jakarta",
-  "articles": [
-    {
-      "id": "prosedur-serah-terima-akses-website",
-      "title": "Checklist Serah Terima Akses Website yang Aman",
-      "category": "Manajemen Risiko",
-      "articleType": "guide",
-      "source_part": "prosedur-serah-terima-akses-website.webp.part01",
-      "imageBrief": "Ilustrasi AI orisinal: pemilik bisnis dan pengembang meninjau checklist serah terima domain, hosting, repository, database, backup, MFA, dokumentasi dan pemulihan."
-    },
-    {
-      "id": "akur-ekspor-syarat-plafon-cara-daftar",
-      "title": "Program AKUR Berorientasi Ekspor: Syarat, Plafon, dan Cara Daftar",
-      "category": "Peluang Usaha",
-      "articleType": "guide",
-      "source_part": "akur-ekspor-syarat-plafon-cara-daftar.webp.part01",
-      "imageBrief": "Ilustrasi AI orisinal: pelaku UKM Indonesia meninjau sampel produk, kemasan ekspor, dokumen penjualan dan rencana pembiayaan di kantor yang terhubung dengan aktivitas logistik."
-    },
-    {
-      "id": "audit-halaman-layanan-seo-lokal",
-      "title": "Cara Mengaudit Halaman Layanan untuk SEO Lokal",
-      "category": "Digitalisasi & Website",
-      "articleType": "guide",
-      "source_part": "audit-halaman-layanan-seo-lokal.webp.part0001",
-      "imageBrief": "Ilustrasi AI orisinal: pemilik usaha dan konsultan web membandingkan halaman layanan pada laptop dan ponsel dengan checklist, tanpa teks atau data yang terbaca."
-    }
-  ],
-  "asset_upload_mode": "pre-generated-webp",
-  "note": "Decode all supplied WebP part files in this folder; do not generate replacement images.",
-  "retry_attempt": 2,
-  "retry_reason": "Previous run passed decode, normalization, tests and build but failed git push because main advanced concurrently. Retry from latest main.",
-  "updated_at": "2026-11-30T06:01:48+07:00"
+  "article_id": "persiapan-eksportir-indonesia-ieu-cepa",
+  "title": "I-EU CEPA: Apa yang Perlu Disiapkan Eksportir Indonesia?",
+  "article_type": "analysis",
+  "output": "public-assets/editorial-covers/persiapan-eksportir-indonesia-ieu-cepa.webp",
+  "format": "WEBP",
+  "dimensions": "960x540",
+  "aspect_ratio": "16:9",
+  "generation": "OpenAI Image Generation",
+  "caption": "Ilustrasi AI — gambaran umum persiapan eksportir dan pertemuan buyer, bukan dokumentasi peristiwa atau pertemuan nyata.",
+  "alt": "Ilustrasi AI: dua pelaku usaha Indonesia meninjau dokumen dan sampel kopi, kakao, rempah, serta kerajinan anyaman dalam persiapan ekspor ke pasar Eropa.",
+  "credit": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia pada 30 November 2026.",
+  "license": "Ilustrasi AI generatif orisinal; bukan dokumentasi peristiwa; tidak menggunakan foto pihak ketiga."
 }
