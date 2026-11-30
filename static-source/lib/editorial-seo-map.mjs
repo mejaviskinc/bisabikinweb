@@ -125,6 +125,7 @@ export const editorialSeoMap = {
     description: "Bank Indonesia mencatat 51,3 juta merchant QRIS pada Oktober 2026. Pahami batas MDR 0%, tarif di atas ambang, dan langkah praktis bagi UMKM."
   },
 
+  // 30 November 2026: Bali woodcraft analysis published after source, body, image and metadata QA.
   "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm": {
     title: "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
     description: "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer."
