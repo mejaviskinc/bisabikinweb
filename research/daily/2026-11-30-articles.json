@@ -1470,6 +1470,38 @@
         "main_site_last_successful_build_before_archive_update": 46344936752,
         "latest_main_workflow_failure": 46345763944,
         "failure_scope": "publish_one_carousel job; not the website build/deploy job"
+      },
+      "duplicate_check": {
+        "previous_day_research": "research/daily/2026-11-29-articles.json",
+        "related_candidate": "BI reported October digital-payment growth and QRIS transaction growth of about 70.95% yoy.",
+        "current_article_angle": "QRIS merchant adoption (51.3 million), MSME share, and MDR 0% transaction thresholds.",
+        "main_cms_match_count": 0,
+        "media_cms_match_count": 0,
+        "decision": "Kept the current analysis because the angle and practical question differ; no matching QRIS title is present in either live CMS table."
+      },
+      "image_verification": {
+        "path": "public-assets/editorial-covers/qris-umkm-mdr-2026.webp",
+        "github_blob_sha": "2cfff3a8b27b32c0b82e85bdca55b2dd05af026f",
+        "bytes": 17164,
+        "format": "WEBP",
+        "dimensions": {
+          "width": 640,
+          "height": 360
+        },
+        "aspect_ratio": "16:9",
+        "exif_chunk": true,
+        "exif_text": "Ilustrasi AI orisinal: transaksi QRIS di usaha kecil Indonesia. Dibuat 30 November 2026; bukan dokumentasi merchant tertentu. OpenAI Image Generation / BisaBikinWeb Indonesia. Ilustrasi AI generatif orisinal; tidak menggunakan foto pihak ketiga.",
+        "cms_metadata": {
+          "alt_text_present": true,
+          "caption_present": true,
+          "credit_present": true,
+          "license_present": true
+        }
+      },
+      "news_archive_check": {
+        "2026-11-30-news.json": "not found",
+        "2026-11-29-news.json": "not found",
+        "note": "The README assigns these to a separate news-editor task; duplicate screening therefore also used the live media_articles and bbweb_articles CMS tables."
       }
     }
   ],
