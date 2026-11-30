@@ -660,7 +660,14 @@
     "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46528149100",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
-    "new_article_slug_absent_from_sitemap_expected": true
+    "new_article_slug_absent_from_sitemap_expected": true,
+    "latest_live_recheck": {
+      "checked_at": "2026-12-01T05:26:50+07:00",
+      "homepage_accessible_via_web_tool": false,
+      "sitemap_accessible_via_web_tool": false,
+      "existing_hpe_cover_url_accessible_via_web_tool": false,
+      "reason": "The web retrieval service returned 'URL is not accessible via this tool' for the homepage, sitemap, and HPE cover URL. This is not evidence that the origin is down; public live verification remains unresolved."
+    }
   },
   "run_history": [
     {
@@ -737,6 +744,11 @@
       "run_id": "2026-12-01-editorial-run-12-build",
       "timestamp": "2026-12-01T05:26:50+07:00",
       "action": "Verified GitHub Actions triggered by the SEO map commit: Pages deployment and related build workflows completed successfully. The CMS article remains draft and is intentionally absent from the sitemap."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-12-live-recheck",
+      "timestamp": "2026-12-01T05:26:50+07:00",
+      "action": "Retried public homepage, sitemap, and existing HPE cover URL checks; the web retrieval service reported the URLs were not accessible via this tool. Recorded verification as unresolved, not as a site outage."
     }
   ],
   "content_qa": {
