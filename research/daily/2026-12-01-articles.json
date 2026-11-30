@@ -485,7 +485,35 @@
     "original_total": 5,
     "original_published": 0,
     "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi.",
-    "last_checked_at": "2026-12-01T04:46:00+07:00"
+    "last_checked_at": "2026-12-01T04:46:00+07:00",
+    "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
+    "original_drafts": [
+      {
+        "id": "rasio-kewirausahaan-kur-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      },
+      {
+        "id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      },
+      {
+        "id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      },
+      {
+        "id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      },
+      {
+        "id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      }
+    ]
   },
   "image": {
     "generated_by": "OpenAI Image Generation",
@@ -514,7 +542,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T04:47:00+07:00",
+  "last_updated_at": "2026-12-01T04:48:00+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -575,6 +603,11 @@
       "run_id": "2026-12-01-editorial-run-11-quality-gate",
       "timestamp": "2026-12-01T04:47:00+07:00",
       "action": "Verified editorial quality gate against the CMS body and repository assessor: 1,182 words, 22 substantive paragraphs, 147-character summary, three source URLs; automatic quality gate passes, but publication remains blocked pending public URL verification."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-11-media-audit",
+      "timestamp": "2026-12-01T04:48:00+07:00",
+      "action": "Rechecked MediaWeb originals in CMS: all five remain inactive drafts with generic SVG illustrations; no legal documentary-photo evidence was recorded, so no image was promoted and no news item was published."
     }
   ],
   "content_qa": {
@@ -595,6 +628,8 @@
     "substantive_paragraphs": 22,
     "summary_characters": 147,
     "automatic_quality_gate_passes": true,
-    "automatic_quality_gate_issues": []
+    "automatic_quality_gate_issues": [],
+    "automatic_index_gate_passes": true,
+    "image_url_live_verified": false
   }
 }
