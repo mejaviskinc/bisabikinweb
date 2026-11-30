@@ -1110,6 +1110,15 @@
         "static-source/lib/service-seo.mjs",
         "tests/seo-output.test.mjs"
       ]
+    },
+    {
+      "at": "2026-11-30T11:26:04+07:00",
+      "action": "verify_final_59_character_maintenance_title_and_successful_pages_deploy",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-8-postdeploy-final",
+      "workflow_run_id": 46354613815,
+      "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
+      "title_length": 59,
+      "live_scrape_verified": true
     }
   ],
   "public_url_verification": {
@@ -1598,15 +1607,27 @@
         "Audit MediaWeb terpisah: 98 record, 82 published aktif, 0 artikel original, 98 ID tumpang tindih dengan CMS utama, 82 pasangan mirror published. Homepage MediaWeb PASS dan terindeks; /artikel/ masih URL tidak dikenal Google."
       ],
       "deployment": {
-        "status": "pending_title_length_revision",
-        "commit": "pending",
-        "previous_successful_workflow": 46354214846
+        "status": "success",
+        "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
+        "workflow_run_id": 46354613815,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46354613815",
+        "artifact_id": 15348095841,
+        "steps": [
+          "npm test",
+          "npm run build",
+          "npm run test:output",
+          "robots scope verification",
+          "GitHub Pages deploy"
+        ],
+        "first_attempt_failure_corrected": true
       },
       "live_page_verification": {
         "method": "Supadata direct scrape",
         "url": "https://bisabikinweb.site/jasa/maintenance/",
-        "title": "Jasa Maintenance Website Bulanan Mulai Rp299.000 | BisaBikinWeb Indonesia",
+        "title": "Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia",
+        "title_length": 59,
         "meta_description": "Jasa maintenance website mulai Rp299.000/bulan. Pilih backup, monitoring, pembaruan konten, dan dukungan sesuai paket serta ruang lingkup.",
+        "meta_description_length": 138,
         "visible_package_prices": [
           "Website Care Rp299.000/bulan",
           "Business Care Rp699.000/bulan"
@@ -1617,7 +1638,7 @@
         ],
         "cta_links_verified": true,
         "internal_checklist_link_verified": true,
-        "fetch_note": "Supadata fetched live page content and metadata; direct web/runner DNS resolution was unavailable."
+        "fetch_note": "Live scrape berhasil; direct web/runner DNS resolver tidak dapat menyelesaikan domain, sehingga tidak mencatat HTTP status."
       },
       "gsc_after_deploy": {
         "verdict": "PASS",
@@ -1626,7 +1647,7 @@
         "google_canonical": "https://bisabikinweb.site/jasa/maintenance/",
         "user_canonical": "https://bisabikinweb.site/jasa/maintenance/",
         "last_crawl": "2026-11-29T23:42:15Z",
-        "note": "Google's last crawl predates this deployment; the page was already indexed, but the updated title has not yet been confirmed by a post-deploy Google crawl."
+        "note": "Google sudah mengindeks halaman sebelum perubahan. Last crawl mendahului deployment; title baru telah terverifikasi live melalui scrape, tetapi belum terkonfirmasi pada crawl Google pascadeploy."
       },
       "open_seo_audit": {
         "audit_id": "34c748ac-fd4c-417e-a2b1-d9cb7ab9a63e",
@@ -1639,7 +1660,8 @@
         "previous_length": 73,
         "final_title": "Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia",
         "final_length": 59,
-        "reason": "The site appends the brand suffix automatically; shortened the base SEO title to keep the rendered title within 60 characters."
+        "reason": "The site appends the brand suffix automatically; shortened the base SEO title to keep the rendered title within 60 characters.",
+        "verified_live": true
       }
     }
   ],
@@ -2584,11 +2606,10 @@
     "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
-    "Re-run Pages tests and deployment after shortening the rendered maintenance title to 59 characters.",
-    "Verify live title, meta description, package prices, CTA, canonical, and sitemap after the new deployment.",
-    "Monitor GSC after a post-deploy crawl; no ranking improvement is claimed yet.",
-    "The checklist-maintenance article remains URL unknown to Google at the latest inspection.",
-    "MediaWeb has zero original articles approved for indexing; keep mirrored articles noindex."
+    "Pantau ulang GSC setelah Google melakukan crawl pascadeploy; halaman layanan sudah terindeks sebelum perubahan, tetapi title baru belum tercermin dalam crawl Google.",
+    "Pantau query 'jasa maintenance website' pada rentang data berikutnya; baseline saat ini 18 impresi, 0 klik, posisi 30,4.",
+    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; evaluasi internal linking dan status crawl tanpa mengklaim indeks.",
+    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan mirror noindex dan siapkan liputan original dengan sumber dan foto legal."
   ],
   "archive_readback_at": "2026-11-30T11:26:04+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
@@ -2735,11 +2756,11 @@
   ],
   "updated_at": "2026-11-30T11:26:04+07:00",
   "live_deployment": {
-    "commit": "d028f320656250f79d97ecf07398f75849a190c9",
-    "run_id": 46354214846,
+    "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
+    "run_id": 46354613815,
     "status": "success",
     "verified_at": "2026-11-30T11:26:04+07:00",
-    "artifact_id": 15346939854
+    "artifact_id": 15348095841
   },
   "cms_latest_snapshot": {
     "table": "public.bbweb_articles",
@@ -2760,15 +2781,15 @@
       "workflow_run_id": 46354079128,
       "conclusion": "failure",
       "failed_step": "test:output / tests/seo-output.test.mjs",
-      "error": "Test assertion omitted the automatic site-brand suffix; generated title was correct.",
+      "error": "Test assertion omitted the automatic site-brand suffix; the generated title was correct.",
       "scope": "Test expectation only; production build completed and generated 1,317 prerendered pages, but deployment was skipped because the test failed."
     },
     "correction": {
       "file": "tests/seo-output.test.mjs",
-      "change": "Updated expected title to include the site-brand suffix.",
+      "change": "Expected full branded title and added <=60-character assertion.",
       "status": "success",
-      "commit": "d028f320656250f79d97ecf07398f75849a190c9",
-      "workflow_run_id": 46354214846,
+      "commit": "f8ad32db2ee8dda52a7cbe6be0b941216df595a2",
+      "workflow_run_id": 46354613815,
       "conclusion": "success"
     }
   }
