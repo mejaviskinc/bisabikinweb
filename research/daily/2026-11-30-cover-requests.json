@@ -40,9 +40,12 @@
       "cover_commit": "c510fbdb446a68788c19b306dbb8bf01ce4b088b",
       "cover_workflow_run_id": 46372674341,
       "deployment_workflow_run_id": 46373295263,
-      "note": "Workflow decoded supplied multipart WebP, normalized to 16:9 and preserved EXIF. The image-generation API step was skipped; CMS records the claimed origin, but this workflow did not independently verify generation provenance."
+      "note": "WebP committed and deployed. EXIF inspected directly; CMS cover URL, alt, caption, credit, license, and source URL aligned on 30 November 2026 at 18:26 WIB.",
+      "cms_metadata_verified_at": "2026-11-30T18:26:00+07:00",
+      "cms_metadata_aligned": true,
+      "image_provenance": "EXIF records OpenAI Image Generation and conversion by BisaBikinWeb Indonesia; self-declared metadata, not cryptographic attestation."
     }
   ],
-  "updated_at": "2026-11-30T16:58:57+07:00",
-  "revision": 4
+  "updated_at": "2026-11-30T18:33:37+07:00",
+  "revision": 5
 }

@@ -30,3 +30,14 @@ Atas arahan editorial eksplisit, berita dapat memakai ilustrasi AI orisinal hany
 - Pastikan slug unik, URL gambar HTTPS, tidak ada file rusak, dan gambar utama muncul pada kartu, detail, serta metadata SEO jika tersedia.
 - Perhatikan bahwa data Supabase dapat mengesampingkan artikel bawaan dan subdomain Media dibangun ulang dari repository utama.
 - Catat status faktual secara terpisah: gambar disiapkan, committed, deployed, dan terverifikasi live.
+
+
+## Gerbang indexing berita pada MediaWeb
+
+Status `media_original=true` hanya menyatakan orisinalitas editorial dan tidak menggantikan pemeriksaan visual. Untuk dapat masuk sitemap MediaWeb, berita harus memakai WebP 16:9 yang lolos QA manual, dengan alt text, caption, kredit, URL sumber, serta bukti izin/lisensi yang sesuai.
+
+- Foto dokumentasi harus benar-benar relevan dengan peristiwa dan izin penggunaannya mencakup penerbitan pada situs bisnis.
+- Pengecualian ilustrasi AI hanya boleh dipakai bila foto dokumentasi berizin tidak tersedia dan editor menyetujuinya secara eksplisit. Alt dan caption wajib menyatakan **Ilustrasi AI — bukan dokumentasi peristiwa**, dengan kredit dan metadata asal-usul yang jujur.
+- Foto stok konteks umum, grafik SVG, atau ilustrasi yang tidak memenuhi label pengecualian tidak boleh diperlakukan sebagai foto jurnalistik.
+- Berita yang belum memenuhi gerbang visual tetap dapat dibaca, tetapi harus `noindex,follow` dan dikeluarkan dari `sitemap.xml` serta `news-sitemap.xml` sampai visualnya lolos QA.
+- Status original tetap dipertahankan; kegagalan visual tidak mengubah artikel original menjadi mirror.
