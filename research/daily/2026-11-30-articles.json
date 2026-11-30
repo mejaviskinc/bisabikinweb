@@ -751,10 +751,10 @@
     }
   ],
   "publication_gate": {
-    "checked_at": "2026-11-30T08:07:31+07:00",
-    "new_content_created_today": 3,
+    "checked_at": "2026-11-30T11:26:04+07:00",
+    "new_content_created_today": 4,
     "daily_maximum": 5,
-    "remaining_daily_capacity": 2,
+    "remaining_daily_capacity": 1,
     "selected_article_ids": [
       "akur-ekspor-syarat-plafon-cara-daftar",
       "rasio-kewirausahaan-kur-2026",
@@ -762,7 +762,7 @@
     ],
     "published_new": 1,
     "new_drafts": 2,
-    "decision": "Tiga konten dibuat hari ini: AKUR published; berita KUR dan produksi perikanan tetap draft karena foto jurnalistik berizin belum tersedia. Empat draft lama dipublikasikan setelah QA, termasuk panduan pengemasan furniture. Tidak ada artikel baru tambahan pada putaran ini.",
+    "decision": "Tidak membuat artikel baru pada putaran ini. Empat artikel baru telah dibuat hari ini; slot kelima ditahan karena tidak ada kandidat baru berbeda yang cukup kuat. Halaman layanan maintenance dioptimalkan berdasarkan data GSC.",
     "created_today_article_ids": [
       "akur-ekspor-syarat-plafon-cara-daftar",
       "rasio-kewirausahaan-kur-2026",
@@ -929,10 +929,27 @@
       "publication_count": 1,
       "new_articles_created": 0,
       "published_existing_draft": 1
+    },
+    {
+      "run_id": "2026-11-30T11:26:04+07:00-editorial-run-08",
+      "checked_at": "2026-11-30T11:26:04+07:00",
+      "actions": [
+        "Membaca ulang CMS Supabase, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, dan arsip harian. Riset primer 15 klaster pukul 00:26 WIB digunakan kembali; tidak diulang.",
+        "Snapshot CMS public.bbweb_articles: 100 artikel total, 86 published aktif, 14 draft/nonaktif, empat artikel dibuat pada 30 November WIB, dan enam artikel dipublikasikan hari ini termasuk artikel lama yang baru lolos QA.",
+        "Search Console 31 Oktober–27 November (waktu Pacific) memetakan query 'jasa maintenance website' ke /jasa/maintenance/: 18 impresi, 0 klik, posisi rata-rata 30,4. Halaman layanan mendapat 35 impresi, 1 klik, posisi 24,1. Query 'jasa maintenance web' tercatat posisi 5 dengan 1 impresi; 'jasa maintenance website murah' posisi 40,5 dengan 2 impresi.",
+        "Inspeksi GSC /jasa/maintenance/ berstatus PASS, sudah dikirim dan diindeks, fetch sukses, robots allowed, canonical Google sama dengan canonical pengguna; last crawl 2026-11-29T23:42:15Z. Artikel checklist maintenance bulanan masih URL tidak dikenal Google.",
+        "Tidak membuat artikel kelima. Riset 15 klaster sudah lengkap dan pemantauan sumber primer terbaru tidak menemukan peristiwa 24–72 jam yang berbeda serta cukup kuat untuk artikel baru; empat artikel baru hari ini sudah menggunakan empat slot.",
+        "Memperkuat halaman layanan /jasa/maintenance/ berdasarkan intent komersial GSC: menampilkan dua paket yang telah ada di sumber harga, Website Care Rp299.000/bulan dan Business Care Rp699.000/bulan, batas jam dukungan/pembaruan, CTA konsultasi, FAQ harga/kompatibilitas, serta tautan ke checklist maintenance yang sudah published.",
+        "Memperbarui title dan meta description halaman maintenance untuk menyatakan harga masuk yang terverifikasi; menambahkan tes output untuk harga, batas scope, FAQ, dan internal link.",
+        "Audit MediaWeb terpisah: 98 record, 82 published aktif, 0 artikel original, 98 ID tumpang tindih dengan CMS utama, 82 pasangan mirror published. Homepage MediaWeb PASS dan terindeks; /artikel/ masih URL tidak dikenal Google."
+      ],
+      "publication_count": 0,
+      "new_articles_created": 0,
+      "published_existing_draft": 0
     }
   ],
-  "last_updated_at": "2026-11-30T08:17:44+07:00",
-  "last_checkpoint_at": "2026-11-30T08:07:31+07:00",
+  "last_updated_at": "2026-11-30T11:26:04+07:00",
+  "last_checkpoint_at": "2026-11-30T11:26:04+07:00",
   "update_log": [
     {
       "at": "2026-11-30T00:26:53+07:00",
@@ -1080,6 +1097,19 @@
       "idempotency_key": "bisabikinweb-editorial-2026-11-30-run-05-final-check",
       "gsc_property_selected": "sc-domain:bisabikinweb.site",
       "indexnow_key_file_present": true
+    },
+    {
+      "at": "2026-11-30T11:26:04+07:00",
+      "action": "optimize_indexed_maintenance_service_page_from_GSC_intent_and_add_package_scope_tests",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-8",
+      "query": "jasa maintenance website",
+      "impressions": 18,
+      "position": 30.4,
+      "files": [
+        "static-source/features/ServiceGuidance.tsx",
+        "static-source/lib/service-seo.mjs",
+        "tests/seo-output.test.mjs"
+      ]
     }
   ],
   "public_url_verification": {
@@ -1123,7 +1153,7 @@
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
   "last_run_id": "2026-11-30T08:07:31+07:00-editorial-run-05",
-  "last_checked_at": "2026-11-30T08:17:44+07:00",
+  "last_checked_at": "2026-11-30T11:26:04+07:00",
   "channel_audit": {
     "checked_at": "2026-11-30T06:37:34+07:00",
     "repository": "mejaviskinc/bisabikinweb-media",
@@ -1503,6 +1533,70 @@
         "2026-11-29-news.json": "not found",
         "note": "The README assigns these to a separate news-editor task; duplicate screening therefore also used the live media_articles and bbweb_articles CMS tables."
       }
+    },
+    {
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-automation-turn-8",
+      "executed_at": "2026-11-30T11:26:04+07:00",
+      "content_decision": {
+        "created_today_wib": 4,
+        "daily_max": 5,
+        "new_article_created_this_run": 0,
+        "reason": "Tidak ada kandidat artikel baru berbeda yang memenuhi ambang sumber primer dan nilai tambah; satu slot tersisa tidak dipaksakan. Perbaikan diarahkan ke halaman layanan yang sudah memiliki impresi GSC."
+      },
+      "cms_latest_snapshot": {
+        "table": "public.bbweb_articles",
+        "total": 100,
+        "published_active": 86,
+        "draft_or_inactive": 14,
+        "created_today_wib": 4,
+        "published_today_wib": 6,
+        "created_today_ids": [
+          "rasio-kewirausahaan-kur-2026",
+          "akur-ekspor-syarat-plafon-cara-daftar",
+          "produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026",
+          "qris-2026-51-juta-merchant-aturan-mdr-0-umkm"
+        ]
+      },
+      "gsc_maintenance": {
+        "date_range_start": "2026-10-31",
+        "date_range_end": "2026-11-27",
+        "query": "jasa maintenance website",
+        "clicks": 0,
+        "impressions": 18,
+        "average_position": 30.4,
+        "landing_page": "https://bisabikinweb.site/jasa/maintenance/",
+        "page_clicks": 1,
+        "page_impressions": 35,
+        "page_average_position": 24.1,
+        "index_status": "PASS / Submitted and indexed",
+        "last_crawl": "2026-11-29T23:42:15Z",
+        "canonical": "https://bisabikinweb.site/jasa/maintenance/"
+      },
+      "media_channel_audit": {
+        "table": "public.media_articles",
+        "total": 98,
+        "published_active": 82,
+        "media_original_published": 0,
+        "shared_ids_with_main_cms": 98,
+        "published_mirror_pairs": 82,
+        "homepage_gsc": "PASS / Submitted and indexed",
+        "article_category_gsc": "URL is unknown to Google"
+      },
+      "repository_changes": [
+        "static-source/features/ServiceGuidance.tsx",
+        "static-source/lib/service-seo.mjs",
+        "tests/seo-output.test.mjs"
+      ],
+      "actions": [
+        "Membaca ulang CMS Supabase, static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, dan arsip harian. Riset primer 15 klaster pukul 00:26 WIB digunakan kembali; tidak diulang.",
+        "Snapshot CMS public.bbweb_articles: 100 artikel total, 86 published aktif, 14 draft/nonaktif, empat artikel dibuat pada 30 November WIB, dan enam artikel dipublikasikan hari ini termasuk artikel lama yang baru lolos QA.",
+        "Search Console 31 Oktober–27 November (waktu Pacific) memetakan query 'jasa maintenance website' ke /jasa/maintenance/: 18 impresi, 0 klik, posisi rata-rata 30,4. Halaman layanan mendapat 35 impresi, 1 klik, posisi 24,1. Query 'jasa maintenance web' tercatat posisi 5 dengan 1 impresi; 'jasa maintenance website murah' posisi 40,5 dengan 2 impresi.",
+        "Inspeksi GSC /jasa/maintenance/ berstatus PASS, sudah dikirim dan diindeks, fetch sukses, robots allowed, canonical Google sama dengan canonical pengguna; last crawl 2026-11-29T23:42:15Z. Artikel checklist maintenance bulanan masih URL tidak dikenal Google.",
+        "Tidak membuat artikel kelima. Riset 15 klaster sudah lengkap dan pemantauan sumber primer terbaru tidak menemukan peristiwa 24–72 jam yang berbeda serta cukup kuat untuk artikel baru; empat artikel baru hari ini sudah menggunakan empat slot.",
+        "Memperkuat halaman layanan /jasa/maintenance/ berdasarkan intent komersial GSC: menampilkan dua paket yang telah ada di sumber harga, Website Care Rp299.000/bulan dan Business Care Rp699.000/bulan, batas jam dukungan/pembaruan, CTA konsultasi, FAQ harga/kompatibilitas, serta tautan ke checklist maintenance yang sudah published.",
+        "Memperbarui title dan meta description halaman maintenance untuk menyatakan harga masuk yang terverifikasi; menambahkan tes output untuk harga, batas scope, FAQ, dan internal link.",
+        "Audit MediaWeb terpisah: 98 record, 82 published aktif, 0 artikel original, 98 ID tumpang tindih dengan CMS utama, 82 pasangan mirror published. Homepage MediaWeb PASS dan terindeks; /artikel/ masih URL tidak dikenal Google."
+      ]
     }
   ],
   "live_verification": {
@@ -2332,11 +2426,65 @@
         "google_uses_indexnow": false,
         "note": "IndexNow memberi tahu Bing, Yandex dan mesin pencari yang mendukung; bukan mekanisme indexing Google."
       }
+    },
+    {
+      "audit_key": "2026-11-30T11:26:04+07:00-editorial-run-08",
+      "run_at": "2026-11-30T11:26:04+07:00",
+      "cms_snapshot": {
+        "total": 100,
+        "published_active": 86,
+        "draft_or_inactive": 14,
+        "created_today_wib": 4,
+        "published_today_wib": 6
+      },
+      "daily_research": {
+        "status": "complete",
+        "reused_existing_15_cluster_research": true,
+        "research_window_days": 7,
+        "repeated_cluster_research": false
+      },
+      "content_decision": {
+        "new_article_created": 0,
+        "remaining_daily_capacity": 1,
+        "reason": "Tidak ada kandidat baru yang memenuhi syarat; optimasi halaman layanan berbasis data GSC."
+      },
+      "service_page_optimization": {
+        "url": "https://bisabikinweb.site/jasa/maintenance/",
+        "gsc_query": "jasa maintenance website",
+        "query_impressions": 18,
+        "query_position": 30.4,
+        "page_impressions": 35,
+        "page_clicks": 1,
+        "page_position": 24.1,
+        "index_status": "PASS / Submitted and indexed",
+        "last_crawl": "2026-11-29T23:42:15Z",
+        "changes": [
+          "show Website Care Rp299.000/month",
+          "show Business Care Rp699.000/month",
+          "add scope and hour limits",
+          "add FAQ pricing and platform compatibility",
+          "add internal link to existing maintenance checklist article",
+          "update SEO title and meta description"
+        ]
+      },
+      "media_channel_audit": {
+        "total": 98,
+        "published_active": 82,
+        "media_original_published": 0,
+        "shared_ids": 98,
+        "published_mirror_pairs": 82,
+        "homepage_indexed": true,
+        "article_category_unknown_to_google": true
+      },
+      "deployment": {
+        "status": "pending",
+        "note": "Pages workflow will run after commit; no success claim until Actions and live URL are checked."
+      }
     }
   ],
   "daily_new_content_limit": 5,
-  "daily_new_content_created": 3,
-  "publication_changes_this_run": 1,
+  "daily_new_content_created": 4,
+  "publication_changes_this_run": 0,
   "new_articles_created_this_run": 0,
   "auditIds": [
     "d2b1ac45-7a8e-4453-8ab6-d13229e50f72"
@@ -2364,11 +2512,11 @@
     "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
-    "Pantau ulang empat URL di Search Console setelah Google menemukan atau merayapi URL; jangan menyatakan terindeks sebelum verdict PASS.",
-    "Prioritaskan halaman jasa maintenance website: GSC menunjukkan 18 impresi dan posisi rata-rata 30,4 pada rentang data 31 Oktober–27 November (waktu Pacific).",
-    "Regenerasi cover furniture ke resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
-    "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
-    "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
+    "Jalankan npm test, npm run build, dan npm run test:output pada commit optimasi maintenance; deploy hanya setelah seluruh pemeriksaan lulus.",
+    "Verifikasi title, meta description, harga paket, CTA, canonical, schema, sitemap, dan HTTP live pada /jasa/maintenance/.",
+    "Pantau GSC untuk query maintenance; bandingkan performa setelah data baru tersedia, tanpa menjanjikan kenaikan posisi.",
+    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; jangan mengklaim sudah diindeks.",
+    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan artikel mirror noindex dan jangan mengklaim kesiapan Google News."
   ],
   "archive_readback_at": "2026-11-30T08:17:44+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
@@ -2446,7 +2594,22 @@
       "clicks": 0,
       "average_position": 30.4
     },
-    "caveat": "Visible query rows do not represent every search; anonymized or low-volume queries may be omitted."
+    "caveat": "Visible query rows do not represent every search; anonymized or low-volume queries may be omitted.",
+    "maintenance_intent": {
+      "checked_at": "2026-11-30T11:26:04+07:00",
+      "start_date": "2026-10-31",
+      "end_date": "2026-11-27",
+      "query": "jasa maintenance website",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "average_position": 30.4,
+      "page": "https://bisabikinweb.site/jasa/maintenance/",
+      "page_clicks": 1,
+      "page_impressions": 35,
+      "page_ctr": 0.0286,
+      "page_average_position": 24.1
+    }
   },
   "indexnow_submission": {
     "submitted_at": "2026-11-30T10:05:45+07:00",
@@ -2480,7 +2643,8 @@
     "published_new_today_wib": 2,
     "published_today_wib": 6,
     "target_daily_new_content_max": 5,
-    "remaining_new_content_capacity": 1
+    "remaining_new_content_capacity": 1,
+    "remaining_daily_content_capacity": 1
   },
   "incremental_research_updates": [
     {
@@ -2497,7 +2661,7 @@
       "google_index_status": "URL is unknown to Google at the 10:06 WIB inspection."
     }
   ],
-  "updated_at": "2026-11-30T10:06:00+07:00",
+  "updated_at": "2026-11-30T11:26:04+07:00",
   "live_deployment": {
     "commit": "5bd30886e774bcad1bd9aa3d7318939b2e5c3824",
     "run_id": 46344665069,
