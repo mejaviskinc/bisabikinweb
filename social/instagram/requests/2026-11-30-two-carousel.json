@@ -1,0 +1,144 @@
+{
+  "account": "bisabikinweb.id",
+  "date": "2026-11-30",
+  "target_posts": 2,
+  "slides_per_post": 5,
+  "topics": [
+    {
+      "id": "bbweb-news-20261130-ai-chip-export",
+      "category": "TEKNOLOGI",
+      "source_date": "27 November 2026",
+      "date": "2026-11-30",
+      "slot": "09:17",
+      "source_url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10753",
+      "caption": "Amerika Serikat memperketat pengendalian ekspor untuk chip dan server kecerdasan artifisial (AI) tertentu. Kementerian Komunikasi dan Digital (Komdigi) menyebut Biro Industri dan Keamanan AS menerbitkan Interim Final Rule pada 16 November 2026 dan aturan mulai berlaku 19 November.\n\nAturan itu mewajibkan izin ekspor untuk perangkat tertentu yang dikirim ke Indonesia, Malaysia, Singapura, Thailand, dan Brasil. Ini bukan larangan total: menurut Menteri Komdigi Meutya Hafid, pengiriman ke Indonesia masih dimungkinkan, dengan permohonan izin dinilai satu per satu.\n\nKomdigi menyatakan belum menerima pemberitahuan resmi langsung dari mitra manufaktur mengenai penghentian pengiriman. Pemerintah menyiapkan tiga respons: koordinasi lintas kementerian/lembaga, penguatan tata kelola pusat data melalui prinsip Know Your Customer dan Know Your Customer’s Workload, serta dialog dengan pemerintah AS untuk memperjelas penerapan aturan.\n\nDampak jangka pendek adalah ketidakpastian bagi perusahaan yang sedang membangun infrastruktur AI dan pusat data. Namun, Komdigi menyebut sebagian besar layanan AI yang digunakan masyarakat, termasuk sistem rekomendasi konten dan produk, berada di luar cakupan aturan ini. Dampaknya bergantung pada jenis chip/server dan kebutuhan infrastruktur masing-masing perusahaan.\n\nSumber: Komdigi, 27 November 2026.\nhttps://portal.komdigi.go.id/kanal-publik/berita-kini/10753\n\nFoto arsip, bukan dokumentasi peristiwa/fasilitas Indonesia: ResearchFrontier (wafer), Steve Jurvetson (cleanroom), Niftyfiftycat (wafer), NOIRLab/NSF/AURA/T. Slovinský (server racks), Carl Lender (data center). Crop/overlay oleh BisaBikinWeb. Lisensi: CC BY 4.0, CC BY 2.0, CC BY-SA 4.0, CC BY 4.0, CC BY 2.0 sesuai sumber.\nhttps://commons.wikimedia.org/wiki/File:Precision_Wafer_Processing_in_a_Cleanroom.png\nhttps://commons.wikimedia.org/wiki/File:Cleanroom_suit.jpg\nhttps://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_III.jpg\nhttps://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg\nhttps://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg\n\nbisabikinweb.site\n#Teknologi #AIIndonesia #Semikonduktor #KebijakanDigital #BisaBikinWeb",
+      "slides": [
+        {
+          "headline": "AS WAJIBKAN IZIN EKSPOR CHIP AI TERTENTU KE RI",
+          "body": "Aturan AS mewajibkan izin ekspor untuk chip dan server AI tertentu yang dikirim ke Indonesia serta empat negara lain."
+        },
+        {
+          "headline": "ATURAN AS TERBIT 16 NOVEMBER, BERLAKU 19 NOVEMBER",
+          "body": "BIS menerbitkan Interim Final Rule pada 16 November 2026. Ketentuan mulai berlaku tiga hari kemudian, pada 19 November."
+        },
+        {
+          "headline": "IZIN DINILAI SATU PER SATU, BUKAN LARANGAN TOTAL",
+          "body": "Menurut Komdigi, pengiriman masih dimungkinkan. Permohonan untuk perangkat yang tercakup dinilai secara individual oleh otoritas AS."
+        },
+        {
+          "headline": "DAMPAK TERBESAR ADA PADA INFRASTRUKTUR AI",
+          "body": "Perusahaan yang membangun pusat data dapat menghadapi ketidakpastian jangka pendek. Layanan AI sehari-hari seperti sistem rekomendasi disebut di luar cakupan."
+        },
+        {
+          "headline": "KOMDIGI SIAPKAN TIGA LANGKAH RESPONS",
+          "body": "Pemerintah memperkuat koordinasi lintas lembaga, tata kelola pusat data, dan dialog dengan AS untuk memperjelas proses perizinan."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Precision_Wafer_Processing_in_a_Cleanroom.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Precision_Wafer_Processing_in_a_Cleanroom.png",
+          "credit": "ResearchFrontier",
+          "license": "CC BY 4.0",
+          "context": "silicon wafer in semiconductor cleanroom"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cleanroom_suit.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Cleanroom_suit.jpg",
+          "credit": "Steve Jurvetson",
+          "license": "CC BY 2.0",
+          "context": "optical circuit inspection in cleanroom"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Inside_the_Cleanroom_III.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_III.jpg",
+          "credit": "Niftyfiftycat",
+          "license": "CC BY-SA 4.0",
+          "context": "wafer handling in cleanroom"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg",
+          "credit": "NOIRLab/NSF/AURA/T. Slovinský",
+          "license": "CC BY 4.0",
+          "context": "server racks in NOIRLab Tucson"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Datacenter_Server_Racks_(22370909788).jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+          "credit": "Carl Lender",
+          "license": "CC BY 2.0",
+          "context": "data center server racks"
+        }
+      ]
+    },
+    {
+      "id": "bbweb-news-20261130-ieu-cepa",
+      "category": "EKSPOR",
+      "source_date": "28 November 2026",
+      "date": "2026-11-30",
+      "slot": "09:40",
+      "source_url": "https://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
+      "caption": "IEU-CEPA ditandatangani Indonesia dan Uni Eropa di Brussels pada 21 November 2026. Perjanjian ini membuka jalur preferensi tarif untuk memperluas akses pasar produk Indonesia.\n\nKemendag menyebut 98,35% pos tarif UE tercakup: 90,42% langsung menjadi 0% saat berlaku, 7,92% dihapus bertahap dalam 3–15 tahun, dan 44 pos tarif memperoleh kuota. Produk utama termasuk sawit, karet, tekstil, pakaian jadi, dan alas kaki.\n\nKemendag memproyeksikan tambahan ekspor US$3,82–5,78 miliar per tahun (Rp69,49–105,14 triliun) dan target kenaikan 50% dalam lima tahun. Ini proyeksi, bukan hasil yang sudah tercapai.\n\nRatifikasi dipercepat karena fasilitas GSP Uni Eropa berakhir akhir 2026. Pemerintah menargetkan implementasi 1 Januari 2027 untuk menghindari jeda preferensi tarif. Proses ratifikasi masih berjalan.\n\nAkses tarif bukan jaminan penjualan. Eksportir tetap harus memenuhi standar mutu, ketertelusuran, persyaratan keberlanjutan, dan kebutuhan pembeli; pembahasan EUDR dan pengakuan ISPO/RSPO masih berlangsung.\n\nSumber: Kemendag, 25 November; Kemenko Perekonomian, 28 November 2026.\nhttps://www.kemendag.go.id/berita/pojok-media/ekspor-ri-ke-eropa-ditargetkan-naik-rp-105-t-usai-perjanjian-dagang-diteken\nhttps://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa\n\nFoto arsip, bukan dokumentasi penandatanganan: Famhar1968 (nikel Kolaka), Mamansukirman06 (nursery Soroako), Sekar Kinanthi Kidung Wening (Cokelat Monggo), SATELIT BM (genteng Sokka), Kemenperin (AMMDes). Crop/overlay oleh BisaBikinWeb. Empat foto CC BY-SA 4.0; AMMDes domain publik Indonesia.\nhttps://commons.wikimedia.org/wiki/File:A_part_of_nickel_industry_in_Kolaka,_South_East_Sulawesi_Province.jpg\nhttps://commons.wikimedia.org/wiki/File:Area_Pembibitan_Kawasan_Tambang.jpg\nhttps://commons.wikimedia.org/wiki/File:Pekerja_di_Pabrik_Cokelat_Monggo_(1).jpg\nhttps://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg\nhttps://commons.wikimedia.org/wiki/File:Garis_produksi_di_pabrik_AMMDes.jpg\n\nbisabikinweb.site\n#IEUCEPA #EksporIndonesia #PerdaganganInternasional #UMKM #BisaBikinWeb",
+      "slides": [
+        {
+          "headline": "IEU-CEPA BUKA 98,35% POS TARIF UE",
+          "body": "Perjanjian dagang Indonesia-Uni Eropa ditandatangani di Brussels pada 21 November 2026, membuka akses preferensi tarif untuk produk Indonesia."
+        },
+        {
+          "headline": "90,42% POS TARIF LANGSUNG NOL PERSEN",
+          "body": "Saat berlaku, tarif nol langsung mencakup sawit, karet, tekstil, pakaian jadi, dan alas kaki; sebagian lainnya dihapus bertahap."
+        },
+        {
+          "headline": "EKSPOR BERPOTENSI TAMBAH RP105 TRILIUN PER TAHUN",
+          "body": "Kemendag memproyeksikan tambahan US$3,82–5,78 miliar per tahun dan target kenaikan ekspor 50% dalam lima tahun."
+        },
+        {
+          "headline": "RATIFIKASI DIBURU SEBELUM GSP BERAKHIR",
+          "body": "Fasilitas GSP Uni Eropa dijadwalkan berakhir akhir 2026. Pemerintah berharap IEU-CEPA mulai berlaku 1 Januari 2027."
+        },
+        {
+          "headline": "TARIF NOL TETAP BUTUH STANDAR DAN PEMBELI",
+          "body": "Eksportir harus siap memenuhi mutu, ketertelusuran, aturan keberlanjutan, dan permintaan pasar. Ratifikasi dan implementasi masih perlu dikawal."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_part_of_nickel_industry_in_Kolaka%2C_South_East_Sulawesi_Province.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:A_part_of_nickel_industry_in_Kolaka,_South_East_Sulawesi_Province.jpg",
+          "credit": "Famhar1968",
+          "license": "CC BY-SA 4.0",
+          "context": "nickel industry in Kolaka, 2018"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Area_Pembibitan_Kawasan_Tambang.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Area_Pembibitan_Kawasan_Tambang.jpg",
+          "credit": "Mamansukirman06",
+          "license": "CC BY-SA 4.0",
+          "context": "tree nursery at nickel mining area in Soroako, 2023"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Pekerja_di_Pabrik_Cokelat_Monggo_%281%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Pekerja_di_Pabrik_Cokelat_Monggo_(1).jpg",
+          "credit": "Sekar Kinanthi Kidung Wening",
+          "license": "CC BY-SA 4.0",
+          "context": "workers at Cokelat Monggo factory, 2025"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
+          "credit": "SATELIT BM",
+          "license": "CC BY-SA 4.0",
+          "context": "workers at Sokka roof tile factory, 2022"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Garis_produksi_di_pabrik_AMMDes.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Garis_produksi_di_pabrik_AMMDes.jpg",
+          "credit": "Kementerian Perindustrian",
+          "license": "Public domain in Indonesia",
+          "context": "AMMDes production line, 2018"
+        }
+      ]
+    }
+  ]
+}
