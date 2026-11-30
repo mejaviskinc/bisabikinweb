@@ -1,3 +1,4 @@
+// Editorial cover registry. Last QA checkpoint: 2026-11-30 08:06 WIB; furniture packaging cover verified as 16:9 WebP, CMS rights metadata checked.
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
 // 2026-11-30: AKUR export explainer and secure website handover covers are committed in public-assets/editorial-covers.
