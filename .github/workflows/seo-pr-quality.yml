@@ -16,6 +16,7 @@ on:
       - 'static-source/features/EnglishStudio.tsx'
       - 'static-source/lib/languages.mjs'
       - 'static-source/lib/service-seo.mjs'
+      - 'static-source/features/ServiceGuidance.tsx'
       - 'tests/seo-output.test.mjs'
       - '.github/workflows/seo-pr-quality.yml'
       - '.github/workflows/pages.yml'
