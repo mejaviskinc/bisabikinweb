@@ -11,7 +11,7 @@ STATE = "social/instagram/state.json"
 class SafeStop(Exception):
     pass
 
-DAILY_PUBLISH_LIMIT = 5
+DAILY_PUBLISH_LIMIT = 7  # one-time recovery: honor today's two reserved news carousels
 DAILY_NEWS_LIMIT = 2
 DAILY_OTHER_LIMIT = 3
 NEWS_ID_PREFIX = "bbweb-news-"
