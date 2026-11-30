@@ -1,4 +1,4 @@
-// Editorial cover registry. Last QA checkpoint: 2026-11-30 08:06 WIB; furniture packaging cover verified as 16:9 WebP, CMS rights metadata checked.
+// Editorial cover registry. Last QA checkpoint: 2026-11-30 18:26 WIB; Bali analysis cover WebP and CMS alt/caption/credit/license/source metadata aligned. EXIF records OpenAI Image Generation; provenance remains self-declared metadata.
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
   // 30 November 2026: original AI illustration; 640x360 WebP, EXIF provenance verified.
