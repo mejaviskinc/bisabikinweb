@@ -514,7 +514,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T04:46:00+07:00",
+  "last_updated_at": "2026-12-01T04:47:00+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -570,6 +570,11 @@
       "run_id": "2026-12-01-editorial-run-11-content-qa",
       "timestamp": "2026-12-01T04:46:00+07:00",
       "action": "Read back CMS body and source fields: 40 blocks, answer-first opening, six H2, eleven H3, four internal links, CTA, and three primary sources. Article remains draft; final live QA is not complete."
+    },
+    {
+      "run_id": "2026-12-01-editorial-run-11-quality-gate",
+      "timestamp": "2026-12-01T04:47:00+07:00",
+      "action": "Verified editorial quality gate against the CMS body and repository assessor: 1,182 words, 22 substantive paragraphs, 147-character summary, three source URLs; automatic quality gate passes, but publication remains blocked pending public URL verification."
     }
   ],
   "content_qa": {
@@ -585,6 +590,11 @@
     "source_date_and_effective_period_verified": true,
     "editorial_checked_at": null,
     "final_qa_complete": false,
-    "reason_pending": "The asset is present in the successful Pages artifact and CMS metadata is synchronized, but the public image URL could not be resolved from this execution environment. The article page is intentionally absent from the build and sitemap while status=draft and is_active=false."
+    "reason_pending": "The asset is present in the successful Pages artifact and CMS metadata is synchronized, but the public image URL could not be resolved from this execution environment. The article page is intentionally absent from the build and sitemap while status=draft and is_active=false.",
+    "word_count": 1182,
+    "substantive_paragraphs": 22,
+    "summary_characters": 147,
+    "automatic_quality_gate_passes": true,
+    "automatic_quality_gate_issues": []
   }
 }
