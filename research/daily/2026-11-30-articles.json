@@ -1598,19 +1598,9 @@
         "Audit MediaWeb terpisah: 98 record, 82 published aktif, 0 artikel original, 98 ID tumpang tindih dengan CMS utama, 82 pasangan mirror published. Homepage MediaWeb PASS dan terindeks; /artikel/ masih URL tidak dikenal Google."
       ],
       "deployment": {
-        "status": "success",
-        "commit": "d028f320656250f79d97ecf07398f75849a190c9",
-        "workflow_run_id": 46354214846,
-        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46354214846",
-        "artifact_id": 15346939854,
-        "steps": [
-          "npm test",
-          "npm run build",
-          "npm run test:output",
-          "robots scope verification",
-          "GitHub Pages deploy"
-        ],
-        "first_attempt_failure_corrected": true
+        "status": "pending_title_length_revision",
+        "commit": "pending",
+        "previous_successful_workflow": 46354214846
       },
       "live_page_verification": {
         "method": "Supadata direct scrape",
@@ -1643,6 +1633,13 @@
         "status": "completed",
         "pages_crawled": 10,
         "warning": "Crawler hit page limit and did not include the target maintenance URL in its 10-page sample; direct Supadata scrape verified the target page instead."
+      },
+      "title_revision": {
+        "previous_title": "Jasa Maintenance Website Bulanan Mulai Rp299.000 | BisaBikinWeb Indonesia",
+        "previous_length": 73,
+        "final_title": "Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia",
+        "final_length": 59,
+        "reason": "The site appends the brand suffix automatically; shortened the base SEO title to keep the rendered title within 60 characters."
       }
     }
   ],
@@ -2587,10 +2584,11 @@
     "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran."
   },
   "next_checks": [
-    "Pantau ulang GSC setelah Google melakukan crawl pascadeploy; halaman layanan sudah terindeks sebelum perubahan, tetapi title baru belum tercermin dalam crawl Google.",
-    "Pantau query 'jasa maintenance website' pada rentang data berikutnya; baseline saat ini 18 impresi, 0 klik, posisi 30,4.",
-    "Artikel checklist maintenance bulanan masih URL tidak dikenal Google; evaluasi internal linking dan status crawl tanpa mengklaim indeks.",
-    "MediaWeb masih memiliki 0 artikel original yang disetujui; pertahankan mirror noindex dan siapkan liputan original dengan sumber dan foto legal."
+    "Re-run Pages tests and deployment after shortening the rendered maintenance title to 59 characters.",
+    "Verify live title, meta description, package prices, CTA, canonical, and sitemap after the new deployment.",
+    "Monitor GSC after a post-deploy crawl; no ranking improvement is claimed yet.",
+    "The checklist-maintenance article remains URL unknown to Google at the latest inspection.",
+    "MediaWeb has zero original articles approved for indexing; keep mirrored articles noindex."
   ],
   "archive_readback_at": "2026-11-30T11:26:04+07:00",
   "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
