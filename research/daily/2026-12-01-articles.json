@@ -563,7 +563,7 @@
     "original_total": 5,
     "original_published": 0,
     "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi.",
-    "last_checked_at": "2026-12-01T04:46:00+07:00",
+    "last_checked_at": "2026-12-01T06:26:55+07:00",
     "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
     "original_drafts": [
       {
@@ -615,12 +615,12 @@
     }
   },
   "daily_new_content_created": 2,
-  "new_articles_created_this_run": 1,
+  "new_articles_created_this_run": 0,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T05:26:50+07:00",
+  "last_updated_at": "2026-12-01T06:26:55+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -647,27 +647,32 @@
       "new_cover_asset_url_verified": false,
       "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in the execution environment; the successful Pages artifact contains the expected file."
     },
-    "asset_commit": "13cab2b935a57f9a3d2c04f1f1b9f564f3087bb5",
-    "asset_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/13cab2b935a57f9a3d2c04f1f1b9f564f3087bb5",
+    "asset_commit": "a6626fa637864bf980f19059abbf2d42bdfa3a5b",
+    "asset_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/a6626fa637864bf980f19059abbf2d42bdfa3a5b",
     "artifact_verification": {
       "verified": true,
-      "path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
-      "size_bytes": 11932,
-      "sha256": "23d7781e2144249f7d0ef028356f39bc58446d0baafe09f11cacbb6c506f625f"
+      "path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+      "size_bytes": 16170,
+      "dimensions": "512x288",
+      "format": "WEBP",
+      "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46528149100,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46528149100",
+    "latest_pages_workflow_run_id": 46537849384,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46537849384",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
     "latest_live_recheck": {
-      "checked_at": "2026-12-01T05:26:50+07:00",
+      "checked_at": "2026-12-01T06:26:55+07:00",
       "homepage_accessible_via_web_tool": false,
       "sitemap_accessible_via_web_tool": false,
-      "existing_hpe_cover_url_accessible_via_web_tool": false,
-      "reason": "The web retrieval service returned 'URL is not accessible via this tool' for the homepage, sitemap, and HPE cover URL. This is not evidence that the origin is down; public live verification remains unresolved."
-    }
+      "ica_cepa_cover_url_accessible_via_web_tool": false,
+      "container_dns_error": "Temporary failure in name resolution for bisabikinweb.site",
+      "reason": "The deployment artifact is verified, but direct public URL verification is unavailable from this execution environment. Do not infer site downtime or Google indexing."
+    },
+    "new_cover_asset_url_verified": false,
+    "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded."
   },
   "run_history": [
     {
@@ -749,6 +754,31 @@
       "run_id": "2026-12-01-editorial-run-12-live-recheck",
       "timestamp": "2026-12-01T05:26:50+07:00",
       "action": "Retried public homepage, sitemap, and existing HPE cover URL checks; the web retrieval service reported the URLs were not accessible via this tool. Recorded verification as unresolved, not as a site outage."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-asset-finalize-source",
+      "timestamp": "2026-12-01T06:26:55+07:00",
+      "action": "Added the official 26 November 2026 Ditjen Daglu webinar on I-CA CEPA rules of origin and origin-declaration procedures to the existing draft and source list; update was idempotent and no new article was created."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-asset-finalize-cover",
+      "timestamp": "2026-12-01T06:26:55+07:00",
+      "action": "Stored six base64 source parts in .article-image-parts and updated build-pages.mjs to materialize the 512x288 WebP with RIFF/WEBP and SHA-256 integrity checks; the successful Pages artifact contains the exact 16,170-byte image with matching SHA-256 and EXIF provenance."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-asset-finalize-cms",
+      "timestamp": "2026-12-01T06:26:55+07:00",
+      "action": "Synchronized the I-CA CEPA draft CMS cover URL, AI alt text, caption, credit and license. The article remains status=draft and is_active=false; body has 45 blocks and source_urls has seven entries."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-asset-finalize-deploy",
+      "timestamp": "2026-12-01T06:26:55+07:00",
+      "action": "GitHub Pages workflow 46537849384 completed successfully; build and deployment passed. Public URL checks for homepage, sitemap and cover remain blocked by DNS resolution in this execution environment, not treated as proof of site outage."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-asset-finalize-media",
+      "timestamp": "2026-12-01T06:26:55+07:00",
+      "action": "Rechecked MediaWeb separately: 98 records, 93 published active, five drafts, five original drafts, zero original published, and zero I-CA CEPA/Canada matches. No MediaWeb status or image was changed."
     }
   ],
   "content_qa": {
@@ -787,9 +817,9 @@
       "type": "analysis",
       "status": "draft",
       "active": false,
-      "body_blocks": 44,
+      "body_blocks": 45,
       "word_count": 1490,
-      "source_count": 6,
+      "source_count": 7,
       "internal_links": 4,
       "internal_link_targets": [
         "roadmap-90-hari-mempersiapkan-ekspor-pertama-untuk-bisnis-indonesia",
@@ -806,7 +836,13 @@
       "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
       "schema_strategy": "BlogPosting",
       "published_url": null,
-      "publication_gate": "Keep draft: CMS cover_image_url is empty. An original AI illustration was generated locally but not committed to the repository or deployed; do not publish until the WebP is committed, publicly fetchable, and the article page, canonical, metadata, BlogPosting schema, image and sitemap pass live QA."
+      "publication_gate": "Cover WebP is materialized in the successful Pages artifact and CMS cover metadata is synchronized. Keep draft and inactive until the public image URL, article page, canonical, metadata, BlogPosting schema, rendered image and sitemap can be verified live; current direct checks are blocked by DNS resolution in the execution environment.",
+      "last_content_update": {
+        "at": "2026-12-01T06:26:55+07:00",
+        "added_source": "https://ditjendaglu.kemendag.go.id/index.php/event/berkabar-suka-ketentuan-asal-barang-dan-tata-cara-penerbitan-deklarasi-asal-barang-ekspor-i-ca-cepa",
+        "source_published_at": "2026-11-26",
+        "note": "Added the official 26 November 2026 webinar on rules of origin and origin-declaration procedures as a practical follow-up resource."
+      }
     }
   ],
   "additional_duplicate_checks": [
@@ -823,30 +859,39 @@
     {
       "article_id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
       "generated_by": "OpenAI Image Generation",
-      "local_path": "/mnt/data/ica-cepa-q24.webp",
+      "local_path": "/mnt/data/ica-cepa-exporter-preparation.webp",
       "format": "WEBP",
       "dimensions": "512x288",
       "aspect_ratio": "16:9",
-      "bytes": 10820,
-      "exif_description": "Ilustrasi AI - bukan dokumentasi peristiwa atau fasilitas ekspor tertentu.",
+      "bytes": 16170,
+      "exif_description": "Ilustrasi AI — bukan dokumentasi peristiwa. Konsep visual persiapan eksportir Indonesia untuk pasar Kanada.",
       "software": "OpenAI Image Generation",
       "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
-      "license": "Ilustrasi AI orisinal untuk penggunaan editorial dan komersial; bukan foto pihak ketiga atau dokumentasi peristiwa.",
-      "status": "generated_locally_not_committed",
+      "license": "Ilustrasi AI orisinal yang dihasilkan untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
+      "status": "deployed_in_pages_artifact_cms_metadata_synced_public_url_unverified",
       "repository_path": null,
-      "asset_url": null,
-      "sha256": "4c58051e8261f2160428643b6437902b5b377bd93873cd4ecd1b31ca47e3898b",
+      "asset_url": "https://bisabikinweb.site/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+      "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7",
       "public_url_verification": {
         "verified": false,
-        "reason": "Aset WebP sudah dibuat dan metadata diperiksa secara lokal, tetapi belum masuk repository sehingga belum memiliki URL publik."
-      }
+        "reason": "GitHub Pages deploy succeeded and the downloaded Pages artifact contains the exact 16,170-byte WebP with matching SHA-256, 512x288 dimensions and EXIF provenance. Direct public URL checks remain blocked because DNS resolution for bisabikinweb.site fails in this execution environment; this is not evidence of an origin outage."
+      },
+      "source_repository_paths": [
+        ".article-image-parts/ica-cepa-cover-1.b64",
+        ".article-image-parts/ica-cepa-cover-2.b64",
+        ".article-image-parts/ica-cepa-cover-3.b64",
+        ".article-image-parts/ica-cepa-cover-4.b64",
+        ".article-image-parts/ica-cepa-cover-5.b64",
+        ".article-image-parts/ica-cepa-cover-6.b64"
+      ],
+      "build_output_path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp"
     }
   ],
   "additional_content_qa": [
     {
       "article_id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
-      "checked_at": "2026-12-01T05:26:50+07:00",
-      "body_blocks": 44,
+      "checked_at": "2026-12-01T06:26:55+07:00",
+      "body_blocks": 45,
       "word_count": 1490,
       "h2_headings": 7,
       "h3_headings": 7,
@@ -864,9 +909,11 @@
       "schema_type_when_published": "BlogPosting",
       "structural_quality_gate_passes": true,
       "final_qa_complete": false,
-      "cover_image_url_set": false,
+      "cover_image_url_set": true,
       "image_url_live_verified": false,
-      "reason_pending": "Cover WebP generated locally but not committed or publicly deployed; publication remains blocked."
+      "reason_pending": "The WebP is in the successful Pages artifact and CMS metadata is synchronized, but direct public URL verification is blocked by DNS resolution. Keep article draft and inactive until live image, canonical, meta, BlogPosting and sitemap checks can be completed.",
+      "source_count": 7,
+      "recent_official_source_added": "2026-11-26"
     }
   ]
 }
