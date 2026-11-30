@@ -254,6 +254,14 @@ const coverBytes=Buffer.from(coverPart1+coverPart2,'base64');
 const coverHash=createHash('sha256').update(coverBytes).digest('hex');
 if(coverHash!=='1fbaee73e936ba6064cc24c86137184f7ae165be32d7845f5e1c5d06b64ca662')throw new Error('GoJogja collaboration cover integrity check failed');
 await writeFile('site-dist/bisabikinweb-gojogja-travel-collaboration.webp',coverBytes);
+const icaCoverParts=await Promise.all([1,2,3,4,5,6].map(index=>readFile('.article-image-parts/ica-cepa-cover-'+index+'.b64','utf8')));
+const icaCoverBytes=Buffer.from(icaCoverParts.join(''),'base64');
+const icaCoverHash=createHash('sha256').update(icaCoverBytes).digest('hex');
+if(icaCoverHash!=='f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7')throw new Error('I-CA CEPA cover integrity check failed');
+if(icaCoverBytes.subarray(0,4).toString()!=='RIFF'||icaCoverBytes.subarray(8,12).toString()!=='WEBP')throw new Error('I-CA CEPA cover is not a valid WebP container');
+await mkdir('site-dist/editorial-covers',{recursive:true});
+await writeFile('site-dist/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',icaCoverBytes);
+console.log('Verified I-CA CEPA editorial cover: 512x288 WebP, SHA-256 '+icaCoverHash);
 await writeFile('site-dist/robots.txt',`User-agent: OpenSEO-Audit\nDisallow: /desain/\nDisallow: /wilayah/\nDisallow: /beli-website/\nDisallow: /harga/\nDisallow: /harga-website/\nDisallow: /jasa/\nDisallow: /kontak/\nDisallow: /merch/\nDisallow: /portfolio/\nDisallow: /privacy/\nDisallow: /redaksi/\nDisallow: /refund/\nDisallow: /shipping/\nDisallow: /tentang/\nDisallow: /terms/\n\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n${freshNewsArticles.length?`Sitemap: ${origin}/news-sitemap.xml\n`:''}`);
 const excludedRoutes=new Set(['/cart','/checkout','/payment','/track-order','/seller','/account','/layanan-digital','/pesan-website','/client/dashboard']);
 const sitemapEntries=Object.keys(pages).filter(path=>!excludedRoutes.has(path)&&!(localityByPath[path]&&!localityByPath[path].indexReady)&&!keywordPageByPath[path]&&!(articleByPath.has(path)&&!editorialIndexReady(articleByPath.get(path)))&&!path.startsWith('/admin')&&!path.startsWith('/demo/')&&!path.startsWith('/seller/')).map(path=>{
