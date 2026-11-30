@@ -1,6 +1,6 @@
 export function splitEditorialLinks(input) {
   const source = String(input ?? '');
-  const pattern = /\\[([^\\]]+)\\]\\((https:\\/\\/[^)\\s]+)\\)|(https:\\/\\/[^\\s<>]+)/g;
+  const pattern = /\[([^\]]+)\]\((https:\/\/[^)\s]+)\)|(https:\/\/[^\s<>]+)/g;
   const parts = [];
   let cursor = 0;
   let match;
