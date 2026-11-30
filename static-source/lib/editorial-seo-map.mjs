@@ -134,4 +134,8 @@ export const editorialSeoMap = {
     title: "HPE Ekspor Desember 2026: CPO, Kakao & Getah Pinus",
     description: "Kemendag menetapkan acuan ekspor Desember 2026: HR CPO dan kakao turun, HPE getah pinus naik, sementara produk kayu bervariasi."
   },
+  "ica-cepa-berlaku-eksportir-indonesia-kanada-2026": {
+    title: "I-CA CEPA Berlaku: Checklist Ekspor Indonesia ke Kanada",
+    description: "I-CA CEPA mulai berlaku 1 Desember 2026. Cek jadwal tarif, HS code, rules of origin, dokumen asal barang, dan standar Kanada sebelum ekspor."
+  },
 };
