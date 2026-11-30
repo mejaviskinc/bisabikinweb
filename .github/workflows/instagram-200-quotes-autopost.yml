@@ -33,3 +33,5 @@ jobs:
       - name: Stop automatically once all 200 IDs are published or claimed
         if: ${{ always() }}
         run: echo 'ONE_ITEM_PER_TICK_ENFORCED'
+
+# Path-scoped push trigger intentionally allows a fresh run on the current main revision.
