@@ -1049,7 +1049,8 @@
         "Cover baru belum ada di repository. Riwayat workflow terakhir mencatat OPENAI_API_KEY belum dikonfigurasi; tidak mengklaim gambar dibuat. Artikel tetap draft dan tidak masuk sitemap.",
         "Snapshot Supabase setelah insert: 101 artikel total, 86 published aktif, 15 draft/nonaktif, lima dibuat pada 30 November WIB, enam dipublikasikan hari ini.",
         "Tidak mengubah backend, login, pembayaran atau transaksi; tidak menerapkan jadwal per-post karena dukungan scheduler belum terbukti.",
-        "Audit MediaWeb terpisah setelah draft baru dibuat: public.media_articles berisi 98 record, 82 published aktif, 16 draft/nonaktif, 0 media_original, dan 0 judul yang cocok dengan ekspor kerajinan kayu Bali; tidak membuat artikel mirror."
+        "Audit MediaWeb terpisah setelah draft baru dibuat: public.media_articles berisi 98 record, 82 published aktif, 16 draft/nonaktif, 0 media_original, dan 0 judul yang cocok dengan ekspor kerajinan kayu Bali; tidak membuat artikel mirror.",
+        "Memastikan MediaWeb masih memakai noindex mirror dan tidak ada judul Bali woodcraft duplikat; workflow perbaikan sintaks sebelumnya 46348117410 telah berhasil, tidak ada perubahan backend atau pembayaran."
       ],
       "publication_count": 0,
       "new_articles_created": 1,
@@ -2836,22 +2837,24 @@
       "total": 98,
       "published_active": 82,
       "media_original": 0,
-      "qris_duplicate_found": false
+      "qris_duplicate_found": false,
+      "draft_or_inactive": 16,
+      "media_original_published": 0,
+      "bali_woodcraft_matches": 0
     },
     "repository": {
       "name": "mejaviskinc/bisabikinweb-media",
-      "head": "78ddf59c4c6a67518e5f1bb52917fa13a5455f2a",
+      "head": "81cc8551b2c51afc469eb0f178a3a6f5f764d49c",
       "demo_fixture_articles": 9
     },
     "latest_deploy": {
-      "run_id": 46340730508,
+      "run_id": 46348117410,
       "status": "completed",
-      "conclusion": "failure",
-      "failed_step": "Test V2 functionality without production data",
-      "error": "src/contributors-admin.js:31 — SyntaxError: Invalid or unexpected token"
+      "conclusion": "success",
+      "url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46348117410"
     },
-    "production_notes": "Produksi MediaWeb membaca public.media_articles secara terpisah. Artikel mirror tetap noindex,follow; 9 artikel demo adalah fixture dan bukan konten produksi.",
-    "scope_note": "Tidak mengubah src/contributors-admin.js karena modul tersebut mengelola profil kontributor, data rekening, dan pengaturan payout; perubahan di luar lingkup editorial dan dilarang menyentuh pembayaran.",
+    "production_notes": "Produksi MediaWeb membaca public.media_articles secara terpisah. Artikel mirror tetap noindex,follow; sembilan artikel demo adalah fixture dan bukan konten produksi.",
+    "scope_note": "Tidak mengubah kode kontributor, rekening, honor, payout, backend atau autentikasi pada putaran ini.",
     "checked_at": "2026-11-30T12:44:00+07:00",
     "table": "public.media_articles",
     "total": 98,
