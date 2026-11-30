@@ -11,9 +11,10 @@ STATE = "social/instagram/state.json"
 class SafeStop(Exception):
     pass
 
-DAILY_PUBLISH_LIMIT = 5
+# Owner-approved growth target: up to 25 total daily attempts, reserving two slots for news.
+DAILY_PUBLISH_LIMIT = 25
 DAILY_NEWS_LIMIT = 2
-DAILY_OTHER_LIMIT = 3
+DAILY_OTHER_LIMIT = 23
 NEWS_ID_PREFIX = "bbweb-news-"
 WIB = ZoneInfo("Asia/Jakarta")
 
