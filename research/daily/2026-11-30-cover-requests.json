@@ -28,9 +28,21 @@
       "title": "Ekspor Kerajinan Kayu Bali US$32,72 Juta: Peluang IKM",
       "category": "Furniture & Kayu",
       "articleType": "analisis",
-      "imageBrief": "Create an original photorealistic editorial cover for an analysis of Bali wood-based handicraft exports. Show a small Indonesian artisan team in a believable Gianyar-style woodcraft workshop carefully finishing a distinctive wooden home-decor object, with a few finished samples, measuring tools and neat timber offcuts nearby. Focus on skilled hands, product detail, design variation and small-business production rather than tourism clichés. Do not depict a named company, real identifiable person, government workshop, specific event, export shipment, certification mark, brand, logo, readable text, watermark or false documentary evidence. Natural daylight, realistic Indonesian workshop materials, professional documentary-style business photography, clean horizontal 16:9 composition with a clear focal subject."
+      "imageBrief": "Create an original photorealistic editorial cover for an analysis of Bali wood-based handicraft exports. Show a small Indonesian artisan team in a believable Gianyar-style woodcraft workshop carefully finishing a distinctive wooden home-decor object, with a few finished samples, measuring tools and neat timber offcuts nearby. Focus on skilled hands, product detail, design variation and small-business production rather than tourism clichés. Do not depict a named company, real identifiable person, government workshop, specific event, export shipment, certification mark, brand, logo, readable text, watermark or false documentary evidence. Natural daylight, realistic Indonesian workshop materials, professional documentary-style business photography, clean horizontal 16:9 composition with a clear focal subject.",
+      "status": "fulfilled",
+      "completed_at": "2026-11-30T16:58:57+07:00",
+      "cms_status": "published",
+      "asset_path": "public-assets/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+      "asset_url": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
+      "asset_dimensions": "640x360",
+      "asset_bytes": 52568,
+      "asset_format": "WEBP",
+      "cover_commit": "c510fbdb446a68788c19b306dbb8bf01ce4b088b",
+      "cover_workflow_run_id": 46372674341,
+      "deployment_workflow_run_id": 46373295263,
+      "note": "Workflow decoded supplied multipart WebP, normalized to 16:9 and preserved EXIF. The image-generation API step was skipped; CMS records the claimed origin, but this workflow did not independently verify generation provenance."
     }
   ],
-  "updated_at": "2026-11-30T12:28:30+07:00",
-  "revision": 3
+  "updated_at": "2026-11-30T16:58:57+07:00",
+  "revision": 4
 }
