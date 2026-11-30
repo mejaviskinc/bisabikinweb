@@ -52,9 +52,14 @@ jobs:
           IG_GROWTH_REPORT_KEY: ${{ secrets.IG_GROWTH_REPORT_KEY }}
         run: |
           set -eu
-          if [ -z "$IG_GROWTH_REPORT_KEY" ]; then
-            echo 'Private Insights skipped: encrypted report key not configured.'
-            exit 0
+          missing=''
+          [ -n "$IG_ACCESS_TOKEN" ] || missing="$missing IG_ACCESS_TOKEN"
+          [ -n "$IG_USER_ID" ] || missing="$missing IG_USER_ID"
+          [ -n "$IG_GROWTH_REPORT_KEY" ] || missing="$missing IG_GROWTH_REPORT_KEY"
+          if [ -n "$missing" ]; then
+            echo "::error::Private Insights blocked; configure these GitHub Actions secrets:$missing"
+            echo "Private Insights: BLOCKED. Missing required secrets:$missing" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
           fi
           if [ "${#IG_GROWTH_REPORT_KEY}" -lt 32 ]; then
             echo 'Private Insights skipped: key must be at least 32 characters.'
@@ -62,7 +67,7 @@ jobs:
           fi
           work="$(mktemp -d)"
           trap 'rm -rf "$work"' EXIT
-          python3 scripts/instagram_growth.py --live --limit 20 --output "$work/report.json"
+          python3 scripts/instagram_growth.py --live --limit 50 --output "$work/report.json"
           openssl enc -aes-256-cbc -salt -pbkdf2 -iter 600000 -in "$work/report.json" -out "$RUNNER_TEMP/instagram-growth-report.enc" -pass env:IG_GROWTH_REPORT_KEY
           echo 'Private Insights encrypted; no metrics in public logs.'
       - name: Retain encrypted report only
