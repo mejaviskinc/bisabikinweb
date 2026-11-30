@@ -41,8 +41,18 @@ def audit(entries, now):
     groups30 = collections.Counter()
     today = []
     unknown = 0
+    published_records = 0
+    with_media_id = 0
+    media_ids = []
+    timestamp_sources = collections.Counter()
     for key, rec in entries.items():
         if rec.get("status") != "published": continue
+        published_records += 1
+        media_id = str(rec.get("instagram_media_id", "")).strip()
+        if re.fullmatch(r"[0-9]{8,30}", media_id):
+            with_media_id += 1
+            media_ids.append(media_id)
+        timestamp_sources["published_at" if rec.get("published_at") else "claimed_at" if rec.get("claimed_at") else "missing"] += 1
         when = stamp(rec)
         if when is None:
             unknown += 1
@@ -71,6 +81,11 @@ def audit(entries, now):
         "active_days_last_30":sum(1 for value in days30.values() if value>0),
         "today":len(today),
         "unknown_timestamp":unknown,
+        "github_published_records":published_records,
+        "records_with_meta_media_id":with_media_id,
+        "unique_meta_media_ids":len(set(media_ids)),
+        "duplicate_meta_media_ids":len(media_ids)-len(set(media_ids)),
+        "timestamp_basis_counts":dict(timestamp_sources),
         "target_daily":5,
         "remaining_target":max(0,5-len(today)),
         "recommendation":"Daily cap reached; further shared-publisher posts are blocked today" if len(today)>=5 else "Review approved content for remaining slots",
