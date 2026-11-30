@@ -41,6 +41,7 @@ export const editorialCoverMap = {
   "checklist-pengemasan-furniture-sebelum-pengiriman": "https://bisabikinweb.site/editorial-covers/checklist-pengemasan-furniture-sebelum-pengiriman.webp?v=fc9d5704",
   "menghitung-biaya-penawaran-ekspor-per-unit": "https://bisabikinweb.site/editorial-covers/menghitung-biaya-penawaran-ekspor-per-unit.webp",  "audit-halaman-layanan-seo-lokal": "https://bisabikinweb.site/editorial-covers/audit-halaman-layanan-seo-lokal.webp?v=04456eaa",
 
+  "hpe-desember-2026-cpo-kakao-getah-pinus-kayu": "https://bisabikinweb.site/editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
