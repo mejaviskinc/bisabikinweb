@@ -1,6 +1,8 @@
 // Editorial cover registry. Last QA checkpoint: 2026-11-30 08:06 WIB; furniture packaging cover verified as 16:9 WebP, CMS rights metadata checked.
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
+  // 30 November 2026: original AI illustration; 640x360 WebP, EXIF provenance verified.
+  "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
 // 2026-11-30: AKUR export explainer and secure website handover covers are committed in public-assets/editorial-covers.
   "akur-ekspor-syarat-plafon-cara-daftar": "https://bisabikinweb.site/editorial-covers/akur-ekspor-syarat-plafon-cara-daftar.webp",
   "prosedur-serah-terima-akses-website": "https://bisabikinweb.site/editorial-covers/prosedur-serah-terima-akses-website.webp",
