@@ -130,4 +130,8 @@ export const editorialSeoMap = {
     title: "Ekspor Kerajinan Kayu Bali US$32,72 Juta | IKM",
     description: "Ekspor kerajinan kayu Bali mencapai US$32,72 juta pada 2025. Simak strategi diversifikasi, HPP, harga, mutu, dan kesiapan IKM menghadapi buyer."
   },
+  "hpe-desember-2026-cpo-kakao-getah-pinus-kayu": {
+    title: "HPE Ekspor Desember 2026: CPO, Kakao & Getah Pinus",
+    description: "Kemendag menetapkan acuan ekspor Desember 2026: HR CPO dan kakao turun, HPE getah pinus naik, sementara produk kayu bervariasi."
+  },
 };
