@@ -2,6 +2,7 @@
 import FooterPaymentMethods from '../components/FooterPaymentMethods';
 import AnnouncementTicker from '../components/AnnouncementTicker';
 import {sitelinkTargets} from '../lib/sitelinks.mjs';
+import {splitEditorialLinks} from '../lib/editorial-links.mjs';
 import {serviceSeoById} from '../lib/service-seo.mjs';
 import {restoreCart,restoreWishlist} from '../lib/security.mjs';
 import { PortfolioVisual } from '../components/Visuals';
@@ -119,7 +120,7 @@ function PricingExtras(){
  </>;
 }
 function PortfolioGrid({items,filters=false}:{items:any[],filters?:boolean}){const [filter,setFilter]=useState('All');const list=['All','Company Profile','E-commerce','Landing Page','Web App','Experimental'];return <>{filters&&<div className="filters">{list.map(x=><button key={x} className={filter===x?'active':''} onClick={()=>setFilter(x)}>{x}</button>)}</div>}<div className="portfolio-grid" data-dynamic-translate="public">{items.filter(x=>filter==='All'||x.category===filter).map((p:any)=><a className="project-card" key={p.id} href={p.live||'/portfolio/'+p.id} target={p.live?'_blank':undefined} rel={p.live?'noopener noreferrer':undefined}><PortfolioVisual project={p}/><div className="project-caption"><div><small>{p.tag}</small><h2>{p.name}</h2></div><div>{p.year&&p.year!=='—'&&<span>{p.year}</span>}<span className="circle-link"><ArrowUpRight size={20}/></span></div></div></a>)}</div>{!items.some(x=>filter==='All'||x.category===filter)&&<div className="empty"><Layers/><h2>Belum ada project yang dipublikasikan di kategori ini.</h2><button className="btn" onClick={()=>setFilter('All')}>Lihat semua project</button></div>}</>}
-function EditorialText({text}:{text:string}){return <>{String(text).split(/(https:\/\/[^\s<>]+)/g).map((part,i)=>{if(!part.startsWith('https://'))return part;try{const clean=part.replace(/[.,;!?]+$/,'');const suffix=part.slice(clean.length);const url=new URL(clean);if(url.protocol!=='https:'||url.username||url.password)return part;return <span key={i}><a href={url.href} target="_blank" rel="noopener noreferrer" style={{textDecoration:'underline',overflowWrap:'anywhere'}}>{clean}</a>{suffix}</span>}catch{return part}})}</>}
+function EditorialText({text}:{text:string}){return <>{splitEditorialLinks(text).map((part:any,i:number)=>part.type==='link'?<a key={i} href={part.href} target={part.external?'_blank':undefined} rel={part.external?'noopener noreferrer':undefined} style={{textDecoration:'underline',overflowWrap:'anywhere'}}>{part.label}</a>:<span key={i}>{part.value}</span>)}</>}
 function articleImage(a:any){const image=String(a.image||a.cover_image_url||'');try{const url=new URL(image);return url.protocol==='https:'&&!url.username&&!url.password?url.href:''}catch{return ''}}
 function articleImageSource(a:any){const source=String(a?.image_source_url||'').trim();try{const url=new URL(source);return url.protocol==='https:'&&!url.username&&!url.password?url.href:''}catch{return ''}}
 function instagramPostUrl(a:any){const candidate=String(a?.instagram_post_url||'').trim();return /^https:\/\/www\.instagram\.com\/p\/[A-Za-z0-9_-]{5,20}\/$/.test(candidate)?candidate:''}
