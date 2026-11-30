@@ -632,9 +632,28 @@
     "furniture_draft_mirror_records": 1
   },
   "search_console": {
-    "status": "not_connected",
-    "checked_at": "2026-11-30T08:07:31+07:00",
-    "result": "OpenSEO inspect_urls returned not_connected. HTTP/indexability verification is from OpenSEO crawler, not Google Search Console."
+    "connected": true,
+    "site_url": "sc-domain:bisabikinweb.site",
+    "property_permission": "siteOwner",
+    "property_selected_for_project": true,
+    "inspected_at": "2026-11-30T08:14:31+07:00",
+    "homepage": {
+      "verdict": "PASS",
+      "coverage_state": "Dikirim dan diindeks",
+      "last_crawl": "2026-11-27T17:24:43Z",
+      "robots": "ALLOWED",
+      "page_fetch": "SUCCESSFUL",
+      "canonical": "https://bisabikinweb.site/",
+      "sitemap": "https://bisabikinweb.site/sitemap.xml"
+    },
+    "recent_articles": {
+      "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/": "URL tidak dikenali oleh Google"
+    },
+    "indexing_claim": "Do not claim these four article URLs are indexed; GSC has not recognized them yet.",
+    "connect_source": "Existing verified Search Console account and siteOwner property selected through OpenSEO."
   },
   "fresh_official_source_checks": [
     {
@@ -829,7 +848,11 @@
         "Artifact Pages memuat halaman furniture, canonical self, BlogPosting, robots index,follow, satu H1, sepuluh H2, empat H3, dan cover WebP. Sitemap berisi 295 URL dan artikel furniture tercantum.",
         "OpenSEO audit d2b1ac45-7a8e-4453-8ab6-d13229e50f72 memverifikasi artikel HTTP 200, indexable, inSitemap, 22 gambar, nol alt hilang, 46 internal links dan respons 16 ms; crawl dibatasi 10 halaman dengan 147 URL belum diperiksa.",
         "Search Console belum terhubung; hasil crawler bukan bukti status indeks Google. MediaWeb dicek terpisah dan tidak memiliki duplikasi published untuk artikel furniture.",
-        "Tidak membuat artikel baru tambahan, tidak menerapkan slot karena scheduler per-post belum terbukti, dan tidak mengubah backend, login atau pembayaran."
+        "Tidak membuat artikel baru tambahan, tidak menerapkan slot karena scheduler per-post belum terbukti, dan tidak mengubah backend, login atau pembayaran.",
+        "Menghubungkan properti Search Console terverifikasi sc-domain:bisabikinweb.site ke proyek OpenSEO; tidak menggunakan akun atau properti lain.",
+        "Memeriksa lima URL di GSC: homepage PASS dan sudah diindeks, sedangkan empat artikel baru masih berstatus URL tidak dikenali Google; tidak mengklaim artikel tersebut sudah terindeks.",
+        "Mengambil baseline GSC 31 Oktober–27 November (waktu Pacific): homepage 41 klik/143 impresi/posisi 2,8; query terlihat 'jasa maintenance website' memperoleh 18 impresi pada posisi rata-rata 30,4.",
+        "Mengirim empat URL yang baru diterbitkan/diubah melalui IndexNow; key file ditemukan di public-assets dan terverifikasi di Pages artifact. IndexNow tidak digunakan Google."
       ],
       "publication_count": 1,
       "new_articles_created": 0,
@@ -969,6 +992,15 @@
         "OpenSEO live verification",
         "MediaWeb mirror statuses"
       ]
+    },
+    {
+      "at": "2026-11-30T08:14:31+07:00",
+      "action": "connect_verified_GSC_property_inspect_recent_articles_and_submit_IndexNow",
+      "idempotency_key": "bisabikinweb-editorial-2026-11-30-run-05-gsc",
+      "site_url": "sc-domain:bisabikinweb.site",
+      "inspected_article_urls": 4,
+      "indexnow_urls": 4,
+      "indexnow_key_file_verified": true
     }
   ],
   "public_url_verification": {
@@ -1001,7 +1033,13 @@
     "warnings": [
       "Audit dibatasi 10 halaman; 147 URL lain tidak diperiksa.",
       "Google Search Console belum terhubung sehingga status indeks Google belum dapat diperiksa."
-    ]
+    ],
+    "google_index_status": {
+      "property": "sc-domain:bisabikinweb.site",
+      "homepage": "PASS / Dikirim dan diindeks",
+      "four_recent_articles": "URL tidak dikenali oleh Google",
+      "indexnow_submission": "submitted to IndexNow endpoints; does not affect Google indexing"
+    }
   },
   "cover_request_file": "research/daily/2026-11-30-cover-requests.json",
   "cover_request_commit_sha": "c8d0ee833fdbc0b07e02e9312c2ef09533ec8878",
@@ -1208,7 +1246,7 @@
     {
       "key": "2026-11-30T08:07:31+07:00-editorial-run-05",
       "checked_at": "2026-11-30T08:07:31+07:00",
-      "status": "existing_furniture_packaging_draft_published_after_QA; cover_workflow_fixed_but_regeneration_blocked_missing_secret; Pages_deploy_success; OpenSEO_HTTP200_indexable_in_sitemap; GSC_not_connected"
+      "status": "existing_furniture_packaging_draft_published_after_QA; Pages_deploy_success; OpenSEO_HTTP200_indexable_in_sitemap; GSC_connected_homepage_indexed_four_articles_not_yet_recognized; IndexNow_submitted_4_urls; cover_regeneration_blocked_missing_secret"
     }
   ],
   "live_verification": {
@@ -1311,6 +1349,48 @@
         "coverBytes": 17558,
         "cmsAltCaptionCreditLicenseVerified": true,
         "exifMetadataPresent": false
+      },
+      "gsc": {
+        "connected": true,
+        "site_url": "sc-domain:bisabikinweb.site",
+        "property_permission": "siteOwner",
+        "property_selected_for_project": true,
+        "inspected_at": "2026-11-30T08:14:31+07:00",
+        "homepage": {
+          "verdict": "PASS",
+          "coverage_state": "Dikirim dan diindeks",
+          "last_crawl": "2026-11-27T17:24:43Z",
+          "robots": "ALLOWED",
+          "page_fetch": "SUCCESSFUL",
+          "canonical": "https://bisabikinweb.site/",
+          "sitemap": "https://bisabikinweb.site/sitemap.xml"
+        },
+        "recent_articles": {
+          "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/": "URL tidak dikenali oleh Google"
+        },
+        "indexing_claim": "Do not claim these four article URLs are indexed; GSC has not recognized them yet.",
+        "connect_source": "Existing verified Search Console account and siteOwner property selected through OpenSEO."
+      },
+      "indexnow": {
+        "submitted_at": "2026-11-30T08:14:31+07:00",
+        "status": "submitted",
+        "host": "bisabikinweb.site",
+        "urls": [
+          "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+          "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+          "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+          "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/"
+        ],
+        "url_count": 4,
+        "key_file": "public-assets/5e5a5851665444579e8dc044ed87ecec.txt",
+        "key_file_present": true,
+        "key_file_in_build_artifact": true,
+        "key_file_content_verified": true,
+        "google_uses_indexnow": false,
+        "note": "IndexNow memberi tahu Bing, Yandex dan mesin pencari yang mendukung; bukan mekanisme indexing Google."
       }
     },
     "auditIds": [
@@ -1902,7 +1982,100 @@
         "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
         "Hubungkan Google Search Console sebelum mengklaim status indeks Google.",
         "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
-      ]
+      ],
+      "search_console": {
+        "connected": true,
+        "site_url": "sc-domain:bisabikinweb.site",
+        "property_permission": "siteOwner",
+        "property_selected_for_project": true,
+        "inspected_at": "2026-11-30T08:14:31+07:00",
+        "homepage": {
+          "verdict": "PASS",
+          "coverage_state": "Dikirim dan diindeks",
+          "last_crawl": "2026-11-27T17:24:43Z",
+          "robots": "ALLOWED",
+          "page_fetch": "SUCCESSFUL",
+          "canonical": "https://bisabikinweb.site/",
+          "sitemap": "https://bisabikinweb.site/sitemap.xml"
+        },
+        "recent_articles": {
+          "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/": "URL tidak dikenali oleh Google",
+          "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/": "URL tidak dikenali oleh Google"
+        },
+        "indexing_claim": "Do not claim these four article URLs are indexed; GSC has not recognized them yet.",
+        "connect_source": "Existing verified Search Console account and siteOwner property selected through OpenSEO."
+      },
+      "search_performance": {
+        "checked_at": "2026-11-30T08:14:31+07:00",
+        "date_range_start": "2026-10-31",
+        "date_range_end": "2026-11-27",
+        "timezone_note": "Google Search Console reports these date boundaries in Pacific Time.",
+        "page_rows": [
+          {
+            "url": "https://bisabikinweb.site/",
+            "clicks": 41,
+            "impressions": 143,
+            "ctr": 0.2867,
+            "average_position": 2.8
+          },
+          {
+            "url": "https://bisabikinweb.site/en/",
+            "clicks": 3,
+            "impressions": 17,
+            "ctr": 0.1765,
+            "average_position": 2.9
+          },
+          {
+            "url": "https://bisabikinweb.site/tentang/",
+            "clicks": 3,
+            "impressions": 67,
+            "ctr": 0.0448,
+            "average_position": 3.7
+          },
+          {
+            "url": "https://bisabikinweb.site/wilayah/jakarta/",
+            "clicks": 3,
+            "impressions": 23,
+            "ctr": 0.1304,
+            "average_position": 5.4
+          },
+          {
+            "url": "https://bisabikinweb.site/shipping/",
+            "clicks": 2,
+            "impressions": 21,
+            "ctr": 0.0952,
+            "average_position": 11.3
+          }
+        ],
+        "visible_query_rows": 14,
+        "top_visible_opportunity": {
+          "query": "jasa maintenance website",
+          "impressions": 18,
+          "clicks": 0,
+          "average_position": 30.4
+        },
+        "caveat": "Visible query rows do not represent every search; anonymized or low-volume queries may be omitted."
+      },
+      "indexnow": {
+        "submitted_at": "2026-11-30T08:14:31+07:00",
+        "status": "submitted",
+        "host": "bisabikinweb.site",
+        "urls": [
+          "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+          "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+          "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+          "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/"
+        ],
+        "url_count": 4,
+        "key_file": "public-assets/5e5a5851665444579e8dc044ed87ecec.txt",
+        "key_file_present": true,
+        "key_file_in_build_artifact": true,
+        "key_file_content_verified": true,
+        "google_uses_indexnow": false,
+        "note": "IndexNow memberi tahu Bing, Yandex dan mesin pencari yang mendukung; bukan mekanisme indexing Google."
+      }
     }
   ],
   "daily_new_content_limit": 5,
@@ -1926,11 +2099,105 @@
     "furniture_draft_mirror_records": 1
   },
   "next_checks": [
-    "Regenerasi cover 16:9 resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
+    "Pantau ulang empat URL di Search Console setelah Google menemukan atau merayapi URL; jangan menyatakan terindeks sebelum verdict PASS.",
+    "Prioritaskan halaman jasa maintenance website: GSC menunjukkan 18 impresi dan posisi rata-rata 30,4 pada rentang data 31 Oktober–27 November (waktu Pacific).",
+    "Regenerasi cover furniture ke resolusi lebih tinggi setelah repository secret OPENAI_API_KEY dikonfigurasi; request overwrite per-artikel sudah siap.",
     "Pertahankan draft berita KUR dan produksi perikanan sampai foto jurnalistik dengan izin penggunaan dapat diverifikasi.",
-    "Hubungkan Google Search Console sebelum mengklaim status indeks Google.",
     "Tinjau 186 artikel yang masih ditahan editorial quality gate; jangan melewati gerbang kualitas."
   ],
   "archive_readback_at": "2026-11-30T08:14:31+07:00",
-  "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa"
+  "archive_commit_before_readback": "5b9713699b0f42afd71b46056a13fcd27a0d30fa",
+  "gsc_inspections": {
+    "connected": true,
+    "site_url": "sc-domain:bisabikinweb.site",
+    "property_permission": "siteOwner",
+    "property_selected_for_project": true,
+    "inspected_at": "2026-11-30T08:14:31+07:00",
+    "homepage": {
+      "verdict": "PASS",
+      "coverage_state": "Dikirim dan diindeks",
+      "last_crawl": "2026-11-27T17:24:43Z",
+      "robots": "ALLOWED",
+      "page_fetch": "SUCCESSFUL",
+      "canonical": "https://bisabikinweb.site/",
+      "sitemap": "https://bisabikinweb.site/sitemap.xml"
+    },
+    "recent_articles": {
+      "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/": "URL tidak dikenali oleh Google",
+      "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/": "URL tidak dikenali oleh Google"
+    },
+    "indexing_claim": "Do not claim these four article URLs are indexed; GSC has not recognized them yet.",
+    "connect_source": "Existing verified Search Console account and siteOwner property selected through OpenSEO."
+  },
+  "search_performance_snapshot": {
+    "checked_at": "2026-11-30T08:14:31+07:00",
+    "date_range_start": "2026-10-31",
+    "date_range_end": "2026-11-27",
+    "timezone_note": "Google Search Console reports these date boundaries in Pacific Time.",
+    "page_rows": [
+      {
+        "url": "https://bisabikinweb.site/",
+        "clicks": 41,
+        "impressions": 143,
+        "ctr": 0.2867,
+        "average_position": 2.8
+      },
+      {
+        "url": "https://bisabikinweb.site/en/",
+        "clicks": 3,
+        "impressions": 17,
+        "ctr": 0.1765,
+        "average_position": 2.9
+      },
+      {
+        "url": "https://bisabikinweb.site/tentang/",
+        "clicks": 3,
+        "impressions": 67,
+        "ctr": 0.0448,
+        "average_position": 3.7
+      },
+      {
+        "url": "https://bisabikinweb.site/wilayah/jakarta/",
+        "clicks": 3,
+        "impressions": 23,
+        "ctr": 0.1304,
+        "average_position": 5.4
+      },
+      {
+        "url": "https://bisabikinweb.site/shipping/",
+        "clicks": 2,
+        "impressions": 21,
+        "ctr": 0.0952,
+        "average_position": 11.3
+      }
+    ],
+    "visible_query_rows": 14,
+    "top_visible_opportunity": {
+      "query": "jasa maintenance website",
+      "impressions": 18,
+      "clicks": 0,
+      "average_position": 30.4
+    },
+    "caveat": "Visible query rows do not represent every search; anonymized or low-volume queries may be omitted."
+  },
+  "indexnow_submission": {
+    "submitted_at": "2026-11-30T08:14:31+07:00",
+    "status": "submitted",
+    "host": "bisabikinweb.site",
+    "urls": [
+      "https://bisabikinweb.site/artikel/checklist-pengemasan-furniture-sebelum-pengiriman/",
+      "https://bisabikinweb.site/artikel/akur-ekspor-syarat-plafon-cara-daftar/",
+      "https://bisabikinweb.site/artikel/ekspor-manufaktur-indonesia-peluang-rantai-pasok-ikm/",
+      "https://bisabikinweb.site/artikel/prosedur-serah-terima-akses-website/"
+    ],
+    "url_count": 4,
+    "key_file": "public-assets/5e5a5851665444579e8dc044ed87ecec.txt",
+    "key_file_present": true,
+    "key_file_in_build_artifact": true,
+    "key_file_content_verified": true,
+    "google_uses_indexnow": false,
+    "note": "IndexNow memberi tahu Bing, Yandex dan mesin pencari yang mendukung; bukan mekanisme indexing Google."
+  }
 }
