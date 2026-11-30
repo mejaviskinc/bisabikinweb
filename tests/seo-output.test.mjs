@@ -34,6 +34,11 @@ for(const target of searchIntentTargets){
 assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebutuhan bisnismu\.<\/h2>/);
 const serviceMarkup=await getHtml('jasa');
 assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
+assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'Service hub snippet should expose a concrete starting price.');
+const maintenanceMarkup=await getHtml('jasa/maintenance');
+assert.match(maintenanceMarkup,/Apa saja yang termasuk dalam maintenance website\?/,'Maintenance page should answer scope questions.');
+assert.match(maintenanceMarkup,/Redesign, migrasi, penambahan fitur/,'Maintenance page should explain what is outside routine scope.');
+assert.match(maintenanceMarkup,/Backup baru dapat diandalkan setelah proses restore diuji/,'Maintenance page should explain backup recovery limits.');
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
 const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
 assert.match(companyMarkup,/<title>Profil PT Ghazali Digital Indonesia/);
