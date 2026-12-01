@@ -87,6 +87,8 @@ def main():
         print("DIAG_FB_SCOPES: " + json.dumps(relevant, sort_keys=True))
         if relevant.get("instagram_content_publish") != "granted":
             print("DIAG_ACTION: Facebook Login requires granted instagram_content_publish")
+        if relevant.get("instagram_manage_insights") != "granted":
+            print("DIAG_ACTION: instagram_manage_insights is not granted; request this permission and refresh IG_ACCESS_TOKEN before collecting private Insights")
     else:
         print("DIAG_FB_SCOPES: " + grant_status + "; cannot confirm publish permission")
 
