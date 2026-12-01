@@ -259,7 +259,7 @@
         "editorial_label": "Analisis SEO",
         "image_status": "repository_asset_prepared_predeploy_qa",
         "image_repository_path": "public-assets/editorial-covers/google-search-console-ai-search-insights-2026.webp",
-        "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51",
+        "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620",
         "media_duplicate_count": 0,
         "main_duplicate_count": 0,
         "content_status": "drafted",
@@ -280,7 +280,7 @@
           "status": "published"
         }
       ],
-      "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51"
+      "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620"
     }
   ],
   "research_run": {
@@ -453,6 +453,6 @@
     "action": "draft_prepared",
     "at": "2026-12-02T02:02:11+07:00",
     "word_count": 1450,
-    "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51"
+    "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620"
   }
 }
