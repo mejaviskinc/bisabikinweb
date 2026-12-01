@@ -140,6 +140,7 @@ class GrowthTests(unittest.TestCase):
         result=collect({"news-one":rec,"news-two":rec},dt.datetime(2026,11,27,18,tzinfo=TZ),Fake(),20)
         self.assertEqual(result["sampled"],1)
         self.assertEqual(result["views_available"],1)
-        self.assertIsNone(result["account_views"])
+        self.assertTrue(result["account_views_available"])
+        self.assertEqual(result["account_windows"]["last_7"]["metrics"]["views"],1)
 
 if __name__=="__main__": unittest.main()
