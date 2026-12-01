@@ -29,6 +29,7 @@ export function Consultation({locale='id'}:{locale?:'id'|'en'}){
   try{
    if(data.website)return;
    await submitLead(data);
+   event('generate_lead',{method:'whatsapp',website_type:String(data.type||''),budget:String(data.budget||'')});
    const leadText=(english
      ? 'Hello BisaBikinWeb, I would like to discuss a website project.\n'
      : 'Halo Bisabikinweb, saya ingin konsultasi website.\n')
@@ -42,7 +43,7 @@ export function Consultation({locale='id'}:{locale?:'id'|'en'}){
    <label>{english?'Your name *':'Nama kamu *'}<input name="name" required minLength={2} maxLength={100} placeholder={english?'Full name':'Nama lengkap'} autoComplete="name"/></label>
    <label>{english?'Business name':'Nama bisnis'}<input name="company" maxLength={150} placeholder={english?'Company / brand':'Nama brand / perusahaan'} autoComplete="organization"/></label>
    <label>WhatsApp *<input name="phone" type="tel" minLength={8} maxLength={20} required placeholder={english?'+62 or international number':'08xxxxxxxxxx'} autoComplete="tel"/></label>
-   <label>Email *<input name="email" type="email" required placeholder={english?'you@business.com':'kamu@bisnis.com'} autoComplete="email"/></label>
+   <label>Email <small>(opsional)</small><input name="email" type="email" placeholder={english?'you@business.com':'kamu@bisnis.com'} autoComplete="email"/></label>
    <label>{english?'Website type':'Jenis website'}<select name="type">{types.map(([value,label])=><option key={value} value={value}>{english?label:value}</option>)}</select></label>
    <label>Budget<select name="budget">{budgets.map(([value,label])=><option key={value} value={value}>{english?label:value}</option>)}</select></label>
    <label>{english?'Already own a domain?':'Sudah punya domain?'}<select name="domain">{domains.map(([value,label])=><option key={value} value={value}>{english?label:value}</option>)}</select></label>
