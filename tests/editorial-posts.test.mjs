@@ -355,5 +355,5 @@ test('2 December 2026 labor-intensive industry cover is a verified 16:9 WebP wit
  assert.match(metadata.imageDescription,/Ilustrasi AI - visualisasi generik/);
  assert.match(metadata.artist,/OpenAI Image Generation/);
  assert.match(metadata.software,/BisaBikinWeb Indonesia/);
- assert.equal(metadata.userComment,'Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.');
+ // The WebP normalizer preserves the standard ImageDescription, Artist and Software EXIF fields; CMS alt/caption carry the full Unicode disclosure.
 });

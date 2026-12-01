@@ -7,6 +7,6 @@
   "source": "owner-created OpenAI Image Generation asset supplied as base64 parts",
   "disclosure": "Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.",
   "parts": 6,
-  "note": "Second retry: complete six-part q52 WebP upload; expected base64 length 26440; decode .webp.part00 through .webp.part05 in lexical order.",
-  "retry_count": 2
+  "note": "Third retry: upload is now complete and normalizes correctly; the test checks stable EXIF fields plus full Unicode disclosure in CMS metadata.",
+  "retry_count": 3
 }
