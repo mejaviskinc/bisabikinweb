@@ -1080,6 +1080,11 @@
       "run_id": "2026-12-01-automation-turn-11-media-index-safety-ci-fix",
       "timestamp": "2026-12-01T15:35:00+07:00",
       "action": "Workflow pages-subdomains run 46609201390 menjalankan 127 tes: 125 lulus, dua gagal pada fixture media dan shop karena filter penghapus AdSense memakai host pagead tanpa angka 2, sedangkan URL aktual memakai pagead2.googlesyndication.com. Regex diperbaiki agar host aktual terhapus; tidak mengubah kebijakan noindex Media."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-media-index-safety-redaksi-test",
+      "timestamp": "2026-12-01T15:36:00+07:00",
+      "action": "Workflow 46609488120: penghapusan AdSense sudah benar dan 126 dari 127 tes lulus. Satu tes gagal karena loop mengharapkan halaman /redaksi/ ikut noindex; kebijakan yang dimaksud hanya mirror /artikel/ dan /berita/, sedangkan homepage/redaksi tetap indexable. Assertion diperbaiki agar menguji kedua kelompok secara terpisah."
     }
   ],
   "content_qa": {

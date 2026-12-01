@@ -40,10 +40,13 @@ for (const kind of ['media','shop']) {
       for(const route of (kind==='media'?['artikel','berita','redaksi']:['merch','cart','checkout','track-order','account'])){
         const preview=await readFile(join(out,route,'index.html'),'utf8');
         assert.doesNotMatch(preview,/google-adsense-account|adsbygoogle\.js/);
-        if(kind==='media'){
+        if(kind==='media'&&['artikel','berita'].includes(route)){
           assert.match(preview,/name="robots" content="noindex,follow"/);
           assert.match(preview,/name="googlebot" content="noindex,follow"/);
-          assert.doesNotMatch(preview,/<link\b[^>]*\brel=["']canonical["']/i);
+          assert.doesNotMatch(preview,/<link\\b[^>]*\\brel=["']canonical["']/i);
+        }else if(kind==='media'){
+          assert.match(preview,/name="robots" content="index,follow/);
+          assert.match(preview,/rel="canonical"[^>]*media\\.bisabikinweb\\.site/i);
         }else assert.match(preview,/noindex,nofollow/);
       }
       if(kind==='media'){
