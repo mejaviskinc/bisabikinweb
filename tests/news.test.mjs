@@ -130,3 +130,14 @@ test('archive or stock context images do not qualify as news photojournalism',()
  const stock=assessEditorialIndexReadiness({...licensedNews,image_caption:'Foto ilustrasi stok untuk konteks umum.'},Date.parse('2026-11-20T00:00:00Z'));
  assert.equal(stock.visualReady,false);
 });
+
+
+test("I-CA CEPA analysis cover is copied from the committed 16:9 WebP asset, not stale base64 parts",async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const build=await readFile('build-pages.mjs','utf8');
+ const cover=await readFile('public-assets/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp');
+ assert.match(build,/readFile\\('public-assets\\/editorial-covers\\/ica-cepa-berlaku-eksportir-indonesia-kanada-2026\\.webp'\\)/);
+ assert.doesNotMatch(build,/ica-cepa-cover-\\d+\\.b64/);
+ assert.equal(cover.subarray(0,4).toString(),'RIFF');
+ assert.equal(cover.subarray(8,12).toString(),'WEBP');
+});
