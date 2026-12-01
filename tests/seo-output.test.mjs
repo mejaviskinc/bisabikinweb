@@ -53,7 +53,7 @@ assert.match(maintenanceMarkup,/299\.000/,'Maintenance page should show the curr
 assert.match(maintenanceMarkup,/699\.000/,'Maintenance page should show the current Business Care price.');
 assert.match(maintenanceMarkup,/maksimal 1 jam\/bulan/,'Website Care support limit should be explicit.');
 assert.match(maintenanceMarkup,/maksimal 3 jam\/bulan/,'Business Care content-update limit should be explicit.');
-assert.ok(maintenanceMarkup.includes('href="/artikel/checklist-maintenance-website-bisnis-bulanan/"'),'Maintenance page should link to the existing monthly checklist article.');
+assert.ok(maintenanceMarkup.includes('href="/artikel/checklist-memilih-jasa-pembuatan-website/"'),'Maintenance page should link to the published, indexable website-vendor guide.');
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
 const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
 assert.match(companyMarkup,/<title>Profil PT Ghazali Digital Indonesia/);
