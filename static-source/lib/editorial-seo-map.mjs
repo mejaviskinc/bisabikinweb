@@ -149,4 +149,8 @@ export const editorialSeoMap = {
     title: "BI–Kemendag Perbarui MoU UMKM hingga 2031",
     description: "BI dan Kemendag memperbarui kerja sama lima tahun hingga November 2031. Simak cakupan MoU, data ekspor UMKM, akses pembiayaan, dan langkah eksportir."
   },
+  "banda-aceh-kota-parfum-nilam-ekspor-2026": {
+    title: "Banda Aceh Kota Parfum: Peluang Ekspor Nilam",
+    description: "Banda Aceh menyiapkan peta jalan Kota Parfum 2026–2030. Simak ekspor nilam Aceh, peran SRG, mutu minyak, dan kesiapan pasar Prancis."
+  },
 };
