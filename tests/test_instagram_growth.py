@@ -130,6 +130,7 @@ class GrowthTests(unittest.TestCase):
 
     def test_read_only_sample_dedup(self):
         class Fake:
+            uid="123456789012"
             def verify(self): pass
             def get(self,path,**params):
                 self_path=path
