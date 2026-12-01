@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "purpose": "Generate or register a unique non-news cover for a labor-intensive industry analysis. The supplied sibling WebP parts should be decoded first; if the asset exists, skip generation.",
+  "articles": [
+    {
+      "id": "strategi-bi-pemerintah-industri-padat-karya-umkm-2026",
+      "title": "5 Strategi BI dan Pemerintah untuk Industri Padat Karya: Checklist UMKM",
+      "category": "Analisis Bisnis",
+      "articleType": "analisis bisnis",
+      "imageBrief": "A realistic Indonesian garment and footwear manufacturing line with workers seen from behind or at a distance, industrial sewing machines, neatly stacked dark-blue fabric and finished shoes, bright natural factory light, authentic medium-sized production facility, documentary-style editorial photography but clearly a generic illustration, no identifiable company, no real government event, no readable text, no logos or watermarks."
+    }
+  ]
+}
