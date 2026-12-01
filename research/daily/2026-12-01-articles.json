@@ -1537,7 +1537,13 @@
       "cover_url_accessible": false,
       "status": "unverified_due_to_dns_and_egress_limits"
     },
-    "no_sensitive_changes": true
+    "no_sensitive_changes": true,
+    "duplicate_check": {
+      "checked": true,
+      "media_matches": 0,
+      "static_matches": 0,
+      "duplicate_found": false
+    }
   },
   "news_index_visual_gate": {
     "checked_at": "2026-12-01T11:34:25+07:00",
@@ -1557,5 +1563,20 @@
       "editorial_checked_at"
     ],
     "ai_news_illustration_allowed": false
+  },
+  "final_duplicate_audit": {
+    "checked_at": "2026-12-01T11:34:25+07:00",
+    "ids": [
+      "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+      "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+      "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "banda-aceh-kota-parfum-nilam-ekspor-2026"
+    ],
+    "main_cms_rows_present": true,
+    "media_cms_matches": 0,
+    "static_editorial_posts_matches": 0,
+    "duplicate_found": false,
+    "note": "Kelima ID hanya ada sebagai draft editorial di CMS utama; tidak ditemukan padanan judul/slug pada media_articles atau static-source/lib/editorial-posts.mjs."
   }
 }
