@@ -2,8 +2,8 @@
 // One canonical service URL per topic: no mass-produced keyword variants.
 export const serviceSeoById = Object.freeze({
   'landing-page': {
-    title: 'Jasa Bikin Landing Page untuk Bisnis',
-    description: 'Butuh landing page untuk iklan atau promosi? Buat halaman yang fokus pada penawaran, manfaat, formulir prospek, dan konsultasi WhatsApp. Minta penawaran.',
+    title: 'Jasa Pembuatan Landing Page untuk Bisnis',
+    description: 'Jasa pembuatan landing page untuk iklan dan promosi bisnis. Fokus pada penawaran, manfaat, formulir prospek, dan konsultasi WhatsApp. Minta estimasi.',
     heading: 'Jasa Pembuatan Landing Page',
     introduction: 'Landing page adalah halaman website yang berfokus pada satu tujuan, seperti konsultasi lewat WhatsApp, permintaan penawaran, atau pendaftaran. Berbeda dari company profile yang memperkenalkan perusahaan secara menyeluruh, landing page cocok untuk kampanye iklan atau promosi satu layanan. Biaya pembuatan bergantung pada kebutuhan desain, materi konten, formulir dan integrasi. Sebelum meminta penawaran, siapkan tujuan kampanye, target pelanggan, materi produk dan tindakan yang diharapkan dari pengunjung.',
     related: [{href:'/harga/',label:'Bandingkan harga landing page'}, {href:'/portfolio/',label:'Lihat contoh proyek website'}, {href:'/kontak/',label:'Diskusikan target kampanye'}]
@@ -44,8 +44,8 @@ export const serviceSeoById = Object.freeze({
     related: [{href:'/jasa/',label:'Layanan digital lainnya'}, {href:'/portfolio/',label:'Lihat proyek website'}, {href:'/kontak/',label:'Minta penawaran All in One'}]
   },
   maintenance: {
-    title: 'Jasa Maintenance Website Rp299.000',
-    description: 'Jasa maintenance website mulai Rp299.000/bulan. Pilih backup, monitoring, pembaruan konten, dan dukungan sesuai paket serta ruang lingkup.',
+    title: 'Jasa Maintenance Website Bulanan | BisaBikinWeb',
+    description: 'Jasa maintenance website mulai Rp299.000/bulan. Backup, monitoring, pembaruan, dan pemeriksaan fungsi website sesuai ruang lingkup paket.',
     heading: 'Jasa Maintenance Website Bulanan',
     introduction: 'Jasa maintenance website bulanan membantu menjaga website yang sudah online tetap aman, berfungsi, dan mudah digunakan. Pemeriksaan dapat mencakup pembaruan CMS, plugin atau dependensi; backup berkala; uji pemulihan; pemeriksaan SSL dan formulir; pemantauan halaman penting; serta perbaikan bug sesuai prioritas. Untuk website toko online, ruang lingkup dapat mencakup uji alur katalog, keranjang, checkout, dan notifikasi tanpa mengubah transaksi produksi tanpa persetujuan. Biaya ditentukan oleh teknologi, jumlah halaman, frekuensi perubahan, tingkat dukungan, serta kebutuhan pemulihan. Siapkan URL website, daftar kendala, dan jadwal dukungan yang dibutuhkan sebelum meminta penawaran.',
     related: [{href:'/artikel/checklist-memilih-jasa-pembuatan-website/',label:'Checklist memilih penyedia dan ruang lingkup website'}, {href:'/harga/',label:'Bandingkan paket perawatan'}, {href:'/kontak/',label:'Diskusikan kebutuhan rutin'}]
