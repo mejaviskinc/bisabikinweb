@@ -14,19 +14,19 @@
     "created_today_wib": 0
   },
   "cms_after_insert": {
-    "total": 104,
+    "total": 106,
     "published_active": 87,
-    "draft_or_inactive": 17,
-    "created_today_wib": 3,
-    "new_drafts_today_wib": 3,
+    "draft_or_inactive": 19,
+    "created_today_wib": 5,
+    "new_drafts_today_wib": 5,
     "published_new_today_wib": 0,
-    "main_total": 105,
+    "main_total": 106,
     "main_published_active": 87,
-    "main_draft_or_inactive": 18,
+    "main_draft_or_inactive": 19,
     "media_total": 98,
     "media_published_active": 93,
     "media_draft_or_inactive": 5,
-    "checked_at": "2026-12-01T08:37:00+07:00"
+    "checked_at": "2026-12-01T09:44:33+07:00"
   },
   "entries": [
     {
@@ -557,21 +557,79 @@
     {
       "id": "2026-12-01-rempah-minyak-atsiri",
       "category": "Rempah & Minyak Atsiri",
-      "topic": "Tidak ditemukan pembaruan primer yang cukup kuat untuk artikel mandiri pada pemantauan ini.",
-      "summary": "Tidak ditemukan pembaruan primer baru yang cukup kuat pada rempah atau minyak atsiri dalam jendela tujuh hari.",
-      "event_date": null,
-      "source_published_at": null,
-      "researched_at": "2026-12-01T03:34:54+07:00",
+      "topic": "Kemenekraf mendukung inisiatif Banda Aceh menuju Kota Parfum Indonesia melalui Legacy of Patchouli (28 November 2026); ekspor minyak nilam murni Aceh 2025 sekitar Rp33,8 miliar, dengan Prancis 77,5 persen.",
+      "summary": "Rilis Kemenekraf 29 November 2026 memberi perkembangan baru pada klaster nilam: peta jalan Banda Aceh 2026–2030, rencana laboratorium parfum 2027, dan data ekspor 2025. Kemendag sebelumnya menetapkan minyak nilam sebagai komoditas SRG.",
+      "event_date": "2026-11-28",
+      "source_published_at": "2026-11-29",
+      "researched_at": "2026-12-01T09:44:33+07:00",
       "geography": "Indonesia",
-      "facts": [],
-      "sources": [],
-      "practical_impact": "Tidak ada perubahan kebijakan, data, atau peluang yang cukup terverifikasi untuk mengubah keputusan pembaca.",
-      "content_angle": "Catat no_meaningful_update; jangan membuat artikel hanya untuk memenuhi kuota.",
-      "keyword_intent": "",
-      "editorial_status": "no_meaningful_update",
-      "content_status": "research_only",
+      "facts": [
+        {
+          "claim": "Legacy of Patchouli diluncurkan di Mall Sarinah, Jakarta, pada 28 November 2026; rangkaian acara berlangsung 27–29 November.",
+          "source_urls": [
+            "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum"
+          ]
+        },
+        {
+          "claim": "Nilai ekspor minyak nilam murni Aceh pada 2025 sekitar Rp33,8 miliar; Prancis Rp26,24 miliar atau 77,5 persen dari total tersebut. Angka 77,5 persen bukan pangsa pasar dunia.",
+          "source_urls": [
+            "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum"
+          ]
+        },
+        {
+          "claim": "Budidaya nilam menjangkau 16 kabupaten/kota di Aceh; kandungan patchouli alcohol umumnya 30–40 persen menurut keterangan Kemenekraf.",
+          "source_urls": [
+            "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum"
+          ]
+        },
+        {
+          "claim": "Pemkot Banda Aceh menyiapkan peta jalan 2026–2030, termasuk Sentra IKM dan rencana laboratorium parfum pada 2027; fasilitas tersebut belum boleh ditulis seolah sudah beroperasi.",
+          "source_urls": [
+            "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum"
+          ]
+        },
+        {
+          "claim": "Kemendag mengumumkan minyak nilam menjadi komoditas yang dapat disimpan dalam SRG melalui Kepmendag 2055 Tahun 2026; akses pembiayaan tetap bergantung pada persyaratan dan lembaga pembiayaan.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perdagangan-komoditas-unggulan-indonesia-kemendag-menetapkan-minyak-nilam-menjadi-komoditas-srg"
+          ]
+        },
+        {
+          "claim": "LAMANSITU Kemendag mengingatkan persyaratan teknis pasar Prancis/Uni Eropa dan kebutuhan pembeli terkait keberlanjutan, HAM, iklim, dan lingkungan.",
+          "source_urls": [
+            "https://lamansitu.lc.kemendag.go.id/content/persyaratan-mutu-minyak-atsiri-perancis"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ekraf.go.id/news/kementerian-ekraf-dukung-banda-aceh-jadi-kota-parfum",
+          "publisher": "Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif",
+          "accessed_at": "2026-12-01T09:44:33+07:00"
+        },
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perdagangan-komoditas-unggulan-indonesia-kemendag-menetapkan-minyak-nilam-menjadi-komoditas-srg",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T09:44:33+07:00"
+        },
+        {
+          "url": "https://lamansitu.lc.kemendag.go.id/content/persyaratan-mutu-minyak-atsiri-perancis",
+          "publisher": "LAMANSITU Kementerian Perdagangan",
+          "accessed_at": "2026-12-01T09:44:33+07:00"
+        },
+        {
+          "url": "https://dishub.acehprov.go.id/2025/04/13/bandara-sultan-iskandar-muda-sim-jadi-gerbang-baru-ekspor-nilam-aceh-ke-paris/",
+          "publisher": "Dinas Perhubungan Aceh",
+          "accessed_at": "2026-12-01T09:44:33+07:00"
+        }
+      ],
+      "practical_impact": "Petani, penyuling, IKM, dan eksportir dapat menilai peluang hilirisasi, konsistensi mutu, ketertelusuran, pemanfaatan SRG, dan persyaratan pembeli Prancis. Roadmap, fasilitas yang masih direncanakan, dan data ekspor historis dibedakan secara eksplisit.",
+      "content_angle": "Berita aktual berbasis rilis Kemenekraf 29 November, dilengkapi analisis rantai nilai nilam, status SRG, dan checklist kesiapan ekspor. Foto jurnalistik berizin belum ditemukan; simpan sebagai draft tanpa cover.",
+      "keyword_intent": "Banda Aceh Kota Parfum, ekspor minyak nilam Aceh, patchouli oil, SRG minyak nilam, ekspor nilam ke Prancis",
+      "editorial_status": "selected_for_article",
+      "content_status": "draft_created_no_licensed_cover",
       "published_url": null,
-      "recheck_after": "2026-12-03"
+      "recheck_after": "2026-12-02"
     },
     {
       "id": "2026-12-01-sarang-burung-walet",
@@ -648,7 +706,8 @@
     "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
     "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
     "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
-    "bi-kemendag-mou-umkm-ekspor-2031-2026"
+    "bi-kemendag-mou-umkm-ekspor-2031-2026",
+    "banda-aceh-kota-parfum-nilam-ekspor-2026"
   ],
   "article_record": {
     "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -682,8 +741,8 @@
     "draft_or_inactive": 5,
     "original_total": 5,
     "original_published": 0,
-    "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi. Tidak ditemukan K3L/registrasi barang pada MediaWeb; tidak ada artikel MediaWeb yang dibuat atau diubah.",
-    "last_checked_at": "2026-12-01T07:43:20+07:00",
+    "note": "Audit terpisah: 98 artikel, 93 published aktif, 5 draft/nonaktif; tidak ditemukan duplikasi nilam/patchouli/Kota Parfum. Tidak ada artikel MediaWeb yang dibuat atau diubah.",
+    "last_checked_at": "2026-12-01T09:44:33+07:00",
     "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
     "original_drafts": [
       {
@@ -738,13 +797,13 @@
       "reason": "The Pages build artifact contains the asset with the expected SHA-256 and the deploy job succeeded, but direct bisabikinweb.site URL verification was blocked because the execution environment could not resolve the domain."
     }
   },
-  "daily_new_content_created": 4,
+  "daily_new_content_created": 5,
   "new_articles_created_this_run": 1,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T08:40:00+07:00",
+  "last_updated_at": "2026-12-01T09:44:33+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -944,6 +1003,11 @@
       "run_id": "2026-12-01-automation-turn-11-bi-kemendag-news",
       "timestamp": "2026-12-01T08:33:00+07:00",
       "action": "Created one distinct BI–Kemendag MoU news draft from the 30 November 2026 BI and Kemendag releases; added four official source URLs, 1,432 words, 47 blocks, 10 H2, five H3, four published internal links, NewsArticle metadata and a labeled AI illustration. CMS row is draft/inactive. Supplied WebP base64 and request metadata were committed to trigger the image decode workflow; image workflow and Pages deployment are pending."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-nilam-news-and-image-policy",
+      "timestamp": "2026-12-01T09:44:33+07:00",
+      "action": "Added the fifth and final daily draft on the 29 November 2026 Kemenekraf announcement about Banda Aceh's patchouli/perfume roadmap. Verified export value and France share, 2026–2030 roadmap, SRG context, French-market requirements, 4 official sources, 1,813 words, 52 blocks, 10 H2, 11 H3, two internal links and NewsArticle SEO metadata. No licensed event photo was found, so no image was generated and the article remains draft/inactive. Cleared the unapproved AI-generated K3L news cover from CMS, removed its Base64 source and removed its build reconstruction. Added duplicate checks and updated this daily archive."
     }
   ],
   "content_qa": {
@@ -1070,6 +1134,35 @@
         "https://www.kemendag.go.id/index.php/berita/siaran-pers/mendag-busan-pastikan-keterbukaan-informasi-publik-dalam-tiga-program-kemendag",
         "https://www.bi.go.id/id/fungsi-utama/stabilitas-sistem-keuangan/instrumen-makroprudensial/default.aspx"
       ]
+    },
+    {
+      "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+      "title": "Banda Aceh Menuju Kota Parfum Indonesia: Nilam Aceh Bidik Nilai Tambah Ekspor",
+      "category": "Berita Bisnis",
+      "type": "news",
+      "status": "draft",
+      "active": false,
+      "body_blocks": 52,
+      "word_count": 1813,
+      "source_count": 4,
+      "internal_links": 2,
+      "internal_link_targets": [
+        "katalog-digital-untuk-ekspor",
+        "website-ekspor-bisnis-internasional"
+      ],
+      "answer_first": true,
+      "h1_h2_h3_present": true,
+      "h2_count": 10,
+      "h3_count": 11,
+      "five_w_one_h_verified": true,
+      "event_date": "2026-11-28",
+      "source_published_at": "2026-11-29",
+      "seo_title": "Banda Aceh Kota Parfum: Peluang Ekspor Nilam",
+      "meta_description": "Banda Aceh menyiapkan peta jalan Kota Parfum 2026–2030. Simak ekspor nilam Aceh, peran SRG, mutu minyak, dan kesiapan pasar Prancis.",
+      "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
+      "schema_strategy": "NewsArticle",
+      "published_url": null,
+      "publication_gate": "No publication until a relevant documentary photo has explicit reuse permission for a business website, with source URL, credit and license recorded, or an explicitly approved AI-news exception is documented. No cover was generated or attached; keep draft and inactive."
     }
   ],
   "additional_duplicate_checks": [
@@ -1096,6 +1189,14 @@
       "static_editorial_posts": true,
       "duplicate_found": false,
       "distinction": "No matching BI–Kemendag MoU story or title found in main CMS, MediaWeb CMS, or repository editorial-posts search; this reports the 30 November 2026 five-year cooperation renewal, not the separate K3L briefing or I-CA CEPA."
+    },
+    {
+      "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+      "main_cms": true,
+      "media_cms": true,
+      "static_editorial_posts": true,
+      "duplicate_found": false,
+      "distinction": "Tidak ditemukan kecocokan nilam/patchouli/Banda Aceh Kota Parfum pada CMS utama, MediaWeb, atau static-source/lib/editorial-posts.mjs. Artikel membahas inisiatif 28 November 2026 dan data ekspor 2025, bukan panduan minyak atsiri lama."
     }
   ],
   "additional_images": [
@@ -1142,13 +1243,13 @@
       "alt": "Ilustrasi AI — bukan dokumentasi peristiwa. Pemeriksaan mutu dan kesiapan registrasi produk UMKM di laboratorium.",
       "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
       "license": "Ilustrasi AI orisinal yang dibuat untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
-      "status": "deployed_in_pages_artifact_cms_metadata_synced_public_url_unverified",
-      "repository_path": ".article-image-parts/registrasi-k3l-umkm-2026.b64",
-      "asset_url": "https://bisabikinweb.site/editorial-covers/registrasi-k3l-umkm-2026.webp",
+      "status": "removed_from_CMS_and_repository_unapproved_news_AI_exception",
+      "repository_path": null,
+      "asset_url": null,
       "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
       "public_url_verification": {
         "verified": false,
-        "reason": "The Pages artifact contains the exact WebP and the CMS cover URL is now synchronized. Direct HTTP verification remains blocked by DNS resolution failure for bisabikinweb.site in both container curl and web retrieval; this is not evidence of site downtime."
+        "reason": "CMS cover metadata cleared; build reconstruction removed; Base64 source deleted from repository. New Pages artifact must confirm the asset is absent."
       },
       "build_output_path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
       "source_integrity_verification": {
@@ -1199,6 +1300,25 @@
       "policy_reason": "MEDIA-IMAGE-POLICY.md prohibits generative images for news; the generated illustration is not a documentary photo and must not be used as a news cover.",
       "workflow_result": "workflow completed without an asset; supplied payload was rejected as invalid after GitHub text-content truncation",
       "upload_error": "The base64 payload sent through the GitHub file-content tool was truncated at 20,000 characters; the workflow reported Invalid WebP upload and moved the incomplete part into failed/."
+    },
+    {
+      "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+      "generated_by": null,
+      "format": null,
+      "dimensions": null,
+      "aspect_ratio": null,
+      "bytes": null,
+      "caption": "",
+      "alt": "",
+      "credit": "",
+      "license": "",
+      "status": "not_created_no_licensed_documentary_photo",
+      "repository_path": null,
+      "asset_url": null,
+      "public_url_verification": {
+        "verified": false,
+        "reason": "Tidak ada foto dokumentasi yang ditemukan dengan izin penggunaan pada situs bisnis. Artikel berita tetap draft tanpa cover; tidak memakai ilustrasi AI tanpa persetujuan eksplisit."
+      }
     }
   ],
   "additional_content_qa": [
@@ -1251,11 +1371,11 @@
       "schema_type_when_published": "NewsArticle",
       "structural_quality_gate_passes": true,
       "final_qa_complete": false,
-      "cover_image_url_set": true,
+      "cover_image_url_set": false,
       "image_url_live_verified": false,
-      "reason_pending": "The cover WebP is verified in successful GitHub Pages artifact 46549401216 and CMS cover_image_url, alt, caption, credit and license are synchronized. Public URL, live NewsArticle page and news sitemap remain unverified because bisabikinweb.site does not resolve in this execution environment. Keep draft and inactive.",
-      "image_source_integrity_verified": true,
-      "image_in_successful_pages_artifact": true
+      "reason_pending": "Cover AI sebelumnya dilepas dari CMS dan sumber Base64 dihapus dari repository karena tidak ada persetujuan editorial eksplisit untuk pengecualian ilustrasi AI pada berita. Artikel tetap draft/inactive sampai foto dokumentasi berizin tersedia.",
+      "image_source_integrity_verified": false,
+      "image_in_successful_pages_artifact": false
     },
     {
       "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
@@ -1282,43 +1402,56 @@
       "cover_image_url_set": false,
       "image_url_live_verified": false,
       "reason_pending": "MEDIA-IMAGE-POLICY.md prohibits AI-generated images for news. The official BI page contains event photographs, but no explicit reuse license/permission was found. Keep draft/inactive without cover until a permitted documentary photo is obtained; then verify public URL, live NewsArticle canonical, title/meta, JSON-LD, rendered image and news sitemap."
+    },
+    {
+      "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+      "checked_at": "2026-12-01T09:44:33+07:00",
+      "body_blocks": 52,
+      "word_count": 1813,
+      "h2_headings": 10,
+      "h3_headings": 11,
+      "internal_links_verified": 2,
+      "internal_link_targets": [
+        "katalog-digital-untuk-ekspor",
+        "website-ekspor-bisnis-internasional"
+      ],
+      "all_internal_targets_published_active": true,
+      "primary_sources": 4,
+      "summary_characters": 166,
+      "answer_first": true,
+      "five_w_one_h": true,
+      "article_type": "news",
+      "source_date_and_event_date_verified": true,
+      "roadmap_and_srg_status_distinguished": true,
+      "seo_map_entry_verified": true,
+      "seo_title_verified": "Banda Aceh Kota Parfum: Peluang Ekspor Nilam",
+      "meta_description_verified": "Banda Aceh menyiapkan peta jalan Kota Parfum 2026–2030. Simak ekspor nilam Aceh, peran SRG, mutu minyak, dan kesiapan pasar Prancis.",
+      "canonical_strategy_verified_in_builder": true,
+      "schema_type_when_published": "NewsArticle",
+      "structural_quality_gate_passes": true,
+      "final_qa_complete": false,
+      "cover_image_url_set": false,
+      "image_url_live_verified": false,
+      "image_rights_gate_passes": false,
+      "automatic_quality_gate_passes": true,
+      "automatic_quality_gate_issues": [],
+      "reason_pending": "Sumber foto dokumentasi yang relevan dengan izin penggunaan pada situs bisnis belum ditemukan. Tidak membuat ilustrasi AI karena belum ada persetujuan eksplisit untuk pengecualian visual berita. Tetap draft/inactive."
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-bi-kemendag-news",
-    "timestamp": "2026-12-01T08:37:00+07:00",
-    "action": "Created one distinct BI–Kemendag MoU news draft (1,432 words, 47 blocks, four official sources, four published internal links, 10 H2 and five H3). Corrected title wording to 'Perbarui'. Verified MEDIA-IMAGE-POLICY.md: AI-generated covers are prohibited for news; the official BI event photo page did not expose explicit reuse permission. The generated AI illustration was rejected and not used. CMS cover URL and image metadata are blank; draft remains inactive. GitHub supplied-WebP upload attempt was also rejected because the text-content payload was truncated at 20,000 characters; no public asset was created. Pages build/deploy, subdomain package build and app checks all completed successfully after SEO title correction. Artifact contains the previously committed HPE cover but correctly excludes the BI–Kemendag draft page and its unlicensed/unavailable cover. Live custom-domain verification remains blocked by DNS resolution.",
+    "run_id": "2026-12-01-automation-turn-11-nilam-news-and-image-policy",
+    "timestamp": "2026-12-01T09:44:33+07:00",
+    "action": "Created one distinct patchouli/Aceh news draft as the fifth and final content for the WIB date; no cover or publication. Removed the K3L AI cover because the current editorial instruction did not explicitly approve the news AI-image exception. Updated SEO map, tests, build script, deleted the K3L asset source, and recorded idempotent CMS/repository checks.",
     "commits": {
-      "image_upload_attempt": "3422aeacfd6c2fca032e1adcbf5a8d57112201f4",
-      "image_workflow_request": "6423706e692ac275444533ebd2f94e257f1f6a66",
-      "seo_map_initial": "0a6fa280be897f0b0dbbe3f98d4f0a601ce55760",
-      "seo_map_title_correction": "b9c688c9e313364055e1a7aad7ee6330cf0711a9",
-      "archive_update_pending": false
+      "remove_k3l_build": "69a8a6e561bb6cc1325f6f8557960a340fb672b3",
+      "delete_k3l_asset": "273b06a3285702628ef2499671d8a80f2b6621d9",
+      "patchouli_seo_map": "1afeb6ffc46333fbf799d2df48d72ea0e1891a09",
+      "tests": "c687015ad55c1d8e854b4519bc0295e53648b449"
     },
-    "cms_status": "draft_inactive_no_cover",
-    "content_count_today": 4,
+    "cms_status": "five_new_drafts_today_no_new_publications",
+    "content_count_today": 5,
     "content_published_today": 0,
-    "image_workflow_run_id": 46554109899,
-    "image_workflow_status": "completed_no_asset_invalid_upload",
-    "no_op_image_workflow_run_id": 46555759814,
-    "no_op_image_workflow_status": "success_no_asset",
-    "pages_workflow_run_id": 46555938566,
-    "pages_workflow_status": "success",
-    "public_url_status": "DNS unresolved: curl returned Could not resolve host: bisabikinweb.site; web fetch also inaccessible",
-    "publication_blocker": "No explicitly licensed documentary photo for the BI–Kemendag signing event; AI cover prohibited for news.",
-    "subdomain_build_run_id": 46555938565,
-    "subdomain_build_status": "success",
-    "app_build_run_id": 46555938601,
-    "app_build_status": "success",
-    "artifact_file_count": 2833,
-    "artifact_checks": {
-      "draft_article_page_present": false,
-      "news_sitemap_entry_present": false,
-      "bi_kemendag_cover_present": false,
-      "hpe_cover_present": true,
-      "robots_scope_check": "success"
-    },
-    "archive_readback_verified": true,
-    "archive_readback_at": "2026-12-01T08:40:00+07:00"
+    "publication_blocker": "No licensed documentary photo for the patchouli announcement; no explicit AI-news exception approval.",
+    "k3l_visual_correction": "CMS cover metadata cleared; Base64 source removed; build reconstruction removed."
   }
 }
