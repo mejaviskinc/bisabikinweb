@@ -164,7 +164,7 @@
       "keyword_intent": "Google Search Console AI Search clicks CTR; Search Console AI Overviews AI Mode 2026; Google Favorites Search profiles publisher; cara mengukur trafik AI Search website bisnis",
       "editorial_status": "verified",
       "content_status": "drafted",
-      "image_status": "prepared_and_metadata_verified",
+      "image_status": "repository_asset_prepared_predeploy_qa",
       "image_note": "Cover generatif orisinal 480x270 WebP 16:9; EXIF memuat artist, software, copyright dan Unicode UserComment yang menyebut ilustrasi AI, bukan dokumentasi akun/dashboard nyata. Belum tayang sebelum build QA.",
       "media_duplicate_count": 0,
       "main_duplicate_count": 0,
@@ -259,7 +259,7 @@
         "editorial_label": "Analisis SEO",
         "image_status": "repository_asset_prepared_predeploy_qa",
         "image_repository_path": "public-assets/editorial-covers/google-search-console-ai-search-insights-2026.webp",
-        "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620",
+        "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
         "media_duplicate_count": 0,
         "main_duplicate_count": 0,
         "content_status": "drafted",
@@ -280,7 +280,7 @@
           "status": "published"
         }
       ],
-      "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620"
+      "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4"
     }
   ],
   "research_run": {
@@ -449,10 +449,10 @@
   "daily_published_count": 1,
   "daily_draft_count": 1,
   "last_editorial_action": {
-    "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
-    "action": "draft_prepared",
-    "at": "2026-12-02T02:02:11+07:00",
-    "word_count": 1450,
-    "image_asset_blob_sha": "3289f154f47c9719cf13a5e00878ca1b5fa3a620"
+    "action": "repair_cover_exif_user_comment",
+    "at": "2026-12-02T02:27:42+07:00",
+    "article_id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
+    "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
+    "reason": "CI regression test found missing EXIF UserComment; repaired disclosure and preserved 480x270 WebP payload."
   }
 }
