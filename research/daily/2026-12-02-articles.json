@@ -356,8 +356,8 @@
       "content_angle": "Analisis 4P+1D yang menjelaskan status komitmen, target, dan pilot, lalu menerjemahkannya menjadi checklist operasional 30 hari untuk pemasok, UMKM, pekerja, usaha perikanan, dan eksportir.",
       "keyword_intent": "strategi industri padat karya 2026; KIPK 2027; UMKM pemasok industri; pembiayaan UMKM; QRIS UMKM; ekspor TPT dan alas kaki; program vokasi industri",
       "editorial_status": "verified",
-      "content_status": "drafted",
-      "published_url": null,
+      "content_status": "published_pending_site_deploy",
+      "published_url": "https://bisabikinweb.site/artikel/strategi-bi-pemerintah-industri-padat-karya-umkm-2026/",
       "recheck_after": "2026-12-03",
       "word_count": 1821,
       "read_time": "8 menit",
@@ -369,7 +369,7 @@
         "https://bisabikinweb.site/artikel/membuat-katalog-produk-ekspor-b2b-yang-meyakinkan-buyer/",
         "https://bisabikinweb.site/"
       ],
-      "image_status": "committed_pending_deployment",
+      "image_status": "verified_in_github_pages_artifact",
       "image_path": "public-assets/editorial-covers/strategi-bi-pemerintah-industri-padat-karya-umkm-2026.webp",
       "image_dimensions": "480x270",
       "image_format": "WebP",
@@ -377,7 +377,16 @@
       "image_credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi Redaksi BisaBikinWeb Indonesia.",
       "image_caption": "Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.",
       "image_alt": "Ilustrasi AI — lini produksi garmen generik yang menggambarkan sektor padat karya; bukan dokumentasi program BI atau pabrik tertentu.",
-      "image_license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa. Penggunaan output mengikuti ketentuan OpenAI yang berlaku; hak pihak ketiga tetap dihormati."
+      "image_license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa. Penggunaan output mengikuti ketentuan OpenAI yang berlaku; hak pihak ketiga tetap dihormati.",
+      "published_at": "2026-12-02T03:45:01.225141+07:00",
+      "cover_deploy_status": "asset_deployed_artifact_verified",
+      "sitemap_expected": true,
+      "news_sitemap_expected": false,
+      "deployment_artifact_run_id": 46740825942,
+      "deployment_artifact_id": 15539345875,
+      "deployment_artifact_sha256": "sha256:278393a4672ce6906934a580abd5f5d30ccbc70736f39e5337581765d4f6e2b8",
+      "public_domain_verification": "pending_dns_resolution",
+      "public_domain_verification_error": "Temporary failure in name resolution for bisabikinweb.site from the execution environment."
     }
   ],
   "research_run": {
@@ -527,47 +536,31 @@
       ]
     }
   ],
-  "daily_new_content_count": 2,
+  "daily_new_content_count": 3,
   "daily_max_new_content": 5,
-  "daily_quota_remaining": 3,
+  "daily_quota_remaining": 2,
   "last_publication": {
-    "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
-    "published_at": "2026-12-01T19:33:04.369215Z",
-    "url": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/",
-    "schema": "BlogPosting",
-    "sitemap_expected": true,
-    "news_sitemap_expected": false,
-    "deploy_workflow_run_id": 46728044331,
-    "deploy_status": "success",
-    "artifact_id": 15532965969,
-    "artifact_route_verified": true,
-    "artifact_checks": {
-      "canonical": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/",
-      "title": "Google Tambah Data AI Search Console: Panduan SEO Bisnis",
-      "meta_description": "Google menambah klik dan CTR AI Search di Search Console. Pelajari Favorites, kelompok kueri, impression share, dan langkah praktis bagi website bisnis.",
-      "robots": "index,follow",
-      "schema": "BlogPosting",
-      "h1": 1,
-      "h2": 12,
-      "h3": 9,
-      "main_sitemap": true,
-      "news_sitemap": false,
-      "cover": "480x270 WebP, EXIF provenance verified",
-      "internal_links": 3
-    },
-    "public_http_verified": false,
-    "public_http_error": "Direct web open of the article URL, cover URL, and sitemap returned URL not accessible via this tool."
+    "article_id": "strategi-bi-pemerintah-industri-padat-karya-umkm-2026",
+    "title": "5 Strategi BI dan Pemerintah untuk Industri Padat Karya: Checklist UMKM",
+    "published_url": "https://bisabikinweb.site/artikel/strategi-bi-pemerintah-industri-padat-karya-umkm-2026/",
+    "published_at": "2026-12-02T03:45:01.225141+07:00",
+    "cms_status": "published",
+    "site_deploy_status": "pending",
+    "image_status": "verified_in_github_pages_artifact",
+    "schema_type": "BlogPosting"
   },
-  "daily_published_count": 2,
-  "daily_draft_count": 1,
+  "daily_published_count": 3,
+  "daily_draft_count": 0,
   "last_editorial_action": {
-    "action": "draft_saved_cover_asset_committed_deployment_pending",
-    "at": "2026-12-02T03:42:00+07:00",
+    "action": "cms_published_site_deploy_pending",
+    "at": "2026-12-02T03:45:01+07:00",
     "article_id": "strategi-bi-pemerintah-industri-padat-karya-umkm-2026",
     "cover_asset_commit": "209c119d3feac35e4917fe1f45ea593022b888cd",
     "cover_workflow_run_id": 46740301341,
     "cover_workflow_status": "success",
-    "cover_deploy_status": "pending",
-    "note": "Naskah analisis 1.821 kata disimpan sebagai draft CMS. Cover 480x270 WebP telah ter-commit dan lolos normalisasi serta metadata tests; cover_image_url sengaja kosong sampai deployment asset diverifikasi."
+    "asset_deploy_run_id": 46740825942,
+    "asset_deploy_status": "success",
+    "article_deploy_status": "pending",
+    "note": "CMS row published after content/source/SEO/image QA. Cover URL is committed and present in the successful Pages artifact; final article route and sitemap verification is pending."
   }
 }
