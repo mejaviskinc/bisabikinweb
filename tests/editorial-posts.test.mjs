@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {editorialPosts,mergeEditorialPosts} from '../static-source/lib/editorial-posts.mjs';
 import {isNewsArticle} from '../static-source/lib/news.mjs';
 import {editorialSeoMap} from '../static-source/lib/editorial-seo-map.mjs';
+import {splitEditorialLinks} from '../static-source/lib/editorial-links.mjs';
 
 test('published SEO article has a stable slug, date and substantive content',()=>{
  const post=editorialPosts.find(p=>p.id==='jasa-pembuatan-website-profesional');
@@ -237,4 +238,21 @@ test('only the two owner-approved news IDs may index with fully disclosed AI ill
  assert.equal(assessEditorialIndexReadiness({...approved,id:'news-lainnya'}).indexReady,false);
  assert.equal(assessEditorialIndexReadiness({...approved,image_caption:'Visualisasi kegiatan bisnis.'}).indexReady,false);
  assert.equal(assessEditorialIndexReadiness({...approved,image_source_url:'https://example.com/photo.webp'}).indexReady,false);
+});
+
+
+test('same-origin HTTPS article links are rendered as internal anchors',()=>{
+ const urls=[
+  'https://bisabikinweb.site/artikel/checklist-kesiapan-ekspor-makanan-olahan-umkm/',
+  'https://bisabikinweb.site/artikel/matriks-risiko-ekspor-umkm-dari-penilaian-ke-tindakan/',
+  'https://bisabikinweb.site/artikel/mengelola-risiko-kurs-dan-arus-kas-pada-transaksi-ekspor/',
+  'https://bisabikinweb.site/artikel/marketplace-b2b-untuk-ekspor-menulis-profil-supplier-yang-kredibel/'
+ ];
+ for(const url of urls){
+  const parts=splitEditorialLinks('[Baca artikel]('+url+')');
+  const link=parts.find(part=>part.type==='link');
+  assert.ok(link,'same-origin article link should be parsed');
+  assert.equal(link.href,url);
+  assert.equal(link.external,false);
+ }
 });
