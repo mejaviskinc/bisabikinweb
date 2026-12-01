@@ -794,7 +794,8 @@
     "builder_findings": [
       "scripts/build-subdomain.mjs menyalin seluruh halaman /artikel/ dan /berita/ dari hasil build situs utama.",
       "Sebelum perbaikan, canonical salinan ditulis ulang ke domain Media dan halaman indexable masuk sitemap Media.",
-      "Builder ini tidak merender isi public.media_articles; lima original MediaWeb masih draft dan belum menjadi halaman publik."
+      "Builder ini tidak merender isi public.media_articles; lima original MediaWeb masih draft dan belum menjadi halaman publik.",
+      "Pembaruan 16:53 WIB: renderer pada repository terpisah mejaviskinc/bisabikinweb-media kini memfilter media_original=true, mem-parse body JSON, dan tidak lagi memasukkan 93 mirror. Build/deploy setelah commit belum terverifikasi."
     ],
     "safeguards": {
       "mirrored_article_routes": "noindex,follow",
@@ -802,9 +803,9 @@
       "mirrored_route_canonical": "removed",
       "mirrored_routes_in_media_sitemap": false,
       "media_home_and_redaksi": "remain indexable",
-      "original_media_renderer": "not yet implemented; original drafts remain unpublished"
+      "original_media_renderer": "implemented in mejaviskinc/bisabikinweb-media; production query and live CMS layer require media_original=true; zero published originals currently means zero article routes; build/deploy pending verification"
     },
-    "deployment_note": "MediaWeb memiliki repository dan workflow deploy-pages.yml sendiri. Commit sudah masuk main; hasil workflow dan deployment terbaru belum dapat diverifikasi.",
+    "deployment_note": "MediaWeb memakai repository terpisah mejaviskinc/bisabikinweb-media dengan workflow deploy-pages.yml yang memiliki build dan deploy job. Perbaikan renderer sudah committed ke main; status workflow dan deployment terbaru belum berhasil diverifikasi.",
     "workflow_verification": {
       "workflow_run_id": 46610071122,
       "workflow_status": "completed_success",
@@ -852,7 +853,9 @@
       "zero_published_originals_allowed": true,
       "current_published_originals": 0,
       "article_routes_expected": 0,
-      "draft_visual_blocker": "Lima cover masih SVG, belum WebP 16:9 dengan QA foto jurnalistik yang sesuai."
+      "draft_visual_blocker": "Lima cover masih SVG grafis; belum WebP 16:9 yang memenuhi gerbang visual berita.",
+      "build_deploy_verified": false,
+      "last_updated_at": "2026-12-01T16:53:42+07:00"
     }
   },
   "image": {
