@@ -9,7 +9,7 @@
       "category": "Tren & Analisis Pasar",
       "topic": "HPE emas periode 1–14 Desember 2026 turun 5,02 persen.",
       "summary": "Kemendag menetapkan HPE emas US$123.539,80/kg dan HR US$3.842,52/troy ounce untuk periode 1–14 Desember 2026.",
-      "event_date": "2026-12-01",
+      "event_date": null,
       "source_published_at": "2026-11-30",
       "researched_at": "2026-12-02T01:01:45+07:00",
       "geography": "Indonesia",
@@ -58,15 +58,34 @@
       "published_url": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
       "recheck_after": "2026-12-02",
       "intended_publish_at": null,
-      "publishing_state": "cms_published_deploy_pending",
+      "publishing_state": "deploy_success_artifact_verified_public_domain_unreachable",
       "image_status": "verified_480x270_webp_exif",
       "image_note": "Cover AI generatif nonberita 480x270 WebP 16:9; EXIF ImageDescription, Artist, Software, Copyright, dan Unicode UserComment diverifikasi. Caption menyatakan Ilustrasi AI dan bukan dokumentasi peristiwa.",
-      "selection_note": "Draft disiapkan pada 2 Desember setelah verifikasi rilis Kemendag 30 November dan status Kepmendag 2187/2026 di JDIH. Tidak duplikat dengan artikel HPE CPO/kakao yang live. Publikasi menunggu pre-deploy build QA.",
+      "selection_note": "Published after editorial, source, body, internal-link, image, EXIF and pre-deploy QA. GitHub Pages workflow 46713598520 succeeded; deployed artifact confirms route, BlogPosting schema, canonical, SEO metadata, index,follow, cover WebP and sitemap entry. Direct public-domain fetch remained inaccessible to the verification tool, so external HTTP visibility is not claimed.",
       "schedule_status": "published_after_qa_no_scheduler_slot",
       "draft_word_count": 1010,
       "seo_title": "HPE Emas Desember 2026 Turun 5,02%: Panduan Eksportir",
       "meta_description": "HPE emas periode 1–14 Desember 2026 turun 5,02% menjadi US$123.539,80/kg. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir.",
-      "published_at": "2026-12-02T01:01:45+07:00"
+      "published_at": "2026-12-02T01:01:45+07:00",
+      "period_start_date": "2026-12-01",
+      "period_end_date": "2026-12-14",
+      "deployment_verification": {
+        "workflow_run_id": 46713598520,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46713598520",
+        "workflow_conclusion": "success",
+        "artifact_id": 15521708742,
+        "route_present_in_deployed_artifact": true,
+        "canonical": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "schema": "BlogPosting",
+        "sitemap_entry": true,
+        "news_sitemap_entry": false,
+        "cover_file": "editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp",
+        "cover_dimensions": "480x270",
+        "cover_format": "WebP",
+        "cover_exif_verified": true,
+        "public_domain_fetch": "not_accessible_from_verification_tool"
+      }
     }
   ],
   "research_run": {
@@ -223,6 +242,11 @@
     "url": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
     "schema": "BlogPosting",
     "sitemap_expected": true,
-    "news_sitemap_expected": false
+    "news_sitemap_expected": false,
+    "deploy_workflow_run_id": 46713598520,
+    "deploy_status": "success",
+    "artifact_id": 15521708742,
+    "artifact_route_verified": true,
+    "public_http_verified": false
   }
 }
