@@ -1614,7 +1614,8 @@
         "local_test_blocker": "Container could not resolve github.com; npm install/test/build could not be run.",
         "github_actions_status": "not available through the connected GitHub status endpoint at check time",
         "domain_live": "not verified: curl returned Could not resolve host: bisabikinweb.site",
-        "cover_live": "not verified: domain DNS resolution failed"
+        "cover_live": "not verified: domain DNS resolution failed",
+        "duplicate_check_completed": true
       },
       "publication": {
         "new_articles": 0,
@@ -1626,7 +1627,13 @@
         "c547a1a61c7d2dd4c3d9a494f6b983621cd0e8a8",
         "ace22794e178b2188cd839459ffb3289c685fce6",
         "32ef96c7f7a57fa0c4513d2dc87416ae343e2f77"
-      ]
+      ],
+      "duplicate_audit": {
+        "media_articles_exact_id_or_title_matches": 0,
+        "static_editorial_posts_id_matches": 0,
+        "cms_main_new_drafts_today": 5,
+        "cms_media_new_articles_today": 0
+      }
     }
   ]
 }
