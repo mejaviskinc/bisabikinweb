@@ -880,7 +880,7 @@
     }
   },
   "daily_new_content_created": 5,
-  "new_articles_created_this_run": 1,
+  "new_articles_created_this_run": 0,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
@@ -923,8 +923,8 @@
       "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46577637222,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46577637222",
+    "latest_pages_workflow_run_id": 46639310939,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46639310939",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
@@ -938,7 +938,7 @@
     },
     "new_cover_asset_url_verified": false,
     "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded.",
-    "latest_head_sha": "1b8e85762a5aa3acbc4415e7205453e181e36106",
+    "latest_head_sha": "a9154fc301c5cf6698f3cc5e52e8cae96cfd6c59",
     "latest_jobs_verified": [
       "build",
       "deploy"
@@ -954,28 +954,54 @@
     ],
     "latest_artifact_verification": {
       "verified": true,
-      "workflow_run_id": 46577637222,
-      "artifact_id": 15453491712,
-      "artifact_sha256": "0cdef179f410ef973497013bf965ec3a0aced10a98e4938d819086a117f4ec34",
-      "extracted_file_count": 1496,
-      "nilam_cover_path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
-      "nilam_cover_size_bytes": 40336,
-      "nilam_cover_dimensions": "800x450",
-      "nilam_cover_format": "WEBP",
-      "nilam_cover_sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
+      "workflow_run_id": 46639310939,
+      "artifact_id": 15484441471,
+      "artifact_sha256": "5e11add7ac1c4a7506c76891fbbc7bff02be094145f16ef76fb4d67bc91c0d88",
+      "extracted_file_count": 1498,
+      "sitemap_url_count": 288,
       "homepage_title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
+      "homepage_description": "Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.",
       "homepage_canonical": "https://bisabikinweb.site/",
       "homepage_robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
-      "draft_routes_absent": [
+      "export_guide": {
+        "slug": "website-ekspor-bisnis-internasional",
+        "title": "Website Ekspor untuk Buyer Internasional",
+        "seo_type": "BlogPosting",
+        "h2": 12,
+        "h3": 10,
+        "primary_references": 3,
+        "internal_links": 6,
+        "cover_path": "editorial-covers/website-ekspor-bisnis-internasional.webp",
+        "cover_dimensions": "512x288",
+        "cover_format": "WEBP",
+        "route_present": true
+      },
+      "daily_draft_routes_absent": [
         "banda-aceh-kota-parfum-nilam-ekspor-2026",
         "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
-        "bi-kemendag-mou-umkm-ekspor-2031-2026"
-      ],
-      "nilam_slug_absent_from_sitemap": true,
-      "news_sitemap_omitted": true,
-      "sample_news_robots": "noindex,follow"
+        "bi-kemendag-mou-umkm-ekspor-2031-2026",
+        "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+        "hpe-desember-2026-cpo-kakao-getah-pinus-kayu"
+      ]
     },
-    "cover_map_commit": "111a9ce096fc29b35faa56b95e849520be413a73"
+    "cover_map_commit": "111a9ce096fc29b35faa56b95e849520be413a73",
+    "media_pages_latest": {
+      "repository": "mejaviskinc/bisabikinweb-media",
+      "workflow_run_id": 46641995883,
+      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46641995883",
+      "commit": "dd5088b2c0bf03088eec7929f57c4c6633bff8b4",
+      "build_conclusion": "success",
+      "deploy_conclusion": "success",
+      "tests": "24/24 passed",
+      "artifact_id": 15486013041,
+      "artifact_sha256": "608133903c0810bf5e3ff040d52bc425139263bd2d599d9a29ed19b9c67b49e2",
+      "published_original_articles": 0,
+      "indexable_original_articles": 0,
+      "mirror_articles_included": 0,
+      "article_routes": 0,
+      "sitemap_article_urls": 0,
+      "homepage_robots": "index,follow,max-image-preview:large"
+    }
   },
   "run_history": [
     {
@@ -1152,6 +1178,11 @@
       "run_id": "2026-12-01-automation-turn-11-media-index-safety-artifact-verified",
       "timestamp": "2026-12-01T15:40:00+07:00",
       "action": "GitHub Actions workflow 46610071122 completed successfully; npm test, build:all-subdomains and package isolation passed. Downloaded pages-media artifact 15466854882 (3,563,251 bytes; 342 files). Verified 301 mirrored /artikel/ and /berita/ HTML files all have robots and googlebot noindex,follow, zero canonical tags, and zero sitemap entries; Media homepage and /redaksi/ remain indexable. Workflow only uploads artifacts and has no subdomain deploy job, so live Media behavior remains unverified."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-1902-final-qa",
+      "timestamp": "2026-12-01T19:02:11+07:00",
+      "action": "Verified successful main and Media GitHub Pages build/deploy artifacts; refreshed an existing export guide; demoted a MediaWeb original article with an SVG cover to draft; restored the adapter's media_original filter after two regression-test failures; final MediaWeb tests 24/24 and artifact contains zero published articles or mirrors."
     }
   ],
   "content_qa": {
@@ -1715,39 +1746,34 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-1653-media-renderer",
-    "timestamp": "2026-12-01T16:53:42+07:00",
-    "action": "Implemented original-only MediaWeb rendering and CMS filtering; parsed JSON-encoded article bodies; retained all five original Media articles as drafts because their SVG covers have not passed visual QA.",
+    "run_id": "2026-12-01-automation-turn-11-1902-final-qa",
+    "timestamp": "2026-12-01T19:02:11+07:00",
+    "action": "Verified main and Media Pages artifacts/deployments, refreshed an existing export guide, demoted one MediaWeb original article with a noncompliant SVG cover, restored original-only adapter filtering, and passed 24/24 Media tests.",
     "cms_snapshot": {
-      "media_total": 98,
-      "media_published_active_mirrors": 93,
-      "media_original_total": 5,
-      "media_original_published_active": 0,
-      "media_original_draft_inactive": 5,
-      "main_total": 106,
-      "main_published_active": 87,
-      "main_drafts_inactive": 19,
-      "main_new_drafts_today": 5,
-      "main_new_publications_today": 0
+      "main": {
+        "total": 106,
+        "published_active": 87,
+        "draft_or_inactive": 19,
+        "created_today_wib": 5
+      },
+      "media": {
+        "total": 99,
+        "published_active": 93,
+        "draft_or_inactive": 6,
+        "created_today_wib": 1
+      },
+      "media_breakdown": {
+        "mirror_published_active": 93,
+        "original_draft_inactive": 6,
+        "original_published_active": 0
+      }
     },
     "new_articles_created": 0,
     "new_articles_published": 0,
-    "original_media_renderer": "implemented_in_repository; production build/deploy pending verification",
-    "full_npm_test": "not_verified",
-    "build": "not_verified",
-    "deploy": "not_verified",
-    "media_public_url": "not_verified",
-    "commits": [
-      "722846e051481f77c760afdd91682308f615289f",
-      "90210d7a707b17b7ea1208172215fe2ee7820fa9",
-      "9743501b65abb4ceb51ba20a57e9d043808c59b2",
-      "ee98693538bb70396c9f4af42252996918a2e946",
-      "ce5986e8ff982a52401744d2b6e928311a274364",
-      "5b9a83f72cf9af6b54f358e0620e1dc09128fd8c",
-      "a6187e763983b0ba3260fda2c8cc23bc8dd29293",
-      "b97079b130baaa0d448fffd530410ab7b726823b",
-      "5afb5c172810a8b8eb542f69123ddaa129f7482b"
-    ],
+    "daily_main_site_new_content_total": 5,
+    "main_pages_workflow_run_id": 46639310939,
+    "media_pages_workflow_run_id": 46641995883,
+    "media_original_published_active": 0,
     "no_sensitive_changes": true
   },
   "news_index_visual_gate": {
@@ -2151,6 +2177,92 @@
         "new_article_quota": "5/5 already reached; no sixth article"
       },
       "no_sensitive_changes": true
+    },
+    {
+      "id": "2026-12-01-run-11-final-qa-deployment-and-media-hold",
+      "run_id": "2026-12-01-automation-turn-11-1902-final-qa",
+      "completed_at": "2026-12-01T19:02:11+07:00",
+      "scope": "Final CMS, artifact, and deployment verification. No new article created or published because the daily main-site quota is already 5/5.",
+      "findings": [
+        "The latest main-site Pages workflow for commit a9154fc completed successfully. Its production artifact contains the refreshed existing export-website guide, the updated WebP cover, 288 sitemap URLs, and no route for any of the five new daily drafts.",
+        "The existing export-website guide is a static article in build-pages.mjs, not a sixth new CMS article. Its deployed artifact has custom SEO title/meta, self-canonical, index,follow, BlogPosting schema, 12 H2, 10 H3, three official references, six internal links, and a 512x288 WebP cover.",
+        "A separate MediaWeb audit found one newly published original article with an SVG cover. The article had noindex,follow, no canonical, and no sitemap entry in the prior artifact, but it had not passed the required WebP visual QA.",
+        "No matching ID/title was found for the MediaWeb article in the main bbweb_articles table or static-source/lib/editorial-posts.mjs.",
+        "The MediaWeb row was returned to draft/inactive and its editorial_checked_at was cleared. The Media CMS now has six original drafts and zero published original articles.",
+        "The first deployment attempt after the QA hold failed because prepareMediaArticles had lost its independent media_original=true filter. The failure was reproducible in two of 24 tests. The filter was restored in the adapter; the latest run passed all 24 tests.",
+        "The latest MediaWeb artifact now has zero published original articles, zero indexable original articles, zero mirror articles, zero article routes, and no article URLs in sitemap. The portal homepage remains indexable.",
+        "The daily 15-cluster research archive was already complete, so it was not repeated."
+      ],
+      "changes": [
+        "Demoted whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026 to status=draft, is_active=false, and editorial_checked_at=null because its SVG cover does not meet the WebP visual gate.",
+        "Created research/daily/2026-12-01-publication-qa.json in the MediaWeb repository to record the hold and prior artifact evidence.",
+        "Restored the media_original=true defense-in-depth filter in scripts/bbweb-adapter.mjs.",
+        "Committed the final QA and adapter correction; the subsequent MediaWeb GitHub Pages build and deploy succeeded."
+      ],
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 87,
+          "draft_or_inactive": 19,
+          "created_today_wib": 5
+        },
+        "media": {
+          "total": 99,
+          "published_active": 93,
+          "draft_or_inactive": 6,
+          "created_today_wib": 1
+        },
+        "media_breakdown": {
+          "mirror_published_active": 93,
+          "original_draft_inactive": 6,
+          "original_published_active": 0
+        }
+      },
+      "publication": {
+        "new_articles_created": 0,
+        "new_articles_published": 0,
+        "main_site_daily_new_content_total": 5,
+        "media_original_published_active": 0
+      },
+      "validation": {
+        "main_pages_workflow": {
+          "run_id": 46639310939,
+          "commit": "a9154fc301c5cf6698f3cc5e52e8cae96cfd6c59",
+          "build": "success",
+          "deploy": "success",
+          "artifact_id": 15484441471,
+          "artifact_sha256": "5e11add7ac1c4a7506c76891fbbc7bff02be094145f16ef76fb4d67bc91c0d88",
+          "files": 1498,
+          "sitemap_url_count": 288,
+          "daily_draft_routes_absent": 5
+        },
+        "media_pages_workflow": {
+          "run_id": 46641995883,
+          "commit": "dd5088b2c0bf03088eec7929f57c4c6633bff8b4",
+          "npm_test": "24/24 passed",
+          "build": "success",
+          "validation": "success",
+          "deploy": "success",
+          "artifact_id": 15486013041,
+          "artifact_sha256": "608133903c0810bf5e3ff040d52bc425139263bd2d599d9a29ed19b9c67b49e2",
+          "published_original_articles": 0,
+          "indexable_original_articles": 0,
+          "mirror_articles_included": 0,
+          "article_routes": 0,
+          "sitemap_article_urls": 0,
+          "homepage_robots": "index,follow,max-image-preview:large"
+        },
+        "custom_domain_http": {
+          "main": "unverified: DNS resolver returned Could not resolve host: bisabikinweb.site",
+          "media": "unverified: DNS resolver returned Could not resolve host: media.bisabikinweb.site"
+        }
+      },
+      "commits": {
+        "media_qa_record": "f7ba48393c815d0f812cfa98fe7e1fd87da7f445",
+        "media_adapter_fix": "dd5088b2c0bf03088eec7929f57c4c6633bff8b4",
+        "main_export_guide_update": "a9154fc301c5cf6698f3cc5e52e8cae96cfd6c59"
+      },
+      "no_sensitive_changes": true
     }
   ],
   "execution_log": [
@@ -2264,10 +2376,71 @@
         "reason": "Keempat URL publik gagal diakses melalui pemeriksaan web pada putaran ini."
       },
       "main_policy_documentation_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d"
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-1902-final-qa",
+      "executed_at": "2026-12-01T19:02:11+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 87,
+          "draft_or_inactive": 19,
+          "created_today_wib": 5
+        },
+        "media": {
+          "total": 99,
+          "published_active": 93,
+          "draft_or_inactive": 6,
+          "created_today_wib": 1
+        },
+        "media_breakdown": {
+          "mirror_published_active": 93,
+          "original_draft_inactive": 6,
+          "original_published_active": 0
+        }
+      },
+      "actions": [
+        "Verified main Pages build/deploy and inspected the exact artifact.",
+        "Verified the existing export website guide's metadata, BlogPosting schema, internal links and WebP cover in the artifact.",
+        "Audited MediaWeb separately; found one original published record whose SVG cover failed the WebP visual requirement.",
+        "Reverted that MediaWeb record to draft/inactive and cleared its editorial review timestamp.",
+        "Created a dated MediaWeb publication QA record.",
+        "Detected and fixed the adapter regression that allowed non-original rows through prepareMediaArticles.",
+        "Verified MediaWeb workflow npm test 24/24, production build, validation, and deploy success.",
+        "Downloaded and inspected the final MediaWeb artifact: zero published articles, zero mirror routes, zero article sitemap URLs; homepage remains indexable.",
+        "Kept all five main-site daily articles as drafts and did not create a sixth article."
+      ],
+      "media_publication_qa": {
+        "article_id": "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
+        "previous_status": "published/active",
+        "new_status": "draft/inactive",
+        "reason": "SVG cover did not satisfy WebP visual QA",
+        "duplicate_matches_main_cms": 0,
+        "duplicate_matches_static_editorial": 0
+      },
+      "main_pages": {
+        "run_id": 46639310939,
+        "conclusion": "success",
+        "artifact_id": 15484441471,
+        "sitemap_url_count": 288
+      },
+      "media_pages": {
+        "run_id": 46641995883,
+        "conclusion": "success",
+        "tests": "24/24",
+        "artifact_id": 15486013041,
+        "published_original_articles": 0,
+        "mirror_articles_included": 0
+      },
+      "public_domain_verification": "unverified_due_to_dns_resolution_failure",
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-11-1726-image-rights-guard",
-  "latest_run_at": "2026-12-01T17:26:13+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-11-1902-final-qa",
+  "latest_run_at": "2026-12-01T19:02:11+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
@@ -2276,14 +2449,14 @@
       "created_today_wib": 5
     },
     "media": {
-      "total": 98,
+      "total": 99,
       "published_active": 93,
-      "draft_or_inactive": 5,
-      "created_today_wib": 0
+      "draft_or_inactive": 6,
+      "created_today_wib": 1
     },
     "media_breakdown": {
       "mirror_published_active": 93,
-      "original_draft_inactive": 5,
+      "original_draft_inactive": 6,
       "original_published_active": 0
     }
   },
@@ -2356,11 +2529,41 @@
     "github_commit_status": "no status checks returned for the latest commit"
   },
   "deployment_verification": {
-    "main_site": "not_verified",
-    "main_sitemap": "not_verified",
-    "media_site": "not_verified",
-    "media_sitemap": "not_verified",
-    "reason": "Keempat URL publik gagal diakses melalui pemeriksaan web pada putaran ini."
+    "checked_at": "2026-12-01T19:02:11+07:00",
+    "main_site": "GitHub Pages build and deploy succeeded; custom-domain HTTP verification remains unverified due DNS resolution failure in this environment.",
+    "main_sitemap": "Artifact verified with 288 URLs; the five new daily drafts are absent. Direct custom-domain fetch unresolved.",
+    "media_site": "GitHub Pages build and deploy succeeded after the CMS QA hold; final artifact contains zero article routes and no mirrors. Custom-domain HTTP verification remains unverified due DNS resolution failure.",
+    "media_sitemap": "Final artifact contains zero article URLs; homepage and policy pages remain in sitemap.",
+    "reason": "curl could not resolve bisabikinweb.site or media.bisabikinweb.site; this is not evidence of an origin outage."
   },
-  "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d"
+  "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d",
+  "media_publication_qa": {
+    "checked_at": "2026-12-01T19:02:11+07:00",
+    "article_id": "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
+    "decision": "Draft/inactive until a compliant WebP cover and editorial QA are complete.",
+    "previous_status": "published/active",
+    "new_status": "draft/inactive",
+    "previous_artifact": {
+      "workflow_run_id": 46638339719,
+      "published_original_articles": 1,
+      "indexable_original_articles": 0,
+      "non_indexable_original_articles": 1,
+      "mirror_articles_included": 0,
+      "robots": "noindex,follow",
+      "canonical": null,
+      "sitemap_article_urls": 0
+    },
+    "final_artifact": {
+      "workflow_run_id": 46641995883,
+      "published_original_articles": 0,
+      "indexable_original_articles": 0,
+      "mirror_articles_included": 0,
+      "article_routes": 0,
+      "sitemap_article_urls": 0
+    },
+    "duplicate_matches_main_cms": 0,
+    "duplicate_matches_static_editorial": 0,
+    "media_qa_record_commit": "f7ba48393c815d0f812cfa98fe7e1fd87da7f445",
+    "adapter_filter_fix_commit": "dd5088b2c0bf03088eec7929f57c4c6633bff8b4"
+  }
 }
