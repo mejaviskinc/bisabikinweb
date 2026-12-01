@@ -44,6 +44,8 @@ export const editorialCoverMap = {
   "hpe-desember-2026-cpo-kakao-getah-pinus-kayu": "https://bisabikinweb.site/editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
   // 1 December 2026: original AI-generated 16:9 WebP for non-news Aceh patchouli market analysis; not event documentation.
   "banda-aceh-kota-parfum-nilam-ekspor-2026": "https://bisabikinweb.site/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+  // 1 December 2026: original AI-generated 640x360 WebP for non-news I-CA CEPA readiness analysis; EXIF provenance verified; not event documentation.
+  "ica-cepa-berlaku-eksportir-indonesia-kanada-2026": "https://bisabikinweb.site/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
