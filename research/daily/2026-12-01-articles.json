@@ -1188,6 +1188,11 @@
       "run_id": "2026-12-01-automation-turn-11-2033-hpe-gold-research",
       "timestamp": "2026-12-01T20:33:20+07:00",
       "action": "Reconciled live CMS state after the three existing drafts were published, verified the primary-source facts for I-CA CEPA and the new HPE gold release, and archived HPE gold as a next-day research candidate. No new article was created."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-12-2132-main-editorial-check",
+      "timestamp": "2026-12-01T21:32:18+07:00",
+      "action": "Read-back audit of required editorial files and CMS. Confirmed all 15 daily research clusters were already completed, so research was not duplicated. Main CMS remains at the five-content daily cap (three published, two news drafts held for licensed event photography); no sixth item or publication was created. MediaWeb separately has 100 rows, 93 published mirrors, seven original drafts and zero published originals; two original drafts were created today. Exact ID/title duplicate check between the five main-site items and MediaWeb returned zero matches. Main and Media GitHub Pages build/deploy jobs were rechecked as successful. Public custom-domain HTTP verification remains unavailable from this execution environment."
     }
   ],
   "content_qa": {
@@ -2966,8 +2971,8 @@
       "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-11-2033-hpe-gold-research",
-  "latest_run_at": "2026-12-01T20:33:20+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-12-2132-main-editorial-check",
+  "latest_run_at": "2026-12-01T21:32:18+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
@@ -3204,5 +3209,68 @@
       "published_original_articles": 0,
       "article_routes": 0
     }
+  },
+  "latest_execution_checkpoint": {
+    "run_id": "2026-12-01-automation-turn-12-2132-main-editorial-check",
+    "executed_at": "2026-12-01T21:32:18+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+    "research": {
+      "clusters_expected": 15,
+      "clusters_present": 15,
+      "clusters_complete": true,
+      "repeated_research": false,
+      "late_new_research_items": 0,
+      "note": "HPE emas sudah tersimpan sebagai kandidat tanggal 2 Desember pada arsip 2026-12-02; tidak diduplikasi ke CMS tanggal 1 Desember."
+    },
+    "main_cms": {
+      "total": 106,
+      "published_active": 90,
+      "draft_or_inactive": 16,
+      "created_today_wib": 5,
+      "published_today_wib": 3,
+      "daily_cap": 5,
+      "cap_reached": true,
+      "new_content_created_this_run": 0,
+      "new_content_published_this_run": 0,
+      "held_draft_ids": [
+        "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+        "bi-kemendag-mou-umkm-ekspor-2031-2026"
+      ]
+    },
+    "media_cms_separate": {
+      "total": 100,
+      "published_active": 93,
+      "draft_or_inactive": 7,
+      "published_mirrors": 93,
+      "original_drafts": 7,
+      "original_published_active": 0,
+      "created_today_wib": 2,
+      "published_today_wib": 0,
+      "exact_id_or_title_matches_with_today_main_items": 0
+    },
+    "repository_checks": {
+      "editorial_posts_read": true,
+      "build_pages_read": true,
+      "media_image_policy_read": true,
+      "research_readme_read": true,
+      "daily_archive_read": true,
+      "seo_map_contains_metadata_for_both_held_drafts": true,
+      "build_pages_generates_canonical_and_BlogPosting_or_NewsArticle_for_index_ready_articles": true
+    },
+    "github_pages": {
+      "main_repository": "mejaviskinc/bisabikinweb",
+      "main_workflow_run_id": 46648499547,
+      "main_build": "success",
+      "main_deploy": "success",
+      "media_repository": "mejaviskinc/bisabikinweb-media",
+      "media_workflow_run_id": 46647326931,
+      "media_build": "success",
+      "media_deploy": "success"
+    },
+    "public_http_verification": {
+      "status": "not_verified",
+      "reason": "Web retrieval could not access homepage, sitemap, or article URLs; no inference of site outage and no DNS changes made."
+    },
+    "action": "No new content, CMS mutation, publication, backend/login/payment change, or deployment trigger was warranted after the daily cap was confirmed. Existing two main-site news drafts remain held for lawful event-relevant images."
   }
 }
