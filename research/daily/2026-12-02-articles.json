@@ -11,7 +11,7 @@
       "summary": "Kemendag menetapkan HPE emas US$123.539,80/kg dan HR US$3.842,52/troy ounce untuk periode 1–14 Desember 2026.",
       "event_date": "2026-12-01",
       "source_published_at": "2026-11-30",
-      "researched_at": "2026-12-01T20:48:00+07:00",
+      "researched_at": "2026-12-02T01:01:45+07:00",
       "geography": "Indonesia",
       "facts": [
         {
@@ -54,14 +54,163 @@
       "content_angle": "Artikel analisis praktis yang menjelaskan angka, periode, perbedaan HPE dan HR, serta checklist eksportir. Tidak mengulang artikel HPE CPO/kakao yang sudah live.",
       "keyword_intent": "HPE emas Desember 2026; harga patokan ekspor emas; HR emas periode I Desember 2026",
       "editorial_status": "verified",
-      "content_status": "research_only",
+      "content_status": "drafted",
       "published_url": null,
       "recheck_after": "2026-12-02",
-      "intended_publish_at": "2026-12-02T11:30:00+07:00",
-      "publishing_state": "not_in_cms_daily_quota_full_on_2026-12-01",
-      "image_status": "needs_licensed_cover",
-      "image_note": "Jangan tayangkan sampai cover WebP 16:9, sumber/lisensi, kredit, caption, alt, dan QA visual terverifikasi.",
-      "selection_note": "Riset disimpan sebagai kandidat 2 Desember. Tidak dimasukkan ke CMS pada 1 Desember karena batas 5 konten baru BisaBikinWeb telah tercapai."
+      "intended_publish_at": null,
+      "publishing_state": "cms_draft_created_predeploy_qa_pending",
+      "image_status": "verified_480x270_webp_exif",
+      "image_note": "Cover AI generatif nonberita 480x270 WebP 16:9; EXIF ImageDescription, Artist, Software, Copyright, dan Unicode UserComment diverifikasi. Caption menyatakan Ilustrasi AI dan bukan dokumentasi peristiwa.",
+      "selection_note": "Draft disiapkan pada 2 Desember setelah verifikasi rilis Kemendag 30 November dan status Kepmendag 2187/2026 di JDIH. Tidak duplikat dengan artikel HPE CPO/kakao yang live. Publikasi menunggu pre-deploy build QA.",
+      "schedule_status": "not_supported_no_per_post_scheduler",
+      "draft_word_count": 1010,
+      "seo_title": "HPE Emas Desember 2026 Turun 5,02%: Panduan Eksportir",
+      "meta_description": "HPE emas periode 1–14 Desember 2026 turun 5,02% menjadi US$123.539,80/kg. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir."
+    }
+  ],
+  "research_run": {
+    "date": "2026-12-02",
+    "timezone": "Asia/Jakarta",
+    "researched_at": "2026-12-02T01:01:45+07:00",
+    "window_days": 7,
+    "completed_clusters": 15,
+    "note": "Pemindaian primer 15 klaster dilakukan sekali untuk tanggal WIB ini. Hasil tanpa pembaruan berarti tidak ditemukan perkembangan baru yang layak dari sumber resmi dalam jendela pencarian, bukan klaim bahwa tidak ada peristiwa sama sekali."
+  },
+  "cluster_scan": [
+    {
+      "category": "Briket & Energi",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan rilis primer baru yang relevan dalam jendela 7 hari pada hasil pencarian resmi. Hasil ESDM tentang penyesuaian ekspor gas bertanggal 26 Oktober berada di luar jendela.",
+      "source_urls": [
+        "https://www.esdm.go.id/id/media-center/arsip-berita/pangkas-ekspor-gas-8-persen-bahlil-tak-ada-kontrak-yang-dilanggar"
+      ]
+    },
+    {
+      "category": "Digitalisasi & Website",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan pengumuman primer bertanggal 25 November–2 Desember yang cukup baru dan spesifik untuk artikel baru; hasil Komdigi dan BI yang muncul bertanggal Agustus.",
+      "source_urls": [
+        "https://portal.komdigi.go.id/kanal-publik/berita-kini/10495",
+        "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2816726.aspx"
+      ]
+    },
+    {
+      "category": "Furniture & Kayu",
+      "editorial_status": "covered_by_existing_live_article",
+      "notes": "Rilis Kemendag 30 November memuat HPE kayu periode Desember. Sudut perubahan HPE kayu sudah tercakup dalam artikel HPE Desember yang live; tidak dibuat artikel duplikat.",
+      "source_urls": [
+        "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi"
+      ],
+      "existing_article_ids": [
+        "hpe-desember-2026-cpo-kakao-getah-pinus-kayu"
+      ]
+    },
+    {
+      "category": "Kakao & Coklat",
+      "editorial_status": "covered_by_existing_live_article",
+      "notes": "Rilis Kemendag 30 November tentang HPE biji kakao sudah dirangkum pada artikel HPE Desember yang live; tidak diulang.",
+      "source_urls": [
+        "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi"
+      ],
+      "existing_article_ids": [
+        "hpe-desember-2026-cpo-kakao-getah-pinus-kayu"
+      ]
+    },
+    {
+      "category": "Kelapa & Turunannya",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan pembaruan primer terpisah untuk kelapa dan turunannya dalam 7 hari; data ekspor perkebunan yang muncul bertanggal 21 Oktober dan berada di luar jendela.",
+      "source_urls": [
+        "https://pertanian.go.id/news/view/8234"
+      ]
+    },
+    {
+      "category": "Kopi",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan rilis primer baru tentang produksi, harga, atau ekspor kopi dalam jendela 7 hari pada hasil pencarian resmi.",
+      "source_urls": [
+        "https://pertanian.go.id/news/view/8234"
+      ]
+    },
+    {
+      "category": "Logistik & Pengiriman",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan pembaruan primer bertanggal 25 November–2 Desember yang cukup kuat untuk artikel baru pada pencarian Kemenhub dan Bea Cukai.",
+      "source_urls": []
+    },
+    {
+      "category": "Manajemen Risiko",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan rilis primer baru yang relevan untuk risiko kurs, pembiayaan, atau mitigasi usaha dalam jendela 7 hari; hasil OJK yang muncul sudah berusia beberapa bulan.",
+      "source_urls": [
+        "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Perkuat-Kolaborasi-Dukung-Pengembangan-UMKM.aspx"
+      ]
+    },
+    {
+      "category": "Peluang Usaha",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Rilis business matching UMKM BISA Ekspor bertanggal 19 November dan pengumuman BKPM bertanggal 19 November berada di luar jendela 7 hari; belum cukup untuk berita aktual baru.",
+      "source_urls": [
+        "https://www.kemendag.go.id/berita/pojok-media/transaksi-ekspor-umkm-januari-oktober-2026-capai-rp660-triliun",
+        "https://www.bkpm.go.id/index.php/id/info/siaran-pers/keminveshil-bkpm-buka-jalan-umkm-disabilitas-masuk-rantai-pasok-industri-nasional-2"
+      ]
+    },
+    {
+      "category": "Pertanian & Buah",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan pembaruan primer baru untuk buah dan hortikultura dalam jendela 7 hari pada hasil pencarian Kementan dan Badan Pangan.",
+      "source_urls": [
+        "https://pertanian.go.id/index.php/news/view/7856"
+      ]
+    },
+    {
+      "category": "Regulasi & Sertifikasi",
+      "editorial_status": "covered_by_selected_article_and_existing_live_article",
+      "notes": "Kepmendag 2187/2026 bertanggal 30 November dipilih untuk artikel HPE emas. Implementasi I-CA CEPA 1 Desember sudah memiliki artikel live; tidak dibuat duplikat.",
+      "source_urls": [
+        "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar",
+        "https://ftasupportcenter.kemendag.go.id/i-ca-cepa"
+      ],
+      "existing_article_ids": [
+        "ica-cepa-berlaku-eksportir-indonesia-kanada-2026"
+      ]
+    },
+    {
+      "category": "Rempah & Minyak Atsiri",
+      "editorial_status": "existing_draft_found",
+      "notes": "Barantin menerbitkan data ekspor kayu manis Jambi pada 26 November. CMS sudah memiliki draft artikel yang membahas data yang sama; tidak dibuat duplikat baru.",
+      "source_urls": [
+        "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak"
+      ],
+      "existing_article_ids": [
+        "ekspor-kayu-manis-jambi-rp275-miliar-2026"
+      ]
+    },
+    {
+      "category": "Sarang Burung Walet",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan rilis primer baru dalam 7 hari; hasil yang muncul berasal dari April dan Juni 2026.",
+      "source_urls": [
+        "https://www.kemendag.go.id/index.php/berita/pojok-media/ekspor-sarang-burung-walet-ke-china-disetop-karena-aluminium-kemendag-cari-solusi",
+        "https://karantinaindonesia.go.id/dki-jakarta/berita/karantina-ntb-sertifikasi-7738-kg-sarang-burung-walet-asal-sumbawa-dalam-satu-bulan"
+      ]
+    },
+    {
+      "category": "Seafood & Perikanan",
+      "editorial_status": "no_meaningful_update",
+      "notes": "Tidak ditemukan pengumuman primer baru dalam jendela 7 hari pada pencarian KKP; hasil ekspor ikan yang muncul bertanggal Maret 2026.",
+      "source_urls": [
+        "https://kkp.go.id/news/news-detail/kkp-cat at-ekspor-ikan-tembus-rp-167-t-pada-2026-termasuk-musim-ramadan-lebaran-4zK6.html"
+      ]
+    },
+    {
+      "category": "Tren & Analisis Pasar",
+      "editorial_status": "candidate_selected",
+      "notes": "Kandidat HPE emas periode I Desember dipilih karena sumber primer Kemendag dan Kepmendag 2187 bertanggal 30 November, berbeda dari artikel HPE CPO/kakao yang sudah live.",
+      "source_urls": [
+        "https://www.kemendag.go.id/berita/siaran-pers/harga-emas-melemah-di-periode-i-desember-2026-hpe-turun-502-persen",
+        "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar"
+      ]
     }
   ]
 }

@@ -42,6 +42,8 @@ export const editorialCoverMap = {
   "menghitung-biaya-penawaran-ekspor-per-unit": "https://bisabikinweb.site/editorial-covers/menghitung-biaya-penawaran-ekspor-per-unit.webp",  "audit-halaman-layanan-seo-lokal": "https://bisabikinweb.site/editorial-covers/audit-halaman-layanan-seo-lokal.webp?v=04456eaa",
 
   "hpe-desember-2026-cpo-kakao-getah-pinus-kayu": "https://bisabikinweb.site/editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
+  // 2 December 2026: original AI-generated 16:9 WebP for non-news HPE gold analysis; EXIF provenance verified.
+  "hpe-emas-periode-i-desember-2026-eksportir": "https://bisabikinweb.site/editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp",
   // 1 December 2026: original AI-generated 16:9 WebP for non-news Aceh patchouli market analysis; not event documentation.
   "banda-aceh-kota-parfum-nilam-ekspor-2026": "https://bisabikinweb.site/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
   // 1 December 2026: original AI-generated 640x360 WebP for non-news I-CA CEPA readiness analysis; EXIF provenance verified; not event documentation.

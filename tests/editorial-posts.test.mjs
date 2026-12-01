@@ -282,3 +282,39 @@ test('owner-approved AI news WebP covers carry the exact Unicode disclosure in E
  }
 });
 
+
+
+test('2 December HPE gold analysis has index-ready editorial quality, concise SEO and a verified original 16:9 WebP cover',async()=>{
+ const id='hpe-emas-periode-i-desember-2026-eksportir';
+ const seo=editorialSeoMap[id];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ const {assessEditorialQuality}=await import('../static-source/lib/editorial-quality.mjs');
+ const article={
+  id,title:'HPE Emas Periode I Desember 2026 Turun 5,02%: Panduan Eksportir',
+  category:'Tren & Analisis Pasar',
+  summary:'Kemendag menetapkan HPE emas US$123.539,80/kg dan HR US$3.842,52/troy ounce untuk 1–14 Desember 2026. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir.',
+  body:["Per 1–14 Desember 2026, Kementerian Perdagangan menetapkan Harga Patokan Ekspor (HPE) emas sebesar US$123.539,80 per kilogram dan Harga Referensi (HR) sebesar US$3.842,52 per troy ounce. Kedua acuan turun 5,02 persen dibandingkan periode II November 2026. Bagi eksportir, perubahan ini menjadi pengingat untuk memeriksa periode, klasifikasi produk, dan ketentuan bea keluar sebelum menghitung biaya transaksi. HPE dan HR bukan otomatis harga jual ritel atau harga kontrak setiap perusahaan.","## Angka HPE dan HR emas periode I Desember 2026","| Indikator | Periode I Desember 2026 | Periode II November 2026 | Perubahan |\n|---|---:|---:|---:|\n| HPE emas | US$123.539,80/kg | US$130.075,60/kg | Turun 5,02% |\n| HR emas | US$3.842,52/troy ounce | US$4.045,81/troy ounce | Turun 5,02% |","Kementerian Perdagangan mengumumkan angka tersebut pada 30 November 2026. Penetapannya tercantum dalam Keputusan Menteri Perdagangan Nomor 2187 Tahun 2026 tentang Harga Patokan Ekspor dan Harga Referensi atas Produk Pertambangan yang Dikenakan Bea Keluar. Masa berlaku yang diumumkan adalah 1 sampai 14 Desember 2026, sehingga angka ini tidak boleh dipakai otomatis untuk periode setelahnya.","## Mengapa acuan emas turun?","Menurut penjelasan Kemendag, pelemahan harga emas global pada periode pengumpulan data dipengaruhi penguatan mata uang global dan kenaikan imbal hasil obligasi internasional. Kondisi tersebut mendorong sebagian investor mengalihkan dana ke instrumen keuangan dengan tingkat pengembalian yang dinilai lebih menarik dibandingkan emas. Ini merupakan alasan yang disampaikan pemerintah dalam rilis, bukan prediksi bahwa harga emas akan terus turun.","Kemendag menyebut penetapan HPE dan HR menggunakan data serta masukan teknis dari Kementerian Energi dan Sumber Daya Mineral, dengan referensi harga dari publikasi London Bullion Market Association (LBMA). Prosesnya juga melibatkan koordinasi dengan kementerian dan lembaga terkait. Karena itu, eksportir sebaiknya merujuk keputusan untuk periode yang tepat, bukan mengambil angka dari berita pasar atau kutipan harga harian yang berbeda dasar perhitungannya.","## Bedakan HPE, HR, dan harga transaksi","HPE adalah harga patokan ekspor yang ditetapkan pemerintah untuk kelompok produk yang diatur. HR adalah harga referensi yang ditetapkan untuk keperluan kebijakan terkait. Keduanya merupakan acuan regulasi, sedangkan harga transaksi mengikuti kontrak penjual dan pembeli, kadar atau mutu, bentuk produk, volume, waktu penyerahan, biaya pemurnian, serta kondisi pasar.","Perhatikan juga perbedaan satuan. HPE dalam keputusan ini dinyatakan per kilogram, sedangkan HR dinyatakan per troy ounce. Angka tersebut tidak bisa dibandingkan langsung tanpa menyamakan satuan, dan tidak boleh disalin begitu saja ke invoice sebagai harga jual. Nilai acuan juga tidak memberi tahu berapa laba bersih yang diterima eksportir.","## Checklist eksportir sebelum mengirim emas","### 1. Cocokkan bentuk barang dan klasifikasi HS","Periksa bentuk produk, kadar, proses pengolahan, dan kode HS berdasarkan dokumen teknis serta ketentuan kepabeanan. Jangan menganggap semua produk yang mengandung emas otomatis masuk ke kelompok dan perlakuan yang sama. Cocokkan klasifikasi dengan ruang lingkup keputusan dan ketentuan ekspor yang berlaku.","### 2. Pastikan periode keputusan","Gunakan angka periode 1–14 Desember hanya untuk transaksi yang memang berada dalam cakupan tanggal dan ketentuan tersebut. Jika pengapalan atau dokumen ekspor masuk periode berikutnya, periksa kembali keputusan terbaru. Nilai HPE dan HR dapat berubah ketika pemerintah menetapkan periode baru.","### 3. Hitung pungutan dari aturan yang berlaku","Jangan menyamakan HPE atau HR dengan jumlah bea keluar yang harus dibayar. Periksa tarif, dasar pengenaan, klasifikasi barang, dan ketentuan teknis yang berlaku untuk produk yang benar-benar diekspor. Bila ada perbedaan interpretasi, mintalah konfirmasi kepada PPJK, Bea Cukai, atau instansi berwenang sebelum pengiriman.","### 4. Pisahkan harga kontrak dari acuan pemerintah"],
+  source_urls:["https://www.kemendag.go.id/berita/siaran-pers/harga-emas-melemah-di-periode-i-desember-2026-hpe-turun-502-persen","https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar"],
+  image:'https://bisabikinweb.site/editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp',cover_image_url:'https://bisabikinweb.site/editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp',
+  image_alt:'Ilustrasi AI: emas batangan di atas timbangan digital pada meja kerja laboratorium logam mulia.',image_caption:'Ilustrasi AI — visualisasi umum penimbangan emas; bukan dokumentasi kegiatan eksportir atau penetapan HPE.',image_credit:'Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi Redaksi BisaBikinWeb Indonesia.',image_license:'Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa. Penggunaan output mengikuti ketentuan OpenAI yang berlaku; hak pihak ketiga tetap dihormati.',image_source_url:'https://bisabikinweb.site/editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp'
+ };
+ const quality=assessEditorialQuality(article,new Date('2026-12-02T01:01:45+07:00').getTime());
+ assert.equal(quality.indexReady,true,quality.issues.join('; '));
+ assert.ok(quality.bodyWords>=180);
+ assert.equal(isNewsArticle(article),false);
+ const {readFile}=await import('node:fs/promises');
+ const {readWebpExifMetadata}=await import('../static-source/lib/editorial-webp-metadata.mjs');
+ const cover=await readFile('public-assets/editorial-covers/hpe-emas-periode-i-desember-2026-eksportir.webp');
+ assert.equal(cover.subarray(0,4).toString(),'RIFF');
+ assert.equal(cover.subarray(8,12).toString(),'WEBP');
+ const width=1+cover[24]+(cover[25]<<8)+(cover[26]<<16);
+ const height=1+cover[27]+(cover[28]<<8)+(cover[29]<<16);
+ assert.equal(width,480); assert.equal(height,270); assert.equal(width*9,height*16);
+ const metadata=readWebpExifMetadata(cover);
+ assert.match(metadata.imageDescription,/Ilustrasi AI orisinal/);
+ assert.match(metadata.artist,/OpenAI Image Generation/);
+ assert.match(metadata.userComment,/Ilustrasi AI/);
+ assert.match(metadata.userComment,/bukan dokumentasi peristiwa/);
+});
