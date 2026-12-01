@@ -42,6 +42,8 @@ export const editorialCoverMap = {
   "menghitung-biaya-penawaran-ekspor-per-unit": "https://bisabikinweb.site/editorial-covers/menghitung-biaya-penawaran-ekspor-per-unit.webp",  "audit-halaman-layanan-seo-lokal": "https://bisabikinweb.site/editorial-covers/audit-halaman-layanan-seo-lokal.webp?v=04456eaa",
 
   "hpe-desember-2026-cpo-kakao-getah-pinus-kayu": "https://bisabikinweb.site/editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
+  // 1 December 2026: original AI-generated 16:9 WebP for non-news Aceh patchouli market analysis; not event documentation.
+  "banda-aceh-kota-parfum-nilam-ekspor-2026": "https://bisabikinweb.site/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
