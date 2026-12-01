@@ -29,7 +29,7 @@ async function fetchPublishedArticles(){
     const publishableKey=source.match(/const SUPABASE_KEY='([^']+)'/)?.[1];
     if(!supabaseUrl||!publishableKey)throw new Error('Konfigurasi Supabase publik tidak ditemukan');
     const endpoint=new URL('/rest/v1/bbweb_articles',supabaseUrl);
-    endpoint.searchParams.set('select','id,title,category,read_time,summary,body,cover_image_url,image_alt,image_caption,image_credit,image_license,image_source_url,sort_order,status,is_active,published_at,updated_at,created_at,seller_id,author_store_name,author_type');
+    endpoint.searchParams.set('select','id,title,category,read_time,summary,body,cover_image_url,image_alt,image_caption,image_credit,image_license,image_source_url,source_urls,editorial_checked_at,sort_order,status,is_active,published_at,updated_at,created_at,seller_id,author_store_name,author_type');
     endpoint.searchParams.set('is_active','eq.true');
     endpoint.searchParams.set('status','eq.published');
     endpoint.searchParams.set('order','sort_order.asc,published_at.desc');
@@ -52,6 +52,8 @@ async function fetchPublishedArticles(){
       image_credit:String(row.image_credit||'').trim(),
       image_license:String(row.image_license||'').trim(),
       image_source_url:String(row.image_source_url||'').trim(),
+      source_urls:Array.isArray(row.source_urls)?row.source_urls:[],
+      editorial_checked_at:row.editorial_checked_at||null,
       published_at:row.published_at||null,
       updated_at:row.updated_at||row.published_at||null,
       created_at:row.created_at||row.published_at||null,
