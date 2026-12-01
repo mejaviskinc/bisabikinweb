@@ -1578,5 +1578,55 @@
     "static_editorial_posts_matches": 0,
     "duplicate_found": false,
     "note": "Kelima ID hanya ada sebagai draft editorial di CMS utama; tidak ditemukan padanan judul/slug pada media_articles atau static-source/lib/editorial-posts.mjs."
-  }
+  },
+  "execution_updates": [
+    {
+      "id": "2026-12-01-run-11-news-index-gate",
+      "run_id": "2026-12-01-automation-11-123455",
+      "completed_at": "2026-12-01T12:34:55+07:00",
+      "scope": "CMS and repository audit; no new article creation because the daily cap of five is already reached.",
+      "findings": [
+        "The CMS-to-builder query selected image_source_url but omitted source_urls and editorial_checked_at, so the live indexing gate received incomplete editorial metadata.",
+        "The news visual gate did not explicitly reject archive and stock-context photos even though the media policy requires event-relevant photojournalism."
+      ],
+      "changes": [
+        "build-pages.mjs now selects and maps source_urls and editorial_checked_at from bbweb_articles.",
+        "editorial-quality.mjs now rejects news visuals explicitly captioned as archive or stock/context illustrations.",
+        "Regression tests cover the CMS metadata mapping and archive/stock image rejection."
+      ],
+      "cms_snapshot": {
+        "main_total": 106,
+        "main_published_active": 87,
+        "main_new_drafts_today": 5,
+        "main_published_new_today": 0,
+        "media_total": 98,
+        "media_published_active": 93
+      },
+      "research": {
+        "daily_archive_exists": true,
+        "categories_verified": 15,
+        "repeated_research": false,
+        "duplicate_content_created": false
+      },
+      "validation": {
+        "regression_tests_added": true,
+        "local_tests_executed": false,
+        "local_test_blocker": "Container could not resolve github.com; npm install/test/build could not be run.",
+        "github_actions_status": "not available through the connected GitHub status endpoint at check time",
+        "domain_live": "not verified: curl returned Could not resolve host: bisabikinweb.site",
+        "cover_live": "not verified: domain DNS resolution failed"
+      },
+      "publication": {
+        "new_articles": 0,
+        "new_publications": 0,
+        "existing_cms_content_changed": false
+      },
+      "commits": [
+        "214e66ec6be2e1b8399c08fb2ddd2d05493821c4",
+        "c547a1a61c7d2dd4c3d9a494f6b983621cd0e8a8",
+        "ace22794e178b2188cd839459ffb3289c685fce6",
+        "32ef96c7f7a57fa0c4513d2dc87416ae343e2f77"
+      ]
+    }
+  ]
 }
