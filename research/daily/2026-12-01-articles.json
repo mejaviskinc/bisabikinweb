@@ -2258,9 +2258,12 @@
       },
       "deployment_verification": {
         "main_site": "not_verified",
+        "main_sitemap": "not_verified",
         "media_site": "not_verified",
-        "reason": "GitHub status endpoint returned an empty status list; public URLs were not independently verified in this run."
-      }
+        "media_sitemap": "not_verified",
+        "reason": "Keempat URL publik gagal diakses melalui pemeriksaan web pada putaran ini."
+      },
+      "main_policy_documentation_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d"
     }
   ],
   "latest_run_id": "2026-12-01-automation-turn-11-1726-image-rights-guard",
@@ -2354,7 +2357,10 @@
   },
   "deployment_verification": {
     "main_site": "not_verified",
+    "main_sitemap": "not_verified",
     "media_site": "not_verified",
-    "reason": "GitHub status endpoint returned an empty status list; public URLs were not independently verified in this run."
-  }
+    "media_sitemap": "not_verified",
+    "reason": "Keempat URL publik gagal diakses melalui pemeriksaan web pada putaran ini."
+  },
+  "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d"
 }
