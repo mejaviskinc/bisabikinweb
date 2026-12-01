@@ -35,6 +35,10 @@ assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebut
 const serviceMarkup=await getHtml('jasa');
 assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
 assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'Service hub snippet should expose a concrete starting price.');
+const priceMarkup=await getHtml('harga');
+assert.equal(first(priceMarkup,/<title>([^<]+)<\/title>/),'Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia','Pricing title should match commercial search intent.');
+assert.match(first(priceMarkup,/<meta name="description" content="([^"]+)"/),/mulai Rp1,49 juta/,'Pricing snippet should expose the starting package price.');
+assert.ok(priceMarkup.includes('Harga paket mulai Rp1.490.000 untuk landing page, Rp3.490.000 untuk company profile, Rp6.990.000 untuk toko online, dan Rp12.500.000+ untuk web app custom.'),'Pricing page should answer package price intent directly.');
 const maintenanceMarkup=await getHtml('jasa/maintenance');
 assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia','Maintenance page title should match commercial search intent and include the site brand.');
 assert.ok(first(maintenanceMarkup,/<title>([^<]+)<\/title>/).length<=60,'Maintenance page title should stay within the recommended title length.');
