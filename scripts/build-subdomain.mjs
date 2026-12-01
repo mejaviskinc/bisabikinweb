@@ -68,7 +68,7 @@ async function prepareHtml(directory){
       html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,follow"><meta name="googlebot" content="noindex,follow">');
     }
     html=html.replace(/<meta\b(?=[^>]*\bname=["']google-adsense-account["'])[^>]*>/gi,'');
-    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
+    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
     if(mediaMirrorPage){
       const routePath=relativePath.endsWith('/index.html')?'/'+relativePath.slice(0,-'index.html'.length):'/'+relativePath.replace(/\.html$/,'');
       const publicUrl='https://media.bisabikinweb.site'+routePath;
