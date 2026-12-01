@@ -3272,5 +3272,48 @@
       "reason": "Web retrieval could not access homepage, sitemap, or article URLs; no inference of site outage and no DNS changes made."
     },
     "action": "No new content, CMS mutation, publication, backend/login/payment change, or deployment trigger was warranted after the daily cap was confirmed. Existing two main-site news drafts remain held for lawful event-relevant images."
+  },
+  "image_rights_research": {
+    "checked_at": "2026-12-01T22:10:00+07:00",
+    "scope": "Foto dokumentasi resmi untuk dua artikel draft: Bimtek K3L Kemendag Surabaya dan perpanjangan MoU BI–Kemendag 30 November 2026.",
+    "policy": "Tidak mengunduh, menyalin, hotlink, atau menerbitkan foto sebelum ada lisensi/izin tertulis yang secara eksplisit mencakup penggunaan pada situs bisnis/komersial.",
+    "candidates": [
+      {
+        "article": "Bimtek K3L Kemendag Surabaya",
+        "event_date": "2026-11-25",
+        "publisher": "Kementerian Perdagangan RI",
+        "source_page": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+        "image_url": "https://www.kemendag.go.id/albums/IgAjdt3yXuqzNBCeyVFCRBJYVtqLg5Yqn0HsnQYp.jpg",
+        "visual_match": "Foto dokumentasi di ruang acara; layar panggung menampilkan Registrasi Barang Terkait K3L dan Surabaya, 25 November 2026.",
+        "credit_visible": "Kementerian Perdagangan RI sebagai penerbit halaman; tidak ditemukan lisensi reuse pada halaman.",
+        "rights_status": "NOT_CLEARED",
+        "evidence": "Halaman resmi memuat foto acara dan footer © Hak Cipta 2026 Kemendag; tidak ada lisensi Creative Commons atau izin penggunaan komersial eksplisit yang ditemukan.",
+        "next_action": "Minta izin tertulis kepada contact.us@kemendag.go.id atau PPID ppid@kemendag.go.id. Minta konfirmasi pemilik hak foto, hak publikasi pada website bisnis, format kredit, serta izin crop/konversi WebP."
+      },
+      {
+        "article": "Perpanjangan MoU Kemendag–Bank Indonesia",
+        "event_date": "2026-11-30",
+        "publisher": "Dokumentasi Kemendag; dipublikasikan ulang oleh Warta Ekonomi",
+        "source_page": "https://www.kemendag.go.id/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
+        "secondary_gallery": "https://wartaekonomi.co.id/gallery-10373/kemendag-dan-bi-perkuat-sinergi-pengembangan-umkm",
+        "image_candidates": [
+          "https://foto.wartaekonomi.co.id/files/arsip_foto_2026_11_30/nasional_2026_11_30_222413_big.jpg",
+          "https://foto.wartaekonomi.co.id/files/arsip_foto_2026_11_30/nasional_2026_11_30_222515_big.jpg"
+        ],
+        "visual_match": "Foto penandatanganan MoU antara Menteri Perdagangan Budi Santoso dan Gubernur BI Destry Damayanti pada 30 November 2026.",
+        "credit_visible": "Warta Ekonomi menampilkan kredit Foto: Dok. Kemendag; Warta Ekonomi sendiri menyatakan hak cipta terpelihara.",
+        "rights_status": "NOT_CLEARED",
+        "evidence": "Kemendag memuat berita foto resmi; Warta Ekonomi memuat foto dengan kredit Dok. Kemendag. Tidak ditemukan lisensi reuse komersial atau izin tertulis pada halaman yang diperiksa. Kredit sumber bukan bukti lisensi.",
+        "next_action": "Minta izin tertulis dari Kemendag sebagai sumber dokumentasi. Konfirmasi apakah Kemendag menguasai hak dan apakah penggunaan pada situs bisnis diizinkan. Jangan mengambil file dari CDN Warta Ekonomi tanpa izin terpisah."
+      }
+    ],
+    "outreach_contacts": {
+      "kemendag_general": "contact.us@kemendag.go.id",
+      "kemendag_ppid": "ppid@kemendag.go.id",
+      "contact_page": "https://www.kemendag.go.id/kontak",
+      "note": "Kontak resmi tersedia untuk permintaan izin/informasi; belum ada permintaan yang dikirim dan belum ada persetujuan diterima."
+    },
+    "decision": "KEEP_BOTH_ARTICLES_DRAFT_NOINDEX",
+    "publication_gate": "Belum boleh mengunggah atau menerbitkan foto. Tunggu jawaban izin tertulis yang menyebut penggunaan komersial di website, pemilik hak, kredit, serta hak modifikasi teknis."
   }
 }
