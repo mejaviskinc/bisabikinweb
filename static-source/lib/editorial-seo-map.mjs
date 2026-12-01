@@ -146,7 +146,7 @@ export const editorialSeoMap = {
 
   // 1 December 2026: BI–Kemendag five-year MoU and practical UMKM export implications.
   "bi-kemendag-mou-umkm-ekspor-2031-2026": {
-    title: "BI–Kemendag Perpanjang MoU UMKM hingga 2031",
+    title: "BI–Kemendag Perbarui MoU UMKM hingga 2031",
     description: "BI dan Kemendag memperbarui kerja sama lima tahun hingga November 2031. Simak cakupan MoU, data ekspor UMKM, akses pembiayaan, dan langkah eksportir."
   },
 };
