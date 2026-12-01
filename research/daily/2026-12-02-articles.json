@@ -259,7 +259,7 @@
         "editorial_label": "Analisis SEO",
         "image_status": "repository_asset_prepared_predeploy_qa",
         "image_repository_path": "public-assets/editorial-covers/google-search-console-ai-search-insights-2026.webp",
-        "image_asset_blob_sha": "57f8b6009263b69984984009b2d01bbf624f9002",
+        "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51",
         "media_duplicate_count": 0,
         "main_duplicate_count": 0,
         "content_status": "drafted",
@@ -279,7 +279,8 @@
           "url": "https://bisabikinweb.site/artikel/cara-meningkatkan-konversi-website/",
           "status": "published"
         }
-      ]
+      ],
+      "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51"
     }
   ],
   "research_run": {
@@ -452,6 +453,6 @@
     "action": "draft_prepared",
     "at": "2026-12-02T02:02:11+07:00",
     "word_count": 1450,
-    "image_asset_blob_sha": "57f8b6009263b69984984009b2d01bbf624f9002"
+    "image_asset_blob_sha": "2b88fc156dbeadfb5f204a68d041fe415b4eab51"
   }
 }
