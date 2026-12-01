@@ -2152,5 +2152,209 @@
       },
       "no_sensitive_changes": true
     }
-  ]
+  ],
+  "execution_log": [
+    {
+      "run_id": "2026-12-01-automation-turn-11-1726-image-rights-guard",
+      "executed_at": "2026-12-01T17:26:13+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 87,
+          "draft_or_inactive": 19,
+          "created_today_wib": 5
+        },
+        "media": {
+          "total": 98,
+          "published_active": 93,
+          "draft_or_inactive": 5,
+          "created_today_wib": 0
+        },
+        "media_breakdown": {
+          "mirror_published_active": 93,
+          "original_draft_inactive": 5,
+          "original_published_active": 0
+        }
+      },
+      "actions": [
+        "Inspected latest CMS records and confirmed the five daily BisaBikinWeb articles remain drafts; no sixth article created.",
+        "Inspected MediaWeb original-only renderer, adapter, live CMS filter, image policy, workflow and tests.",
+        "Found four event-specific official photo candidates on KKP, Kemendag and Barantin pages; none exposes a reuse license or written commercial permission, so none was copied or approved.",
+        "Could not locate a direct event-photo URL or explicit reuse permission for the Kementerian UMKM entrepreneurship/KUR source page.",
+        "Added an explicit code-level allowlist requirement for any AI news-image exception; the allowlist is empty.",
+        "Updated the MediaWeb regression test so CMS labels alone cannot authorize AI artwork as a news lead image.",
+        "Ran eight targeted local Node tests for the image policy and original-only adapter; all passed."
+      ],
+      "media_photo_permission_audit": {
+        "checked_at": "2026-12-01T17:26:13+07:00",
+        "decision": "No image approved for reuse; retain all five original MediaWeb stories as drafts until written permission or a clear commercial reuse license is obtained.",
+        "candidates": [
+          {
+            "article_id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+            "source_page": "https://kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+            "image_url": "https://kkp.go.id/storage/Berita/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.jpg",
+            "relevance": "Official photo on the exact KNMP Katapiang press release.",
+            "rights_status": "not_verified",
+            "reason": "KKP copyright notice is present; no reuse license or written permission found."
+          },
+          {
+            "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+            "source_page": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+            "image_url": "https://www.kemendag.go.id/albums/9JodqAc6m2gnA8qk4N1XhtI9ZDoG5aH98b8bTERe.jpg",
+            "relevance": "Official photo of the 27 November 2026 Kemendag–UI cooperation signing.",
+            "rights_status": "not_verified",
+            "reason": "Kemendag copyright notice is present; no reuse license or written permission found."
+          },
+          {
+            "article_id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+            "source_page": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+            "image_url": "https://karantinaindonesia.go.id/repository/main-web/images/3a95b2d6-b0f9-4c73-ab59-cd26eb54364c.jpg.jpg",
+            "photographer_credit_on_source": "Admin UPT Jawa Tengah",
+            "relevance": "Official collage on the exact frozen-fish inspection press release.",
+            "rights_status": "not_verified",
+            "reason": "Barantin copyright notice is present; no reuse license or written permission found."
+          },
+          {
+            "article_id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+            "source_page": "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak",
+            "image_url": "https://karantinaindonesia.go.id/repository/main-web/articles/01M8BG46KHVQB6AYZYP5GAZ5EQ.jpeg",
+            "photographer_credit_on_source": "Admin UPT Jambi",
+            "relevance": "Official image on the exact Jambi cinnamon export press release.",
+            "rights_status": "not_verified",
+            "reason": "Barantin copyright notice is present; no reuse license or written permission found."
+          },
+          {
+            "article_id": "rasio-kewirausahaan-kur-2026",
+            "source_page": "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+            "image_url": null,
+            "relevance": "Official source confirms the 2026 entrepreneurship ratio and KUR figures.",
+            "rights_status": "not_verified",
+            "reason": "Direct event-photo URL and reuse terms were not exposed by the accessible page/search result."
+          }
+        ],
+        "rejected_search_results": [
+          "Campuspreneur launch photos from Universitas Sebelas Maret in April 2026 are not the 27 November 2026 UI signing event.",
+          "Older KUR forum photos from February 2026 are not the 25 November 2026 Daya Fest event.",
+          "Older cinnamon export photos from 2025 are not the November 2026 Jambi shipments."
+        ]
+      },
+      "media_news_ai_exception_guard": {
+        "repository": "mejaviskinc/bisabikinweb-media",
+        "policy_commit": "a1ef57c1e07cecde2f1b148af60bcc9e458d8e2a",
+        "test_commit": "a244b2ff9740adf948822260cadd2dd567057234",
+        "owner_approved_ai_news_ids": [],
+        "behavior": "AI-labelled news images cannot pass from CMS metadata alone; explicit per-article approval must be committed in code.",
+        "targeted_local_tests": {
+          "passed": 8,
+          "failed": 0,
+          "scope": "editorial image policy and original-only adapter"
+        },
+        "full_npm_test": "not_verified",
+        "production_build": "not_verified",
+        "github_commit_status": "no status checks returned for the latest commit"
+      },
+      "deployment_verification": {
+        "main_site": "not_verified",
+        "media_site": "not_verified",
+        "reason": "GitHub status endpoint returned an empty status list; public URLs were not independently verified in this run."
+      }
+    }
+  ],
+  "latest_run_id": "2026-12-01-automation-turn-11-1726-image-rights-guard",
+  "latest_run_at": "2026-12-01T17:26:13+07:00",
+  "cms_latest_snapshot": {
+    "main": {
+      "total": 106,
+      "published_active": 87,
+      "draft_or_inactive": 19,
+      "created_today_wib": 5
+    },
+    "media": {
+      "total": 98,
+      "published_active": 93,
+      "draft_or_inactive": 5,
+      "created_today_wib": 0
+    },
+    "media_breakdown": {
+      "mirror_published_active": 93,
+      "original_draft_inactive": 5,
+      "original_published_active": 0
+    }
+  },
+  "media_photo_permission_audit": {
+    "checked_at": "2026-12-01T17:26:13+07:00",
+    "decision": "No image approved for reuse; retain all five original MediaWeb stories as drafts until written permission or a clear commercial reuse license is obtained.",
+    "candidates": [
+      {
+        "article_id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "source_page": "https://kkp.go.id/news/news-detail/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.html",
+        "image_url": "https://kkp.go.id/storage/Berita/kkp-siapkan-knmp-katapiang-sebagai-pusat-layanan-perizinan-pendaftaran-kusuka-NYZL.jpg",
+        "relevance": "Official photo on the exact KNMP Katapiang press release.",
+        "rights_status": "not_verified",
+        "reason": "KKP copyright notice is present; no reuse license or written permission found."
+      },
+      {
+        "article_id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "source_page": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
+        "image_url": "https://www.kemendag.go.id/albums/9JodqAc6m2gnA8qk4N1XhtI9ZDoG5aH98b8bTERe.jpg",
+        "relevance": "Official photo of the 27 November 2026 Kemendag–UI cooperation signing.",
+        "rights_status": "not_verified",
+        "reason": "Kemendag copyright notice is present; no reuse license or written permission found."
+      },
+      {
+        "article_id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "source_page": "https://karantinaindonesia.go.id/berita/jamin-standar-ekspor-ke-tiongkok-petugas-karantina-periksa-kesehatan-ikan",
+        "image_url": "https://karantinaindonesia.go.id/repository/main-web/images/3a95b2d6-b0f9-4c73-ab59-cd26eb54364c.jpg.jpg",
+        "photographer_credit_on_source": "Admin UPT Jawa Tengah",
+        "relevance": "Official collage on the exact frozen-fish inspection press release.",
+        "rights_status": "not_verified",
+        "reason": "Barantin copyright notice is present; no reuse license or written permission found."
+      },
+      {
+        "article_id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+        "source_page": "https://karantinaindonesia.go.id/berita/ekspor-kayu-manis-jambi-tembus-275-miliar-belanda-jadi-tujuan-pengiriman-terbanyak",
+        "image_url": "https://karantinaindonesia.go.id/repository/main-web/articles/01M8BG46KHVQB6AYZYP5GAZ5EQ.jpeg",
+        "photographer_credit_on_source": "Admin UPT Jambi",
+        "relevance": "Official image on the exact Jambi cinnamon export press release.",
+        "rights_status": "not_verified",
+        "reason": "Barantin copyright notice is present; no reuse license or written permission found."
+      },
+      {
+        "article_id": "rasio-kewirausahaan-kur-2026",
+        "source_page": "https://umkm.go.id/news/fdkr50lq4cuco8zge0rcseu7",
+        "image_url": null,
+        "relevance": "Official source confirms the 2026 entrepreneurship ratio and KUR figures.",
+        "rights_status": "not_verified",
+        "reason": "Direct event-photo URL and reuse terms were not exposed by the accessible page/search result."
+      }
+    ],
+    "rejected_search_results": [
+      "Campuspreneur launch photos from Universitas Sebelas Maret in April 2026 are not the 27 November 2026 UI signing event.",
+      "Older KUR forum photos from February 2026 are not the 25 November 2026 Daya Fest event.",
+      "Older cinnamon export photos from 2025 are not the November 2026 Jambi shipments."
+    ]
+  },
+  "media_news_ai_exception_guard": {
+    "repository": "mejaviskinc/bisabikinweb-media",
+    "policy_commit": "a1ef57c1e07cecde2f1b148af60bcc9e458d8e2a",
+    "test_commit": "a244b2ff9740adf948822260cadd2dd567057234",
+    "owner_approved_ai_news_ids": [],
+    "behavior": "AI-labelled news images cannot pass from CMS metadata alone; explicit per-article approval must be committed in code.",
+    "targeted_local_tests": {
+      "passed": 8,
+      "failed": 0,
+      "scope": "editorial image policy and original-only adapter"
+    },
+    "full_npm_test": "not_verified",
+    "production_build": "not_verified",
+    "github_commit_status": "no status checks returned for the latest commit"
+  },
+  "deployment_verification": {
+    "main_site": "not_verified",
+    "media_site": "not_verified",
+    "reason": "GitHub status endpoint returned an empty status list; public URLs were not independently verified in this run."
+  }
 }
