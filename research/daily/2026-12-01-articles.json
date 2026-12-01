@@ -2437,10 +2437,144 @@
       },
       "public_domain_verification": "unverified_due_to_dns_resolution_failure",
       "no_sensitive_changes": true
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-1925-original-only-manifest-qa",
+      "executed_at": "2026-12-01T19:25:16+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 87,
+          "draft_or_inactive": 19,
+          "created_today_wib": 5
+        },
+        "media": {
+          "total": 99,
+          "published_active": 93,
+          "draft_or_inactive": 6,
+          "created_today_wib": 1,
+          "mirror_published_active": 93,
+          "original_draft_inactive": 6,
+          "original_published_active": 0
+        }
+      },
+      "actions": [
+        "Re-read static-source/lib/editorial-posts.mjs, build-pages.mjs, MEDIA-IMAGE-POLICY.md, research/README.md, and the current daily archive; 15-cluster research already existed from 05:26 WIB and was not duplicated.",
+        "Read-only Supabase verification confirmed five BisaBikinWeb drafts created on 1 December remain draft/inactive and daily quota is 5/5; no sixth article was created.",
+        "Audited all five main-site drafts: three non-news drafts have repository-backed WebP covers; two news drafts (K3L and BI–Kemendag MoU) have no cover and remain drafts.",
+        "Verified three WebP files in public-assets/editorial-covers by parsing RIFF/WEBP headers and EXIF chunks: HPE 512x288, I-CA CEPA 640x360, and Nilam Aceh 800x450; all exact 16:9.",
+        "Found exact official Kemendag source pages for the K3L event and BI–Kemendag MoU photo record. Neither exposed commercial reuse permission; no image was copied, hotlinked, or approved.",
+        "Corrected MediaWeb manifest semantics: production now reports mirror_filter_applied=true; workflow validation requires true and mirror_articles_included=0.",
+        "Updated MediaWeb README to describe current original-only rendering, distinguishing it from historical mirror behavior.",
+        "MediaWeb workflow 46646949888 passed npm test 24/24, production build, mirror exclusion assertions, artifact upload, and Pages deployment; build log reported 0 published articles and mirror rows excluded=true.",
+        "Main Pages workflow 46639310939 completed successfully; logs show the main test block 128/128 and output/security/GEO checks passed, with build and deploy jobs successful.",
+        "Direct custom-domain/DNS verification remained blocked: runtime resolver could not resolve either domain, dig is unavailable, and outbound DNS-over-HTTPS was blocked. No DNS records were changed."
+      ],
+      "cover_file_verification": {
+        "hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp": {
+          "path": "public-assets/editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
+          "format": "WEBP",
+          "width": 512,
+          "height": 288,
+          "ratio": "16:9",
+          "bytes": 11932,
+          "exif_chunk": true,
+          "sha": "e19347d7815bc7da8655b1f15f5a9fee2e03e1ff"
+        },
+        "ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp": {
+          "path": "public-assets/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+          "format": "WEBP",
+          "width": 640,
+          "height": 360,
+          "ratio": "16:9",
+          "bytes": 28590,
+          "exif_chunk": true,
+          "sha": "82f568c91fd6ee87cc4168206df7f758754de165"
+        },
+        "banda-aceh-kota-parfum-nilam-ekspor-2026.webp": {
+          "path": "public-assets/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+          "format": "WEBP",
+          "width": 800,
+          "height": 450,
+          "ratio": "16:9",
+          "bytes": 40336,
+          "exif_chunk": true,
+          "sha": "823e3849a7e2026b977052796da636e90b5a7681"
+        }
+      },
+      "main_news_image_rights_candidates": [
+        {
+          "article_id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+          "source_url": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+          "source_published_at": "2026-11-30",
+          "event_date": "2026-11-25",
+          "location": "Surabaya, Jawa Timur",
+          "verified_facts": [
+            "206 participants attended the K3L standardization briefing"
+          ],
+          "photo_reuse_rights": "not_verified",
+          "decision": "No image copied or approved; keep article draft until commercial reuse permission or a suitable licensed event photo is confirmed."
+        },
+        {
+          "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+          "source_url": "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796094722",
+          "source_published_at": "2026-11-30T20:46:00+07:00",
+          "event_date": "2026-11-30",
+          "location": "Jakarta, Indonesia",
+          "verified_facts": [
+            "Kemendag and Bank Indonesia signed an MoU extension and held an UMKM Go Global seminar"
+          ],
+          "photo_reuse_rights": "not_verified",
+          "decision": "Exact official event-photo page found; no commercial reuse permission verified, so no image copied or approved and article remains draft."
+        }
+      ],
+      "media_renderer_validation": {
+        "repository": "mejaviskinc/bisabikinweb-media",
+        "commits": [
+          "e4e7e0d3baf06a400a973b26d3e6112fd6d3806c",
+          "b09adc97cf77d86ec0459b8f1686e655a67cd4e0",
+          "4b553c218253034f0dc40102ed775db4726fa669",
+          "d5be16854e480abd6c30c7795bbd99b19147741f",
+          "47c0a280730eaaa7f7debd258e68926fef1c99c7"
+        ],
+        "workflow_run_id": 46646949888,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46646949888",
+        "tests": "24/24 passed",
+        "build": "success",
+        "mirror_filter_applied": true,
+        "mirror_articles_included": 0,
+        "published_articles": 0,
+        "deploy": "success",
+        "artifact_id": 15487398812,
+        "artifact_sha256": "c74dd2578ed2ad4df6892c14b78d167725c39106d0d5c935865295b2644d7f96"
+      },
+      "main_site_validation": {
+        "workflow_run_id": 46639310939,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46639310939",
+        "tests": "main test block 128/128 passed; output/security and GEO checks passed",
+        "build": "success",
+        "deploy": "success",
+        "artifact_id": 15484441471,
+        "artifact_sha256": "5e11add7ac1c4a7506c76891fbbc7bff02be094145f16ef76fb4d67bc91c0d88",
+        "generated_pages": 1318,
+        "published_articles_in_build": 299,
+        "editorial_review_needed": 195
+      },
+      "dns_verification": {
+        "main_cname_file": "bisabikinweb.site",
+        "media_cname_build_output": "media.bisabikinweb.site",
+        "main_dns": "unverified: resolver could not resolve bisabikinweb.site",
+        "media_dns": "unverified: resolver could not resolve media.bisabikinweb.site",
+        "dns_changes_made": false
+      },
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-11-1902-final-qa",
-  "latest_run_at": "2026-12-01T19:02:11+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-11-1925-original-only-manifest-qa",
+  "latest_run_at": "2026-12-01T19:25:16+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
@@ -2529,12 +2663,12 @@
     "github_commit_status": "no status checks returned for the latest commit"
   },
   "deployment_verification": {
-    "checked_at": "2026-12-01T19:02:11+07:00",
-    "main_site": "GitHub Pages build and deploy succeeded; custom-domain HTTP verification remains unverified due DNS resolution failure in this environment.",
-    "main_sitemap": "Artifact verified with 288 URLs; the five new daily drafts are absent. Direct custom-domain fetch unresolved.",
-    "media_site": "GitHub Pages build and deploy succeeded after the CMS QA hold; final artifact contains zero article routes and no mirrors. Custom-domain HTTP verification remains unverified due DNS resolution failure.",
-    "media_sitemap": "Final artifact contains zero article URLs; homepage and policy pages remain in sitemap.",
-    "reason": "curl could not resolve bisabikinweb.site or media.bisabikinweb.site; this is not evidence of an origin outage."
+    "checked_at": "2026-12-01T19:25:16+07:00",
+    "main_site": "GitHub Pages workflow 46639310939 build and deploy succeeded; custom-domain HTTP/DNS remains unverified because the runtime could not resolve bisabikinweb.site.",
+    "main_sitemap": "Main build artifact completed with sitemap output; direct custom-domain fetch remains unverified.",
+    "media_site": "MediaWeb workflow 46646949888 build, validation, artifact upload, and Pages deploy succeeded after manifest correction.",
+    "media_sitemap": "Media artifact validation passed with 0 published articles and 0 mirror rows; homepage and editorial pages remain in the artifact.",
+    "reason": "DNS resolver failure in this runtime is not evidence of an origin outage; no DNS configuration was changed."
   },
   "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d",
   "media_publication_qa": {
