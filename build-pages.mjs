@@ -104,7 +104,7 @@ const pages={
   '/':['Jasa Pembuatan Website | BisaBikinWeb Indonesia','Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.'],
   '/jasa':['Jasa Bikin Website Bisnis & UMKM','Jasa pembuatan website untuk UMKM dan bisnis: landing page, company profile, toko online, dan web app. Paket mulai Rp1,49 juta. Minta penawaran.'],
   '/wilayah':['Jasa Website di Seluruh Indonesia','Lihat daftar layanan jasa bikin web BisaBikinWeb untuk Jakarta, Bandung, Surabaya, Medan, Makassar, seluruh 38 provinsi dan kota/kabupaten lainnya di Indonesia.'],
-  '/harga':['Harga Website Mulai Rp1,49 Juta','Cek harga jasa bikin website mulai Rp1,49 juta. Bandingkan paket landing page, company profile, toko online, fitur, dan biaya perawatan sebelum konsultasi.'],
+  '/harga':['Harga Jasa Pembuatan Website','Paket jasa pembuatan website mulai Rp1,49 juta. Bandingkan landing page, company profile, toko online, dan web app; domain serta hosting terpisah.'],
   '/portfolio':['Portofolio Website Bisnis & Brand','Jelajahi contoh website nyata BisaBikinWeb untuk Berbeda, Karpenter, Mejavi Skin+, GoO Ninks, dan GoJogja Travel. Lihat studi kasus dan layanan terkait.'],
   '/layanan-digital':['Layanan Digital: Pulsa, Data, Token & Travel','Rencana layanan digital BisaBikinWeb meliputi pulsa, paket data, token listrik, dan kebutuhan perjalanan. Fitur masih dalam tahap persiapan.'],
   '/merch':['Merchandise & Koleksi Apparel BisaBikinWeb','Jelajahi koleksi merchandise BisaBikinWeb, desain apparel, dan produk kreatif. Lihat pilihan produk, informasi stok, varian, serta cara pemesanan.'],

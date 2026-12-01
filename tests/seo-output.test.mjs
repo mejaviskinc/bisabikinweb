@@ -35,6 +35,12 @@ assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebut
 const serviceMarkup=await getHtml('jasa');
 assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
 assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'Service hub snippet should expose a concrete starting price.');
+const priceMarkup=await getHtml('harga');
+assert.equal(first(priceMarkup,/<title>([^<]+)<\/title>/),'Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia','Pricing title should match commercial search intent.');
+assert.match(first(priceMarkup,/<meta name="description" content="([^"]+)"/),/mulai Rp1,49 juta/,'Pricing snippet should expose the starting package price.');
+assert.ok(priceMarkup.includes('Harga paket mulai'),'Pricing page should answer package price intent directly.');
+for(const amount of ['1.490.000','3.490.000','6.990.000','12.500.000'])assert.ok(priceMarkup.includes(amount),'Pricing page is missing package price '+amount);
+assert.ok(priceMarkup.includes('untuk landing page')&&priceMarkup.includes('untuk company profile')&&priceMarkup.includes('untuk toko online')&&priceMarkup.includes('untuk web app custom.'),'Pricing page should map each price to its package type.');
 const maintenanceMarkup=await getHtml('jasa/maintenance');
 assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia','Maintenance page title should match commercial search intent and include the site brand.');
 assert.ok(first(maintenanceMarkup,/<title>([^<]+)<\/title>/).length<=60,'Maintenance page title should stay within the recommended title length.');
@@ -47,7 +53,7 @@ assert.match(maintenanceMarkup,/299\.000/,'Maintenance page should show the curr
 assert.match(maintenanceMarkup,/699\.000/,'Maintenance page should show the current Business Care price.');
 assert.match(maintenanceMarkup,/maksimal 1 jam\/bulan/,'Website Care support limit should be explicit.');
 assert.match(maintenanceMarkup,/maksimal 3 jam\/bulan/,'Business Care content-update limit should be explicit.');
-assert.ok(maintenanceMarkup.includes('href="/artikel/checklist-maintenance-website-bisnis-bulanan/"'),'Maintenance page should link to the existing monthly checklist article.');
+assert.ok(maintenanceMarkup.includes('href="/artikel/checklist-memilih-jasa-pembuatan-website/"'),'Maintenance page should link to the published, indexable website-vendor guide.');
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
 const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
 assert.match(companyMarkup,/<title>Profil PT Ghazali Digital Indonesia/);
@@ -304,7 +310,7 @@ const kontakHtml=await getHtml('kontak');
 assert.ok(kontakHtml.includes('<title>Konsultasi Jasa Website | BisaBikinWeb Indonesia</title>'),'Contact title should match website-service consultation intent');
 assert.ok(kontakHtml.includes('Konsultasikan pembuatan website untuk bisnis atau UMKM.'),'Contact description should explain the commercial next step');
 assert.ok(jasaHtml.includes('<title>Jasa Bikin Website Bisnis &amp; UMKM | BisaBikinWeb Indonesia</title>'),'Jasa page must use the search-first commercial title');
-assert.ok(hargaHtml.includes('<title>Harga Website Mulai Rp1,49 Juta | BisaBikinWeb Indonesia</title>'),'Harga page must use the pricing-intent commercial title');
+assert.ok(hargaHtml.includes('<title>Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia</title>'),'Harga page must use the pricing-intent commercial title');
 for(const href of ['/harga/','/portfolio/','/artikel/struktur-website-company-profile-b2b-rfq/','/artikel/biaya-website-bisnis-domain-hosting-maintenance/']){
  assert.ok(jasaHtml.includes('href="'+href+'"'),'Jasa page should link to '+href);
 }
