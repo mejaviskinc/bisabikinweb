@@ -134,7 +134,7 @@ export const editorialSeoMap = {
     title: "HPE Ekspor Desember 2026: CPO, Kakao & Getah Pinus",
     description: "Kemendag menetapkan acuan ekspor Desember 2026: HR CPO dan kakao turun, HPE getah pinus naik, sementara produk kayu bervariasi."
   },
-  // 2 December 2026: gold HPE/HR analysis based on Kemendag release and Kepmendag 2187/2026.
+  // 2 December 2026: published after source, body, internal-link, cover, EXIF and pre-deploy QA; no per-post scheduler is available.
   "hpe-emas-periode-i-desember-2026-eksportir": {
     title: "HPE Emas Desember 2026 Turun 5,02%: Panduan Eksportir",
     description: "HPE emas periode 1–14 Desember 2026 turun 5,02% menjadi US$123.539,80/kg. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir."

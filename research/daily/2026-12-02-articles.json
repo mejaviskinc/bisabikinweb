@@ -54,18 +54,19 @@
       "content_angle": "Artikel analisis praktis yang menjelaskan angka, periode, perbedaan HPE dan HR, serta checklist eksportir. Tidak mengulang artikel HPE CPO/kakao yang sudah live.",
       "keyword_intent": "HPE emas Desember 2026; harga patokan ekspor emas; HR emas periode I Desember 2026",
       "editorial_status": "verified",
-      "content_status": "drafted",
-      "published_url": null,
+      "content_status": "published",
+      "published_url": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
       "recheck_after": "2026-12-02",
       "intended_publish_at": null,
-      "publishing_state": "cms_draft_created_predeploy_qa_pending",
+      "publishing_state": "cms_published_deploy_pending",
       "image_status": "verified_480x270_webp_exif",
       "image_note": "Cover AI generatif nonberita 480x270 WebP 16:9; EXIF ImageDescription, Artist, Software, Copyright, dan Unicode UserComment diverifikasi. Caption menyatakan Ilustrasi AI dan bukan dokumentasi peristiwa.",
       "selection_note": "Draft disiapkan pada 2 Desember setelah verifikasi rilis Kemendag 30 November dan status Kepmendag 2187/2026 di JDIH. Tidak duplikat dengan artikel HPE CPO/kakao yang live. Publikasi menunggu pre-deploy build QA.",
-      "schedule_status": "not_supported_no_per_post_scheduler",
+      "schedule_status": "published_after_qa_no_scheduler_slot",
       "draft_word_count": 1010,
       "seo_title": "HPE Emas Desember 2026 Turun 5,02%: Panduan Eksportir",
-      "meta_description": "HPE emas periode 1–14 Desember 2026 turun 5,02% menjadi US$123.539,80/kg. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir."
+      "meta_description": "HPE emas periode 1–14 Desember 2026 turun 5,02% menjadi US$123.539,80/kg. Pahami beda HPE dan HR, dasar penetapan, serta checklist eksportir.",
+      "published_at": "2026-12-02T01:01:45+07:00"
     }
   ],
   "research_run": {
@@ -212,5 +213,16 @@
         "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar"
       ]
     }
-  ]
+  ],
+  "daily_new_content_count": 1,
+  "daily_max_new_content": 5,
+  "daily_quota_remaining": 4,
+  "last_publication": {
+    "id": "hpe-emas-periode-i-desember-2026-eksportir",
+    "published_at": "2026-12-02T01:01:45+07:00",
+    "url": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
+    "schema": "BlogPosting",
+    "sitemap_expected": true,
+    "news_sitemap_expected": false
+  }
 }
