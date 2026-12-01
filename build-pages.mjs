@@ -317,14 +317,5 @@ const securedVeloraPreview=protectHtml(veloraPreview)
   .replace("font-src 'self' data:","font-src 'self' data: https://fonts.gstatic.com");
 await writeFile('site-dist/template01/index.html',securedVeloraPreview);
 
-const k3lCoverBase64=await readFile('.article-image-parts/registrasi-k3l-umkm-2026.b64','utf8');
-const k3lCoverBytes=Buffer.from(k3lCoverBase64.trim(),'base64');
-const k3lCoverHash=createHash('sha256').update(k3lCoverBytes).digest('hex');
-if(k3lCoverHash!=='546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48')throw new Error('K3L UMKM cover integrity check failed');
-if(k3lCoverBytes.subarray(0,4).toString()!=='RIFF'||k3lCoverBytes.subarray(8,12).toString()!=='WEBP')throw new Error('K3L UMKM cover is not a valid WebP container');
-if(!k3lCoverBytes.includes(Buffer.from('EXIF')))throw new Error('K3L UMKM cover is missing provenance metadata');
-await mkdir('site-dist/editorial-covers',{recursive:true});
-await writeFile('site-dist/editorial-covers/registrasi-k3l-umkm-2026.webp',k3lCoverBytes);
-console.log('Verified K3L UMKM editorial cover: 512x288 WebP, SHA-256 '+k3lCoverHash);
 console.log('Prerendered',Object.keys(pages).length,'pages with SEO metadata and structured data, including',buildArticles.length,'published articles.');
 console.log('Editorial audit:',buildArticles.filter(article=>!editorialIndexReady(article)).length,'articles need review and are excluded from search sitemaps and AdSense scripts.');
