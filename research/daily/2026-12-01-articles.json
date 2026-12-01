@@ -902,7 +902,7 @@
   "publication_count": 5,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T23:30:24+07:00",
+  "last_updated_at": "2026-12-01T23:44:04+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1225,6 +1225,11 @@
       "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
       "timestamp": "2026-12-01T23:30:24+07:00",
       "action": "Verified successful post-link-fix Pages build/deploy; inspected the extracted production artifact for all five new article pages, SEO metadata, BlogPosting/NewsArticle schema, canonical, sitemap membership and unique 16:9 WebP/EXIF images. Four MoU internal links render as anchors and all targets exist. MediaWeb separately verified with zero article routes and seven original drafts held. No new content created because the daily cap is 5/5; custom-domain HTTP remains unverified."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+      "timestamp": "2026-12-01T23:44:04+07:00",
+      "action": "Corrected a Unicode metadata mismatch: the two owner-approved AI news WebP covers now carry the exact disclosure in EXIF UserComment through a narrowly scoped build normalizer. Main Pages workflow 46694560096 passed 131/131 tests and deployed; artifact verification confirms both exact metadata values, both NewsArticle pages, sitemap entries and four MoU internal links. MediaWeb remains separate with seven original drafts held and zero published. No new content created; 1 December cap remains 5/5. Custom-domain HTTP still cannot be verified."
     }
   ],
   "content_qa": {
@@ -1852,10 +1857,10 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
-    "timestamp": "2026-12-01T23:30:24+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2330-artifact-qa",
-    "action": "Post-deploy artifact QA, CMS reconciliation and separate MediaWeb audit; no new content or publication.",
+    "run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+    "timestamp": "2026-12-01T23:44:04+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2344-exif-qa",
+    "action": "Corrected and verified exact Unicode disclosure in approved AI news WebP EXIF; post-deploy artifact QA and MediaWeb audit; no new content or publication.",
     "cms_snapshot": {
       "main": {
         "total": 106,
@@ -1874,12 +1879,12 @@
         "original_draft_inactive": 7,
         "original_published_active": 0
       },
-      "checked_at": "2026-12-01T23:30:24+07:00"
+      "checked_at": "2026-12-01T23:44:04+07:00"
     },
     "new_articles_created": 0,
     "new_articles_published": 0,
     "daily_main_site_new_content_total": 5,
-    "main_pages_workflow_run_id": 46688091580,
+    "main_pages_workflow_run_id": 46694560096,
     "media_pages_workflow_run_id": 46680153620,
     "media_original_published_active": 0,
     "no_sensitive_changes": true
@@ -2650,6 +2655,78 @@
         }
       },
       "no_sensitive_changes": true
+    },
+    {
+      "id": "2026-12-01-run-2-ai-news-exif-exact-disclosure",
+      "run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+      "completed_at": "2026-12-01T23:44:04+07:00",
+      "scope": "Targeted image metadata compliance correction and post-deploy verification; no new article creation or publication.",
+      "findings": [
+        "The previous production WebP EXIF ImageDescription used an ASCII hyphen and UserComment encoding did not preserve the exact Unicode em dash. This was corrected without changing either image's VP8 pixel payload.",
+        "Added a build helper scoped to exactly the two owner-approved main-site news image filenames. It writes the exact phrase 'Ilustrasi AI — bukan dokumentasi peristiwa' to EXIF UserComment and checks it before copying assets to the Pages artifact.",
+        "Main Pages workflow 46694560096 completed build and deploy successfully. The new regression test passes; the main editorial test batch is 131/131, and output/security/SEO checks passed.",
+        "The extracted production artifact verifies both news images as 480x270 WebP with exact Unicode EXIF UserComment, Artist and Software provenance. Both NewsArticle pages retain canonical, SEO title/description, index,follow, one H1, schema and sitemap/news-sitemap inclusion.",
+        "The MoU page still renders four same-origin article links as anchors, and all four targets exist in the production artifact.",
+        "CMS remains at five new main-site records for 1 December WIB. MediaWeb remains at 100 rows: 93 published mirrors excluded from article routes, seven original drafts, zero published originals; latest Media artifact has zero article routes."
+      ],
+      "changes": [
+        "Added static-source/lib/editorial-webp-metadata.mjs to normalize the exact Unicode EXIF UserComment for only the two approved AI news covers.",
+        "Updated build-pages.mjs to apply and verify the exact disclosure before copying those two covers into site-dist.",
+        "Added regression coverage in tests/editorial-posts.test.mjs and clarified the requirement in MEDIA-IMAGE-POLICY.md.",
+        "Verified the deployed artifact and updated this daily archive; no backend, login, payment or DNS changes."
+      ],
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 93,
+          "draft_or_inactive": 13,
+          "created_today_wib": 5,
+          "published_today_wib": 6
+        },
+        "media": {
+          "total": 100,
+          "published_active": 93,
+          "draft_or_inactive": 7,
+          "created_today_wib": 2,
+          "published_today_wib": 0,
+          "mirror_published_active": 93,
+          "original_draft_inactive": 7,
+          "original_published_active": 0
+        },
+        "checked_at": "2026-12-01T23:44:04+07:00"
+      },
+      "publication": {
+        "new_articles_created": 0,
+        "new_articles_published_this_run": 0,
+        "daily_main_site_new_content_total": 5,
+        "daily_cap": "5/5",
+        "published_today_wib": 6,
+        "published_today_note": "Six publication dates today include one older APEC article; five new content records were created on 1 December WIB."
+      },
+      "validation": {
+        "main_pages_workflow": {
+          "run_id": 46694560096,
+          "build": "success",
+          "deploy": "success",
+          "test_batch": "131/131",
+          "artifact_id": 15511877716,
+          "sitemap_urls": 294,
+          "news_sitemap_urls": 2,
+          "exact_unicode_exif_user_comment": true,
+          "mou_internal_links_rendered": 4
+        },
+        "media_pages_workflow": {
+          "run_id": 46680153620,
+          "build": "success",
+          "deploy": "success",
+          "tests": "28/28",
+          "artifact_id": 15504667727,
+          "mirror_articles_included": 0,
+          "published_original_articles": 0,
+          "article_routes": 0
+        }
+      },
+      "no_sensitive_changes": true
     }
   ],
   "execution_log": [
@@ -3339,10 +3416,27 @@
         "Could not verify custom-domain HTTP because DNS resolution was unavailable; no DNS or sensitive-system changes."
       ],
       "no_sensitive_changes": true
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+      "executed_at": "2026-12-01T23:44:04+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial-2344-exif-qa",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "published_from_existing_drafts": 0,
+      "actions": [
+        "Inspected production artifact metadata and detected a Unicode disclosure mismatch in the two approved AI news WebP EXIF fields.",
+        "Committed a narrowly scoped EXIF normalizer and regression test; preserved image VP8 pixel payloads.",
+        "Verified Pages workflow 46694560096 build/deploy and 131/131 main editorial tests plus output/security/SEO checks.",
+        "Read back both news pages and exact EXIF UserComment values from the new production artifact; verified canonical, NewsArticle schema, sitemap inclusion and four MoU internal anchors.",
+        "Reconfirmed MediaWeb has seven original drafts held, zero published originals, zero mirror article routes and 28/28 tests passed in its latest workflow.",
+        "Did not create or publish a sixth main-site item; custom-domain HTTP remains unverified and no DNS or sensitive-system changes were made."
+      ],
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
-  "latest_run_at": "2026-12-01T23:30:24+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+  "latest_run_at": "2026-12-01T23:44:04+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
@@ -3361,7 +3455,7 @@
       "original_draft_inactive": 7,
       "original_published_active": 0
     },
-    "checked_at": "2026-12-01T23:30:24+07:00"
+    "checked_at": "2026-12-01T23:44:04+07:00"
   },
   "media_photo_permission_audit": {
     "checked_at": "2026-12-01T17:26:13+07:00",
@@ -3432,10 +3526,10 @@
     "github_commit_status": "no status checks returned for the latest commit"
   },
   "deployment_verification": {
-    "checked_at": "2026-12-01T23:30:24+07:00",
-    "main_site": "GitHub Pages workflow 46688091580: build and deploy success; main test batch 130/130 plus output/security/SEO checks passed; five 1 December articles, their metadata and WebP/EXIF covers verified in extracted artifact.",
-    "main_sitemap": "Artifact sitemap contains 294 URLs, including all five new articles; news-sitemap contains both current NewsArticle URLs.",
-    "media_site": "MediaWeb workflow 46680153620: build/deploy success; 28/28 tests passed; production artifact contains zero article routes and zero mirror articles.",
+    "checked_at": "2026-12-01T23:44:04+07:00",
+    "main_site": "GitHub Pages workflow 46694560096: build/deploy success; 131/131 main editorial tests passed, with additional output/security/SEO checks; five article pages, metadata, schema, canonical, sitemap and WebP/EXIF artifacts verified.",
+    "main_sitemap": "Artifact sitemap contains 294 URLs including all five new articles; news-sitemap contains both NewsArticle URLs.",
+    "media_site": "MediaWeb workflow 46680153620: build/deploy success; 28/28 tests passed; production artifact has zero article routes and zero mirror rows.",
     "media_sitemap": "Zero MediaWeb article URLs; no original Media article is published.",
     "reason": "Direct custom-domain HTTP remains unverified because DNS resolution is unavailable in the execution environment; no DNS changes were made."
   },
@@ -3525,74 +3619,45 @@
     }
   ],
   "latest_publication_verification": {
-    "checked_at": "2026-12-01T23:30:24+07:00",
+    "checked_at": "2026-12-01T23:44:04+07:00",
     "main_site": {
-      "workflow_run_id": 46688091580,
-      "commit": "f6c9bcc12f28675b4ebeb44b32537d9bd32ecd5c",
+      "workflow_run_id": 46694560096,
+      "commit": "41225a0624a9c9ac5ced10c438ee008db11ee885",
       "jobs": {
         "build": "success",
         "deploy": "success"
       },
-      "tests": "130/130 main Node test batch passed; additional test/output/security/SEO checks passed",
-      "artifact_id": 15510067052,
-      "artifact_sha256": "69e4d2b4d4f7a84dadf5f4273d50ae136c5836deec8fe396a026400a67e35968",
+      "tests": "131/131 main editorial test batch passed; additional unit, output, security and SEO checks passed",
+      "artifact_id": 15511877716,
+      "artifact_sha256": "392ffc4b9ab0836abedba7c4a9ec8f0b62e83e9c78a599085913918c179e0f8a",
       "sitemap_urls": 294,
       "news_sitemap_urls": 2,
-      "published_articles": [
-        {
-          "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
-          "url": "https://bisabikinweb.site/artikel/hpe-desember-2026-cpo-kakao-getah-pinus-kayu/",
-          "schema": "BlogPosting",
-          "canonical": true,
-          "meta": true,
-          "robots": "index,follow",
-          "image": "WebP 512x288 EXIF",
-          "sitemap": true
-        },
-        {
-          "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
-          "url": "https://bisabikinweb.site/artikel/ica-cepa-berlaku-eksportir-indonesia-kanada-2026/",
-          "schema": "BlogPosting",
-          "canonical": true,
-          "meta": true,
-          "robots": "index,follow",
-          "image": "WebP 640x360 EXIF",
-          "sitemap": true
-        },
-        {
-          "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
-          "url": "https://bisabikinweb.site/artikel/banda-aceh-kota-parfum-nilam-ekspor-2026/",
-          "schema": "BlogPosting",
-          "canonical": true,
-          "meta": true,
-          "robots": "index,follow",
-          "image": "WebP 800x450 EXIF",
-          "sitemap": true
-        },
+      "ai_news_exif_user_comment": "exact Unicode disclosure verified in both production WebP artifacts",
+      "ai_news_covers": [
         {
           "id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
-          "url": "https://bisabikinweb.site/artikel/bimtek-k3l-kemendag-surabaya-206-peserta-2026/",
-          "schema": "NewsArticle",
-          "canonical": true,
-          "meta": true,
-          "robots": "index,follow",
-          "image": "WebP 480x270 EXIF; exact AI illustration disclosure",
-          "sitemap": true,
-          "news_sitemap": true
+          "format": "WebP",
+          "dimensions": "480x270",
+          "exif_user_comment": "Ilustrasi AI — bukan dokumentasi peristiwa. Visualisasi generik seminar pelatihan K3L.",
+          "sha256": "ca7be1af9ee463a382580bd2c58b9e933e65b7f26057775e7b1e1b9b6bcd2667"
         },
         {
           "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
-          "url": "https://bisabikinweb.site/artikel/bi-kemendag-mou-umkm-ekspor-2031-2026/",
-          "schema": "NewsArticle",
-          "canonical": true,
-          "meta": true,
-          "robots": "index,follow",
-          "image": "WebP 480x270 EXIF; exact AI illustration disclosure",
-          "sitemap": true,
-          "news_sitemap": true
+          "format": "WebP",
+          "dimensions": "480x270",
+          "exif_user_comment": "Ilustrasi AI — bukan dokumentasi peristiwa. Visualisasi generik penandatanganan nota kesepahaman.",
+          "sha256": "e9adc759c2e8dbd58b9614beb273a0d3a314143befbaa0251a6a649c13d501d6"
         }
       ],
-      "post_link_update_build": "success",
+      "published_article_pages_verified": 5,
+      "news_pages": {
+        "schema": "NewsArticle",
+        "canonical": true,
+        "meta": true,
+        "robots": "index,follow",
+        "sitemap": true,
+        "news_sitemap": true
+      },
       "mou_internal_links": {
         "rendered_as_anchors": 4,
         "targets_present_in_artifact": 4
@@ -3616,18 +3681,18 @@
       "sitemap_article_urls": 0,
       "custom_domain_http": "not_verified: media.bisabikinweb.site DNS/HTTP unavailable from this execution environment."
     },
-    "note": "GitHub Pages build/deploy and extracted artifacts are verified; custom-domain live HTTP is not verified."
+    "note": "Production GitHub Pages artifacts verified. Exact Unicode AI-news disclosure is now present in the WebP EXIF UserComment. Custom-domain HTTP remains unverified."
   },
   "latest_execution_checkpoint": {
-    "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
-    "executed_at": "2026-12-01T23:30:24+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2330-artifact-qa",
+    "run_id": "2026-12-01-automation-turn-2-2344-editorial-exif-verification",
+    "executed_at": "2026-12-01T23:44:04+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2344-exif-qa",
     "research": {
       "clusters_expected": 15,
       "clusters_present": 15,
       "clusters_complete": true,
       "repeated_research": false,
-      "note": "15-cluster primary-source research and HPE gold follow-up were already archived earlier on 1 December WIB; no duplicate research run."
+      "note": "The 15-cluster primary-source research set and the separate HPE gold update were already archived earlier on 1 December WIB; research was not repeated."
     },
     "main_cms": {
       "total": 106,
@@ -3639,8 +3704,7 @@
       "cap_reached": true,
       "new_content_created_this_run": 0,
       "new_content_published_this_run": 0,
-      "published_from_existing_drafts_this_run": 0,
-      "published_today_note": "Six publications dated today include one older APEC article; five new records were created on 1 December WIB."
+      "published_from_existing_drafts_this_run": 0
     },
     "media_cms_separate": {
       "total": 100,
@@ -3651,8 +3715,7 @@
       "mirror_published_active": 93,
       "original_draft_inactive": 7,
       "original_published_active": 0,
-      "exact_id_or_title_matches_with_today_main_items": 0,
-      "all_originals_held": true
+      "exact_id_or_title_matches_with_today_main_items": 0
     },
     "repository_checks": {
       "editorial_posts_read": true,
@@ -3662,17 +3725,19 @@
       "daily_archive_read": true,
       "main_ai_allowlist_exact_ids": true,
       "media_ai_allowlist_unchanged": true,
-      "cover_specs_verified": true
+      "cover_specs_verified": true,
+      "unicode_exif_normalizer_committed": true
     },
     "github_pages": {
       "main_repository": "mejaviskinc/bisabikinweb",
-      "main_workflow_run_id": 46688091580,
+      "main_workflow_run_id": 46694560096,
       "main_build": "success",
       "main_deploy": "success",
-      "main_tests": "130/130 plus output/security/SEO checks",
-      "main_artifact_id": 15510067052,
+      "main_tests": "131/131 plus output/security/SEO checks",
+      "main_artifact_id": 15511877716,
       "main_sitemap_urls": 294,
       "main_news_sitemap_urls": 2,
+      "exact_unicode_ai_exif": true,
       "mou_internal_links_rendered": 4,
       "media_repository": "mejaviskinc/bisabikinweb-media",
       "media_workflow_run_id": 46680153620,
@@ -3684,15 +3749,15 @@
     },
     "content_update": {
       "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
-      "same_origin_internal_links_normalized": 4,
-      "targets_published_active": true,
-      "post_update_render_verification": "passed in Pages artifact; four links are anchors and all four target pages exist"
+      "same_origin_internal_links_rendered": 4,
+      "targets_present_in_artifact": 4,
+      "ai_news_exif_user_comment_exact": true
     },
     "public_http_verification": {
       "status": "not_verified",
-      "reason": "Custom-domain URL fetches failed because bisabikinweb.site and media.bisabikinweb.site could not be resolved from the execution environment; artifact verification is not represented as live-domain verification."
+      "reason": "Both custom domains remain inaccessible by DNS/HTTP from the execution environment; artifact checks do not imply direct live-domain reachability."
     },
-    "action": "Verified the post-link-fix main Pages deployment and extracted all five new article pages, SEO metadata, schema, sitemap membership and WebP/EXIF images; confirmed four MoU internal anchors; re-audited MediaWeb artifact and seven held original drafts; no new content or publication because daily cap is 5/5."
+    "action": "Fixed a discovered EXIF Unicode disclosure mismatch by adding a build-time normalizer scoped to the two owner-approved main-site AI news images; verified exact UserComment in both deployed artifact WebP files, all five article pages, and the four MoU internal links. No new content or publication because the daily cap remains 5/5."
   },
   "image_rights_research": {
     "checked_at": "2026-12-01T22:10:00+07:00",
@@ -3832,6 +3897,11 @@
     "mediaweb_allowlist_remains_empty": true,
     "post_publication_artifact_workflow_run_id": 46684728642,
     "post_publication_artifact_verified": true,
-    "custom_domain_http": "not_verified_due_to_DNS_resolution"
+    "custom_domain_http": "not_verified_due_to_DNS_resolution",
+    "exif_normalizer_commit": "41225a0624a9c9ac5ced10c438ee008db11ee885",
+    "exif_normalizer_workflow_run_id": 46694560096,
+    "exact_unicode_exif_user_comment_verified": true,
+    "postpublication_artifact_id": 15511877716,
+    "postpublication_artifact_verified": true
   }
 }
