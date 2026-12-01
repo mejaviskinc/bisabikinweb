@@ -2,7 +2,7 @@ import {createHash} from 'node:crypto';
 import {build} from 'vite';
 import {isNewsArticle,makeNewsSitemap,getFreshNewsArticles} from './static-source/lib/news.mjs';
 import {mergeEditorialPosts} from './static-source/lib/editorial-posts.mjs';
-import {assessEditorialQuality} from './static-source/lib/editorial-quality.mjs';
+import {assessEditorialIndexReadiness} from './static-source/lib/editorial-quality.mjs';
 import {geoGuideArticles} from './static-source/lib/geo-guides.mjs';
 import {cityLandingPages} from './static-source/lib/city-pages.mjs';
 import {provincePages,localityPages,provinceBySlug,localityByPath} from './static-source/lib/geo-pages.mjs';
@@ -92,8 +92,9 @@ if(!buildArticles.some(article=>article.id===exportArticle.id))buildArticles.uns
 
 const buildData={...defaults,articles:buildArticles};
 // Automated length/source checks are only a minimum gate; editors still review originality and factual accuracy.
-const editorialReadiness=new Map(buildArticles.map(article=>[article.id,assessEditorialQuality(article)]));
+const editorialReadiness=new Map(buildArticles.map(article=>[article.id,assessEditorialIndexReadiness(article)]));
 const editorialIndexReady=article=>editorialReadiness.get(article.id)?.indexReady===true;
+const editorialNewsNoindexFollow=article=>isNewsArticle(article)&&!editorialIndexReady(article);
 const freshNewsArticles=getFreshNewsArticles(buildArticles.filter(editorialIndexReady));
 const origin='https://bisabikinweb.site';
 const brand='BisaBikinWeb Indonesia';
@@ -197,6 +198,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
   const geoProvince=path.startsWith('/wilayah/provinsi/')&&path.split('/').length===4?provinceBySlug[path.split('/')[3]]:null;
   const geoLocality=localityByPath[path]||null;
   const noindex=Boolean((geoLocality&&!geoLocality.indexReady)||keywordPageByPath[path]||(article&&!editorialIndexReady(article)))||path==='/cart'||path==='/checkout'||path==='/payment'||path==='/track-order'||path==='/account'||path==='/seller'||path==='/layanan-digital'||path==='/pesan-website'||path==='/client/dashboard'||path.startsWith('/demo/')||path.startsWith('/admin');
+  const robotsDirective=editorialNewsNoindexFollow(article)?'noindex,follow':noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1';
   const metaDescription=snippet(description);
   const articleImage=safeHttpsUrl(article?.image);
   const imageUrl=articleImage||origin+'/og.svg';
@@ -239,7 +241,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
   const structured=path==='/'?'<script type="application/ld+json">'+jsonLd({'@context':'https://schema.org','@graph':schemas})+'</script>':schemas.map(s=>'<script type="application/ld+json">'+jsonLd(s)+'</script>').join('');
   const canonicalMarkup=noindex?'':'<link rel="canonical" href="'+esc(url)+'"/><link rel="alternate" hreflang="id-ID" href="'+esc(url)+'"/><link rel="alternate" hreflang="x-default" href="'+esc(url)+'"/><link rel="sitemap" type="application/xml" href="'+origin+'/sitemap.xml"/>';
   const articleMeta=article?(publishedAt?'<meta property="article:published_time" content="'+esc(publishedAt)+'"/>':'')+(modifiedAt?'<meta property="article:modified_time" content="'+esc(modifiedAt)+'"/>':''):'';
-  const seo=`<title>${esc(title)}</title><meta name="description" content="${esc(metaDescription)}"/><meta name="application-name" content="${brand}"/><meta name="author" content="${brand}"/><meta name="robots" content="${noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}"/><meta name="googlebot" content="${noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}"/>${canonicalMarkup}<meta property="og:type" content="${article?'article':'website'}"/><meta property="og:locale" content="id_ID"/><meta property="og:site_name" content="${brand}"/><meta property="og:title" content="${esc(title)}"/><meta property="og:description" content="${esc(metaDescription)}"/><meta property="og:url" content="${url}"/><meta property="og:image" content="${esc(imageUrl)}"/><meta property="og:image:alt" content="${esc(article?.title||'Bisabikinweb — jasa pembuatan website profesional')}"/>${articleMeta}<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(title)}"/><meta name="twitter:description" content="${esc(metaDescription)}"/><meta name="twitter:image" content="${esc(imageUrl)}"/>${structured}`;
+  const seo=`<title>${esc(title)}</title><meta name="description" content="${esc(metaDescription)}"/><meta name="application-name" content="${brand}"/><meta name="author" content="${brand}"/><meta name="robots" content="${robotsDirective}"/><meta name="googlebot" content="${robotsDirective}"/>${canonicalMarkup}<meta property="og:type" content="${article?'article':'website'}"/><meta property="og:locale" content="id_ID"/><meta property="og:site_name" content="${brand}"/><meta property="og:title" content="${esc(title)}"/><meta property="og:description" content="${esc(metaDescription)}"/><meta property="og:url" content="${url}"/><meta property="og:image" content="${esc(imageUrl)}"/><meta property="og:image:alt" content="${esc(article?.title||'Bisabikinweb — jasa pembuatan website profesional')}"/>${articleMeta}<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(title)}"/><meta name="twitter:description" content="${esc(metaDescription)}"/><meta name="twitter:image" content="${esc(imageUrl)}"/>${structured}`;
  const monetized=!noindex&&(path==='/'||path==='/artikel'||path==='/berita'||(article&&article.author_type!=='seller'));
  const adsense=monetized?'<meta name="google-adsense-account" content="'+adsenseClient+'"/><script async src="'+adsenseScriptUrl+'" crossorigin="anonymous"></script>':'';
  const html=template.replace('<!--SEO-->',seo+adsense).replace('<!--APP-->',render(path,buildData));
