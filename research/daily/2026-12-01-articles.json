@@ -1595,58 +1595,33 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-1333",
-    "timestamp": "2026-12-01T13:33:06+07:00",
-    "action": "Fixed the archive/stock news-image detector's escaped-regex bug with negation-aware matching; rechecked CMS cap and duplicates; kept all five drafts unpublished.",
-    "commits": {
-      "editorial_quality": "b99f1c553f4ef2844efa71ab6fa1ac007c27db0e",
-      "build_pages": "ab994ce992bc52c55d561999a9e17e35a484dbfc",
-      "news_tests": "1e9700d5bc4d9b65cd397dec956daa94ec944618",
-      "pages_workflow_test_trigger": "1b8e85762a5aa3acbc4415e7205453e181e36106"
-    },
-    "cms_status": "five drafts created today WIB; zero published today; MediaWeb has zero new rows today; no duplicate matches",
-    "content_count_today": 5,
-    "content_published_today": 0,
-    "new_articles_created_this_run": 0,
-    "new_articles_published_this_run": 0,
-    "news_index_visual_gate": {
-      "active_news": 20,
-      "visual_metadata_complete": 10,
-      "content_quality_ready": 0,
-      "index_ready": 0
-    },
-    "workflow": {
-      "pages_run_id": 46577637222,
-      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46577637222",
-      "build": "success",
-      "deploy": "success",
-      "artifact_id": 15453491712,
-      "artifact_sha256": "0cdef179f410ef973497013bf965ec3a0aced10a98e4938d819086a117f4ec34",
-      "homepage_artifact_metadata_verified": true,
-      "nilam_cover_artifact_verified": true,
-      "draft_routes_absent": true,
-      "draft_slug_absent_from_sitemap": true
-    },
-    "live_verification": {
-      "homepage_accessible": false,
-      "cover_url_accessible": false,
-      "status": "unverified_due_to_dns_and_egress_limits"
-    },
-    "no_sensitive_changes": true,
-    "duplicate_check": {
-      "checked": true,
-      "media_matches": 0,
-      "static_matches": 0,
-      "duplicate_found": false
-    },
-    "followup_commit": "30f63e1538b7cbe5b83eb72bc41523c0bcfc5590",
-    "followup_validation": "source readback succeeded; CI and live URL verification remain unconfirmed"
+    "run_id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
+    "timestamp": "2026-12-01T14:25:16+07:00",
+    "action": "Expanded five existing published news articles, added official primary sources, verified content quality and corrected internal links to live targets. No new articles or publications were created. All five remain noindex until event-relevant licensed photojournalism is obtained.",
+    "articles": [
+      "neraca-pembayaran-indonesia-triwulan-iii-2026-surplus",
+      "ieu-cepa-ditandatangani-21-november-2026",
+      "wamenkomdigi-ai-lapangan-kerja-november-2026",
+      "movefest-2026-modest-fashion-pasar-global",
+      "indonesia-dewan-icao-2026-2028"
+    ],
+    "content_quality_ready": 5,
+    "index_ready": 0,
+    "media_exact_mirror_rows": 5,
+    "media_original_false": 5,
+    "full_npm_test": "not_run",
+    "build": "not_run",
+    "deploy": "not_verified",
+    "live_url": "not_verified_due_to_dns_or_egress",
+    "new_articles_created": 0,
+    "new_articles_published": 0,
+    "no_sensitive_changes": true
   },
   "news_index_visual_gate": {
     "checked_at": "2026-12-01T11:34:25+07:00",
     "active_main_site_news": 20,
     "news_with_complete_visual_rights_metadata": 10,
-    "news_passing_existing_content_quality_gate": 0,
+    "news_passing_existing_content_quality_gate": 5,
     "news_ready_for_index": 0,
     "missing_visual_rights_or_review": 10,
     "policy": "News pages without verified documentary-photo reuse rights stay readable with noindex,follow and are excluded from canonical, NewsArticle JSON-LD, sitemap.xml and news-sitemap.xml.",
@@ -1663,7 +1638,7 @@
     "content_quality_ready": 5,
     "index_ready": 0,
     "last_checked_at": "2026-12-01T14:25:16+07:00",
-    "note": "Five existing articles were expanded and now pass automated substantive-content checks; archival/context images still block indexing."
+    "note": "Five existing articles now pass automated substantive-content checks and their internal links resolve to published/active CMS or static pages; archival/context photos still block indexing."
   },
   "final_duplicate_audit": {
     "checked_at": "2026-12-01T11:34:25+07:00",
@@ -1798,7 +1773,8 @@
         "Added substantive sections and internal links to NPI Q3 2026, I-EU CEPA signing, AI and employment, MOVEFEST 2026, and Indonesia's ICAO Council election.",
         "Added one official primary source URL per article and preserved existing source URLs.",
         "Preserved title, slug, category, published_at, status=published and is_active=true.",
-        "Did not modify any image metadata or imply archival/context images are event documentation."
+        "Did not modify any image metadata or imply archival/context images are event documentation.",
+        "Corrected two internal links that initially pointed to draft-only targets; replaced them with published/active export-roadmap and LCL/FCL guides, then re-read all five bodies and verified their internal destinations."
       ],
       "qa": [
         {
@@ -1814,7 +1790,8 @@
           "internal_links_added": 2,
           "automatic_quality_gate": "pass",
           "visual_gate": "fail_archive_context_photo",
-          "index_ready": false
+          "index_ready": false,
+          "internal_link_targets_verified": true
         },
         {
           "article_id": "ieu-cepa-ditandatangani-21-november-2026",
@@ -1829,7 +1806,8 @@
           "internal_links_added": 2,
           "automatic_quality_gate": "pass",
           "visual_gate": "fail_archive_context_photo",
-          "index_ready": false
+          "index_ready": false,
+          "internal_link_targets_verified": true
         },
         {
           "article_id": "wamenkomdigi-ai-lapangan-kerja-november-2026",
@@ -1844,7 +1822,8 @@
           "internal_links_added": 2,
           "automatic_quality_gate": "pass",
           "visual_gate": "fail_archive_context_photo",
-          "index_ready": false
+          "index_ready": false,
+          "internal_link_targets_verified": true
         },
         {
           "article_id": "movefest-2026-modest-fashion-pasar-global",
@@ -1859,7 +1838,8 @@
           "internal_links_added": 2,
           "automatic_quality_gate": "pass",
           "visual_gate": "fail_archive_context_photo",
-          "index_ready": false
+          "index_ready": false,
+          "internal_link_targets_verified": true
         },
         {
           "article_id": "indonesia-dewan-icao-2026-2028",
@@ -1874,7 +1854,8 @@
           "internal_links_added": 1,
           "automatic_quality_gate": "pass",
           "visual_gate": "fail_archive_context_photo",
-          "index_ready": false
+          "index_ready": false,
+          "internal_link_targets_verified": true
         }
       ],
       "media_channel_audit": {
@@ -1900,7 +1881,8 @@
         "full_npm_test": false,
         "production_build": false,
         "deployment": false,
-        "live_urls": false
+        "live_urls": false,
+        "internal_link_targets_verified": true
       },
       "publication": {
         "new_articles_created": 0,
