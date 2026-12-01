@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Jakarta",
+  "idempotency_key": "2026-12-01-bisabikinweb-cover-nilam-aceh",
+  "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+  "article_type": "non-news analysis",
+  "asset": "banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+  "format": "WebP",
+  "dimensions": "800x450",
+  "aspect_ratio": "16:9",
+  "origin": "OpenAI Image Generation",
+  "caption": "Ilustrasi AI - visualisasi rantai nilai minyak nilam dan pengembangan parfum; bukan dokumentasi peristiwa.",
+  "note": "Original generated illustration. The workflow should decode the adjacent .webp.part files, verify WebP and metadata, run tests/build, and commit the public cover. This is not a news-event photograph."
+}
