@@ -89,6 +89,10 @@ export const editorialSeoMap = {
     description: "Panduan serah terima website: domain .id, registrar, DNS, hosting, repository, database, backup, MFA, akses vendor, dan uji pemulihan."
   },
 
+  "traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor": {
+    title: "SVLK Kayu untuk Eksportir Furnitur: Checklist Ketelusuran",
+    description: "Checklist SVLK untuk eksportir furnitur: telusuri asal kayu, pemasok, lot produksi, neraca bahan baku, geolokasi, dan dokumen ekspor."
+  },
   "perbedaan-purchase-order-dan-potensi-transaksi-ekspor": {
     title: "PO vs Potensi Transaksi Ekspor: Apa Bedanya?",
     description: "Pahami perbedaan purchase order, MoU, LoI, dan potensi transaksi ekspor agar pipeline, pesanan, pembayaran, dan omzet tidak tercampur."
