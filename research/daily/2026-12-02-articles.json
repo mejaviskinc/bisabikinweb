@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "idempotency_key": "2026-12-02-bisabikinweb-editorial",
+  "target_daily_new_content_max": 5,
+  "entries": [
+    {
+      "id": "hpe-emas-periode-i-desember-2026-eksportir",
+      "category": "Tren & Analisis Pasar",
+      "topic": "HPE emas periode 1–14 Desember 2026 turun 5,02 persen.",
+      "summary": "Kemendag menetapkan HPE emas US$123.539,80/kg dan HR US$3.842,52/troy ounce untuk periode 1–14 Desember 2026.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-11-30",
+      "researched_at": "2026-12-01T20:48:00+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "HPE emas periode I Desember 2026 ditetapkan US$123.539,80/kg, turun 5,02 persen dari periode II November.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/harga-emas-melemah-di-periode-i-desember-2026-hpe-turun-502-persen"
+          ]
+        },
+        {
+          "claim": "HR emas turun menjadi US$3.842,52 per troy ounce dari US$4.045,81.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/harga-emas-melemah-di-periode-i-desember-2026-hpe-turun-502-persen"
+          ]
+        },
+        {
+          "claim": "Kepmendag 2187/2026 menetapkan acuan tersebut untuk periode 1–14 Desember 2026.",
+          "source_urls": [
+            "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/harga-emas-melemah-di-periode-i-desember-2026-hpe-turun-502-persen",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-01T20:48:00+07:00"
+        },
+        {
+          "url": "https://jdih.kemendag.go.id/peraturan/keputusan-menteri-perdagangan-republik-indonesia-nomor-2187-tahun-2026-tentang-harga-patokan-ekspor-dan-harga-referensi-atas-produk-pertambangan-yang-dikenakan-bea-keluar",
+          "publisher": "JDIH Kemendag",
+          "accessed_at": "2026-12-01T20:48:00+07:00"
+        },
+        {
+          "url": "https://www.antaranews.com/berita/5889791/kemendag-sebut-penguatan-mata-uang-global-tekan-harga-emas",
+          "publisher": "ANTARA",
+          "accessed_at": "2026-12-01T20:48:00+07:00"
+        }
+      ],
+      "practical_impact": "Eksportir perlu mencocokkan klasifikasi produk dan dasar pungutan serta tidak menyamakan HPE/HR dengan harga jual ritel.",
+      "content_angle": "Artikel analisis praktis yang menjelaskan angka, periode, perbedaan HPE dan HR, serta checklist eksportir. Tidak mengulang artikel HPE CPO/kakao yang sudah live.",
+      "keyword_intent": "HPE emas Desember 2026; harga patokan ekspor emas; HR emas periode I Desember 2026",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-02",
+      "cms_id": "hpe-emas-periode-i-desember-2026-eksportir",
+      "intended_publish_at": "2026-12-02T08:30:00+07:00",
+      "publishing_state": "draft_only_manual_publish_required",
+      "image_status": "needs_licensed_cover",
+      "image_note": "Jangan tayangkan sampai cover WebP 16:9, sumber/lisensi, kredit, caption, alt, dan QA visual terverifikasi."
+    }
+  ]
+}
