@@ -1,4 +1,4 @@
-// Editorial cover registry. Last QA checkpoint: 2026-11-30 18:26 WIB; Bali analysis cover WebP and CMS alt/caption/credit/license/source metadata aligned. EXIF records OpenAI Image Generation; provenance remains self-declared metadata.
+// Editorial cover registry. Last QA checkpoint: 2026-12-01 22:50 WIB; two main-site news illustrations passed the exact owner-approved ID/disclosure/EXIF gate. This exception does not apply to MediaWeb.
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
   // 30 November 2026: original AI illustration; 640x360 WebP, EXIF provenance verified.
