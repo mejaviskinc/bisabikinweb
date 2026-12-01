@@ -146,7 +146,7 @@ jobs:
   # queues. The rejected six editorial drafts remain deleted and publish HOLD
   # above is deliberately unchanged. Primary schedulers remain intact.
   fallback_quotes200:
-    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.IG_AUTOPUBLISH_PAUSED != 'true' }}
+    if: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && github.ref == 'refs/heads/main' && vars.IG_AUTOPUBLISH_PAUSED != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
