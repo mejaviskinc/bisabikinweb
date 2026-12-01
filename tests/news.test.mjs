@@ -114,3 +114,11 @@ test('page build applies visual readiness to indexing and News Sitemap, with noi
   assert.match(build,/buildArticles\.filter\(editorialIndexReady\)/);
   assert.match(build,/editorialNewsNoindexFollow\(article\)\?'noindex,follow'/);
 });
+
+test('CMS article mapping retains source and editorial review metadata for the indexing gate',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const build=await readFile('build-pages.mjs','utf8');
+ assert.match(build,/source_urls,editorial_checked_at/);
+ assert.match(build,/source_urls:Array\.isArray\(row\.source_urls\)\?row\.source_urls:\[\]/);
+ assert.match(build,/editorial_checked_at:row\.editorial_checked_at\|\|null/);
+});
