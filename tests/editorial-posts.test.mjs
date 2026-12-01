@@ -118,7 +118,8 @@ test('daily editorial drafts have concise SEO title and description overrides wi
   'menghitung-biaya-penawaran-ekspor-per-unit',
   'prosedur-serah-terima-akses-website',
   'perbedaan-purchase-order-dan-potensi-transaksi-ekspor',
-  'produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026'
+  'produksi-perikanan-jateng-1-2-juta-ton-kkp-offtaker-2026',
+  'banda-aceh-kota-parfum-nilam-ekspor-2026'
  ];
  for(const id of ids)assert.ok(editorialSeoMap[id],id+' needs an SEO override');
  assert.ok(Object.keys(editorialSeoMap).length>=ids.length,'Additional published article title overrides are allowed');
@@ -177,4 +178,20 @@ test('article detail cover reserves a 16:9 layout for verified editorial WebP as
  const imageMarkup=ui.slice(start,start+420);
  assert.match(imageMarkup,/width="1200" height="675"/);
  assert.doesNotMatch(imageMarkup,/height="750"/);
+});
+
+
+test('1 December Banda Aceh patchouli news draft has concise SEO metadata and NewsArticle classification',()=>{
+ const id='banda-aceh-kota-parfum-nilam-ekspor-2026';
+ const seo=editorialSeoMap[id];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ assert.equal(isNewsArticle({id,category:'Berita Bisnis',author_type:'editorial'}),true);
+});
+
+test('K3L news no longer reconstructs an unapproved AI cover in the Pages build',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const build=await readFile('build-pages.mjs','utf8');
+ assert.doesNotMatch(build,/registrasi-k3l-umkm-2026/);
 });
