@@ -86,6 +86,200 @@
         "cover_exif_verified": true,
         "public_domain_fetch": "not_accessible_from_verification_tool"
       }
+    },
+    {
+      "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
+      "category": "Digitalisasi & Website",
+      "topic": "Google menambahkan klik dan CTR AI Search ke Search Console serta memperluas pelaporan query groups, platform properties, property groups dan Favorites.",
+      "summary": "Pembaruan Google 1 Desember 2026 memberi website lebih banyak data klik, CTR, kelompok kueri AI, dan pengukuran lintas kanal. Analisis ini menjelaskan batas rollout dan langkah praktis bagi bisnis.",
+      "event_date": null,
+      "source_published_at": "2026-12-01",
+      "researched_at": "2026-12-02T02:02:11+07:00",
+      "geography": "Global; relevansi praktis untuk website bisnis Indonesia",
+      "facts": [
+        {
+          "claim": "Google menambahkan klik dan average CTR ke laporan performa generative AI untuk Search dan Discover, termasuk AI Overviews dan AI Mode.",
+          "source_urls": [
+            "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+          ]
+        },
+        {
+          "claim": "Search Console Insights mulai menggulirkan kelompok kueri generative AI dan impression share; kartu ini diluncurkan bertahap ke sebagian properti global.",
+          "source_urls": [
+            "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+          ]
+        },
+        {
+          "claim": "Properti platform terverifikasi YouTube, Instagram, TikTok dan X dapat memperoleh laporan generative AI; property groups diluncurkan bertahap untuk akun dengan setidaknya dua properti terkait dan minimal satu properti platform.",
+          "source_urls": [
+            "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+          ]
+        },
+        {
+          "claim": "Favorites menggabungkan Preferred Sources di Search dan Follows di Discover; Search profiles diperluas global bagi creator dan publisher yang memenuhi syarat.",
+          "source_urls": [
+            "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+            "https://developers.google.com/search/docs/appearance/favorites"
+          ]
+        },
+        {
+          "claim": "Google menyatakan praktik SEO dasar dan konten people-first tetap relevan; tidak ada schema khusus AI yang wajib dipasang.",
+          "source_urls": [
+            "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "publisher": "Google",
+          "source_title": "Build your audience and measure performance with new Search updates",
+          "published_at": "2026-12-01",
+          "accessed_at": "2026-12-02T02:02:11+07:00"
+        },
+        {
+          "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+          "publisher": "Google Search Central",
+          "source_title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+          "published_at": "2026-12-01",
+          "accessed_at": "2026-12-02T02:02:11+07:00"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/favorites",
+          "publisher": "Google Search Central",
+          "source_title": "Guide to Favorites in Google Search for Web Publishers",
+          "updated_at": "2026-12-01",
+          "accessed_at": "2026-12-02T02:02:11+07:00"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "publisher": "Google Search Central",
+          "source_title": "Optimizing your website for generative AI features on Google Search",
+          "updated_at": "2026-12-01",
+          "accessed_at": "2026-12-02T02:02:11+07:00"
+        }
+      ],
+      "practical_impact": "Pemilik website dapat mengukur klik dan CTR dari pengalaman AI, memeriksa kelompok topik yang mulai naik bila tersedia, dan menghubungkan trafik dengan leads. Fitur baru tidak menjamin ranking, impresi, atau kemunculan di AI Search.",
+      "content_angle": "Analisis SEO praktis untuk bisnis Indonesia. Memisahkan fitur yang mulai tersedia global dari fitur yang masih rollout bertahap, serta memberi checklist tanpa menjanjikan visibilitas AI.",
+      "keyword_intent": "Google Search Console AI Search clicks CTR; Search Console AI Overviews AI Mode 2026; Google Favorites Search profiles publisher; cara mengukur trafik AI Search website bisnis",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "image_status": "prepared_and_metadata_verified",
+      "image_note": "Cover generatif orisinal 480x270 WebP 16:9; EXIF memuat artist, software, copyright dan Unicode UserComment yang menyebut ilustrasi AI, bukan dokumentasi akun/dashboard nyata. Belum tayang sebelum build QA.",
+      "media_duplicate_count": 0,
+      "main_duplicate_count": 0,
+      "draft_word_count": 1450,
+      "editorial_draft": {
+        "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
+        "title": "Google Tambah Data AI Search Console: Panduan SEO untuk Bisnis",
+        "category": "SEO & Teknologi",
+        "read": "7 menit",
+        "summary": "Google memperluas laporan Search Console dengan klik dan CTR AI Search, kelompok kueri, impression share, serta laporan lintas website dan platform. Ini langkah praktis bagi pemilik website bisnis Indonesia.",
+        "body": [
+          "Google mengumumkan pembaruan Search pada 1 Desember 2026 yang membuat pemilik website dapat membaca lebih banyak data performa dari fitur pencarian berbasis AI. Perubahan paling langsung adalah penambahan klik dan click-through rate (CTR) pada laporan performa generative AI di Search Console. Google juga mulai menggulirkan kelompok kueri AI, impression share, laporan untuk properti sosial dan video yang terverifikasi, serta ringkasan lintas properti.",
+          "Bagi bisnis Indonesia, pembaruan ini berguna untuk mengukur apakah konten benar-benar mendatangkan kunjungan dari AI Overviews, AI Mode, dan Discover, bukan hanya menebak dari jumlah impresi. Namun, tidak semua laporan langsung muncul di setiap akun. Sebagian fitur masih digulirkan bertahap, dan data tersebut bukan jaminan website akan ditampilkan oleh AI Google.",
+          "## Apa yang berubah di Google Search Console pada 1 Desember 2026?",
+          "### 1. Klik dan CTR dari fitur AI",
+          "Google menambahkan total klik dan average CTR ke laporan performa generative AI untuk hasil Search, termasuk AI Overviews dan AI Mode, serta laporan Discover. Sebelumnya, laporan yang diperkenalkan lebih dulu berfokus pada impresi. Pemilik properti kini dapat melihat klik, impresi, dan CTR, lalu membandingkan performa melalui dimensi yang tersedia di laporan.",
+          "Data ini membantu menjawab pertanyaan praktis: halaman mana yang bukan hanya muncul dalam pengalaman AI, tetapi juga membuat pengguna membuka website? CTR perlu dibaca bersama konteks halaman, jenis kueri, dan kualitas kunjungan. Angka klik sendiri belum membuktikan bahwa pengunjung menjadi prospek atau pelanggan.",
+          "### 2. Kelompok kueri dan impression share",
+          "Search Console Insights mulai mendapatkan kartu khusus Generative AI features. Google mengelompokkan kueri yang mirip secara semantik ke dalam kelompok teratas, sedang naik, dan sedang turun. Setiap kelompok dapat menampilkan impresi dan impression share, yaitu porsi respons generative AI untuk kelompok kueri tersebut yang menyertakan setidaknya satu tautan ke properti website.",
+          "Google tidak menampilkan seluruh kueri satu per satu karena pertimbangan privasi. Impression share ditampilkan sebagai rentang lima tingkat, bukan angka persentase presisi, untuk kelompok yang memiliki lebih dari 100 impresi. Kartu kelompok kueri ini digulirkan bertahap kepada sebagian properti global terlebih dahulu. Jadi, jika belum terlihat di akun, itu belum berarti website tidak pernah muncul.",
+          "### 3. Laporan untuk properti sosial dan video",
+          "Pemilik properti platform yang sudah terverifikasi dapat melihat laporan performa generative AI untuk konten YouTube, Instagram, TikTok, dan X. Laporan tersebut mencakup klik, impresi, dan CTR dari fitur AI di Search serta Discover. Fitur ini relevan bagi bisnis yang mengandalkan website sekaligus kanal sosial dan video untuk menjelaskan produk, layanan, atau proses kerja.",
+          "### 4. Property groups untuk melihat kanal terkait",
+          "Google memperkenalkan property groups untuk menyatukan ringkasan performa properti website dan platform yang berkaitan dengan merek yang sama. Pada peluncuran awal, grup dibuat untuk akun yang memiliki setidaknya dua properti terverifikasi yang saling terkait, termasuk minimal satu properti platform. Peluncurannya juga bertahap, sehingga tidak semua akun akan langsung melihat grup tersebut.",
+          "## Favorites dan Search profiles: perubahan untuk membangun audiens",
+          "Di sisi pengalaman pengguna, Google memperkenalkan Favorites dengan menggabungkan pilihan Preferred Sources di Search dan akun yang diikuti melalui Discover. Ketika pengguna menambahkan publisher atau creator ke Favorites, preferensi itu dapat membantu mereka menemukan lebih banyak konten sumber tersebut di Top Stories, fitur AI Search, dan Discover. Google juga memperluas Search profiles ke seluruh dunia bagi creator dan publisher yang memenuhi syarat agar mereka dapat menampilkan artikel, video, dan konten sosial terbaru.",
+          "Google menyediakan panduan bagi publisher yang ingin menambahkan tombol Add to Favorites ke website, baik melalui pustaka JavaScript maupun tautan langsung. Tombol ini bersifat pilihan. Pemilik situs sebaiknya menilai apakah ajakan tersebut membantu pembaca kembali ke konten, bukan memasangnya sekadar untuk mengejar metrik yang belum tentu relevan bagi bisnis.",
+          "## Apa artinya bagi website bisnis Indonesia?",
+          "Perubahan ini membuat pengukuran SEO semakin penting. Pemilik website tidak cukup hanya mencatat posisi kata kunci atau total impresi. Mereka perlu memahami halaman mana yang mendapat klik dari pengalaman AI, topik apa yang mulai dicari audiens, dan apakah kunjungan tersebut berujung pada tindakan yang bernilai seperti mengisi formulir, meminta penawaran, menelepon, atau membeli.",
+          "Bagi UMKM, eksportir, penyedia jasa, dan perusahaan B2B, data kelompok kueri dapat menjadi petunjuk untuk memperbaiki halaman produk, company profile, FAQ, panduan teknis, dan halaman layanan. Jika sebuah topik penting bagi bisnis tetapi impression share rendah, periksa apakah halaman sudah menjawab pertanyaan utama, menyertakan data yang dapat dibuktikan, dan memberi konteks yang tidak tersedia pada ringkasan umum di banyak website.",
+          "## Checklist praktis untuk pemilik website",
+          "1. **Verifikasi properti domain di Search Console.** Pastikan website yang dipantau adalah domain utama dan seluruh variasi URL penting tercakup. Periksa juga akses pemilik serta pengguna yang memiliki izin.",
+          "2. **Pastikan halaman layak dirayapi dan diindeks.** Tinjau robots.txt, status HTTP, canonical, sitemap, tautan internal, dan pengalaman mobile. Google menyatakan halaman harus terindeks serta memenuhi persyaratan teknis Search agar berpeluang tampil dalam fitur generative AI.",
+          "3. **Periksa laporan generative AI.** Bandingkan klik, impresi, dan CTR untuk periode yang setara. Cari halaman yang konsisten mendapat klik, lalu pelajari jawaban, struktur, bukti, dan konteks yang membuat halaman itu berguna.",
+          "4. **Gunakan kelompok kueri jika sudah tersedia.** Perhatikan kelompok yang sedang naik dan turun. Hubungkan setiap kelompok dengan halaman yang paling relevan. Jangan membuat halaman baru untuk setiap variasi pertanyaan jika isinya hanya mengulang jawaban yang sama.",
+          "5. **Verifikasi properti sosial dan video.** Jika bisnis memakai YouTube, Instagram, TikTok, atau X, tambahkan properti yang dapat diverifikasi ke Search Console. Pastikan nama merek dan identitas kanal konsisten agar laporan lintas properti lebih mudah dibaca.",
+          "6. **Pertimbangkan Search profile dan Favorites.** Jika memenuhi syarat, klaim Search profile. Uji tombol Add to Favorites hanya bila sesuai dengan pola baca audiens dan tidak mengganggu navigasi atau konversi utama.",
+          "7. **Hubungkan data pencarian dengan leads.** Tandai halaman tujuan formulir, klik WhatsApp, telepon, dan transaksi. Gunakan analitik internal untuk membedakan kunjungan yang menghasilkan prospek dari trafik yang hanya lewat.",
+          "## Hal yang tidak boleh disimpulkan terlalu jauh",
+          "Impresi AI bukan jumlah pengunjung, klik bukan otomatis leads, dan CTR tinggi tidak selalu berarti pendapatan naik. Kelompok kueri juga bukan daftar lengkap semua pertanyaan pengguna karena Google menerapkan pengelompokan dan perlindungan privasi. Selain itu, peluncuran fitur bertahap berarti perbedaan tampilan antarakun belum tentu menunjukkan perbedaan kualitas SEO.",
+          "Google tidak mengumumkan skema markup khusus yang wajib dipasang agar halaman tampil di AI Search. Panduan resminya tetap menekankan fondasi SEO, halaman yang dapat dirayapi, konten yang unik dan bermanfaat, serta pengalaman pengguna yang baik. Google juga menyatakan bahwa file seperti llms.txt, pemecahan konten menjadi potongan kecil secara paksa, atau penulisan ulang hanya untuk AI bukan persyaratan khusus bagi Search.",
+          "## FAQ",
+          "### Apakah laporan klik AI Search tersedia untuk website Indonesia?",
+          "Google menyatakan penambahan klik dan CTR mulai digulirkan secara global pada 1 Desember 2026. Jika laporan belum muncul, periksa kembali jenis laporan dan properti yang dipilih. Kartu kelompok kueri serta property groups memiliki peluncuran bertahap yang berbeda.",
+          "### Mengapa kelompok kueri AI belum terlihat di Search Console?",
+          "Kartu tersebut sedang diuji dan digulirkan kepada sebagian properti global terlebih dahulu. Google juga hanya menampilkan kelompok yang memenuhi ambang data tertentu. Ketiadaan kartu saat ini bukan bukti bahwa website tidak memperoleh impresi AI.",
+          "### Apakah website perlu schema khusus agar muncul di AI Overviews atau AI Mode?",
+          "Tidak ada schema khusus AI yang diumumkan sebagai syarat. Google menyarankan praktik SEO dasar, konten yang membantu pembaca, dan struktur teknis yang memungkinkan halaman dirayapi serta diindeks. Schema tetap dapat dipakai untuk kebutuhan SEO umum dan fitur hasil kaya yang memang didukung, bukan sebagai jalan pintas untuk menjamin kemunculan di AI Search.",
+          "## Kesimpulan",
+          "Pembaruan 1 Desember 2026 memberi pemilik website lebih banyak cara untuk mengukur klik, CTR, topik, dan kontribusi kanal terhadap performa generative AI di Google. Langkah paling masuk akal adalah memeriksa data yang benar-benar tersedia di Search Console, memperbaiki halaman berdasarkan kebutuhan audiens, dan menghubungkan trafik dengan leads. Jangan mengejar label AI atau membuat halaman massal; gunakan data untuk memperbaiki informasi yang memang dibutuhkan calon pelanggan.",
+          "## Sumber primer",
+          "- Google, “Build your audience and measure performance with new Search updates”, 1 Desember 2026: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "- Google Search Central, “Deeper insights into your Search generative AI and property group performance in Search Console”, 1 Desember 2026: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+          "- Google Search Central, “Guide to Favorites in Google Search for Web Publishers”, diperbarui 1 Desember 2026: https://developers.google.com/search/docs/appearance/favorites",
+          "- Google Search Central, “Optimizing your website for generative AI features on Google Search”, diperbarui 1 Desember 2026: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "## Artikel terkait",
+          "Baca juga [Mengenal GEO dan cara bisnis ditemukan melalui AI](https://bisabikinweb.site/artikel/mengenal-geo-generative-engine-optimization/), [cara membuat bisnis muncul di Google](https://bisabikinweb.site/artikel/cara-bisnis-muncul-di-google/), dan [cara meningkatkan konversi website](https://bisabikinweb.site/artikel/cara-meningkatkan-konversi-website/).",
+          "## Konsultasi SEO dan website",
+          "Jika website bisnis belum memiliki struktur informasi, pengukuran leads, atau halaman layanan yang rapi, BisaBikinWeb dapat membantu audit dan pengembangan website. Lihat [layanan BisaBikinWeb](https://bisabikinweb.site/jasa/) untuk menyiapkan kebutuhan proyek."
+        ],
+        "image": "https://bisabikinweb.site/editorial-covers/google-search-console-ai-search-insights-2026.webp",
+        "cover_image_url": "https://bisabikinweb.site/editorial-covers/google-search-console-ai-search-insights-2026.webp",
+        "image_alt": "Ilustrasi AI — pemilik website bisnis memeriksa dashboard analitik pencarian di monitor.",
+        "image_caption": "Ilustrasi AI — pemilik website menganalisis performa pencarian dan trafik digital; bukan dokumentasi akun Google Search Console tertentu.",
+        "image_credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi Redaksi BisaBikinWeb Indonesia.",
+        "image_license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi dashboard nyata. Penggunaan output mengikuti ketentuan OpenAI yang berlaku dan tetap menghormati hak pihak ketiga.",
+        "image_source_url": "https://bisabikinweb.site/editorial-covers/google-search-console-ai-search-insights-2026.webp",
+        "source_urls": [
+          "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+          "https://developers.google.com/search/docs/appearance/favorites",
+          "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        ],
+        "editorial_checked_at": "2026-12-02T02:02:11+07:00",
+        "seo_title": "Google Tambah Data AI Search Console: Panduan SEO Bisnis",
+        "meta_description": "Google menambah klik dan CTR AI Search di Search Console. Pelajari Favorites, kelompok kueri, impression share, dan langkah praktis bagi website bisnis.",
+        "internal_links_verified": [
+          {
+            "url": "https://bisabikinweb.site/artikel/mengenal-geo-generative-engine-optimization/",
+            "status": "published"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/cara-bisnis-muncul-di-google/",
+            "status": "published"
+          },
+          {
+            "url": "https://bisabikinweb.site/artikel/cara-meningkatkan-konversi-website/",
+            "status": "published"
+          }
+        ],
+        "article_schema": "BlogPosting",
+        "editorial_label": "Analisis SEO",
+        "image_status": "repository_asset_prepared_predeploy_qa",
+        "image_repository_path": "public-assets/editorial-covers/google-search-console-ai-search-insights-2026.webp",
+        "image_asset_blob_sha": "57f8b6009263b69984984009b2d01bbf624f9002",
+        "media_duplicate_count": 0,
+        "main_duplicate_count": 0,
+        "content_status": "drafted",
+        "published_at": null,
+        "published_url": null
+      },
+      "internal_links_verified": [
+        {
+          "url": "https://bisabikinweb.site/artikel/mengenal-geo-generative-engine-optimization/",
+          "status": "published"
+        },
+        {
+          "url": "https://bisabikinweb.site/artikel/cara-bisnis-muncul-di-google/",
+          "status": "published"
+        },
+        {
+          "url": "https://bisabikinweb.site/artikel/cara-meningkatkan-konversi-website/",
+          "status": "published"
+        }
+      ]
     }
   ],
   "research_run": {
@@ -94,7 +288,7 @@
     "researched_at": "2026-12-02T01:01:45+07:00",
     "window_days": 7,
     "completed_clusters": 15,
-    "note": "Pemindaian primer 15 klaster dilakukan sekali untuk tanggal WIB ini. Hasil tanpa pembaruan berarti tidak ditemukan perkembangan baru yang layak dari sumber resmi dalam jendela pencarian, bukan klaim bahwa tidak ada peristiwa sama sekali."
+    "note": "Pemindaian primer 15 klaster dilakukan sekali untuk tanggal WIB ini. Hasil tanpa pembaruan berarti tidak ditemukan perkembangan baru yang layak dari sumber resmi dalam jendela pencarian, bukan klaim bahwa tidak ada peristiwa sama sekali. Pemeriksaan tambahan Digitalisasi & Website pada 02:02 WIB menemukan rilis primer Google 1 Desember yang terlewat pada pemindaian awal; tidak mengulang seluruh 15 klaster."
   },
   "cluster_scan": [
     {
@@ -107,11 +301,13 @@
     },
     {
       "category": "Digitalisasi & Website",
-      "editorial_status": "no_meaningful_update",
-      "notes": "Tidak ditemukan pengumuman primer bertanggal 25 November–2 Desember yang cukup baru dan spesifik untuk artikel baru; hasil Komdigi dan BI yang muncul bertanggal Agustus.",
+      "editorial_status": "candidate_selected",
+      "notes": "Pemindaian awal 15 klaster telah selesai pada 01:01 WIB. Pemeriksaan sumber primer tambahan pada 02:02 menemukan pengumuman Google Search bertanggal 1 Desember 2026 yang relevan dan belum tercakup; dipilih untuk analisis SEO praktis, bukan klaim ranking atau visibilitas AI.",
       "source_urls": [
-        "https://portal.komdigi.go.id/kanal-publik/berita-kini/10495",
-        "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2816726.aspx"
+        "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+        "https://developers.google.com/search/docs/appearance/favorites",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       ]
     },
     {
@@ -233,9 +429,9 @@
       ]
     }
   ],
-  "daily_new_content_count": 1,
+  "daily_new_content_count": 2,
   "daily_max_new_content": 5,
-  "daily_quota_remaining": 4,
+  "daily_quota_remaining": 3,
   "last_publication": {
     "id": "hpe-emas-periode-i-desember-2026-eksportir",
     "published_at": "2026-12-02T01:01:45+07:00",
@@ -248,5 +444,14 @@
     "artifact_id": 15521708742,
     "artifact_route_verified": true,
     "public_http_verified": false
+  },
+  "daily_published_count": 1,
+  "daily_draft_count": 1,
+  "last_editorial_action": {
+    "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
+    "action": "draft_prepared",
+    "at": "2026-12-02T02:02:11+07:00",
+    "word_count": 1450,
+    "image_asset_blob_sha": "57f8b6009263b69984984009b2d01bbf624f9002"
   }
 }

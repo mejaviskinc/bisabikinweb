@@ -169,4 +169,9 @@ export const editorialSeoMap = {
   "struktur-website-company-profile-b2b-rfq": { title: "Website Company Profile B2B: Struktur & RFQ" },
   "website-fashion-size-chart-stok-preorder": { title: "Website Fashion: Size Chart, Stok & Preorder" },
   "website-skincare-katalog-komposisi-kepercayaan": { title: "Website Skincare: Katalog, Komposisi & Cara Pakai" },
+  // 2 December 2026: Google Search Console AI reporting and Favorites analysis.
+  "google-tambah-data-ai-search-console-panduan-seo-bisnis": {
+    title: "Google Tambah Data AI Search Console: Panduan SEO Bisnis",
+    description: "Google menambah klik dan CTR AI Search di Search Console. Pelajari Favorites, kelompok kueri, impression share, dan langkah praktis bagi website bisnis."
+  },
 };
