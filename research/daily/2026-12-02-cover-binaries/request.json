@@ -6,6 +6,6 @@
   "aspect_ratio": "16:9",
   "source": "owner-created OpenAI Image Generation asset supplied as base64 parts",
   "disclosure": "Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.",
-  "parts": 3,
-  "note": "Non-news business analysis cover. The workflow should decode the sibling .webp.part00, .part01 and .part02 files; no news-image exception is requested."
+  "parts": 6,
+  "note": "Retry after the previous base64 part set was incomplete. Decode .webp.part00 through .webp.part05 in lexical order; no news-image exception is requested."
 }
