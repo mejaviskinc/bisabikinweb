@@ -20,8 +20,7 @@ export function event(name:string,params:Record<string,any>={}){
   const w=window as any;
   try{
     if(typeof w.gtag==='function')w.gtag('event',name,detail);
-    w.dataLayer=w.dataLayer||[];
-    w.dataLayer.push({event:name,...detail});
+    else{w.dataLayer=w.dataLayer||[];w.dataLayer.push({event:name,...detail})}
   }catch(error){console.warn('Event tracking unavailable:',error)}
 }
 export function whatsapp(number:string,text:string){const digits=number.replace(/\D/g,'');const international=digits.startsWith('0')?'62'+digits.slice(1):digits;return 'https://wa.me/'+international+'?text='+encodeURIComponent(text);}
