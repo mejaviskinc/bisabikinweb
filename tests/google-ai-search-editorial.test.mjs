@@ -14,7 +14,8 @@ const entry = matches[0];
 const draft = entry.editorial_draft;
 
 test('Google Search AI analysis passes editorial quality and source checks', () => {
-  assert.equal(entry.content_status, 'drafted');
+  assert.equal(entry.content_status, 'published');
+  assert.equal(draft.content_status, 'published');
   assert.equal(entry.article_schema, undefined);
   assert.equal(draft.article_schema, 'BlogPosting');
   assert.ok(draft.body.length >= 30);
