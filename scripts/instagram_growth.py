@@ -13,11 +13,13 @@ import urllib.parse
 import urllib.error
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from instagram_autopost import DAILY_NEWS_LIMIT, DAILY_OTHER_LIMIT, DAILY_PUBLISH_LIMIT, daily_publish_counts
 
 TZ = ZoneInfo("Asia/Jakarta")
 ROOT = Path("social/instagram")
 SLOTS = ("07:00", "10:00", "12:30", "16:30", "19:30")
 METRICS = ("views", "reach", "shares", "saved", "likes", "comments")
+ACCOUNT_METRICS = ("views", "reach", "profile_views", "website_clicks", "profile_links_taps", "total_interactions", "shares", "saves")
 EXPECTED = "bisabikinweb.id"
 
 def category(key):
@@ -68,6 +70,7 @@ def audit(entries, now):
             today.append(when)
     total7 = sum(days7.values())
     total30 = sum(days30.values())
+    attempts = daily_publish_counts(entries, now)
     return {
         "source":"GitHub publication state; timestamps may be claim times, not verified Meta publish times",
         "daily_last_7":dict(sorted(days7.items())),
@@ -86,12 +89,20 @@ def audit(entries, now):
         "unique_meta_media_ids":len(set(media_ids)),
         "duplicate_meta_media_ids":len(media_ids)-len(set(media_ids)),
         "timestamp_basis_counts":dict(timestamp_sources),
-        "target_daily":5,
-        "remaining_target":max(0,5-len(today)),
-        "recommendation":"Daily cap reached; further shared-publisher posts are blocked today" if len(today)>=5 else "Review approved content for remaining slots",
+        "target_daily":DAILY_PUBLISH_LIMIT,
+        "publisher_daily_cap":DAILY_PUBLISH_LIMIT,
+        "publisher_daily_news_cap":DAILY_NEWS_LIMIT,
+        "publisher_daily_other_cap":DAILY_OTHER_LIMIT,
+        "today_attempts":attempts["total"],
+        "today_news_attempts":attempts["news"],
+        "today_other_attempts":attempts["other"],
+        "remaining_target":max(0,DAILY_PUBLISH_LIMIT-attempts["total"]),
+        "remaining_news_slots":max(0,DAILY_NEWS_LIMIT-attempts["news"]),
+        "remaining_other_slots":max(0,DAILY_OTHER_LIMIT-attempts["other"]),
+        "recommendation":"Daily cap reached; shared-publisher posts are blocked today" if attempts["total"]>=DAILY_PUBLISH_LIMIT else "Review approved items against remaining total, news, and non-news capacity",
         "experimental_slots_wib":list(SLOTS),
         "enforced":True,
-        "cap_scope":"shared live_publish attempts only; exact time/content mix remains advisory"
+        "cap_scope":"shared live_publish gate; legacy high-frequency quote/carousel/recovery schedules are manual-only during this experiment"
     }
 
 class Meta:
@@ -128,6 +139,113 @@ def numeric_metric(payload, name):
         if isinstance(val,(int,float)) and not isinstance(val,bool) and val>=0: return val
     return None
 
+def account_metric_value(payload, name, mode="sum"):
+    """Read one account-level metric without treating missing data as zero."""
+    if not isinstance(payload, dict):
+        return None, "INVALID_RESPONSE"
+    if payload.get("unavailable"):
+        return None, str(payload["unavailable"])
+    for item in payload.get("data", []):
+        if item.get("name") != name:
+            continue
+        total = (item.get("total_value") or {}).get("value")
+        if isinstance(total, (int, float)) and not isinstance(total, bool) and total >= 0:
+            return total, None
+        values = []
+        for point in item.get("values") or []:
+            value = point.get("value")
+            if isinstance(value, (int, float)) and not isinstance(value, bool) and value >= 0:
+                values.append(value)
+        if not values:
+            return None, "NO_NUMERIC_VALUES"
+        if mode == "last":
+            return values[-1], None
+        if mode == "range_only" and len(values) > 1:
+            return None, "NO_TOTAL_OVER_RANGE"
+        if mode not in ("sum", "range_only"):
+            return None, "UNKNOWN_AGGREGATION"
+        return (values[0] if mode == "range_only" else sum(values)), None
+    return None, "METRIC_NOT_RETURNED"
+
+
+def follows_and_unfollows_value(payload):
+    """Aggregate Meta's daily follows/unfollows object values."""
+    if not isinstance(payload, dict):
+        return None, "INVALID_RESPONSE"
+    if payload.get("unavailable"):
+        return None, str(payload["unavailable"])
+    for item in payload.get("data", []):
+        if item.get("name") != "follows_and_unfollows":
+            continue
+        points = list(item.get("values") or [])
+        total = (item.get("total_value") or {}).get("value")
+        if isinstance(total, dict):
+            points.append({"value": total})
+        follows = 0
+        unfollows = 0
+        seen = 0
+        for point in points:
+            value = point.get("value")
+            if not isinstance(value, dict):
+                continue
+            f = value.get("follows")
+            u = value.get("unfollows")
+            if (isinstance(f, (int, float)) and not isinstance(f, bool) and f >= 0 and
+                    isinstance(u, (int, float)) and not isinstance(u, bool) and u >= 0):
+                follows += f
+                unfollows += u
+                seen += 1
+        if not seen:
+            return None, "NO_FOLLOW_BREAKDOWN"
+        return {"follows": follows, "unfollows": unfollows, "net": follows-unfollows}, None
+    return None, "METRIC_NOT_RETURNED"
+
+
+def collect_account(meta, now):
+    """Collect 7/30-calendar-day account totals; unsupported metrics stay null."""
+    windows = {}
+    for label, days in (("last_7", 7), ("last_30", 30)):
+        start_date = now.date() - dt.timedelta(days=days-1)
+        start = dt.datetime.combine(start_date, dt.time.min, tzinfo=TZ)
+        since, until = int(start.timestamp()), int(now.timestamp())
+        metrics = {}
+        unavailable = {}
+        for name in ACCOUNT_METRICS:
+            mode = "range_only" if name == "reach" else "sum"
+            payload = meta.get(meta.uid + "/insights", metric=name,
+                               period="total_over_range", since=since, until=until)
+            value, reason = account_metric_value(payload, name, mode)
+            metrics[name] = value
+            if reason:
+                unavailable[name] = reason
+        payload = meta.get(meta.uid + "/insights", metric="follower_count",
+                           period="day", since=since, until=until)
+        metrics["follower_count"], reason = account_metric_value(payload, "follower_count", "last")
+        if reason:
+            unavailable["follower_count"] = reason
+        payload = meta.get(meta.uid + "/insights", metric="follows_and_unfollows",
+                           period="day", since=since, until=until)
+        follow_data, reason = follows_and_unfollows_value(payload)
+        metrics["followers_gained"] = follow_data["follows"] if follow_data else None
+        metrics["followers_lost"] = follow_data["unfollows"] if follow_data else None
+        metrics["followers_net"] = follow_data["net"] if follow_data else None
+        if reason:
+            unavailable["follows_and_unfollows"] = reason
+        metrics["non_follower_reach"] = None
+        metrics["watch_time_ms"] = None
+        metrics["leads"] = None
+        unavailable["non_follower_reach"] = "No separate non-follower reach metric in the current IGUser Insights metric list; do not infer it from total reach"
+        unavailable["watch_time_ms"] = "Available per Reel/media where supported; see sampled media ig_reels_avg_watch_time"
+        unavailable["leads"] = "Requires website analytics or CRM event tracking; not an Instagram account insight"
+        windows[label] = {
+            "start_wib": start.isoformat(),
+            "end_wib": now.isoformat(),
+            "metrics": metrics,
+            "unavailable": unavailable,
+        }
+    return windows
+
+
 def rank(rows):
     # Compare within age bands to avoid giving older posts an automatic advantage.
     groups=collections.defaultdict(list)
@@ -151,6 +269,7 @@ def rank(rows):
 
 def collect(entries, now, meta, limit):
     meta.verify()
+    account_windows = collect_account(meta, now)
     candidates=[]
     for key, rec in entries.items():
         when=stamp(rec); mid=str(rec.get("instagram_media_id",""))
@@ -172,10 +291,18 @@ def collect(entries, now, meta, limit):
                      "slot_wib":when.strftime("%H:%M"),"metrics":metrics})
     coverage=sum(r["metrics"]["views"] is not None for r in rows)
     ranking=rank(rows)
-    return {"source":"Meta media insights, lifetime per sampled post; not account-level 30-day views",
-            "sampled":len(rows),"views_available":coverage,"posts":rows,"top_comparable":ranking[:5],
+    account_views_available = any(
+        window["metrics"].get("views") is not None for window in account_windows.values()
+    )
+    return {"source":"Meta account insights for 7/30 calendar days plus lifetime insights per sampled post",
+            "account_windows":account_windows,
+            "sampled":len(rows),"views_available":coverage,"account_views_available":account_views_available,
+            "reels_watch_time_available":sum(r["metrics"].get("ig_reels_avg_watch_time") is not None for r in rows),
+            "posts":rows,"top_comparable":ranking[:5],
+            "ranking_scope":"Latest sampled published media only; compare within format and age bands, not a complete ranking if sample is smaller than the 30-day ledger",
             "recommendation":"Test variants of top comparable content; keep experimental slots until enough matched observations" if ranking else "Insufficient comparable data; retain experiment, do not infer a winning slot",
-            "account_views":None,"non_follower_reach":None,"leads":None}
+            "non_follower_reach_note":"Not exposed as a separate account metric by the current IGUser Insights metric list",
+            "leads_note":"Requires GA4 or CRM conversion events"}
 
 def main():
     p=argparse.ArgumentParser()
@@ -192,7 +319,7 @@ def main():
     report={"generated_at":now.isoformat(),"audit":audit(entries,now)}
     if a.live:
         report["insights"]=collect(entries,now,Meta(),a.limit)
-        if not report["insights"]["views_available"]:
+        if not report["insights"]["views_available"] and not report["insights"]["account_views_available"]:
             raise RuntimeError("Meta views unavailable; verify insights permissions")
     if a.output:
         # Exclusive creation prevents accidental overwrites and follows no symlinks.
