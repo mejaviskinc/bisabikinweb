@@ -138,4 +138,10 @@ export const editorialSeoMap = {
     title: "I-CA CEPA Berlaku: Checklist Ekspor Indonesia ke Kanada",
     description: "I-CA CEPA mulai berlaku 1 Desember 2026. Cek jadwal tarif, HS code, rules of origin, dokumen asal barang, dan standar Kanada sebelum ekspor."
   },
+  // 1 December 2026: K3L registration briefing and practical OSS/INATRADE guide.
+  "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026": {
+    title: "Registrasi K3L UMKM: Syarat, OSS & INATRADE",
+    description: "Kemendag membekali 206 pelaku usaha di Surabaya soal registrasi K3L. Cek 42 kelompok barang, dokumen uji, alur OSS/INATRADE, dan masa berlaku."
+  },
+
 };
