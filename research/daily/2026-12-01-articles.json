@@ -26,7 +26,7 @@
     "media_total": 98,
     "media_published_active": 93,
     "media_draft_or_inactive": 5,
-    "checked_at": "2026-12-01T09:44:33+07:00",
+    "checked_at": "2026-12-01T11:34:25+07:00",
     "drafts_with_cover_today_wib": 3,
     "drafts_without_cover_today_wib": 2
   },
@@ -743,8 +743,8 @@
     "draft_or_inactive": 5,
     "original_total": 5,
     "original_published": 0,
-    "note": "Audit terpisah: 98 artikel, 93 published aktif, 5 draft/nonaktif; tidak ditemukan duplikasi nilam/patchouli/Kota Parfum. Tidak ada artikel MediaWeb yang dibuat atau diubah.",
-    "last_checked_at": "2026-12-01T09:44:33+07:00",
+    "note": "Audit terpisah melalui CMS: 98 artikel, 93 published aktif, lima original masih draft/nonaktif, nol original published. Tidak ada artikel atau status MediaWeb yang diubah pada putaran ini.",
+    "last_checked_at": "2026-12-01T11:34:25+07:00",
     "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
     "original_drafts": [
       {
@@ -805,7 +805,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T10:58:04+07:00",
+  "last_updated_at": "2026-12-01T11:34:25+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -843,22 +843,22 @@
       "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46571555004,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
+    "latest_pages_workflow_run_id": 46577637222,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46577637222",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
     "latest_live_recheck": {
-      "checked_at": "2026-12-01T10:58:04+07:00",
+      "checked_at": "2026-12-01T11:34:25+07:00",
       "homepage_accessible": false,
       "cover_urls_accessible": false,
-      "container_error": "curl: (6) Could not resolve host: bisabikinweb.site",
       "web_tool_accessible": false,
-      "reason": "The GitHub Pages artifact and deployment are verified. Direct public URL verification remains unresolved because DNS resolution for bisabikinweb.site fails in both web retrieval and container requests."
+      "container_error": "curl: (6) Could not resolve host: bisabikinweb.site; dns.google and cloudflare-dns.com also failed to resolve; direct-IP outbound connections were blocked.",
+      "reason": "Public URL verification remains unverified due to DNS/network limitations in the execution environment. This is not evidence of an origin outage."
     },
     "new_cover_asset_url_verified": false,
     "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded.",
-    "latest_head_sha": "111a9ce096fc29b35faa56b95e849520be413a73",
+    "latest_head_sha": "1b8e85762a5aa3acbc4415e7205453e181e36106",
     "latest_jobs_verified": [
       "build",
       "deploy"
@@ -874,28 +874,26 @@
     ],
     "latest_artifact_verification": {
       "verified": true,
-      "workflow_run_id": 46571555004,
-      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
-      "artifact_id": 15450083674,
-      "artifact_size_bytes": 21585745,
-      "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
-      "file_count": 2833,
-      "path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
-      "size_bytes": 40336,
-      "dimensions": "800x450",
-      "format": "WEBP",
-      "aspect_ratio": "16:9",
-      "sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
-      "exif_verified": true,
-      "homepage_artifact_metadata": {
-        "title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
-        "description": "Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.",
-        "canonical": "https://bisabikinweb.site/",
-        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
-        "sitemap_urls": 299
-      },
-      "nilam_article_page_absent": true,
-      "nilam_slug_absent_from_sitemap": true
+      "workflow_run_id": 46577637222,
+      "artifact_id": 15453491712,
+      "artifact_sha256": "0cdef179f410ef973497013bf965ec3a0aced10a98e4938d819086a117f4ec34",
+      "extracted_file_count": 1496,
+      "nilam_cover_path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "nilam_cover_size_bytes": 40336,
+      "nilam_cover_dimensions": "800x450",
+      "nilam_cover_format": "WEBP",
+      "nilam_cover_sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
+      "homepage_title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
+      "homepage_canonical": "https://bisabikinweb.site/",
+      "homepage_robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+      "draft_routes_absent": [
+        "banda-aceh-kota-parfum-nilam-ekspor-2026",
+        "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+        "bi-kemendag-mou-umkm-ekspor-2031-2026"
+      ],
+      "nilam_slug_absent_from_sitemap": true,
+      "news_sitemap_omitted": true,
+      "sample_news_robots": "noindex,follow"
     },
     "cover_map_commit": "111a9ce096fc29b35faa56b95e849520be413a73"
   },
@@ -1034,6 +1032,11 @@
       "run_id": "2026-12-01-automation-turn-11-nilam-cover-finalize",
       "timestamp": "2026-12-01T10:58:04+07:00",
       "action": "Generated the original 800x450 WebP through OpenAI Image Generation; the repository workflow's API-generation step was skipped because OPENAI_API_KEY is not configured, so the supplied WebP was decoded, normalized, EXIF-verified and committed. Registered the cover map, synchronized CMS cover URL/provenance while preserving draft/inactive status, expanded the analysis to 50 blocks (9 H2, 11 H3; 1,523 words), verified the Pages artifact and successful deployment; direct public URL verification remains blocked by DNS."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-news-visual-index-gate",
+      "timestamp": "2026-12-01T11:34:25+07:00",
+      "action": "Implemented a dedicated news visual-rights indexing gate in editorial-quality.mjs and build-pages.mjs. News now remains readable with noindex,follow and is excluded from canonical/schema/sitemaps until it has an HTTPS cover, HTTPS original-source URL, alt, caption, credit, a recognized commercial-use license, and an editor review timestamp; AI illustrations are rejected for news. Added regression tests and made pages.yml run when tests/news.test.mjs changes. GitHub Pages workflow 46577637222 completed successfully. Artifact 15453491712 was extracted and checked: homepage title/meta/canonical/robots are correct; Nilam WebP is 800x450 with matching SHA-256; all five drafts remain absent from article routes and sitemap. CMS audit: five drafts today, zero new publications; MediaWeb has 98 rows, 93 published, five original drafts and zero original published. Among 20 active main-site news rows, 10 have visual-rights metadata but all 20 fail the existing 180-distinct-word content gate, so no NewsArticle page is indexable. Public domain and cover URLs remain unverified because this execution environment cannot resolve the domain or public DNS resolvers and outbound direct-IP connections are blocked."
     }
   ],
   "content_qa": {
@@ -1497,54 +1500,62 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-nilam-cover-finalize",
-    "timestamp": "2026-12-01T10:58:04+07:00",
-    "action": "Completed original cover ingestion and structural QA for the fifth daily content item. The Nilam article is a non-news market analysis, not NewsArticle; builder will emit BlogPosting when published. The article remains draft and inactive.",
+    "run_id": "2026-12-01-automation-turn-11-news-visual-index-gate",
+    "timestamp": "2026-12-01T11:34:25+07:00",
+    "action": "Added and deployed a fail-closed news visual-rights indexing gate with regression tests; verified the artifact and preserved the five-draft daily limit.",
     "commits": {
-      "cover_asset": "f125cc9aa6b684b13809cbe17421677d050dadca",
-      "cover_map": "111a9ce096fc29b35faa56b95e849520be413a73"
+      "editorial_quality": "b99f1c553f4ef2844efa71ab6fa1ac007c27db0e",
+      "build_pages": "ab994ce992bc52c55d561999a9e17e35a484dbfc",
+      "news_tests": "1e9700d5bc4d9b65cd397dec956daa94ec944618",
+      "pages_workflow_test_trigger": "1b8e85762a5aa3acbc4415e7205453e181e36106"
     },
-    "cms_status": "five_new_drafts_today_no_new_publications; Nilam cover URL and provenance synced; draft/inactive preserved",
+    "cms_status": "five new drafts today; zero new publications; no CMS row or publication status changed",
     "content_count_today": 5,
     "content_published_today": 0,
-    "content_qa": {
-      "body_blocks": 50,
-      "h2": 9,
-      "h3": 11,
-      "internal_links": 2,
-      "primary_sources": 4,
-      "answer_first": true,
-      "word_count": 1523
+    "new_articles_created_this_run": 0,
+    "new_articles_published_this_run": 0,
+    "news_index_visual_gate": {
+      "active_news": 20,
+      "visual_metadata_complete": 10,
+      "content_quality_ready": 0,
+      "index_ready": 0
     },
-    "image_status": "original AI WebP committed and deployed in Pages artifact; SHA-256 and EXIF verified",
     "workflow": {
-      "image_run_id": 46571326282,
-      "image_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571326282",
-      "image_workflow": "success",
-      "pages_run_id": 46571555004,
-      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
+      "pages_run_id": 46577637222,
+      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46577637222",
       "build": "success",
       "deploy": "success",
-      "artifact_id": 15450083674,
-      "artifact_file_count": 2833,
-      "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
-      "nilam_cover_verified": true,
-      "nilam_article_page_absent": true,
-      "nilam_slug_absent_from_sitemap": true,
-      "api_secret_available": false,
-      "image_generation_step": "skipped_OPENAI_API_KEY_not_configured",
-      "supplied_webp_decode": "success",
-      "normalize": "success",
-      "tests_build": "success",
-      "asset_commit": "success"
+      "artifact_id": 15453491712,
+      "artifact_sha256": "0cdef179f410ef973497013bf965ec3a0aced10a98e4938d819086a117f4ec34",
+      "homepage_artifact_metadata_verified": true,
+      "nilam_cover_artifact_verified": true,
+      "draft_routes_absent": true,
+      "draft_slug_absent_from_sitemap": true
     },
     "live_verification": {
       "homepage_accessible": false,
       "cover_url_accessible": false,
-      "error": "curl: (6) Could not resolve host: bisabikinweb.site",
-      "status": "unverified_due_to_dns_in_execution_environment"
+      "status": "unverified_due_to_dns_and_egress_limits"
     },
-    "publication_blocker": "Direct public URL verification remains unresolved. Do not publish until the cover URL and rendered article metadata can be checked from a resolvable network.",
     "no_sensitive_changes": true
+  },
+  "news_index_visual_gate": {
+    "checked_at": "2026-12-01T11:34:25+07:00",
+    "active_main_site_news": 20,
+    "news_with_complete_visual_rights_metadata": 10,
+    "news_passing_existing_content_quality_gate": 0,
+    "news_ready_for_index": 0,
+    "missing_visual_rights_or_review": 10,
+    "policy": "News pages without verified documentary-photo reuse rights stay readable with noindex,follow and are excluded from canonical, NewsArticle JSON-LD, sitemap.xml and news-sitemap.xml.",
+    "required_fields": [
+      "HTTPS cover URL",
+      "HTTPS original image source URL",
+      "alt text",
+      "caption",
+      "credit",
+      "commercial-use license or written permission",
+      "editorial_checked_at"
+    ],
+    "ai_news_illustration_allowed": false
   }
 }
