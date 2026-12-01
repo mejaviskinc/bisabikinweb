@@ -105,7 +105,7 @@ const phone='+62882003740969';
 const email='bisabikinw3b@gmail.com';
 const pages={
   '/':['Jasa Pembuatan Website | BisaBikinWeb Indonesia','Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.'],
-  '/jasa':['Jasa Bikin Website Bisnis & UMKM','Jasa pembuatan website untuk UMKM dan bisnis: landing page, company profile, toko online, dan web app. Paket mulai Rp1,49 juta. Minta penawaran.'],
+  '/jasa':['Jasa Pembuatan Website Bisnis','Butuh jasa pembuatan website untuk bisnis atau UMKM? Pilih landing page, company profile, toko online, atau web app. Paket mulai Rp1,49 juta.'],
   '/wilayah':['Jasa Website di Seluruh Indonesia','Lihat daftar layanan jasa bikin web BisaBikinWeb untuk Jakarta, Bandung, Surabaya, Medan, Makassar, seluruh 38 provinsi dan kota/kabupaten lainnya di Indonesia.'],
   '/harga':['Harga Jasa Pembuatan Website','Paket jasa pembuatan website mulai Rp1,49 juta. Bandingkan landing page, company profile, toko online, dan web app; domain serta hosting terpisah.'],
   '/portfolio':['Portofolio Website Bisnis & Brand','Jelajahi contoh website nyata BisaBikinWeb untuk Berbeda, Karpenter, Mejavi Skin+, GoO Ninks, dan GoJogja Travel. Lihat studi kasus dan layanan terkait.'],
