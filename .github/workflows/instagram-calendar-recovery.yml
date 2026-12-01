@@ -1,16 +1,9 @@
-name: BisaBikinWeb Instagram Calendar Recovery
-# 11 Nov 18:25 WIB: strengthen recovery cadence while preserving the 17/55-minute guards, Meta quota, approved-only gate, and anti-duplicate state.
+name: BisaBikinWeb Instagram Manual Recovery
+# Manual-only recovery during the five-post organic growth experiment; approved queues remain intact.
 
-# Extra triggers help recover dropped GitHub cron events, but GitHub is best-effort.
-# Respect existing Meta quota, claim state, and cooldowns; never republish claims.
+# Manual dispatch is retained for an owner-reviewed recovery; no automatic retry cadence.
+# Respect Meta quota, claim state, approved-only gates, and anti-duplicate checks.
 on:
-  schedule:
-    # Every five minutes at off-peak minute marks; actual publishing retains 20-minute quote and hourly carousel cooldowns.
-    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/instagram-calendar-recovery.yml'
   workflow_dispatch:
     inputs:
       stream:
