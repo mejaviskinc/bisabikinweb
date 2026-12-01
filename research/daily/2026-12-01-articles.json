@@ -723,7 +723,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T08:25:46+07:00",
+  "last_updated_at": "2026-12-01T08:26:10+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1166,7 +1166,7 @@
     "commits": {
       "existing_image_source": "c74fbfe413d5612a9b3e74318e5794712f911f40",
       "existing_seo_map": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
-      "archive_update_pending": true
+      "archive_update_pending": false
     },
     "build_status": "success",
     "pages_workflow_run_id": 46549401216,
@@ -1174,6 +1174,8 @@
     "cms_status": "draft_inactive_cover_url_synced",
     "content_count_today": 3,
     "content_published_today": 0,
-    "public_url_status": "unverified_dns_resolution_failure"
+    "public_url_status": "unverified_dns_resolution_failure",
+    "archive_readback_verified": true,
+    "archive_readback_at": "2026-12-01T08:26:10+07:00"
   }
 }
