@@ -174,4 +174,9 @@ export const editorialSeoMap = {
     title: "Google Tambah Data AI Search Console: Panduan SEO Bisnis",
     description: "Google menambah klik dan CTR AI Search di Search Console. Pelajari Favorites, kelompok kueri, impression share, dan langkah praktis bagi website bisnis."
   },
+  // 2 December 2026: analysis of BI-government labor-intensive industry roadmap.
+  "strategi-bi-pemerintah-industri-padat-karya-umkm-2026": {
+    title: "Strategi BI untuk Industri Padat Karya: 5 Langkah UMKM",
+    description: "BI dan pemerintah menyepakati lima strategi produksi, vokasi, pembiayaan, pasar, dan digitalisasi pada 1 Desember 2026. Ini checklist bagi UMKM pemasok."
+  },
 };

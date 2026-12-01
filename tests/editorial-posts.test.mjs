@@ -331,3 +331,29 @@ test('2 December HPE gold analysis has index-ready editorial quality, concise SE
  assert.match(metadata.artist,/OpenAI Image Generation/);
  assert.match(metadata.software,/OpenAI Image Generation/);
 });
+
+
+test('2 December 2026 labor-intensive industry analysis has concise SEO metadata and is not misclassified as news',()=>{
+ const id='strategi-bi-pemerintah-industri-padat-karya-umkm-2026';
+ const seo=editorialSeoMap[id];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ assert.equal(isNewsArticle({id,category:'Analisis Bisnis',author_type:'editorial'}),false);
+});
+
+test('2 December 2026 labor-intensive industry cover is a verified 16:9 WebP with AI provenance',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {readWebpExifMetadata}=await import('../static-source/lib/editorial-webp-metadata.mjs');
+ const cover=await readFile('public-assets/editorial-covers/strategi-bi-pemerintah-industri-padat-karya-umkm-2026.webp');
+ assert.equal(cover.subarray(0,4).toString(),'RIFF');
+ assert.equal(cover.subarray(8,12).toString(),'WEBP');
+ const width=1+cover[24]+(cover[25]<<8)+(cover[26]<<16);
+ const height=1+cover[27]+(cover[28]<<8)+(cover[29]<<16);
+ assert.equal(width,480); assert.equal(height,270); assert.equal(width*9,height*16);
+ const metadata=readWebpExifMetadata(cover);
+ assert.match(metadata.imageDescription,/Ilustrasi AI - visualisasi generik/);
+ assert.match(metadata.artist,/OpenAI Image Generation/);
+ assert.match(metadata.software,/BisaBikinWeb Indonesia/);
+ assert.equal(metadata.userComment,'Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.');
+});

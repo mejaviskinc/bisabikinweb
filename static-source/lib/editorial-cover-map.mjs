@@ -54,6 +54,8 @@ export const editorialCoverMap = {
   "bi-kemendag-mou-umkm-ekspor-2031-2026": "https://bisabikinweb.site/editorial-covers/bi-kemendag-mou-umkm-ekspor-2031-2026.webp",
   // 2 December 2026: unique AI illustration for the Google Search Console analysis.
   "google-tambah-data-ai-search-console-panduan-seo-bisnis": "https://bisabikinweb.site/editorial-covers/google-search-console-ai-search-insights-2026.webp",
+  // 2 December 2026: original AI-generated 16:9 WebP for non-news labor-intensive industry analysis; EXIF provenance verified.
+  "strategi-bi-pemerintah-industri-padat-karya-umkm-2026": "https://bisabikinweb.site/editorial-covers/strategi-bi-pemerintah-industri-padat-karya-umkm-2026.webp",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.

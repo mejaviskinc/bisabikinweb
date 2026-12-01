@@ -254,6 +254,7 @@ const editorialCoverSpecs=[
   ['hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp',512,288],
   ['hpe-emas-periode-i-desember-2026-eksportir.webp',480,270],
   ['google-search-console-ai-search-insights-2026.webp',480,270],
+  ['strategi-bi-pemerintah-industri-padat-karya-umkm-2026.webp',480,270],
   ['ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',640,360],
   ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450],
   ['bimtek-k3l-kemendag-surabaya-206-peserta-2026.webp',480,270],
