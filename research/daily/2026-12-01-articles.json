@@ -1675,8 +1675,18 @@
         "existing_regression_fixtures_cover_archive_stock_and_negative_disclaimer": true,
         "github_pages_workflow_push_filter_matches": "static-source/lib/editorial-*.mjs",
         "workflow_run_for_followup_commit": "not independently exposed by the connected status endpoint at verification time",
-        "local_npm_test_build": "not run in this environment",
-        "live_homepage_and_cover": "not verified; public web fetch unavailable, which is not proof that the origin is down"
+        "local_npm_test_build": "not run in this environment; full suite and Pages build remain unverified",
+        "live_homepage_and_cover": "not verified; public web fetch unavailable, which is not proof that the origin is down",
+        "regex_smoke_test": {
+          "result": "passed",
+          "assertions": 4,
+          "cases": [
+            "affirmative archive photo rejected",
+            "stock illustration rejected",
+            "explicit 'bukan foto arsip' disclaimer accepted",
+            "explicit 'not a stock photo' disclaimer accepted"
+          ]
+        }
       },
       "no_sensitive_changes": true
     }
