@@ -17,6 +17,10 @@ for (const kind of ['media','shop']) {
       await writeFile(join(source,'index.html'),'<html><head></head><body>home</body></html>');
       await writeFile(join(source,'assets/client.js'),'test');
       await writeFile(join(source,'CNAME'),'bisabikinweb.site');
+      for(const route of ['artikel/mirror-sample','berita/mirror-sample']){
+        await mkdir(join(source,route),{recursive:true});
+        await writeFile(join(source,route,'index.html'),'<html><head><link rel="canonical" href="https://bisabikinweb.site/'+route+'/"><meta name="robots" content="index,follow"><meta name="googlebot" content="index,follow"></head><body>mirror sample</body></html>');
+      }
       await writeFile(join(source,'sitemap.xml'),'<urlset/>');
       execFileSync(process.execPath,['scripts/build-subdomain.mjs',kind],{
         cwd:process.cwd(),env:{...process.env,BBWEB_SITE_DIST:source,BBWEB_OUTPUT_DIST:out},stdio:'pipe'
@@ -36,21 +40,32 @@ for (const kind of ['media','shop']) {
       for(const route of (kind==='media'?['artikel','berita','redaksi']:['merch','cart','checkout','track-order','account'])){
         const preview=await readFile(join(out,route,'index.html'),'utf8');
         assert.doesNotMatch(preview,/google-adsense-account|adsbygoogle\.js/);
-        if(kind==='media')assert.match(preview,/index,follow/); else assert.match(preview,/noindex,nofollow/);
+        if(kind==='media'){
+          assert.match(preview,/name="robots" content="noindex,follow"/);
+          assert.match(preview,/name="googlebot" content="noindex,follow"/);
+          assert.doesNotMatch(preview,/<link\b[^>]*\brel=["']canonical["']/i);
+        }else assert.match(preview,/noindex,nofollow/);
       }
       if(kind==='media'){
         const home=await readFile(join(out,'index.html'),'utf8');
         assert.match(home,/BisaBikinWeb Media/);
         assert.doesNotMatch(home,/http-equiv="refresh"|location\.replace/);
         const sitemap=await readFile(join(out,'sitemap.xml'),'utf8');
-        assert.match(sitemap,/https:\/\/media\.bisabikinweb\.site\/artikel\//);
-        assert.match(sitemap,/https:\/\/media\.bisabikinweb\.site\/berita\//);
+        assert.match(sitemap,/https:\/\/media\.bisabikinweb\.site\/redaksi\//);
+        assert.doesNotMatch(sitemap,/https:\/\/media\.bisabikinweb\.site\/artikel\//);
+        assert.doesNotMatch(sitemap,/https:\/\/media\.bisabikinweb\.site\/berita\//);
         assert.doesNotMatch(home,/Ideas worth|THE COLLECTION/i);
         for(const needed of ['artikel','berita','redaksi'])assert.ok(entries.includes(needed));
         for(const forbidden of ['merch','cart','checkout','track-order','account','_spa.html'])assert.ok(!entries.includes(forbidden));
         const html=await readFile(join(out,'artikel/index.html'),'utf8');
-        assert.match(html,/content="index,follow/);
+        assert.match(html,/content="noindex,follow/);
+        assert.doesNotMatch(html,/rel="canonical"/i);
         assert.match(html,/subdomain-navigation.js/);
+        for(const route of ['artikel/mirror-sample/index.html','berita/mirror-sample/index.html']){
+          const mirror=await readFile(join(out,route),'utf8');
+          assert.match(mirror,/noindex,follow/);
+          assert.doesNotMatch(mirror,/rel="canonical"/i);
+        }
       }else{
         assert.ok(!entries.includes('sitemap.xml'));
         for(const needed of ['merch','cart','checkout','track-order','account','_spa.html'])assert.ok(entries.includes(needed));

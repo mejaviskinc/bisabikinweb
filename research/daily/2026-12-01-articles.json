@@ -738,45 +738,34 @@
     "distinction": "Artikel lama tentang kakao membahas pilihan komoditas/produk olahan; draft baru membahas HR/HPE resmi Desember 2026 dan implikasi BK/PE."
   },
   "media_channel_audit": {
-    "total": 98,
-    "published_active": 93,
-    "draft_or_inactive": 5,
-    "original_total": 5,
-    "original_published": 0,
-    "note": "Audit terpisah melalui CMS: 98 artikel, 93 published aktif, lima original masih draft/nonaktif, nol original published. Tidak ada artikel atau status MediaWeb yang diubah pada putaran ini.",
-    "last_checked_at": "2026-12-01T11:34:25+07:00",
-    "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
-    "original_drafts": [
-      {
-        "id": "rasio-kewirausahaan-kur-2026",
-        "image_format": "SVG",
-        "status": "draft"
-      },
-      {
-        "id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
-        "image_format": "SVG",
-        "status": "draft"
-      },
-      {
-        "id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
-        "image_format": "SVG",
-        "status": "draft"
-      },
-      {
-        "id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
-        "image_format": "SVG",
-        "status": "draft"
-      },
-      {
-        "id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
-        "image_format": "SVG",
-        "status": "draft"
-      }
+    "checked_at": "2026-12-01T15:34:00+07:00",
+    "cms_counts": {
+      "published_active_mirror_rows": 93,
+      "media_original_false": 93,
+      "original_draft_rows": 5,
+      "original_published_rows": 0
+    },
+    "original_draft_ids": [
+      "rasio-kewirausahaan-kur-2026",
+      "knmp-katapiang-layanan-perizinan-kusuka-2026",
+      "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+      "campuspreneur-kemendag-ui-akses-ekspor-2026",
+      "ekspor-kayu-manis-jambi-rp275-miliar-2026"
     ],
-    "k3l_duplicate_check": {
-      "media_cms_match": false,
-      "static_editorial_posts_match": false
-    }
+    "builder_findings": [
+      "scripts/build-subdomain.mjs menyalin seluruh halaman /artikel/ dan /berita/ dari hasil build situs utama.",
+      "Sebelum perbaikan, canonical salinan ditulis ulang ke domain Media dan halaman indexable masuk sitemap Media.",
+      "Builder ini tidak merender isi public.media_articles; lima original MediaWeb masih draft dan belum menjadi halaman publik."
+    ],
+    "safeguards": {
+      "mirrored_article_routes": "noindex,follow",
+      "mirrored_news_routes": "noindex,follow",
+      "mirrored_route_canonical": "removed",
+      "mirrored_routes_in_media_sitemap": false,
+      "media_home_and_redaksi": "remain indexable",
+      "original_media_renderer": "not yet implemented; original drafts remain unpublished"
+    },
+    "deployment_note": "Perubahan menunggu workflow pages-subdomains. Workflow yang diperiksa membangun dan mengunggah artifact, tetapi tidak memiliki job deploy subdomain."
   },
   "image": {
     "generated_by": "OpenAI Image Generation",
@@ -1042,6 +1031,11 @@
       "run_id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
       "timestamp": "2026-12-01T14:25:16+07:00",
       "action": "Expanded five high-value published news articles with verified primary-source context, practical business implications, additional source URLs and internal links. No new article or publication was created. All five now pass the automated substantive-content threshold but remain noindex until event-relevant licensed photojournalism replaces their archival/context images."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-media-index-safety",
+      "timestamp": "2026-12-01T15:34:00+07:00",
+      "action": "Audit MediaWeb menemukan 93 baris published aktif dengan media_original=false dan lima original masih draft. scripts/build-subdomain.mjs menyalin seluruh halaman artikel/berita situs utama, menulis canonical ke domain Media, lalu memasukkannya ke sitemap. Menambahkan noindex,follow, menghapus canonical dan mengecualikan semua halaman mirror artikel/berita dari sitemap; menambahkan regression tests dan dokumentasi. Tidak mengubah status CMS."
     }
   ],
   "content_qa": {

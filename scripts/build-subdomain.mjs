@@ -53,15 +53,30 @@ async function prepareHtml(directory){
     if(entry.isDirectory()){await prepareHtml(file);continue;}
     if(!entry.isFile()||!entry.name.endsWith('.html'))continue;
     let html=await readFile(file,'utf8');
+    const relativePath=relative(target,file).split(sep).join('/');
+    // Media currently copies main-site pages; these are mirrors, not original MediaWeb stories.
+    const mediaMirrorPage=kind==='media'&&/^(?:artikel|berita)\//.test(relativePath);
     if(kind==='shop'){
       html=html.replace(/<meta\s+name="robots"[^>]*>/gi,'');
       html=html.replace(/<meta\s+name="googlebot"[^>]*>/gi,'');
       html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,nofollow"><meta name="googlebot" content="noindex,nofollow">');
     }
+    if(mediaMirrorPage){
+      html=html.replace(/<meta\s+name="robots"[^>]*>/gi,'');
+      html=html.replace(/<meta\s+name="googlebot"[^>]*>/gi,'');
+      html=html.replace(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/gi,'');
+      html=html.replace(/<head([^>]*)>/i,'<head$1><meta name="robots" content="noindex,follow"><meta name="googlebot" content="noindex,follow">');
+    }
     html=html.replace(/<meta\b(?=[^>]*\bname=["']google-adsense-account["'])[^>]*>/gi,'');
-    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
-    html=html.replace(/(<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
-    html=html.replace(/(<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*\bcontent=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
+    html=html.replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/pagead\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(?:\?[^"']*)?["'])[^>]*>\s*<\/script>/gi,'');
+    if(mediaMirrorPage){
+      const routePath=relativePath.endsWith('/index.html')?'/'+relativePath.slice(0,-'index.html'.length):'/'+relativePath.replace(/\.html$/,'');
+      const publicUrl='https://media.bisabikinweb.site'+routePath;
+      html=html.replace(/<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*>/gi,`<meta property="og:url" content="${publicUrl}">`);
+    }else{
+      html=html.replace(/(<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
+      html=html.replace(/(<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*\bcontent=["'])https:\/\/bisabikinweb\.site([^"']*)(["'][^>]*>)/i,'$1https://media.bisabikinweb.site$2$3');
+    }
     html=html.replace(/<\/body>/i,'<script src="/subdomain-navigation.js" defer></script></body>');
     await writeFile(file,html);
   }

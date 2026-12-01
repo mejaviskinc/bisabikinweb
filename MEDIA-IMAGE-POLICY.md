@@ -41,3 +41,12 @@ Status `media_original=true` hanya menyatakan orisinalitas editorial dan tidak m
 - Foto stok konteks umum, grafik SVG, atau ilustrasi yang tidak memenuhi label pengecualian tidak boleh diperlakukan sebagai foto jurnalistik.
 - Berita yang belum memenuhi gerbang visual tetap dapat dibaca, tetapi harus `noindex,follow` dan dikeluarkan dari `sitemap.xml` serta `news-sitemap.xml` sampai visualnya lolos QA.
 - Status original tetap dipertahankan; kegagalan visual tidak mengubah artikel original menjadi mirror.
+
+
+## Pencegahan duplikasi pada subdomain Media
+
+- Paket Media saat ini menyalin halaman `/artikel/` dan `/berita/` dari hasil build situs utama. Halaman tersebut adalah salinan, bukan publikasi original MediaWeb.
+- Semua halaman salinan di `media.bisabikinweb.site/artikel/` dan `/berita/` wajib memakai `noindex,follow`, tanpa canonical, dan tidak dimasukkan ke sitemap Media.
+- Baris `media_articles` dengan `media_original=false` tidak boleh menjadi halaman indeks Media hanya karena statusnya `published`.
+- Halaman artikel Media yang boleh diindeks harus berasal dari renderer terpisah yang membaca hanya baris `media_original=true`, `status=published`, `is_active=true`, serta telah lolos QA editorial, visual, sumber, dan lisensi.
+- Selama renderer original tersebut belum tersedia, halaman homepage dan redaksi Media tetap dapat diindeks, sedangkan halaman artikel/berita salinan tetap noindex. Draft original tidak otomatis dipublikasikan.
