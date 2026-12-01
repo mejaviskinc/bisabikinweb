@@ -1,6 +1,7 @@
 // Editorial cover registry. Last QA checkpoint: 2026-12-01 22:50 WIB; two main-site news illustrations passed the exact owner-approved ID/disclosure/EXIF gate. This exception does not apply to MediaWeb.
 // Cover-map entries are asset references only; they never authorize publication. build-pages.mjs must continue to include CMS records only when status=published and is_active=true.
 export const editorialCoverMap = {
+  "traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor": "https://bisabikinweb.site/editorial-covers/traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor.webp",
   // 30 November 2026: original AI illustration; 640x360 WebP, EXIF provenance verified.
   "ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm": "https://bisabikinweb.site/editorial-covers/ekspor-kerajinan-kayu-bali-usd-32-72-juta-ikm.webp",
 // 2026-11-30: AKUR export explainer and secure website handover covers are committed in public-assets/editorial-covers.
