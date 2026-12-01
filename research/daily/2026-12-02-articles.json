@@ -165,7 +165,7 @@
       "editorial_status": "verified",
       "content_status": "published",
       "image_status": "verified_480x270_webp_exif",
-      "image_note": "Cover generatif orisinal 480x270 WebP 16:9; EXIF memuat artist, software, copyright dan Unicode UserComment yang menyebut ilustrasi AI, bukan dokumentasi akun/dashboard nyata. Belum tayang sebelum build QA.",
+      "image_note": "Cover generatif orisinal 480x270 WebP 16:9; EXIF terverifikasi berisi artist OpenAI Image Generation, software BisaBikinWeb Indonesia, dan Unicode UserComment yang menyatakan ilustrasi AI bukan dokumentasi akun/dashboard nyata.",
       "media_duplicate_count": 0,
       "main_duplicate_count": 0,
       "draft_word_count": 1450,
@@ -442,25 +442,37 @@
     "schema": "BlogPosting",
     "sitemap_expected": true,
     "news_sitemap_expected": false,
-    "deploy_workflow_run_id": null,
-    "deploy_status": "pending",
-    "artifact_id": null,
-    "artifact_route_verified": false,
-    "public_http_verified": false
+    "deploy_workflow_run_id": 46728044331,
+    "deploy_status": "success",
+    "artifact_id": 15532965969,
+    "artifact_route_verified": true,
+    "artifact_checks": {
+      "canonical": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/",
+      "title": "Google Tambah Data AI Search Console: Panduan SEO Bisnis",
+      "meta_description": "Google menambah klik dan CTR AI Search di Search Console. Pelajari Favorites, kelompok kueri, impression share, dan langkah praktis bagi website bisnis.",
+      "robots": "index,follow",
+      "schema": "BlogPosting",
+      "h1": 1,
+      "h2": 12,
+      "h3": 9,
+      "main_sitemap": true,
+      "news_sitemap": false,
+      "cover": "480x270 WebP, EXIF provenance verified",
+      "internal_links": 3
+    },
+    "public_http_verified": false,
+    "public_http_error": "Direct web open of the article URL, cover URL, and sitemap returned URL not accessible via this tool."
   },
   "daily_published_count": 2,
   "daily_draft_count": 0,
   "last_editorial_action": {
-    "action": "publish_after_qa",
-    "at": "2026-12-02T02:33:04+07:00",
+    "action": "deploy_success_artifact_verified",
+    "at": "2026-12-02T02:36:00+07:00",
     "article_id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
-    "qa": {
-      "tests": "passed",
-      "prepublication_build": "success",
-      "cover": "480x270 WebP with EXIF UserComment",
-      "internal_links": "3 verified published targets",
-      "duplicates": "0 main / 0 MediaWeb"
-    },
-    "deploy_status": "pending"
+    "deploy_workflow_run_id": 46728044331,
+    "artifact_id": 15532965969,
+    "artifact_route_verified": true,
+    "public_http_verified": false,
+    "note": "GitHub Pages artifact contains article HTML and cover; canonical, title, meta description, robots, BlogPosting JSON-LD, heading counts, main sitemap membership, news-sitemap exclusion, and three internal links verified."
   }
 }
