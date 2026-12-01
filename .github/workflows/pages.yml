@@ -23,6 +23,7 @@ on:
       - 'portfolio-demos/template01/index.html'
       - 'tests/seo-output.test.mjs'
       - 'tests/editorial-posts.test.mjs'
+      - 'tests/news.test.mjs'
       - 'tests/geo-readiness.test.mjs'
       - 'static-source/lib/editorial-posts.mjs'
       - 'static-source/lib/editorial-*.mjs'
