@@ -19,7 +19,14 @@
     "draft_or_inactive": 17,
     "created_today_wib": 3,
     "new_drafts_today_wib": 3,
-    "published_new_today_wib": 0
+    "published_new_today_wib": 0,
+    "main_total": 104,
+    "main_published_active": 87,
+    "main_draft_or_inactive": 17,
+    "media_total": 98,
+    "media_published_active": 93,
+    "media_draft_or_inactive": 5,
+    "checked_at": "2026-12-01T08:25:46+07:00"
   },
   "entries": [
     {
@@ -716,7 +723,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T07:43:20+07:00",
+  "last_updated_at": "2026-12-01T08:25:46+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -754,21 +761,47 @@
       "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46537849384,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46537849384",
+    "latest_pages_workflow_run_id": 46549401216,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46549401216",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
     "latest_live_recheck": {
-      "checked_at": "2026-12-01T06:26:55+07:00",
-      "homepage_accessible_via_web_tool": false,
-      "sitemap_accessible_via_web_tool": false,
-      "ica_cepa_cover_url_accessible_via_web_tool": false,
-      "container_dns_error": "Temporary failure in name resolution for bisabikinweb.site",
-      "reason": "The deployment artifact is verified, but direct public URL verification is unavailable from this execution environment. Do not infer site downtime or Google indexing."
+      "checked_at": "2026-12-01T08:25:46+07:00",
+      "homepage_accessible": false,
+      "cover_urls_accessible": false,
+      "container_error": "curl: (6) Could not resolve host: bisabikinweb.site",
+      "web_tool_accessible": false,
+      "reason": "Environment DNS resolution failure. No conclusion about origin availability or Google indexing."
     },
     "new_cover_asset_url_verified": false,
-    "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded."
+    "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded.",
+    "latest_head_sha": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
+    "latest_jobs_verified": [
+      "build",
+      "deploy"
+    ],
+    "latest_steps_verified": [
+      "npm ci",
+      "npm test",
+      "npm run build",
+      "npm run test:output",
+      "robots scope verification",
+      "Pages artifact upload",
+      "Deploy to GitHub Pages"
+    ],
+    "latest_artifact_verification": {
+      "verified": true,
+      "artifact_id": 15440656499,
+      "artifact_sha256": "2c92cdac2285a75d7a2fa45b362c0f2d80a987d386473170111618924205e2d2",
+      "k3l_cover_path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
+      "k3l_cover_bytes": 20746,
+      "k3l_cover_sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
+      "ica_cepa_cover_path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+      "ica_cepa_cover_bytes": 16170,
+      "ica_cepa_cover_sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7",
+      "hpe_cover_path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp"
+    }
   },
   "run_history": [
     {
@@ -880,6 +913,11 @@
       "run_id": "2026-12-01-automation-turn-11-k3l-news-draft",
       "timestamp": "2026-12-01T07:43:20+07:00",
       "action": "Added one source-backed K3L news draft, verified no duplicate in main CMS, MediaWeb or static editorial posts, added 7 official/legal sources, updated SEO map, and committed the WebP source plus build integrity check. Publication withheld pending artifact and public image verification."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-k3l-artifact-cms-sync",
+      "timestamp": "2026-12-01T08:25:46+07:00",
+      "action": "Verified successful GitHub Pages workflow 46549401216 (build and deploy jobs both success), downloaded its artifact and confirmed the K3L WebP exists at editorial-covers/registrasi-k3l-umkm-2026.webp with 20,746 bytes, 512x288 dimensions, EXIF provenance and matching SHA-256. Synchronized the K3L draft CMS cover_image_url, preserving draft/inactive status. Public URL checks remain blocked by DNS resolution for bisabikinweb.site; no publication performed."
     }
   ],
   "content_qa": {
@@ -1033,13 +1071,13 @@
       "alt": "Ilustrasi AI — bukan dokumentasi peristiwa. Pemeriksaan mutu dan kesiapan registrasi produk UMKM di laboratorium.",
       "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
       "license": "Ilustrasi AI orisinal yang dibuat untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
-      "status": "source_b64_committed_sha256_verified_webp_exif_verified_build_pending_public_url_unverified",
+      "status": "deployed_in_pages_artifact_cms_metadata_synced_public_url_unverified",
       "repository_path": ".article-image-parts/registrasi-k3l-umkm-2026.b64",
       "asset_url": "https://bisabikinweb.site/editorial-covers/registrasi-k3l-umkm-2026.webp",
       "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
       "public_url_verification": {
         "verified": false,
-        "reason": "GitHub source and build code are committed, but the current run has not verified the asset in a successful Pages artifact or through the public URL; direct DNS resolution for bisabikinweb.site is unavailable."
+        "reason": "The Pages artifact contains the exact WebP and the CMS cover URL is now synchronized. Direct HTTP verification remains blocked by DNS resolution failure for bisabikinweb.site in both container curl and web retrieval; this is not evidence of site downtime."
       },
       "build_output_path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
       "source_integrity_verification": {
@@ -1049,6 +1087,18 @@
         "webp_container": true,
         "exif_chunk": true,
         "verified_at": "2026-12-01T07:43:20+07:00"
+      },
+      "artifact_verification": {
+        "verified": true,
+        "workflow_run_id": 46549401216,
+        "workflow_head_sha": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
+        "artifact_id": 15440656499,
+        "path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
+        "size_bytes": 20746,
+        "dimensions": "512x288",
+        "format": "WEBP",
+        "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
+        "exif_verified": true
       }
     }
   ],
@@ -1082,7 +1132,7 @@
     },
     {
       "article_id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
-      "checked_at": "2026-12-01T07:43:20+07:00",
+      "checked_at": "2026-12-01T08:25:46+07:00",
       "body_blocks": 35,
       "word_count": 1403,
       "h2_headings": 8,
@@ -1102,32 +1152,28 @@
       "schema_type_when_published": "NewsArticle",
       "structural_quality_gate_passes": true,
       "final_qa_complete": false,
-      "cover_image_url_set": false,
+      "cover_image_url_set": true,
       "image_url_live_verified": false,
-      "reason_pending": "Image source and build script are committed, but the latest build artifact and public URL are not yet verifiable. Keep draft and inactive."
+      "reason_pending": "The cover WebP is verified in successful GitHub Pages artifact 46549401216 and CMS cover_image_url, alt, caption, credit and license are synchronized. Public URL, live NewsArticle page and news sitemap remain unverified because bisabikinweb.site does not resolve in this execution environment. Keep draft and inactive.",
+      "image_source_integrity_verified": true,
+      "image_in_successful_pages_artifact": true
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-k3l-news-draft",
-    "timestamp": "2026-12-01T07:43:20+07:00",
-    "action": "Created one distinct K3L regulatory news draft from the 30 November 2026 Kemendag release; corrected the headline to say 206 participants (not 206 UMKM), clarified the 42 listed goods and the 3-day service standard, and committed the image source/build integrity code. No article published.",
+    "run_id": "2026-12-01-automation-turn-11-k3l-artifact-cms-sync",
+    "timestamp": "2026-12-01T08:25:46+07:00",
+    "action": "Verified successful GitHub Pages workflow 46549401216 (build and deploy jobs both success), downloaded its artifact and confirmed the K3L WebP exists at editorial-covers/registrasi-k3l-umkm-2026.webp with 20,746 bytes, 512x288 dimensions, EXIF provenance and matching SHA-256. Synchronized the K3L draft CMS cover_image_url, preserving draft/inactive status. Public URL checks remain blocked by DNS resolution for bisabikinweb.site; no publication performed.",
     "commits": {
-      "image_source_initial": "f37a6bc9a0995287b9827816dbdc799f0ab920fb",
-      "image_source_complete": "3c7d52d66770e15c5ef034f74580a2a53a4e7d09",
-      "build_script": "c74fbfe413d5612a9b3e74318e5794712f911f40",
-      "seo_map": "63839b87da3a579de758513aa098b725365c06c1"
+      "existing_image_source": "c74fbfe413d5612a9b3e74318e5794712f911f40",
+      "existing_seo_map": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
+      "archive_update_pending": true
     },
-    "build_status": "not_verified",
-    "public_url_status": "not_verified_dns_resolution_failure",
-    "cms_status": "draft_inactive",
+    "build_status": "success",
+    "pages_workflow_run_id": 46549401216,
+    "artifact_verified": true,
+    "cms_status": "draft_inactive_cover_url_synced",
     "content_count_today": 3,
-    "content_word_count": 1403,
-    "image_source_integrity": {
-      "verified": true,
-      "decoded_bytes": 20746,
-      "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
-      "webp_container": true,
-      "exif_chunk": true
-    }
+    "content_published_today": 0,
+    "public_url_status": "unverified_dns_resolution_failure"
   }
 }
