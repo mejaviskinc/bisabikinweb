@@ -54,14 +54,14 @@
       "content_angle": "Artikel analisis praktis yang menjelaskan angka, periode, perbedaan HPE dan HR, serta checklist eksportir. Tidak mengulang artikel HPE CPO/kakao yang sudah live.",
       "keyword_intent": "HPE emas Desember 2026; harga patokan ekspor emas; HR emas periode I Desember 2026",
       "editorial_status": "verified",
-      "content_status": "drafted",
+      "content_status": "research_only",
       "published_url": null,
       "recheck_after": "2026-12-02",
-      "cms_id": "hpe-emas-periode-i-desember-2026-eksportir",
-      "intended_publish_at": "2026-12-02T08:30:00+07:00",
-      "publishing_state": "draft_only_manual_publish_required",
+      "intended_publish_at": "2026-12-02T11:30:00+07:00",
+      "publishing_state": "not_in_cms_daily_quota_full_on_2026-12-01",
       "image_status": "needs_licensed_cover",
-      "image_note": "Jangan tayangkan sampai cover WebP 16:9, sumber/lisensi, kredit, caption, alt, dan QA visual terverifikasi."
+      "image_note": "Jangan tayangkan sampai cover WebP 16:9, sumber/lisensi, kredit, caption, alt, dan QA visual terverifikasi.",
+      "selection_note": "Riset disimpan sebagai kandidat 2 Desember. Tidak dimasukkan ke CMS pada 1 Desember karena batas 5 konten baru BisaBikinWeb telah tercapai."
     }
   ]
 }
