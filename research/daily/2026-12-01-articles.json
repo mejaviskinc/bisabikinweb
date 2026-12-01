@@ -803,7 +803,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T09:44:33+07:00",
+  "last_updated_at": "2026-12-01T09:47:29+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -841,22 +841,22 @@
       "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46549401216,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46549401216",
+    "latest_pages_workflow_run_id": 46563013815,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46563013815",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
     "latest_live_recheck": {
-      "checked_at": "2026-12-01T08:25:46+07:00",
+      "checked_at": "2026-12-01T09:47:29+07:00",
       "homepage_accessible": false,
       "cover_urls_accessible": false,
       "container_error": "curl: (6) Could not resolve host: bisabikinweb.site",
       "web_tool_accessible": false,
-      "reason": "Environment DNS resolution failure. No conclusion about origin availability or Google indexing."
+      "reason": "GitHub Pages build/deploy and artifact checks succeeded, but the custom domain could not be resolved from this execution environment. This does not establish that the origin is down or that Google cannot crawl it."
     },
     "new_cover_asset_url_verified": false,
     "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded.",
-    "latest_head_sha": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
+    "latest_head_sha": "c687015ad55c1d8e854b4519bc0295e53648b449",
     "latest_jobs_verified": [
       "build",
       "deploy"
@@ -872,15 +872,36 @@
     ],
     "latest_artifact_verification": {
       "verified": true,
-      "artifact_id": 15440656499,
-      "artifact_sha256": "2c92cdac2285a75d7a2fa45b362c0f2d80a987d386473170111618924205e2d2",
-      "k3l_cover_path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
-      "k3l_cover_bytes": 20746,
-      "k3l_cover_sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
-      "ica_cepa_cover_path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
-      "ica_cepa_cover_bytes": 16170,
-      "ica_cepa_cover_sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7",
-      "hpe_cover_path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp"
+      "artifact_id": 15447285845,
+      "artifact_sha256": "ab8bf9e34d90e275cbeaf476e544ff53ce24f72ecf9d70f328688be2c83bc24c",
+      "artifact_size_bytes": 21546395,
+      "file_count": 2832,
+      "hpe_cover": {
+        "path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
+        "bytes": 11932,
+        "sha256": "23d7781e2144249f7d0ef028356f39bc58446d0baafe09f11cacbb6c506f625f",
+        "webp_valid": true
+      },
+      "ica_cepa_cover": {
+        "path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+        "bytes": 16170,
+        "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7",
+        "webp_valid": true
+      },
+      "k3l_cover_absent": true,
+      "nilam_article_page_absent": true,
+      "k3l_article_page_absent": true,
+      "bi_kemendag_article_page_absent": true,
+      "nilam_slug_absent_from_sitemap": true,
+      "news_sitemap_absent": true,
+      "robots_scope_check": "success",
+      "homepage_artifact_metadata": {
+        "title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
+        "description": "Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.",
+        "canonical": "https://bisabikinweb.site/",
+        "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+        "sitemap_urls": 299
+      }
     }
   },
   "run_history": [
@@ -1008,6 +1029,11 @@
       "run_id": "2026-12-01-automation-turn-11-nilam-news-and-image-policy",
       "timestamp": "2026-12-01T09:44:33+07:00",
       "action": "Added the fifth and final daily draft on the 29 November 2026 Kemenekraf announcement about Banda Aceh's patchouli/perfume roadmap. Verified export value and France share, 2026–2030 roadmap, SRG context, French-market requirements, 4 official sources, 1,813 words, 52 blocks, 10 H2, 11 H3, two internal links and NewsArticle SEO metadata. No licensed event photo was found, so no image was generated and the article remains draft/inactive. Cleared the unapproved AI-generated K3L news cover from CMS, removed its Base64 source and removed its build reconstruction. Added duplicate checks and updated this daily archive."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-pages-artifact-verification",
+      "timestamp": "2026-12-01T09:47:29+07:00",
+      "action": "Verified Pages workflow 46563013815 build and deploy jobs succeeded. Downloaded artifact 15447285845 (2,832 files, SHA-256 ab8bf9e34d90e275cbeaf476e544ff53ce24f72ecf9d70f328688be2c83bc24c). Confirmed K3L AI cover is absent; HPE and I-CA CEPA WebP covers remain valid with matching SHA-256; new Nilam, K3L and BI–Kemendag draft pages are absent from output and sitemap; news-sitemap.xml is correctly omitted because no fresh news is published. Homepage title, meta, canonical, robots and 299 sitemap URLs verified in artifact. Direct bisabikinweb.site check still fails with DNS resolution error."
     }
   ],
   "content_qa": {
@@ -1452,6 +1478,17 @@
     "content_count_today": 5,
     "content_published_today": 0,
     "publication_blocker": "No licensed documentary photo for the patchouli announcement; no explicit AI-news exception approval.",
-    "k3l_visual_correction": "CMS cover metadata cleared; Base64 source removed; build reconstruction removed."
+    "k3l_visual_correction": "CMS cover metadata cleared; Base64 source removed; build reconstruction removed.",
+    "workflow": {
+      "pages_run_id": 46563013815,
+      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46563013815",
+      "build": "success",
+      "deploy": "success",
+      "artifact_id": 15447285845,
+      "artifact_file_count": 2832,
+      "k3l_cover_absent": true,
+      "nilam_draft_excluded": true,
+      "live_domain_dns_error": "curl: (6) Could not resolve host: bisabikinweb.site"
+    }
   }
 }
