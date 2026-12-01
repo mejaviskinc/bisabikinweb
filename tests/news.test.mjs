@@ -122,3 +122,11 @@ test('CMS article mapping retains source and editorial review metadata for the i
  assert.match(build,/source_urls:Array\.isArray\(row\.source_urls\)\?row\.source_urls:\[\]/);
  assert.match(build,/editorial_checked_at:row\.editorial_checked_at\|\|null/);
 });
+
+test('archive or stock context images do not qualify as news photojournalism',()=>{
+ const archive=assessEditorialIndexReadiness({...licensedNews,image_caption:'Foto arsip gedung kantor tahun 2017; bukan dokumentasi acara.'},Date.parse('2026-11-20T00:00:00Z'));
+ assert.equal(archive.visualReady,false);
+ assert.ok(archive.issues.some(issue=>issue.includes('foto arsip/ilustrasi konteks')));
+ const stock=assessEditorialIndexReadiness({...licensedNews,image_caption:'Foto ilustrasi stok untuk konteks umum.'},Date.parse('2026-11-20T00:00:00Z'));
+ assert.equal(stock.visualReady,false);
+});
