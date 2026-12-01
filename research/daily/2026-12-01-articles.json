@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "timezone": "Asia/Jakarta",
   "idempotency_key": "2026-12-01-bisabikinweb-editorial",
-  "run_id": "2026-12-01-editorial-run-12",
+  "run_id": "2026-12-01-automation-turn-11-1653-media-renderer",
   "researched_at": "2026-12-01T05:26:50+07:00",
   "research_window_days": 7,
   "research_window_description": "Prioritas 24–72 jam terakhir, diperluas hingga tujuh hari untuk sumber primer yang masih relevan.",
@@ -744,7 +744,7 @@
     "original_total": 5,
     "original_published": 0,
     "note": "Audit terpisah melalui CMS: 98 artikel, 93 published aktif mirror, lima original masih draft/nonaktif, nol original published.",
-    "last_checked_at": "2026-12-01T11:34:25+07:00",
+    "last_checked_at": "2026-12-01T16:53:42+07:00",
     "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan WebP 16:9 yang lolos QA visual dan sumber/lisensi. Tetap draft sampai gambar dan pemeriksaan lengkap.",
     "original_drafts": [
       {
@@ -804,7 +804,7 @@
       "media_home_and_redaksi": "remain indexable",
       "original_media_renderer": "not yet implemented; original drafts remain unpublished"
     },
-    "deployment_note": "Workflow pages-subdomains membangun dan mengunggah artifact, tetapi tidak memiliki job deploy subdomain.",
+    "deployment_note": "MediaWeb memiliki repository dan workflow deploy-pages.yml sendiri. Commit sudah masuk main; hasil workflow dan deployment terbaru belum dapat diverifikasi.",
     "workflow_verification": {
       "workflow_run_id": 46610071122,
       "workflow_status": "completed_success",
@@ -843,6 +843,16 @@
         "production_subdomain_build": "success",
         "package_isolation": "success"
       }
+    },
+    "original_media_renderer": {
+      "repository": "mejaviskinc/bisabikinweb-media",
+      "original_only_query_filter": true,
+      "live_layer_filter": true,
+      "mirror_rows_in_build": 0,
+      "zero_published_originals_allowed": true,
+      "current_published_originals": 0,
+      "article_routes_expected": 0,
+      "draft_visual_blocker": "Lima cover masih SVG, belum WebP 16:9 dengan QA foto jurnalistik yang sesuai."
     }
   },
   "image": {
@@ -872,7 +882,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T14:25:16+07:00",
+  "last_updated_at": "2026-12-01T16:53:42+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1702,70 +1712,40 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
-    "timestamp": "2026-12-01T14:25:16+07:00",
-    "action": "Expanded five existing published news articles with primary-source context, H2/H3 structure and verified internal links. Each now has 594–649 words. No new articles or publications were created. All five remain noindex because their archival/context photos do not document the reported events.",
-    "articles": [
-      "neraca-pembayaran-indonesia-triwulan-iii-2026-surplus",
-      "ieu-cepa-ditandatangani-21-november-2026",
-      "wamenkomdigi-ai-lapangan-kerja-november-2026",
-      "movefest-2026-modest-fashion-pasar-global",
-      "indonesia-dewan-icao-2026-2028"
-    ],
-    "content_quality_ready": 5,
-    "index_ready": 0,
-    "media_exact_mirror_rows": 5,
-    "media_original_false": 5,
-    "full_npm_test": "not_run",
-    "build": "not_run",
-    "deploy": "not_verified",
-    "live_url": "not_accessible_via_public_web_fetch",
+    "run_id": "2026-12-01-automation-turn-11-1653-media-renderer",
+    "timestamp": "2026-12-01T16:53:42+07:00",
+    "action": "Implemented original-only MediaWeb rendering and CMS filtering; parsed JSON-encoded article bodies; retained all five original Media articles as drafts because their SVG covers have not passed visual QA.",
+    "cms_snapshot": {
+      "media_total": 98,
+      "media_published_active_mirrors": 93,
+      "media_original_total": 5,
+      "media_original_published_active": 0,
+      "media_original_draft_inactive": 5,
+      "main_total": 106,
+      "main_published_active": 87,
+      "main_drafts_inactive": 19,
+      "main_new_drafts_today": 5,
+      "main_new_publications_today": 0
+    },
     "new_articles_created": 0,
     "new_articles_published": 0,
-    "no_sensitive_changes": true,
-    "article_metrics": {
-      "neraca-pembayaran-indonesia-triwulan-iii-2026-surplus": {
-        "words": 636,
-        "blocks": 18,
-        "h2": 2,
-        "h3": 3,
-        "links": 2,
-        "sources": 2
-      },
-      "ieu-cepa-ditandatangani-21-november-2026": {
-        "words": 617,
-        "blocks": 17,
-        "h2": 3,
-        "h3": 1,
-        "links": 2,
-        "sources": 3
-      },
-      "wamenkomdigi-ai-lapangan-kerja-november-2026": {
-        "words": 644,
-        "blocks": 19,
-        "h2": 4,
-        "h3": 1,
-        "links": 2,
-        "sources": 2
-      },
-      "movefest-2026-modest-fashion-pasar-global": {
-        "words": 649,
-        "blocks": 18,
-        "h2": 3,
-        "h3": 1,
-        "links": 2,
-        "sources": 2
-      },
-      "indonesia-dewan-icao-2026-2028": {
-        "words": 594,
-        "blocks": 18,
-        "h2": 3,
-        "h3": 1,
-        "links": 1,
-        "sources": 3
-      }
-    },
-    "internal_link_targets_verified": true
+    "original_media_renderer": "implemented_in_repository; production build/deploy pending verification",
+    "full_npm_test": "not_verified",
+    "build": "not_verified",
+    "deploy": "not_verified",
+    "media_public_url": "not_verified",
+    "commits": [
+      "722846e051481f77c760afdd91682308f615289f",
+      "90210d7a707b17b7ea1208172215fe2ee7820fa9",
+      "9743501b65abb4ceb51ba20a57e9d043808c59b2",
+      "ee98693538bb70396c9f4af42252996918a2e946",
+      "ce5986e8ff982a52401744d2b6e928311a274364",
+      "5b9a83f72cf9af6b54f358e0620e1dc09128fd8c",
+      "a6187e763983b0ba3260fda2c8cc23bc8dd29293",
+      "b97079b130baaa0d448fffd530410ab7b726823b",
+      "5afb5c172810a8b8eb542f69123ddaa129f7482b"
+    ],
+    "no_sensitive_changes": true
   },
   "news_index_visual_gate": {
     "checked_at": "2026-12-01T11:34:25+07:00",
@@ -2050,6 +2030,122 @@
         "new_articles_created": 0,
         "new_articles_published": 0,
         "existing_articles_updated": 5
+      },
+      "no_sensitive_changes": true
+    },
+    {
+      "id": "2026-12-01-run-11-media-original-only-renderer",
+      "run_id": "2026-12-01-automation-turn-11-1653-media-renderer",
+      "completed_at": "2026-12-01T16:53:42+07:00",
+      "scope": "Audit CMS MediaWeb and implement original-only production rendering; no new article creation because the main-site daily cap is already reached.",
+      "cms_snapshot": {
+        "media_total": 98,
+        "media_published_active_mirrors": 93,
+        "media_original_total": 5,
+        "media_original_published_active": 0,
+        "media_original_draft_inactive": 5,
+        "main_total": 106,
+        "main_published_active": 87,
+        "main_drafts_inactive": 19,
+        "main_new_drafts_today": 5,
+        "main_new_publications_today": 0
+      },
+      "original_articles": [
+        {
+          "id": "rasio-kewirausahaan-kur-2026",
+          "words": 662,
+          "substantive_paragraphs": 16,
+          "cover": "SVG",
+          "media_status": "draft",
+          "main_status": "draft"
+        },
+        {
+          "id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+          "words": 434,
+          "substantive_paragraphs": 10,
+          "cover": "SVG",
+          "media_status": "draft",
+          "main_status": "draft"
+        },
+        {
+          "id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+          "words": 425,
+          "substantive_paragraphs": 9,
+          "cover": "SVG",
+          "media_status": "draft",
+          "main_status": "draft"
+        },
+        {
+          "id": "campuspreneur-kemendag-ui-akses-ekspor-2026",
+          "words": 499,
+          "substantive_paragraphs": 11,
+          "cover": "SVG",
+          "media_status": "draft",
+          "main_status": "draft"
+        },
+        {
+          "id": "ekspor-kayu-manis-jambi-rp275-miliar-2026",
+          "words": 444,
+          "substantive_paragraphs": 13,
+          "cover": "SVG",
+          "media_status": "draft",
+          "main_status": "draft"
+        }
+      ],
+      "findings": [
+        "MediaWeb uses the separate repository mejaviskinc/bisabikinweb-media with its own GitHub Pages deployment workflow; the earlier main-repository subdomain artifact workflow is not the production Media deploy.",
+        "Production Media build previously selected all published/active media_articles, allowing 93 mirror rows to enter the article renderer and feed even though indexing rules only partially gated them.",
+        "The body column for five original drafts is a JSON string containing an array of Markdown blocks; the adapter treated it as plain text, which would expose raw JSON instead of headings and paragraphs.",
+        "A read-only join confirms all five Media original IDs also exist as draft/inactive rows in bbweb_articles; no public duplicate was created."
+      ],
+      "changes": [
+        "Production Supabase query now filters media_original=true, status=published, and is_active=true.",
+        "Adapter independently enforces media_original=true, excludes future-dated rows and parses JSON-encoded Markdown body arrays.",
+        "Build now permits zero published original articles as a valid clean portal state instead of failing or falling back to mirrors.",
+        "Indexing gate requires original ownership, valid publication/editorial dates, source URLs, at least 180 substantive words across three paragraphs, and compliant visual metadata; news uses the documentary/approved-AI exception gate, while non-news requires WebP plus complete image metadata.",
+        "Non-indexable original pages remain readable with noindex,follow and no canonical; only indexable originals enter category pages and sitemap.",
+        "Guide schema uses BlogPosting; news schema remains NewsArticle.",
+        "Article body renderer now preserves Markdown H2/H3, lists, emphasis, inline links and source references safely.",
+        "Browser live-CMS layer now requests and accepts only media_original=true records.",
+        "GitHub Pages workflow validates an explicit editorial-status.json manifest and accepts zero published originals without admitting mirror pages.",
+        "Added regression tests for original-only filtering, draft/future/seller exclusion, JSON body parsing, empty-original state and live renderer filtering."
+      ],
+      "commits": {
+        "adapter": "722846e051481f77c760afdd91682308f615289f",
+        "live_layer": "90210d7a707b17b7ea1208172215fe2ee7820fa9",
+        "workflow": "9743501b65abb4ceb51ba20a57e9d043808c59b2",
+        "readme": "ee98693538bb70396c9f4af42252996918a2e946",
+        "build_tests": "ce5986e8ff982a52401744d2b6e928311a274364",
+        "adapter_tests": "5b9a83f72cf9af6b54f358e0620e1dc09128fd8c",
+        "renderer": "a6187e763983b0ba3260fda2c8cc23bc8dd29293",
+        "syntax_fix": "b97079b130baaa0d448fffd530410ab7b726823b",
+        "renderer_tests": "5afb5c172810a8b8eb542f69123ddaa129f7482b"
+      },
+      "validation": {
+        "cms_read_only_audit": true,
+        "repository_source_readback": true,
+        "updated_file_readback": true,
+        "original_only_filter_present": true,
+        "markdown_body_parser_present": true,
+        "workflow_push_deploy_config_present": true,
+        "full_npm_test": "not verified; GitHub Actions run/check result was not exposed by connected status endpoint at check time",
+        "production_build": "not verified",
+        "pages_deploy": "not verified",
+        "public_media_domain": "not verified in this run",
+        "note": "Commits were written to the Media repository main branch. The workflow is configured for push to main, but no successful run/deployment is claimed without an accessible run result."
+      },
+      "publication": {
+        "new_main_site_articles": 0,
+        "new_media_articles": 0,
+        "new_publications": 0,
+        "media_original_drafts_changed": 0,
+        "mirrors_changed": 0
+      },
+      "research": {
+        "daily_archive_exists": true,
+        "clusters_verified": 15,
+        "research_repeated": false,
+        "new_article_quota": "5/5 already reached; no sixth article"
       },
       "no_sensitive_changes": true
     }
