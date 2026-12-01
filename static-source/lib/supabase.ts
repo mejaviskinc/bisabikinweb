@@ -70,8 +70,17 @@ export async function loadPublicContent(){
   return {settings,portfolio,services,pricing,products,articles};
 }
 
+function leadSource(){
+  if(typeof window==='undefined')return 'website';
+  const params=new URLSearchParams(window.location.search);
+  const tags=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(key=>{const value=params.get(key);return value?key+'='+value.slice(0,120):''}).filter(Boolean);
+  let referrer='';
+  try{referrer=document.referrer?new URL(document.referrer).hostname:''}catch{}
+  return ['website','page='+window.location.pathname,'referrer='+(referrer||'direct'),...tags].join('|').slice(0,500);
+}
+
 export async function submitLead(input:any){
-  const payload={name:String(input.name||'').trim().slice(0,100),company:String(input.company||'').trim().slice(0,150),phone:String(input.phone||'').trim().slice(0,30),email:String(input.email||'').trim().slice(0,254),website_type:String(input.type||'').trim().slice(0,100),budget:String(input.budget||'').trim().slice(0,100),domain_status:String(input.domain||'').trim().slice(0,100),deadline:input.deadline?String(input.deadline):null,features:String(input.features||'').trim().slice(0,1000),reference_url:String(input.reference||'').trim().slice(0,500),message:String(input.message||'').trim().slice(0,3000),status:'new',source:'website'};
+  const payload={name:String(input.name||'').trim().slice(0,100),company:String(input.company||'').trim().slice(0,150),phone:String(input.phone||'').trim().slice(0,30),email:String(input.email||'').trim().slice(0,254),website_type:String(input.type||'').trim().slice(0,100),budget:String(input.budget||'').trim().slice(0,100),domain_status:String(input.domain||'').trim().slice(0,100),deadline:input.deadline?String(input.deadline):null,features:String(input.features||'').trim().slice(0,1000),reference_url:String(input.reference||'').trim().slice(0,500),message:String(input.message||'').trim().slice(0,3000),status:'new',source:leadSource()};
   await request('/rest/v1/bbweb_leads',{method:'POST',body:payload,prefer:'return=minimal'});return {ok:true};
 }
 
