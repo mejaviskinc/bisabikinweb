@@ -2538,18 +2538,20 @@
           "b09adc97cf77d86ec0459b8f1686e655a67cd4e0",
           "4b553c218253034f0dc40102ed775db4726fa669",
           "d5be16854e480abd6c30c7795bbd99b19147741f",
-          "47c0a280730eaaa7f7debd258e68926fef1c99c7"
+          "47c0a280730eaaa7f7debd258e68926fef1c99c7",
+          "dc7d312755d05704da92aae7a654f5dc1a710084"
         ],
-        "workflow_run_id": 46646949888,
-        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46646949888",
+        "workflow_run_id": 46647326931,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46647326931",
         "tests": "24/24 passed",
         "build": "success",
         "mirror_filter_applied": true,
         "mirror_articles_included": 0,
         "published_articles": 0,
         "deploy": "success",
-        "artifact_id": 15487398812,
-        "artifact_sha256": "c74dd2578ed2ad4df6892c14b78d167725c39106d0d5c935865295b2644d7f96"
+        "artifact_id": 15487064475,
+        "artifact_sha256": "324cc1dd23c78f575d82e9114d882e6761351da47045771f6d15918f1fd4443e",
+        "readme_commit": "dc7d312755d05704da92aae7a654f5dc1a710084"
       },
       "main_site_validation": {
         "workflow_run_id": 46639310939,
@@ -2561,7 +2563,8 @@
         "artifact_sha256": "5e11add7ac1c4a7506c76891fbbc7bff02be094145f16ef76fb4d67bc91c0d88",
         "generated_pages": 1318,
         "published_articles_in_build": 299,
-        "editorial_review_needed": 195
+        "editorial_review_needed": 195,
+        "media_readme_commit": "dc7d312755d05704da92aae7a654f5dc1a710084"
       },
       "dns_verification": {
         "main_cname_file": "bisabikinweb.site",
@@ -2570,7 +2573,79 @@
         "media_dns": "unverified: resolver could not resolve media.bisabikinweb.site",
         "dns_changes_made": false
       },
-      "no_sensitive_changes": true
+      "no_sensitive_changes": true,
+      "article_quality_checks": [
+        {
+          "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+          "h2": 6,
+          "h3": 11,
+          "internal_link_blocks": 2,
+          "cta_or_action_blocks": 3,
+          "cover": "WEBP 512x288 16:9 verified",
+          "status": "draft/inactive"
+        },
+        {
+          "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+          "h2": 7,
+          "h3": 7,
+          "internal_link_blocks": 3,
+          "cta_or_action_blocks": 9,
+          "cover": "WEBP 640x360 16:9 verified",
+          "status": "draft/inactive"
+        },
+        {
+          "id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+          "h2": 8,
+          "h3": 5,
+          "internal_link_blocks": 2,
+          "cta_or_action_blocks": 7,
+          "cover": "missing; legal event photo permission not verified",
+          "status": "draft/inactive"
+        },
+        {
+          "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+          "h2": 10,
+          "h3": 5,
+          "internal_link_blocks": 2,
+          "cta_or_action_blocks": 6,
+          "cover": "missing; legal event photo permission not verified",
+          "status": "draft/inactive"
+        },
+        {
+          "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+          "h2": 9,
+          "h3": 11,
+          "internal_link_blocks": 1,
+          "cta_or_action_blocks": 3,
+          "cover": "WEBP 800x450 16:9 verified",
+          "status": "draft/inactive"
+        }
+      ],
+      "primary_source_verification": {
+        "bi_kemendag_mou": {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
+          "published_at": "2026-11-30T19:00:00",
+          "verified_facts": [
+            "MoU effective for five years until November 2031",
+            "UMKM contribution to national exports 15.7% as of September 2026",
+            "2026 business matching produced prospective agreements valued Rp264 billion, not necessarily completed sales",
+            "KLM financing channel up to 3% of DPK effective 1 December 2026"
+          ],
+          "article_lead_5w1h": "lead identifies BI and Kemendag, signing in Jakarta on 30 November 2026, signatories Destry Damayanti and Budi Santoso, and purpose of market access, digitalization and UMKM competitiveness"
+        },
+        "k3l_bimtek": {
+          "url": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+          "source_published_at": "2026-11-30",
+          "event_date": "2026-11-25",
+          "verified_facts": [
+            "206 participants",
+            "Surabaya, East Java",
+            "Kemendag, East Java provincial government and Shopee collaboration",
+            "materials covered K3L registration, business/product legality, quality testing and digital marketing readiness"
+          ],
+          "article_lead_5w1h": "lead identifies organizer, event, date, place, participants and practical purpose"
+        }
+      }
     }
   ],
   "latest_run_id": "2026-12-01-automation-turn-11-1925-original-only-manifest-qa",
@@ -2666,8 +2741,8 @@
     "checked_at": "2026-12-01T19:25:16+07:00",
     "main_site": "GitHub Pages workflow 46639310939 build and deploy succeeded; custom-domain HTTP/DNS remains unverified because the runtime could not resolve bisabikinweb.site.",
     "main_sitemap": "Main build artifact completed with sitemap output; direct custom-domain fetch remains unverified.",
-    "media_site": "MediaWeb workflow 46646949888 build, validation, artifact upload, and Pages deploy succeeded after manifest correction.",
-    "media_sitemap": "Media artifact validation passed with 0 published articles and 0 mirror rows; homepage and editorial pages remain in the artifact.",
+    "media_site": "MediaWeb latest workflow 46647326931 build, 24/24 tests, original-only manifest assertions, artifact upload, and GitHub Pages deployment succeeded.",
+    "media_sitemap": "Latest Media artifact contains 0 published articles and 0 mirror rows; unique homepage/redaksi/policy pages remain in the artifact.",
     "reason": "DNS resolver failure in this runtime is not evidence of an origin outage; no DNS configuration was changed."
   },
   "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d",
