@@ -267,7 +267,7 @@ for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){
   catch(error){
     if(error?.code!=='ENOENT')throw error;
     const encoded=await readFile('public-assets/editorial-covers/'+file+'.b64','utf8');
-    const base64=encoded.replace(/\\s+/g,'');
+    const base64=encoded.replace(/\s+/g,'');
     if(!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))throw new Error(file+' has an invalid base64 source');
     coverBytes=Buffer.from(base64,'base64');
     console.log('Decoded repository-backed base64 source for '+file);
