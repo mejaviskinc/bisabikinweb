@@ -20,13 +20,13 @@
     "created_today_wib": 3,
     "new_drafts_today_wib": 3,
     "published_new_today_wib": 0,
-    "main_total": 104,
+    "main_total": 105,
     "main_published_active": 87,
-    "main_draft_or_inactive": 17,
+    "main_draft_or_inactive": 18,
     "media_total": 98,
     "media_published_active": 93,
     "media_draft_or_inactive": 5,
-    "checked_at": "2026-12-01T08:25:46+07:00"
+    "checked_at": "2026-12-01T08:33:00+07:00"
   },
   "entries": [
     {
@@ -274,34 +274,52 @@
     {
       "id": "2026-12-01-peluang-usaha-umkm",
       "category": "Peluang Usaha",
-      "topic": "Kemendag dan BI memperpanjang sinergi pengembangan UMKM dan akses pasar.",
-      "summary": "Penandatanganan MoU pada 30 November disertai agenda UMKM Go Global; rincian syarat pendaftaran atau alokasi program baru belum diverifikasi.",
+      "topic": "BI dan Kemendag memperbarui Nota Kesepahaman lima tahun hingga November 2031 untuk pengembangan UMKM, akses pasar, pembiayaan dan digitalisasi perdagangan.",
+      "summary": "BI merilis pada 30 November 2026 bahwa MoU ditandatangani di Jakarta oleh Gubernur BI Destry Damayanti dan Mendag Budi Santoso; kerja sama berlaku hingga November 2031. BI menyebut kontribusi UMKM terhadap ekspor 15,7% per September 2026 dan kolaborasi sepanjang 2026 menghasilkan rencana kesepakatan bisnis Rp264 miliar, bukan omzet yang sudah terealisasi.",
       "event_date": "2026-11-30",
       "source_published_at": "2026-11-30",
       "researched_at": "2026-12-01T03:34:54+07:00",
       "geography": "Indonesia",
       "facts": [
         {
-          "claim": "Kemendag dan BI memperpanjang nota kesepahaman sinergi untuk pengembangan UMKM dan perluasan pasar.",
+          "claim": "MoU BI–Kemendag berlaku lima tahun hingga November 2031 dan mencakup inklusi ekonomi/keuangan, pengendalian inflasi, perlindungan konsumen, kerja sama perdagangan dan digitalisasi perdagangan.",
           "source_urls": [
-            "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478"
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
+            "https://www.kemendag.go.id/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478"
+          ]
+        },
+        {
+          "claim": "BI menyebut kontribusi UMKM terhadap ekspor nasional 15,7% per September 2026.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx"
+          ]
+        },
+        {
+          "claim": "Kolaborasi BI–Kemendag selama 2026 menghasilkan rencana kesepakatan bisnis Rp264 miliar; angka ini bukan bukti omzet atau transaksi final.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx"
           ]
         }
       ],
       "sources": [
         {
-          "url": "https://www.kemendag.go.id/index.php/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
+          "publisher": "Bank Indonesia",
+          "accessed_at": "2026-12-01T08:33:00+07:00"
+        },
+        {
+          "url": "https://www.kemendag.go.id/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
           "publisher": "Kementerian Perdagangan RI",
-          "accessed_at": "2026-12-01T03:34:54+07:00"
+          "accessed_at": "2026-12-01T08:33:00+07:00"
         }
       ],
-      "practical_impact": "UMKM dapat memantau fasilitasi pasar dan pembiayaan, tetapi MoU tidak otomatis berarti pendaftaran program sedang dibuka.",
-      "content_angle": "Riset lanjutan menunggu panduan program, syarat, jadwal dan alokasi resmi.",
+      "practical_impact": "UMKM dapat memantau fasilitasi pasar dan pembiayaan, tetapi MoU tidak otomatis berarti pendaftaran program sedang dibuka atau pinjaman disetujui.",
+      "content_angle": "Berita kebijakan dengan penjelasan lima tahun kerja sama, data ekspor UMKM, perbedaan rencana bisnis dan omzet, serta checklist kesiapan eksportir.",
       "keyword_intent": "program UMKM ekspor; Kemendag BI UMKM",
-      "editorial_status": "needs_verification",
-      "content_status": "research_only",
+      "editorial_status": "verified",
+      "content_status": "drafted",
       "published_url": null,
-      "recheck_after": "2026-12-04"
+      "recheck_after": "2026-12-08"
     },
     {
       "id": "2026-12-01-pertanian-buah",
@@ -627,7 +645,8 @@
   "selected_article_ids": [
     "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
     "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
-    "bimtek-k3l-kemendag-surabaya-206-peserta-2026"
+    "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+    "bi-kemendag-mou-umkm-ekspor-2031-2026"
   ],
   "article_record": {
     "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -717,13 +736,13 @@
       "reason": "The Pages build artifact contains the asset with the expected SHA-256 and the deploy job succeeded, but direct bisabikinweb.site URL verification was blocked because the execution environment could not resolve the domain."
     }
   },
-  "daily_new_content_created": 3,
+  "daily_new_content_created": 4,
   "new_articles_created_this_run": 1,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T08:26:10+07:00",
+  "last_updated_at": "2026-12-01T08:33:00+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -918,6 +937,11 @@
       "run_id": "2026-12-01-automation-turn-11-k3l-artifact-cms-sync",
       "timestamp": "2026-12-01T08:25:46+07:00",
       "action": "Verified successful GitHub Pages workflow 46549401216 (build and deploy jobs both success), downloaded its artifact and confirmed the K3L WebP exists at editorial-covers/registrasi-k3l-umkm-2026.webp with 20,746 bytes, 512x288 dimensions, EXIF provenance and matching SHA-256. Synchronized the K3L draft CMS cover_image_url, preserving draft/inactive status. Public URL checks remain blocked by DNS resolution for bisabikinweb.site; no publication performed."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-bi-kemendag-news",
+      "timestamp": "2026-12-01T08:33:00+07:00",
+      "action": "Created one distinct BI–Kemendag MoU news draft from the 30 November 2026 BI and Kemendag releases; added four official source URLs, 1,432 words, 47 blocks, 10 H2, five H3, four published internal links, NewsArticle metadata and a labeled AI illustration. CMS row is draft/inactive. Supplied WebP base64 and request metadata were committed to trigger the image decode workflow; image workflow and Pages deployment are pending."
     }
   ],
   "content_qa": {
@@ -1007,6 +1031,37 @@
       "schema_strategy": "NewsArticle",
       "published_url": null,
       "publication_gate": "Keep draft until the committed WebP is present in a successful Pages artifact, the public image URL returns 200, and the live article canonical, title/meta, NewsArticle JSON-LD, rendered image and news sitemap can be checked. AI image is an explicit MEDIA-IMAGE-POLICY.md exception and is labeled in alt, caption and CMS provenance."
+    },
+    {
+      "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "title": "BI–Kemendag Perpanjang MoU hingga 2031: Dampaknya bagi UMKM Ekspor",
+      "category": "Berita Bisnis",
+      "type": "news",
+      "status": "draft",
+      "active": false,
+      "body_blocks": 47,
+      "word_count": 1432,
+      "source_count": 4,
+      "internal_links": 4,
+      "internal_link_targets": [
+        "checklist-kesiapan-ekspor-makanan-olahan-umkm",
+        "matriks-risiko-ekspor-umkm-dari-penilaian-ke-tindakan",
+        "mengelola-risiko-kurs-dan-arus-kas-pada-transaksi-ekspor",
+        "marketplace-b2b-untuk-ekspor-menulis-profil-supplier-yang-kredibel"
+      ],
+      "answer_first": true,
+      "h1_h2_h3_present": true,
+      "h2_count": 10,
+      "h3_count": 5,
+      "five_w_one_h_verified": true,
+      "event_date": "2026-11-30",
+      "source_published_at": "2026-11-30",
+      "seo_title": "BI–Kemendag Perpanjang MoU UMKM hingga 2031",
+      "meta_description": "BI dan Kemendag memperbarui kerja sama lima tahun hingga November 2031. Simak cakupan MoU, data ekspor UMKM, akses pembiayaan, dan langkah eksportir.",
+      "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
+      "schema_strategy": "NewsArticle",
+      "published_url": null,
+      "publication_gate": "Keep draft and inactive until the supplied WebP is decoded, committed, present in a successful Pages artifact, and its public URL returns successfully; then verify live NewsArticle canonical, title/meta, structured data, rendered image and news sitemap. Facts distinguish the Rp264 billion business-plan value from realized revenue and the KLM incentive to banks from direct UMKM grants."
     }
   ],
   "additional_duplicate_checks": [
@@ -1025,6 +1080,14 @@
       "static_editorial_posts": true,
       "duplicate_found": false,
       "distinction": "Tidak ada artikel K3L/registrasi barang pada CMS utama, MediaWeb, atau static editorial posts. Berita ini melaporkan bimtek 25 November 2026 dan memberi panduan K3L; berbeda dari artikel HPE dan I-CA CEPA."
+    },
+    {
+      "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "main_cms": true,
+      "media_cms": true,
+      "static_editorial_posts": true,
+      "duplicate_found": false,
+      "distinction": "No matching BI–Kemendag MoU story or title found in main CMS, MediaWeb CMS, or repository editorial-posts search; this reports the 30 November 2026 five-year cooperation renewal, not the separate K3L briefing or I-CA CEPA."
     }
   ],
   "additional_images": [
@@ -1100,6 +1163,30 @@
         "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
         "exif_verified": true
       }
+    },
+    {
+      "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "generated_by": "OpenAI Image Generation",
+      "local_path": "/mnt/data/bi-kemendag-mou-umkm-go-global-2026.webp",
+      "format": "WEBP",
+      "dimensions": "512x288",
+      "aspect_ratio": "16:9",
+      "bytes": 25086,
+      "exif_provenance": true,
+      "caption": "Ilustrasi AI — bukan dokumentasi penandatanganan MoU BI dan Kemendag atau kegiatan resmi tertentu.",
+      "alt": "Ilustrasi AI — bukan dokumentasi peristiwa. Pelaku UMKM dan pendamping membahas kesiapan produk serta akses pasar ekspor.",
+      "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
+      "license": "Ilustrasi AI orisinal yang dibuat untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
+      "status": "base64_part_uploaded_workflow_pending",
+      "repository_path": "research/daily/2026-12-01-cover-binaries/bi-kemendag-mou-umkm-go-global-2026.webp.part1",
+      "request_path": "research/daily/2026-12-01-cover-binaries/request.json",
+      "asset_url": "https://bisabikinweb.site/editorial-covers/bi-kemendag-mou-umkm-go-global-2026.webp",
+      "sha256": "6adf4caa59e4093ac7b40ea61ddb9c05d0638f7f0bc4fc8d64b9c857d997ef8c",
+      "workflow_run_id": 46554109899,
+      "public_url_verification": {
+        "verified": false,
+        "reason": "Image workflow has been queued; file has not yet been verified in a committed Pages artifact. Public domain DNS is also unresolved in this execution environment."
+      }
     }
   ],
   "additional_content_qa": [
@@ -1157,25 +1244,51 @@
       "reason_pending": "The cover WebP is verified in successful GitHub Pages artifact 46549401216 and CMS cover_image_url, alt, caption, credit and license are synchronized. Public URL, live NewsArticle page and news sitemap remain unverified because bisabikinweb.site does not resolve in this execution environment. Keep draft and inactive.",
       "image_source_integrity_verified": true,
       "image_in_successful_pages_artifact": true
+    },
+    {
+      "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "checked_at": "2026-12-01T08:33:00+07:00",
+      "body_blocks": 47,
+      "word_count": 1432,
+      "h2_headings": 10,
+      "h3_headings": 5,
+      "internal_links_verified": 4,
+      "all_internal_targets_published_active": true,
+      "primary_sources": 4,
+      "answer_first": true,
+      "five_w_one_h": true,
+      "article_type": "news",
+      "source_date_and_event_date_verified": true,
+      "regulatory_status_distinguished": true,
+      "seo_map_entry_verified": true,
+      "seo_title_verified": "BI–Kemendag Perpanjang MoU UMKM hingga 2031",
+      "meta_description_verified": "BI dan Kemendag memperbarui kerja sama lima tahun hingga November 2031. Simak cakupan MoU, data ekspor UMKM, akses pembiayaan, dan langkah eksportir.",
+      "canonical_strategy_verified_in_builder": true,
+      "schema_type_when_published": "NewsArticle",
+      "structural_quality_gate_passes": true,
+      "final_qa_complete": false,
+      "cover_image_url_set": true,
+      "image_url_live_verified": false,
+      "reason_pending": "Supplied WebP upload is queued for decoding and deployment. Keep draft/inactive until artifact and public URL checks, live page metadata, NewsArticle JSON-LD, rendered image and news sitemap pass."
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-k3l-artifact-cms-sync",
-    "timestamp": "2026-12-01T08:25:46+07:00",
-    "action": "Verified successful GitHub Pages workflow 46549401216 (build and deploy jobs both success), downloaded its artifact and confirmed the K3L WebP exists at editorial-covers/registrasi-k3l-umkm-2026.webp with 20,746 bytes, 512x288 dimensions, EXIF provenance and matching SHA-256. Synchronized the K3L draft CMS cover_image_url, preserving draft/inactive status. Public URL checks remain blocked by DNS resolution for bisabikinweb.site; no publication performed.",
+    "run_id": "2026-12-01-automation-turn-11-bi-kemendag-news",
+    "timestamp": "2026-12-01T08:33:00+07:00",
+    "action": "Created one distinct BI–Kemendag MoU news draft from the 30 November 2026 BI and Kemendag releases; added four official source URLs, 1,432 words, 47 blocks, 10 H2, five H3, four published internal links, NewsArticle metadata and a labeled AI illustration. CMS row is draft/inactive. Supplied WebP base64 and request metadata were committed to trigger the image decode workflow; image workflow and Pages deployment are pending.",
     "commits": {
-      "existing_image_source": "c74fbfe413d5612a9b3e74318e5794712f911f40",
-      "existing_seo_map": "4a8806fa8bec42f3a01fc9847f408e3c40a46c39",
-      "archive_update_pending": false
+      "image_upload": "3422aeacfd6c2fca032e1adcbf5a8d57112201f4",
+      "image_workflow_request": "6423706e692ac275444533ebd2f94e257f1f6a66",
+      "seo_map": "0a6fa280be897f0b0dbbe3f98d4f0a601ce55760",
+      "archive_update_pending": true
     },
-    "build_status": "success",
-    "pages_workflow_run_id": 46549401216,
-    "artifact_verified": true,
-    "cms_status": "draft_inactive_cover_url_synced",
-    "content_count_today": 3,
+    "cms_status": "draft_inactive",
+    "content_count_today": 4,
     "content_published_today": 0,
-    "public_url_status": "unverified_dns_resolution_failure",
-    "archive_readback_verified": true,
-    "archive_readback_at": "2026-12-01T08:26:10+07:00"
+    "image_workflow_run_id": 46554109899,
+    "image_workflow_status": "queued",
+    "pages_workflow_run_id": 46554073873,
+    "pages_workflow_status": "in_progress",
+    "public_url_status": "not_verified_dns_resolution_failure"
   }
 }
