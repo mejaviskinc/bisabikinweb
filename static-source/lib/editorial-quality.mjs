@@ -13,6 +13,17 @@ const commercialReuseLicense=value=>{
     ||/written permission|izin tertulis|commercial use permitted|licensed for commercial use|commercial reuse permitted|izin penggunaan komersial/i.test(license);
 };
 
+const isDisallowedNewsVisual=value=>{
+  const text=String(value??'').toLocaleLowerCase('id-ID');
+  const pattern=/\b(?:foto\s+(?:arsip|ilustrasi|stok)|stock\s+photo)\b/g;
+  for(const match of text.matchAll(pattern)){
+    const prefix=text.slice(Math.max(0,match.index-40),match.index);
+    if(/(?:bukan|tidak|not|no)\s+(?:(?:merupakan|adalah|a|an)\s+)?$/i.test(prefix))continue;
+    return true;
+  }
+  return false;
+};
+
 export function assessEditorialQuality(article,now=Date.now()){
   const issues=[];
   const body=Array.isArray(article?.body)?article.body:typeof article?.body==='string'?article.body.split(/\n\s*\n/):[];
@@ -62,7 +73,7 @@ export function assessEditorialIndexReadiness(article,now=Date.now()){
     if(!commercialReuseLicense(license))issues.push('lisensi/izin penggunaan komersial foto berita belum terverifikasi');
     if(!Number.isFinite(checked))issues.push('pemeriksaan visual editor belum dicatat');
     if(/ilustrasi\s+ai/i.test([caption,alt,credit].join(' ')))issues.push('ilustrasi AI tidak dapat menggantikan foto jurnalistik berita');
-    if(/\\b(?:foto\\s+arsip|foto\\s+ilustrasi|foto\\s+stok|stock\\s+photo)\\b/i.test([caption,alt].join(' ')))issues.push('foto arsip/ilustrasi konteks bukan dokumentasi peristiwa berita');
+    if(isDisallowedNewsVisual([caption,alt].join(' ')))issues.push('foto arsip/ilustrasi konteks bukan dokumentasi peristiwa berita');
     visualReady=issues.length===quality.issues.length;
   }
   return {...quality,visualReady,indexReady:issues.length===0,issues};
