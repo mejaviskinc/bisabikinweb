@@ -14,11 +14,11 @@
     "created_today_wib": 0
   },
   "cms_after_insert": {
-    "total": 103,
+    "total": 104,
     "published_active": 87,
-    "draft_or_inactive": 16,
-    "created_today_wib": 2,
-    "new_drafts_today_wib": 2,
+    "draft_or_inactive": 17,
+    "created_today_wib": 3,
+    "new_drafts_today_wib": 3,
     "published_new_today_wib": 0
   },
   "entries": [
@@ -433,6 +433,97 @@
           "content_status": "drafted",
           "published_url": null,
           "recheck_after": "2026-12-02"
+        },
+        {
+          "id": "2026-12-01-k3l-umkm-jatim",
+          "topic": "Kemendag, Pemprov Jawa Timur, dan Shopee membekali 206 pelaku usaha di Surabaya mengenai registrasi K3L pada 25 November; rilis diterbitkan 30 November 2026.",
+          "summary": "Bimtek mencakup registrasi K3L, legalitas usaha dan produk, pengujian laboratorium, OSS/INATRADE, dan kesiapan pemasaran digital. Materi regulasi juga memaparkan rencana perubahan Permendag 33/2025 yang belum menjadi aturan berlaku.",
+          "event_date": "2026-11-25",
+          "source_published_at": "2026-11-30",
+          "researched_at": "2026-12-01T07:43:20+07:00",
+          "geography": "Surabaya, Jawa Timur, Indonesia",
+          "facts": [
+            {
+              "claim": "Kemendag bersama Pemprov Jawa Timur dan Shopee mengadakan Bimtek Standardisasi Bidang Perdagangan di Surabaya pada 25 November 2026; 206 peserta mengikuti pembekalan. Rilis dipublikasikan 30 November 2026.",
+              "source_urls": [
+                "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l"
+              ]
+            },
+            {
+              "claim": "Permendag 33/2025 memuat 42 barang terkait K3L, terdiri atas 20 barang mengandung bahan kimia berbahaya dan 22 barang listrik/elektronika; produsen/importir wajib mengajukan registrasi sebelum barang beredar.",
+              "source_urls": [
+                "https://ditjenpktn.kemendag.go.id/secara-berkala/2023-08-22-direktorat-standardisasi-dan-pengendalian-mutu-ufaa0/2026-07-09-registrasi-barang-terkait-k3l-1tw7k",
+                "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal"
+              ]
+            },
+            {
+              "claim": "Registrasi baru diajukan melalui OSS; perubahan dan registrasi ulang melalui INATRADE. Persyaratan umum mencakup self-declaration, hasil uji lab berumur maksimal enam bulan, foto fisik barang, serta daftar/alamat distributor, agen, grosir, dan/atau pengecer.",
+              "source_urls": [
+                "https://www.kemendag.go.id/faq",
+                "https://simpktn.kemendag.go.id/standalitu"
+              ]
+            },
+            {
+              "claim": "Layanan registrasi K3L mencantumkan SLA tiga hari kerja setelah dokumen lengkap dan benar; pemutakhiran data wajib dilakukan setiap lima tahun dan nomor registrasi harus dicantumkan pada barang/kemasan.",
+              "source_urls": [
+                "https://www.kemendag.go.id/faq",
+                "https://simpktn.kemendag.go.id/standalitu"
+              ]
+            },
+            {
+              "claim": "JDIH Kemendag menampilkan Permendag 33/2025 berstatus berlaku dan dokumen RIA untuk rancangan perubahannya; materi rancangan tidak boleh diperlakukan sebagai aturan yang telah diundangkan.",
+              "source_urls": [
+                "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal",
+                "https://jdih.kemendag.go.id/pembentukan-puu/naskah-akademik/regulatory-impact-analysis-ria-rancangan-peraturan-menteri-perdagangan-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+              "publisher": "Kementerian Perdagangan RI",
+              "source_published_at": "2026-11-30",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://ditjenpktn.kemendag.go.id/secara-berkala/2023-08-22-direktorat-standardisasi-dan-pengendalian-mutu-ufaa0/2026-07-09-registrasi-barang-terkait-k3l-1tw7k",
+              "publisher": "Ditjen PKTN Kemendag",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://www.kemendag.go.id/faq",
+              "publisher": "Kementerian Perdagangan RI",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://simpktn.kemendag.go.id/standalitu",
+              "publisher": "SIMPKTN Kemendag",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://oss.go.id/id/umku/00644da5-0169-45bc-8590-a6d745b6fd20",
+              "publisher": "OSS Indonesia",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://jdih.kemendag.go.id/peraturan/peraturan-menteri-perdagangan-republik-indonesia-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal",
+              "publisher": "JDIH Kemendag",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            },
+            {
+              "url": "https://jdih.kemendag.go.id/pembentukan-puu/naskah-akademik/regulatory-impact-analysis-ria-rancangan-peraturan-menteri-perdagangan-tentang-perubahan-atas-peraturan-menteri-perdagangan-nomor-33-tahun-2025-tentang-standar-kegiatan-usaha-danatau-standar-produkjasa-pada-penyelenggaraan-perizinan-berusaha-berbasis-risiko-sektor-perdagangan-dan-metrologi-legal",
+              "publisher": "JDIH Kemendag",
+              "source_published_at": "2026",
+              "accessed_at": "2026-12-01T07:43:20+07:00"
+            }
+          ],
+          "practical_impact": "Produsen dan importir perlu memeriksa apakah SKU tercantum dalam Lampiran III, menyelaraskan merek/tipe pada dokumen uji dan produk, menyiapkan daftar distribusi, serta menganggarkan biaya uji dan pemutakhiran. Kewajiban tidak berlaku otomatis untuk semua produk UMKM.",
+          "content_angle": "Berita layanan regulasi dengan 5W1H dan checklist praktis registrasi K3L; membedakan aturan berlaku dari rancangan perubahan.",
+          "keyword_intent": "registrasi K3L UMKM; syarat K3L OSS; INATRADE K3L; Permendag 33/2025",
+          "editorial_status": "verified",
+          "content_status": "drafted",
+          "published_url": null,
+          "recheck_after": "2026-12-02"
         }
       ]
     },
@@ -528,7 +619,8 @@
   ],
   "selected_article_ids": [
     "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
-    "ica-cepa-berlaku-eksportir-indonesia-kanada-2026"
+    "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+    "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026"
   ],
   "article_record": {
     "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -562,8 +654,8 @@
     "draft_or_inactive": 5,
     "original_total": 5,
     "original_published": 0,
-    "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi.",
-    "last_checked_at": "2026-12-01T06:26:55+07:00",
+    "note": "Lima artikel original tetap draft setelah audit visual; pencarian judul HPE/CPO/getah pinus pada kanal MediaWeb tidak menemukan duplikasi. Tidak ditemukan K3L/registrasi barang pada MediaWeb; tidak ada artikel MediaWeb yang dibuat atau diubah.",
+    "last_checked_at": "2026-12-01T07:43:20+07:00",
     "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan foto dokumentasi jurnalistik berizin dan bukan ilustrasi AI yang mendapat pengecualian editorial. Tetap draft sampai ada foto legal yang relevan.",
     "original_drafts": [
       {
@@ -591,7 +683,11 @@
         "image_format": "SVG",
         "status": "draft"
       }
-    ]
+    ],
+    "k3l_duplicate_check": {
+      "media_cms_match": false,
+      "static_editorial_posts_match": false
+    }
   },
   "image": {
     "generated_by": "OpenAI Image Generation",
@@ -614,13 +710,13 @@
       "reason": "The Pages build artifact contains the asset with the expected SHA-256 and the deploy job succeeded, but direct bisabikinweb.site URL verification was blocked because the execution environment could not resolve the domain."
     }
   },
-  "daily_new_content_created": 2,
-  "new_articles_created_this_run": 0,
+  "daily_new_content_created": 3,
+  "new_articles_created_this_run": 1,
   "new_articles_published_this_run": 0,
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T06:26:55+07:00",
+  "last_updated_at": "2026-12-01T07:43:20+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -779,6 +875,11 @@
       "run_id": "2026-12-01-automation-turn-11-asset-finalize-media",
       "timestamp": "2026-12-01T06:26:55+07:00",
       "action": "Rechecked MediaWeb separately: 98 records, 93 published active, five drafts, five original drafts, zero original published, and zero I-CA CEPA/Canada matches. No MediaWeb status or image was changed."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-k3l-news-draft",
+      "timestamp": "2026-12-01T07:43:20+07:00",
+      "action": "Added one source-backed K3L news draft, verified no duplicate in main CMS, MediaWeb or static editorial posts, added 7 official/legal sources, updated SEO map, and committed the WebP source plus build integrity check. Publication withheld pending artifact and public image verification."
     }
   ],
   "content_qa": {
@@ -843,6 +944,31 @@
         "source_published_at": "2026-11-26",
         "note": "Added the official 26 November 2026 webinar on rules of origin and origin-declaration procedures as a practical follow-up resource."
       }
+    },
+    {
+      "id": "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026",
+      "title": "Kemendag Bekali 206 UMKM Jatim soal Registrasi K3L: Syarat dan Alur OSS",
+      "category": "Berita Bisnis",
+      "type": "news",
+      "status": "draft",
+      "active": false,
+      "body_blocks": 35,
+      "word_count": 1341,
+      "source_count": 7,
+      "internal_links": 3,
+      "answer_first": true,
+      "h1_h2_h3_present": true,
+      "h2_count": 8,
+      "h3_count": 5,
+      "five_w_one_h_verified": true,
+      "event_date": "2026-11-25",
+      "source_published_at": "2026-11-30",
+      "seo_title": "Registrasi K3L UMKM: Syarat, OSS & INATRADE",
+      "meta_description": "Kemendag membekali 206 pelaku usaha di Surabaya soal registrasi K3L. Cek 42 kelompok barang, dokumen uji, alur OSS/INATRADE, dan masa berlaku.",
+      "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
+      "schema_strategy": "NewsArticle",
+      "published_url": null,
+      "publication_gate": "Keep draft until the committed WebP is present in a successful Pages artifact, the public image URL returns 200, and the live article canonical, title/meta, NewsArticle JSON-LD, rendered image and news sitemap can be checked. AI image is an explicit MEDIA-IMAGE-POLICY.md exception and is labeled in alt, caption and CMS provenance."
     }
   ],
   "additional_duplicate_checks": [
@@ -853,6 +979,14 @@
       "static_editorial_posts": true,
       "duplicate_found": false,
       "distinction": "No I-CA CEPA/Canada match in main CMS, MediaWeb CMS, or static editorial repository; the existing I-EU CEPA draft concerns a different bilateral agreement."
+    },
+    {
+      "id": "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026",
+      "main_cms": true,
+      "media_cms": true,
+      "static_editorial_posts": true,
+      "duplicate_found": false,
+      "distinction": "Tidak ada artikel K3L/registrasi barang pada CMS utama, MediaWeb, atau static editorial posts. Berita ini melaporkan bimtek 25 November 2026 dan memberi panduan K3L; berbeda dari artikel HPE dan I-CA CEPA."
     }
   ],
   "additional_images": [
@@ -885,6 +1019,29 @@
         ".article-image-parts/ica-cepa-cover-6.b64"
       ],
       "build_output_path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp"
+    },
+    {
+      "article_id": "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026",
+      "generated_by": "OpenAI Image Generation",
+      "local_path": "/mnt/data/registrasi-k3l-umkm-2026-final.webp",
+      "format": "WEBP",
+      "dimensions": "512x288",
+      "aspect_ratio": "16:9",
+      "bytes": 20746,
+      "exif_provenance": true,
+      "caption": "Ilustrasi AI — bukan dokumentasi peristiwa. Visual konseptual pemeriksaan mutu produk UMKM, bukan foto kegiatan Kemendag di Surabaya.",
+      "alt": "Ilustrasi AI — bukan dokumentasi peristiwa. Pemeriksaan mutu dan kesiapan registrasi produk UMKM di laboratorium.",
+      "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
+      "license": "Ilustrasi AI orisinal yang dibuat untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
+      "status": "source_b64_committed_build_pending_public_url_unverified",
+      "repository_path": ".article-image-parts/registrasi-k3l-umkm-2026.b64",
+      "asset_url": "https://bisabikinweb.site/editorial-covers/registrasi-k3l-umkm-2026.webp",
+      "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
+      "public_url_verification": {
+        "verified": false,
+        "reason": "GitHub source and build code are committed, but the current run has not verified the asset in a successful Pages artifact or through the public URL; direct DNS resolution for bisabikinweb.site is unavailable."
+      },
+      "build_output_path": "editorial-covers/registrasi-k3l-umkm-2026.webp"
     }
   ],
   "additional_content_qa": [
@@ -914,6 +1071,47 @@
       "reason_pending": "The WebP is in the successful Pages artifact and CMS metadata is synchronized, but direct public URL verification is blocked by DNS resolution. Keep article draft and inactive until live image, canonical, meta, BlogPosting and sitemap checks can be completed.",
       "source_count": 7,
       "recent_official_source_added": "2026-11-26"
+    },
+    {
+      "article_id": "kemendag-bekali-206-umkm-jatim-registrasi-k3l-oss-2026",
+      "checked_at": "2026-12-01T07:43:20+07:00",
+      "body_blocks": 35,
+      "word_count": 1341,
+      "h2_headings": 8,
+      "h3_headings": 5,
+      "internal_links_verified": 3,
+      "primary_sources": 7,
+      "summary_characters": 156,
+      "answer_first": true,
+      "five_w_one_h": true,
+      "article_type": "news",
+      "source_date_and_event_date_verified": true,
+      "regulatory_status_distinguished": true,
+      "seo_map_entry_verified": true,
+      "seo_title_verified": "Registrasi K3L UMKM: Syarat, OSS & INATRADE",
+      "meta_description_verified": "Kemendag membekali 206 pelaku usaha di Surabaya soal registrasi K3L. Cek 42 kelompok barang, dokumen uji, alur OSS/INATRADE, dan masa berlaku.",
+      "canonical_strategy_verified_in_builder": true,
+      "schema_type_when_published": "NewsArticle",
+      "structural_quality_gate_passes": true,
+      "final_qa_complete": false,
+      "cover_image_url_set": false,
+      "image_url_live_verified": false,
+      "reason_pending": "Image source and build script are committed, but the latest build artifact and public URL are not yet verifiable. Keep draft and inactive."
     }
-  ]
+  ],
+  "current_run": {
+    "run_id": "2026-12-01-automation-turn-11-k3l-news-draft",
+    "timestamp": "2026-12-01T07:43:20+07:00",
+    "action": "Created one distinct K3L regulatory news draft from the 30 November 2026 Kemendag release; added an AI illustration under the explicit labeled-news exception; added SEO metadata and committed the image source/build integrity code. No article published.",
+    "commits": {
+      "image_source_initial": "f37a6bc9a0995287b9827816dbdc799f0ab920fb",
+      "image_source_complete": "3c7d52d66770e15c5ef034f74580a2a53a4e7d09",
+      "build_script": "c74fbfe413d5612a9b3e74318e5794712f911f40",
+      "seo_map": "63839b87da3a579de758513aa098b725365c06c1"
+    },
+    "build_status": "not_verified",
+    "public_url_status": "not_verified_dns_resolution_failure",
+    "cms_status": "draft_inactive",
+    "content_count_today": 3
+  }
 }
