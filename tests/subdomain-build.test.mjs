@@ -43,10 +43,10 @@ for (const kind of ['media','shop']) {
         if(kind==='media'&&['artikel','berita'].includes(route)){
           assert.match(preview,/name="robots" content="noindex,follow"/);
           assert.match(preview,/name="googlebot" content="noindex,follow"/);
-          assert.doesNotMatch(preview,/<link\\b[^>]*\\brel=["']canonical["']/i);
+          assert.doesNotMatch(preview,/<link\b[^>]*\brel=["']canonical["']/i);
         }else if(kind==='media'){
           assert.match(preview,/name="robots" content="index,follow/);
-          assert.match(preview,/rel="canonical"[^>]*media\\.bisabikinweb\\.site/i);
+          assert.match(preview,/rel="canonical"[^>]*media\.bisabikinweb\.site/i);
         }else assert.match(preview,/noindex,nofollow/);
       }
       if(kind==='media'){

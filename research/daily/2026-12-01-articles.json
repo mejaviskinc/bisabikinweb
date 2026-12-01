@@ -1090,6 +1090,11 @@
       "run_id": "2026-12-01-automation-turn-11-media-index-safety-canonical-test",
       "timestamp": "2026-12-01T15:37:00+07:00",
       "action": "Workflow 46609724333: 126 dari 127 tes lulus; satu assertion mengharapkan canonical pada fixture /redaksi/ yang memang tidak menyediakan canonical. Fixture diperkuat dengan canonical situs utama sehingga tes dapat memverifikasi canonical Media pada redaksi dan memastikan canonical dihapus hanya pada halaman mirror /artikel/ dan /berita/."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-media-index-safety-regex-test",
+      "timestamp": "2026-12-01T15:38:00+07:00",
+      "action": "Workflow 46609894991: 126 dari 127 tes lulus; assertion canonical redaksi memakai escape ganda sehingga regex mencari backslash literal. Regex test diperbaiki menjadi pola canonical yang benar dan pemeriksaan canonical-removal pada mirror kini benar-benar aktif."
     }
   ],
   "content_qa": {
