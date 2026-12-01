@@ -1033,7 +1033,7 @@
     {
       "run_id": "2026-12-01-automation-turn-11-nilam-cover-finalize",
       "timestamp": "2026-12-01T10:58:04+07:00",
-      "action": "Generated an original non-news analysis cover, normalized it to 800x450 WebP, verified EXIF and SHA-256, decoded and committed the asset, registered the cover map, synchronized CMS cover URL and provenance while preserving draft/inactive status, expanded the article to 50 blocks with 9 H2 and 11 H3, verified the Pages artifact and successful deployment, and recorded the remaining DNS-only public URL verification blocker."
+      "action": "Generated the original 800x450 WebP through OpenAI Image Generation; the repository workflow's API-generation step was skipped because OPENAI_API_KEY is not configured, so the supplied WebP was decoded, normalized, EXIF-verified and committed. Registered the cover map, synchronized CMS cover URL/provenance while preserving draft/inactive status, expanded the analysis to 50 blocks (9 H2, 11 H3; 1,523 words), verified the Pages artifact and successful deployment; direct public URL verification remains blocked by DNS."
     }
   ],
   "content_qa": {
@@ -1468,7 +1468,7 @@
       "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
       "checked_at": "2026-12-01T10:58:04+07:00",
       "body_blocks": 50,
-      "word_count": 1813,
+      "word_count": 1523,
       "h2_headings": 9,
       "h3_headings": 11,
       "internal_links_verified": 2,
@@ -1513,7 +1513,8 @@
       "h3": 11,
       "internal_links": 2,
       "primary_sources": 4,
-      "answer_first": true
+      "answer_first": true,
+      "word_count": 1523
     },
     "image_status": "original AI WebP committed and deployed in Pages artifact; SHA-256 and EXIF verified",
     "workflow": {
@@ -1529,7 +1530,13 @@
       "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
       "nilam_cover_verified": true,
       "nilam_article_page_absent": true,
-      "nilam_slug_absent_from_sitemap": true
+      "nilam_slug_absent_from_sitemap": true,
+      "api_secret_available": false,
+      "image_generation_step": "skipped_OPENAI_API_KEY_not_configured",
+      "supplied_webp_decode": "success",
+      "normalize": "success",
+      "tests_build": "success",
+      "asset_commit": "success"
     },
     "live_verification": {
       "homepage_accessible": false,
