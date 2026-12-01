@@ -804,7 +804,30 @@
       "media_home_and_redaksi": "remain indexable",
       "original_media_renderer": "not yet implemented; original drafts remain unpublished"
     },
-    "deployment_note": "Workflow pages-subdomains membangun dan mengunggah artifact, tetapi tidak memiliki job deploy subdomain."
+    "deployment_note": "Workflow pages-subdomains membangun dan mengunggah artifact, tetapi tidak memiliki job deploy subdomain.",
+    "workflow_verification": {
+      "workflow_run_id": 46610071122,
+      "workflow_status": "completed_success",
+      "build_test_step": "success",
+      "artifact": {
+        "name": "pages-media",
+        "id": 15466854882,
+        "size_bytes": 3563251,
+        "file_count": 342
+      },
+      "artifact_checks": {
+        "mirrored_article_and_news_html": 301,
+        "missing_noindex_or_googlebot_noindex": 0,
+        "canonical_tags_on_mirrors": 0,
+        "mirror_urls_in_sitemap": 0,
+        "sitemap_indexable_paths": [
+          "/",
+          "/redaksi/"
+        ],
+        "homepage_and_redaksi_remain_indexable": true
+      },
+      "deployment": "not_performed_workflow_has_no_deploy_job"
+    }
   },
   "image": {
     "generated_by": "OpenAI Image Generation",
@@ -1095,6 +1118,11 @@
       "run_id": "2026-12-01-automation-turn-11-media-index-safety-regex-test",
       "timestamp": "2026-12-01T15:38:00+07:00",
       "action": "Workflow 46609894991: 126 dari 127 tes lulus; assertion canonical redaksi memakai escape ganda sehingga regex mencari backslash literal. Regex test diperbaiki menjadi pola canonical yang benar dan pemeriksaan canonical-removal pada mirror kini benar-benar aktif."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-media-index-safety-artifact-verified",
+      "timestamp": "2026-12-01T15:40:00+07:00",
+      "action": "GitHub Actions workflow 46610071122 completed successfully; npm test, build:all-subdomains and package isolation passed. Downloaded pages-media artifact 15466854882 (3,563,251 bytes; 342 files). Verified 301 mirrored /artikel/ and /berita/ HTML files all have robots and googlebot noindex,follow, zero canonical tags, and zero sitemap entries; Media homepage and /redaksi/ remain indexable. Workflow only uploads artifacts and has no subdomain deploy job, so live Media behavior remains unverified."
     }
   ],
   "content_qa": {
