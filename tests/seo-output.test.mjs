@@ -42,7 +42,7 @@ assert.ok(priceMarkup.includes('Harga paket mulai'),'Pricing page should answer 
 for(const amount of ['1.490.000','3.490.000','6.990.000','12.500.000'])assert.ok(priceMarkup.includes(amount),'Pricing page is missing package price '+amount);
 assert.ok(priceMarkup.includes('untuk landing page')&&priceMarkup.includes('untuk company profile')&&priceMarkup.includes('untuk toko online')&&priceMarkup.includes('untuk web app custom.'),'Pricing page should map each price to its package type.');
 const maintenanceMarkup=await getHtml('jasa/maintenance');
-assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia','Maintenance page title should match commercial search intent and include the site brand.');
+assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299 Ribu | BisaBikinWeb','Maintenance page title should match commercial search intent and include the site brand.');
 assert.ok(first(maintenanceMarkup,/<title>([^<]+)<\/title>/).length<=60,'Maintenance page title should stay within the recommended title length.');
 const maintenanceDescription=first(maintenanceMarkup,/<meta name="description" content="([^"]+)"/);
 assert.ok(maintenanceDescription.length>=55&&maintenanceDescription.length<=155,'Maintenance page description should be concise and useful.');
