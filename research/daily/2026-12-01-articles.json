@@ -3314,6 +3314,52 @@
       "note": "Kontak resmi tersedia untuk permintaan izin/informasi; belum ada permintaan yang dikirim dan belum ada persetujuan diterima."
     },
     "decision": "KEEP_BOTH_ARTICLES_DRAFT_NOINDEX",
-    "publication_gate": "Belum boleh mengunggah atau menerbitkan foto. Tunggu jawaban izin tertulis yang menyebut penggunaan komersial di website, pemilik hak, kredit, serta hak modifikasi teknis."
+    "publication_gate": "Belum boleh mengunggah atau menerbitkan foto. Tunggu jawaban izin tertulis yang menyebut penggunaan komersial di website, pemilik hak, kredit, serta hak modifikasi teknis.",
+    "additional_references": {
+      "checked_on": "2026-12-01",
+      "findings": [
+        {
+          "article": "Perpanjangan MoU Kemendag–Bank Indonesia",
+          "source": "ANTARA News",
+          "url": "https://www.antaranews.com/berita/5889375/kemendag-dan-bi-perkuat-sinergi-pengembangan-umkm-ekspor",
+          "photo_credit": "ANTARA/HO-Kemendag",
+          "relevance": "Foto yang menyertai berita menampilkan Mendag Budi Santoso dan Gubernur BI Destry Damayanti saat penandatanganan MoU pada 30 November 2026.",
+          "rights_status": "NOT_CLEARED",
+          "evidence": "Ketentuan ANTARA News menyatakan konten dilindungi dan penggunaan/reproduksi untuk tujuan lain memerlukan persetujuan tertulis; akses berbagi yang diizinkan bersifat pribadi dan non-komersial.",
+          "rights_terms_url": "https://www.antaranews.com/ketentuan-penggunaan",
+          "next_action": "Minta persetujuan tertulis ANTARA dan konfirmasi pemegang hak foto sebelum penggunaan pada situs bisnis."
+        },
+        {
+          "article": "Perpanjangan MoU Kemendag–Bank Indonesia",
+          "source": "ANTARA FOTO licensing catalogue",
+          "url": "https://www.antarafoto.com/id/ketentuan-penggunaan",
+          "relevance": "ANTARA FOTO menawarkan lisensi editorial/pemberitaan dan lisensi khusus, termasuk komersial/advertising. Ini jalur lisensi yang dapat ditanyakan/dibeli, bukan izin otomatis atas foto yang tampil di ANTARA News.",
+          "rights_status": "LICENSING_ROUTE_FOUND_NOT_PURCHASED",
+          "evidence": "Ketentuan resmi menyebut foto hanya untuk satu kali penggunaan sesuai lisensi yang dipilih, maksimal satu tahun, wajib kredit ANTARAFOTO/nama fotografer. Lisensi editorial dan lisensi khusus dibedakan; lisensi khusus mencakup penggunaan komersial.",
+          "next_action": "Cari nomor/kode foto yang sama di katalog ANTARA FOTO atau tanyakan ketersediaan dan biaya lisensi yang sesuai untuk publikasi editorial pada website bisnis."
+        },
+        {
+          "article": "Bimtek K3L Kemendag Surabaya",
+          "source": "Indopostrust",
+          "url": "https://indopostrust.id/2026/11/30/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l/",
+          "photo_credit": "foto ist",
+          "relevance": "Artikel membahas acara yang sama pada 25 November 2026 di Surabaya dan menampilkan penanda foto ist.",
+          "rights_status": "NOT_CLEARED",
+          "evidence": "Tidak ada nama fotografer, pemegang hak, lisensi reuse, atau izin komersial yang ditampilkan pada halaman yang diperiksa.",
+          "next_action": "Hubungi redaksi untuk mengidentifikasi pemilik foto dan meminta izin tertulis; jangan mengunduh atau menggunakan gambar sebelum izin diterima."
+        },
+        {
+          "article": "Bimtek K3L Kemendag Surabaya",
+          "source": "Kemendag official event coverage",
+          "url": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+          "relevance": "Sumber primer tetap menjadi referensi foto paling cocok untuk acara yang tepat.",
+          "rights_status": "NOT_CLEARED",
+          "evidence": "Foto cocok dengan acara, tetapi halaman tidak menyatakan lisensi reuse komersial atau izin tertulis.",
+          "next_action": "Minta izin kepada Kemendag; belum ditemukan alternatif foto acara yang memiliki lisensi komersial eksplisit."
+        }
+      ],
+      "summary": "Ada jalur lisensi berbayar yang jelas melalui ANTARA FOTO untuk foto MoU jika foto yang sama tersedia di katalognya. ANTARA News dan foto pihak ketiga bukan izin bebas pakai. Untuk Bimtek K3L, ditemukan liputan lain dengan label foto ist, tetapi hak foto tidak jelas. Tidak ada foto baru yang disetujui untuk dipublikasikan.",
+      "decision": "KEEP_BOTH_ARTICLES_DRAFT_NOINDEX"
+    }
   }
 }
