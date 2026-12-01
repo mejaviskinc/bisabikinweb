@@ -110,7 +110,7 @@ class Meta:
         self.token = os.environ.get("IG_ACCESS_TOKEN","").strip()
         self.uid = os.environ.get("IG_USER_ID","").strip()
         self.base = os.environ.get("IG_GRAPH_BASE","https://graph.facebook.com").rstrip("/")
-        self.version = os.environ.get("IG_GRAPH_VERSION","v26.0")
+        self.version = os.environ.get("IG_GRAPH_VERSION","v27.0")
         if self.base not in ("https://graph.facebook.com","https://graph.instagram.com") or not re.fullmatch(r"v[0-9]+\.0",self.version) or not re.fullmatch(r"[0-9]{8,30}",self.uid) or not self.token:
             raise RuntimeError("Meta configuration unavailable or invalid")
     def get(self, path, **params):
@@ -148,7 +148,8 @@ def account_metric_value(payload, name, mode="sum"):
     for item in payload.get("data", []):
         if item.get("name") != name:
             continue
-        total = (item.get("total_value") or {}).get("value")
+        total_obj = item.get("total_value")
+        total = total_obj.get("value") if isinstance(total_obj, dict) else None
         if isinstance(total, (int, float)) and not isinstance(total, bool) and total >= 0:
             return total, None
         values = []
@@ -178,7 +179,8 @@ def follows_and_unfollows_value(payload):
         if item.get("name") != "follows_and_unfollows":
             continue
         points = list(item.get("values") or [])
-        total = (item.get("total_value") or {}).get("value")
+        total_obj = item.get("total_value")
+        total = total_obj.get("value") if isinstance(total_obj, dict) else None
         if isinstance(total, dict):
             points.append({"value": total})
         follows = 0
