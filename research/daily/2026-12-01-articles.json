@@ -1033,7 +1033,7 @@
       "alt": "Ilustrasi AI — bukan dokumentasi peristiwa. Pemeriksaan mutu dan kesiapan registrasi produk UMKM di laboratorium.",
       "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
       "license": "Ilustrasi AI orisinal yang dibuat untuk editorial BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa.",
-      "status": "source_b64_committed_build_pending_public_url_unverified",
+      "status": "source_b64_committed_sha256_verified_webp_exif_verified_build_pending_public_url_unverified",
       "repository_path": ".article-image-parts/registrasi-k3l-umkm-2026.b64",
       "asset_url": "https://bisabikinweb.site/editorial-covers/registrasi-k3l-umkm-2026.webp",
       "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
@@ -1041,7 +1041,15 @@
         "verified": false,
         "reason": "GitHub source and build code are committed, but the current run has not verified the asset in a successful Pages artifact or through the public URL; direct DNS resolution for bisabikinweb.site is unavailable."
       },
-      "build_output_path": "editorial-covers/registrasi-k3l-umkm-2026.webp"
+      "build_output_path": "editorial-covers/registrasi-k3l-umkm-2026.webp",
+      "source_integrity_verification": {
+        "verified": true,
+        "decoded_bytes": 20746,
+        "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
+        "webp_container": true,
+        "exif_chunk": true,
+        "verified_at": "2026-12-01T07:43:20+07:00"
+      }
     }
   ],
   "additional_content_qa": [
@@ -1113,6 +1121,13 @@
     "public_url_status": "not_verified_dns_resolution_failure",
     "cms_status": "draft_inactive",
     "content_count_today": 3,
-    "content_word_count": 1403
+    "content_word_count": 1403,
+    "image_source_integrity": {
+      "verified": true,
+      "decoded_bytes": 20746,
+      "sha256": "546c122838b9a939433f0dfa6682ea1c1f0f324c8b3a339b3e31c5526101be48",
+      "webp_container": true,
+      "exif_chunk": true
+    }
   }
 }
