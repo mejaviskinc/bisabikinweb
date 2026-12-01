@@ -283,6 +283,101 @@
       "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
       "published_at": "2026-12-01T19:33:04.369215Z",
       "published_url": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/"
+    },
+    {
+      "id": "strategi-bi-pemerintah-industri-padat-karya-umkm-2026",
+      "category": "Peluang Usaha",
+      "topic": "Pemerintah dan BI menyepakati lima strategi 4P+1D untuk memperkuat industri padat karya, diterjemahkan menjadi 12 rencana aksi pada 11 provinsi.",
+      "summary": "Analisis praktis untuk UMKM pemasok, pekerja, pengolah hasil laut, dan eksportir: bedakan insentif serta kredit yang masih ditargetkan dari langkah yang sudah diumumkan, lalu siapkan kapasitas, pembukuan, dokumen, dan rekam transaksi.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-12-01",
+      "researched_at": "2026-12-02T03:42:00+07:00",
+      "geography": "Indonesia; 11 provinsi percontohan, dengan lokasi pilot vokasi di Banten, Jawa Tengah, Kepulauan Riau, Sulawesi Selatan, Kalimantan Utara, dan Nusa Tenggara Timur.",
+      "facts": [
+        {
+          "claim": "Pemerintah dan BI menyepakati lima strategi 4P+1D: produksi, people/SDM, pembiayaan, pasar, dan digitalisasi.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "Kesepakatan diterjemahkan menjadi 12 rencana aksi pada 11 provinsi percontohan untuk TPT, alas kaki, makanan dan minuman terkait perikanan serta rumput laut, dan elektronik.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "KIPK ditargetkan mencapai Rp600 miliar pada 2027; target ini bukan persetujuan kredit otomatis untuk tiap UMKM.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "Pilot vokasi terintegrasi ditargetkan pada Desember 2026 sampai triwulan I 2027 di beberapa provinsi dan subsektor yang disebut dalam rilis BI.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "Perluasan QRIS untuk UMKM di lima provinsi sentra dan pilot perikanan di Sidoarjo, Jakarta Utara, dan Medan diarahkan untuk memperkuat rekam jejak transaksi, bukan menjamin kredit.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "Percepatan PMK insentif PPN dan penyederhanaan Permendag untuk lartas bahan baku TPT masih dinyatakan sebagai target kebijakan; pelaku usaha perlu menunggu aturan final.",
+          "source_urls": [
+            "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian",
+          "source_published_at": "2026-12-01T16:57:00+07:00",
+          "accessed_at": "2026-12-02T03:40:00+07:00",
+          "release_number": "HM.02.04/451/SET.M.EKON.3/12/2026"
+        },
+        {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx",
+          "publisher": "Bank Indonesia",
+          "source_published_at": "2026-12-01T19:00:00+07:00",
+          "accessed_at": "2026-12-02T03:40:00+07:00",
+          "release_number": "No.28/260/DKom"
+        }
+      ],
+      "practical_impact": "UMKM dan pemasok dapat menyiapkan spesifikasi, kapasitas, asal bahan baku, dokumen pajak, pembukuan, arus kas, pesanan terverifikasi, kode HS, dokumen SKA/sertifikasi, katalog B2B, dan rekam transaksi sebelum jadwal serta aturan teknis program diumumkan.",
+      "content_angle": "Analisis 4P+1D yang menjelaskan status komitmen, target, dan pilot, lalu menerjemahkannya menjadi checklist operasional 30 hari untuk pemasok, UMKM, pekerja, usaha perikanan, dan eksportir.",
+      "keyword_intent": "strategi industri padat karya 2026; KIPK 2027; UMKM pemasok industri; pembiayaan UMKM; QRIS UMKM; ekspor TPT dan alas kaki; program vokasi industri",
+      "editorial_status": "verified",
+      "content_status": "drafted",
+      "published_url": null,
+      "recheck_after": "2026-12-03",
+      "word_count": 1821,
+      "read_time": "8 menit",
+      "seo_title": "Strategi BI untuk Industri Padat Karya: 5 Langkah UMKM",
+      "meta_description": "BI dan pemerintah menyepakati lima strategi produksi, vokasi, pembiayaan, pasar, dan digitalisasi pada 1 Desember 2026. Ini checklist bagi UMKM pemasok.",
+      "schema_type": "BlogPosting",
+      "internal_links": [
+        "https://bisabikinweb.site/artikel/ica-cepa-berlaku-eksportir-indonesia-kanada-2026/",
+        "https://bisabikinweb.site/artikel/membuat-katalog-produk-ekspor-b2b-yang-meyakinkan-buyer/",
+        "https://bisabikinweb.site/"
+      ],
+      "image_status": "committed_pending_deployment",
+      "image_path": "public-assets/editorial-covers/strategi-bi-pemerintah-industri-padat-karya-umkm-2026.webp",
+      "image_dimensions": "480x270",
+      "image_format": "WebP",
+      "image_aspect_ratio": "16:9",
+      "image_credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi Redaksi BisaBikinWeb Indonesia.",
+      "image_caption": "Ilustrasi AI — visualisasi generik lini produksi industri padat karya; bukan dokumentasi program BI atau fasilitas tertentu.",
+      "image_alt": "Ilustrasi AI — lini produksi garmen generik yang menggambarkan sektor padat karya; bukan dokumentasi program BI atau pabrik tertentu.",
+      "image_license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga atau dokumentasi peristiwa. Penggunaan output mengikuti ketentuan OpenAI yang berlaku; hak pihak ketiga tetap dihormati."
     }
   ],
   "research_run": {
@@ -291,7 +386,7 @@
     "researched_at": "2026-12-02T01:01:45+07:00",
     "window_days": 7,
     "completed_clusters": 15,
-    "note": "Pemindaian primer 15 klaster dilakukan sekali untuk tanggal WIB ini. Hasil tanpa pembaruan berarti tidak ditemukan perkembangan baru yang layak dari sumber resmi dalam jendela pencarian, bukan klaim bahwa tidak ada peristiwa sama sekali. Pemeriksaan tambahan Digitalisasi & Website pada 02:02 WIB menemukan rilis primer Google 1 Desember yang terlewat pada pemindaian awal; tidak mengulang seluruh 15 klaster."
+    "note": "Pemindaian primer 15 klaster dilakukan sekali untuk tanggal WIB ini. Hasil tanpa pembaruan berarti tidak ditemukan perkembangan baru yang layak dari sumber resmi dalam jendela pencarian, bukan klaim bahwa tidak ada peristiwa sama sekali. Pemeriksaan tambahan Digitalisasi & Website pada 02:02 WIB menemukan rilis primer Google 1 Desember yang terlewat pada pemindaian awal; tidak mengulang seluruh 15 klaster. Pemeriksaan tambahan Peluang Usaha/Manajemen Risiko pada 03:40 WIB menemukan rilis primer Kemenko dan BI tanggal 1 Desember tentang penguatan sektor padat karya; tidak mengulang pemindaian penuh 15 klaster."
   },
   "cluster_scan": [
     {
@@ -367,11 +462,11 @@
     },
     {
       "category": "Peluang Usaha",
-      "editorial_status": "no_meaningful_update",
-      "notes": "Rilis business matching UMKM BISA Ekspor bertanggal 19 November dan pengumuman BKPM bertanggal 19 November berada di luar jendela 7 hari; belum cukup untuk berita aktual baru.",
+      "editorial_status": "candidate_selected",
+      "notes": "Pemeriksaan sumber primer tambahan pada 03:40 WIB menemukan rilis Kemenko Perekonomian dan BI bertanggal 1 Desember tentang lima langkah 4P+1D, 12 rencana aksi, dan 11 provinsi percontohan. Dipilih sebagai analisis praktis, bukan duplikasi berita kanal MediaWeb.",
       "source_urls": [
-        "https://www.kemendag.go.id/berita/pojok-media/transaksi-ekspor-umkm-januari-oktober-2026-capai-rp660-triliun",
-        "https://www.bkpm.go.id/index.php/id/info/siaran-pers/keminveshil-bkpm-buka-jalan-umkm-disabilitas-masuk-rantai-pasok-industri-nasional-2"
+        "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
+        "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
       ]
     },
     {
@@ -464,15 +559,15 @@
     "public_http_error": "Direct web open of the article URL, cover URL, and sitemap returned URL not accessible via this tool."
   },
   "daily_published_count": 2,
-  "daily_draft_count": 0,
+  "daily_draft_count": 1,
   "last_editorial_action": {
-    "action": "deploy_success_artifact_verified",
-    "at": "2026-12-02T02:36:00+07:00",
-    "article_id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
-    "deploy_workflow_run_id": 46728044331,
-    "artifact_id": 15532965969,
-    "artifact_route_verified": true,
-    "public_http_verified": false,
-    "note": "GitHub Pages artifact contains article HTML and cover; canonical, title, meta description, robots, BlogPosting JSON-LD, heading counts, main sitemap membership, news-sitemap exclusion, and three internal links verified."
+    "action": "draft_saved_cover_asset_committed_deployment_pending",
+    "at": "2026-12-02T03:42:00+07:00",
+    "article_id": "strategi-bi-pemerintah-industri-padat-karya-umkm-2026",
+    "cover_asset_commit": "209c119d3feac35e4917fe1f45ea593022b888cd",
+    "cover_workflow_run_id": 46740301341,
+    "cover_workflow_status": "success",
+    "cover_deploy_status": "pending",
+    "note": "Naskah analisis 1.821 kata disimpan sebagai draft CMS. Cover 480x270 WebP telah ter-commit dan lolos normalisasi serta metadata tests; cover_image_url sengaja kosong sampai deployment asset diverifikasi."
   }
 }
