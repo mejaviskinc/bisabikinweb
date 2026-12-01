@@ -1,14 +1,34 @@
 {
   "date": "2026-12-01",
   "timezone": "Asia/Jakarta",
-  "idempotency_key": "2026-12-01-bisabikinweb-cover-nilam-aceh",
-  "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
-  "article_type": "non-news analysis",
-  "asset": "banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
-  "format": "WebP",
-  "dimensions": "800x450",
-  "aspect_ratio": "16:9",
-  "origin": "OpenAI Image Generation",
-  "caption": "Ilustrasi AI - visualisasi rantai nilai minyak nilam dan pengembangan parfum; bukan dokumentasi peristiwa.",
-  "note": "Original generated illustration. The workflow should decode the adjacent .webp.part files, verify WebP and metadata, run tests/build, and commit the public cover. This is not a news-event photograph."
+  "idempotency_key": "2026-12-01-bisabikinweb-cover-assets",
+  "assets": [
+    {
+      "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+      "article_type": "non-news analysis",
+      "asset": "banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "format": "WebP",
+      "dimensions": "800x450",
+      "aspect_ratio": "16:9",
+      "origin": "OpenAI Image Generation",
+      "caption": "Ilustrasi AI - visualisasi rantai nilai minyak nilam dan pengembangan parfum; bukan dokumentasi peristiwa.",
+      "status": "existing"
+    },
+    {
+      "article_id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+      "article_type": "non-news regulatory analysis",
+      "asset": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+      "format": "WebP",
+      "dimensions": "640x360",
+      "aspect_ratio": "16:9",
+      "origin": "OpenAI Image Generation",
+      "sha256": "cd6e2a60653a9e215343be1f69ae88763fc6b9646b47043791d0b5d85bac12de",
+      "caption": "Ilustrasi AI - eksportir Indonesia dan buyer internasional meninjau sampel produk serta persiapan dokumen ekspor; bukan dokumentasi pengiriman atau perjanjian tertentu.",
+      "alt": "Ilustrasi AI eksportir Indonesia dan buyer internasional memeriksa sampel produk serta dokumen ekspor di gudang.",
+      "credit": "Ilustrasi AI orisinal: OpenAI Image Generation.",
+      "license": "Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; izin penggunaan editorial dan komersial; bukan foto pihak ketiga.",
+      "status": "awaiting_decode_and_build"
+    }
+  ],
+  "note": "File .webp.part1-.part5 berisi payload base64 WebP. Workflow harus decode, verifikasi format, pertahankan metadata EXIF, jalankan tes/build, lalu commit asset dan cover map. Artikel tetap draft sampai QA editorial final."
 }
