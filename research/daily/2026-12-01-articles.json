@@ -2646,22 +2646,241 @@
           "article_lead_5w1h": "lead identifies organizer, event, date, place, participants and practical purpose"
         }
       }
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-1939-publication-and-build",
+      "executed_at": "2026-12-01T19:43:30+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial",
+      "new_articles_created": 0,
+      "daily_main_site_new_content_total": 5,
+      "daily_main_site_quota": "5/5",
+      "published_from_existing_drafts": 3,
+      "published_articles": [
+        {
+          "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+          "title": "HPE Desember 2026: CPO dan Kakao Turun, Getah Pinus Naik",
+          "category": "Tren & Analisis Pasar",
+          "published_at": "2026-12-01T19:39:02+07:00",
+          "schema": "BlogPosting",
+          "canonical": "https://bisabikinweb.site/artikel/hpe-desember-2026-cpo-kakao-getah-pinus-kayu/"
+        },
+        {
+          "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+          "title": "I-CA CEPA Mulai Berlaku 1 Desember 2026: Checklist Eksportir Indonesia ke Kanada",
+          "category": "Regulasi & Sertifikasi",
+          "published_at": "2026-12-01T19:39:02+07:00",
+          "schema": "BlogPosting",
+          "canonical": "https://bisabikinweb.site/artikel/ica-cepa-berlaku-eksportir-indonesia-kanada-2026/"
+        },
+        {
+          "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+          "title": "Analisis Nilam Aceh: Dari Minyak Atsiri ke Industri Parfum Bernilai Tambah",
+          "category": "Tren & Analisis Pasar",
+          "published_at": "2026-12-01T19:39:02+07:00",
+          "schema": "BlogPosting",
+          "canonical": "https://bisabikinweb.site/artikel/banda-aceh-kota-parfum-nilam-ekspor-2026/"
+        }
+      ],
+      "still_draft": [
+        {
+          "id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+          "reason": "NewsArticle; cover foto jurnalistik legal belum tersedia dan hak penggunaan foto resmi belum terverifikasi."
+        },
+        {
+          "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+          "reason": "NewsArticle; cover foto jurnalistik legal belum tersedia dan hak penggunaan foto resmi belum terverifikasi."
+        }
+      ],
+      "article_qa": {
+        "HPE": {
+          "words_approx": 1293,
+          "h2": 6,
+          "h3": 11,
+          "substantive_paragraphs": 23,
+          "sources": 3,
+          "internal_link_blocks": 2,
+          "cta_blocks": 3,
+          "cover": "512x288 WebP 16:9, EXIF, visually inspected"
+        },
+        "ICA_CEPA": {
+          "words_approx": 1560,
+          "h2": 7,
+          "h3": 7,
+          "substantive_paragraphs": 31,
+          "sources": 7,
+          "internal_link_blocks": 3,
+          "cta_blocks": 9,
+          "cover": "640x360 WebP 16:9, EXIF, visually inspected"
+        },
+        "Nilam_Aceh": {
+          "words_approx": 1523,
+          "h2": 9,
+          "h3": 11,
+          "substantive_paragraphs": 30,
+          "sources": 4,
+          "internal_link_blocks": 1,
+          "cta_blocks": 3,
+          "cover": "800x450 WebP 16:9, EXIF, visually inspected"
+        }
+      },
+      "image_license_metadata": "Updated all three non-news cover license fields to accurately describe OpenAI's assignment of its interest in Output to the user to the extent permitted by law, while noting non-uniqueness and third-party rights.",
+      "primary_fact_checks": {
+        "BI_Kemendag_MoU": {
+          "source": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
+          "verified": [
+            "MoU effective five years through November 2031",
+            "UMKM share of national exports 15.7% as of September 2026",
+            "Rp264 billion is prospective business-agreement value, not confirmed completed sales",
+            "KLM financing channel up to 3% of DPK effective 1 December 2026"
+          ],
+          "decision": "Retained as draft because the legal news cover is not cleared."
+        },
+        "K3L_Bimtek": {
+          "source": "https://www.kemendag.go.id/berita/perdagangan/kemendag-perkuat-daya-saing-umkm-melalui-pemenuhan-ketentuan-k3l",
+          "verified": [
+            "event in Surabaya on 25 November 2026",
+            "Kemendag announcement dated 30 November 2026",
+            "206 participants",
+            "collaboration with East Java provincial government and Shopee"
+          ],
+          "decision": "Retained as draft because the legal news cover is not cleared."
+        }
+      },
+      "build_pages_change": {
+        "commit": "f1c126def8b44e0c4c73af5f515caeb0265b2b45",
+        "test_commit": "f0ebc873d6fa2a0c1d0301c910fd0521cde21072",
+        "behavior": "Production build validates all three committed editorial WebP assets, exact expected dimensions, 16:9 ratio, EXIF chunk, copies them to site-dist/editorial-covers, and logs SHA-256."
+      },
+      "main_site_validation": {
+        "workflow_run_id": 46648499547,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46648499547",
+        "status": "success",
+        "tests": "128/128 main tests; output/security and GEO checks passed",
+        "first_failed_run": {
+          "id": 46648361335,
+          "reason": "Test 70 expected a direct readFile() call for only the I-CA image after the build was generalized to a three-cover loop; the code build was not reached."
+        },
+        "fix": "Updated tests/news.test.mjs to validate all three actual WebP files, dimensions, EXIF, and generic build copy behavior.",
+        "build": "success",
+        "deploy": "success",
+        "generated_pages": 1321,
+        "published_articles_in_build": 302,
+        "editorial_review_needed": 195,
+        "sitemap_url_count": 291,
+        "news_sitemap": "omitted because no qualifying published news existed in the preceding 48 hours; two news drafts remain unpublished.",
+        "artifact_id": 15488517354,
+        "artifact_sha256": "822f1ae3557faf88bfb4a09109866f2e052a4552acf081e76c755ec6026af8a3",
+        "artifact_verification": {
+          "articles": [
+            {
+              "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
+              "page_bytes": 51200,
+              "canonical_verified": true,
+              "blogposting": true,
+              "robots": "index,follow",
+              "h1_count": 1,
+              "og_image_verified": true,
+              "sitemap_included": true
+            },
+            {
+              "id": "ica-cepa-berlaku-eksportir-indonesia-kanada-2026",
+              "page_bytes": 55926,
+              "canonical_verified": true,
+              "blogposting": true,
+              "robots": "index,follow",
+              "h1_count": 1,
+              "og_image_verified": true,
+              "sitemap_included": true
+            },
+            {
+              "id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
+              "page_bytes": 53909,
+              "canonical_verified": true,
+              "blogposting": true,
+              "robots": "index,follow",
+              "h1_count": 1,
+              "og_image_verified": true,
+              "sitemap_included": true
+            }
+          ],
+          "cover_assets_verified": 3,
+          "sitemap_urls": 291
+        }
+      },
+      "subdomain_ci_validation": {
+        "app_run_id": 46648902288,
+        "app_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46648902288",
+        "app_conclusion": "success",
+        "pages_run_id": 46648909583,
+        "pages_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46648909583",
+        "pages_conclusion": "success",
+        "artifacts": [
+          "pages-app",
+          "pages-media",
+          "pages-shop",
+          "bisabikinweb-app-deploy"
+        ],
+        "workflow_path_filter_commits": [
+          "3678dfbcf88086ab9391a59f9226fd335da986a6",
+          "18627f7ea03400174600f5b88f498ad63eee23bf"
+        ],
+        "improvement": "Added tests/** to both subdomain workflow path filters so future test changes rerun the isolated build checks."
+      },
+      "media_site_validation": {
+        "workflow_run_id": 46647326931,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb-media/actions/runs/46647326931",
+        "tests": "24/24 passed",
+        "build": "success",
+        "mirror_filter_applied": true,
+        "mirror_articles_included": 0,
+        "published_articles": 0,
+        "deploy": "success"
+      },
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 90,
+          "draft_or_inactive": 16,
+          "created_today_wib": 5,
+          "published_today_wib": 3
+        },
+        "media": {
+          "total": 99,
+          "published_active": 93,
+          "draft_or_inactive": 6,
+          "created_today_wib": 1,
+          "published_today_wib": 0,
+          "mirror_published_active": 93,
+          "original_draft_inactive": 6,
+          "original_published_active": 0
+        }
+      },
+      "live_domain_verification": {
+        "main": "not verified: bisabikinweb.site and three article URLs remained inaccessible to the runtime after deployment",
+        "media": "not verified: media.bisabikinweb.site remained inaccessible to the runtime",
+        "dns_changes_made": false,
+        "note": "GitHub Pages deployment and artifact verification succeeded; this does not prove custom-domain DNS or public HTTP availability."
+      },
+      "per_post_scheduling": "Not enabled. Existing 15-minute workflow is a build cadence, not a per-post publication scheduler.",
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-11-1925-original-only-manifest-qa",
-  "latest_run_at": "2026-12-01T19:25:16+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-11-1939-publication-and-build",
+  "latest_run_at": "2026-12-01T19:43:30+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
-      "published_active": 87,
-      "draft_or_inactive": 19,
-      "created_today_wib": 5
+      "published_active": 90,
+      "draft_or_inactive": 16,
+      "created_today_wib": 5,
+      "published_today_wib": 3
     },
     "media": {
       "total": 99,
       "published_active": 93,
       "draft_or_inactive": 6,
-      "created_today_wib": 1
+      "created_today_wib": 1,
+      "published_today_wib": 0
     },
     "media_breakdown": {
       "mirror_published_active": 93,
@@ -2738,12 +2957,12 @@
     "github_commit_status": "no status checks returned for the latest commit"
   },
   "deployment_verification": {
-    "checked_at": "2026-12-01T19:25:16+07:00",
-    "main_site": "GitHub Pages workflow 46639310939 build and deploy succeeded; custom-domain HTTP/DNS remains unverified because the runtime could not resolve bisabikinweb.site.",
-    "main_sitemap": "Main build artifact completed with sitemap output; direct custom-domain fetch remains unverified.",
-    "media_site": "MediaWeb latest workflow 46647326931 build, 24/24 tests, original-only manifest assertions, artifact upload, and GitHub Pages deployment succeeded.",
-    "media_sitemap": "Latest Media artifact contains 0 published articles and 0 mirror rows; unique homepage/redaksi/policy pages remain in the artifact.",
-    "reason": "DNS resolver failure in this runtime is not evidence of an origin outage; no DNS configuration was changed."
+    "checked_at": "2026-12-01T19:43:30+07:00",
+    "main_site": "GitHub Pages workflow 46648499547 build and deploy succeeded; artifact inspected and three new BlogPosting pages are index,follow and present in sitemap. Direct custom-domain HTTP/DNS remains unverified.",
+    "main_sitemap": "Artifact sitemap contains 291 URLs and includes all three newly published article URLs.",
+    "media_site": "MediaWeb workflow 46647326931 passed 24/24 tests, original-only validation, artifact upload, and Pages deployment; 0 mirror rows and 0 published original articles.",
+    "media_sitemap": "Media artifact contains no article routes or mirror rows; unique portal pages remain.",
+    "reason": "Runtime DNS resolution failure is not evidence of a site outage; no DNS records were changed."
   },
   "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d",
   "media_publication_qa": {
