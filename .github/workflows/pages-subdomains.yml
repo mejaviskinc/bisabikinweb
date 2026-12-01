@@ -13,6 +13,7 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - 'tests/subdomain-build.test.mjs'
+      - 'tests/**'
       - '.github/workflows/pages-subdomains.yml'
   pull_request:
     branches: [main]
