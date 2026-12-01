@@ -14,7 +14,8 @@ Berlaku untuk konten di `media.bisabikinweb.site` yang berasal dari repository u
 
 ## Ilustrasi AI untuk berita (pengecualian berlabel)
 
-Atas arahan editorial eksplisit, berita dapat memakai ilustrasi AI orisinal hanya ketika foto dokumentasi berizin tidak tersedia. Ilustrasi harus fotorealistis namun generik, tidak menyerupai dokumentasi peristiwa, tokoh nyata, merek, atau logo. Caption, alt text, dan metadata wajib menyatakan **"Ilustrasi AI — bukan dokumentasi peristiwa"**. Ketentuan ini tidak mengubah kewajiban memverifikasi fakta dan sumber berita.
+Atas arahan editorial eksplisit, berita dapat memakai ilustrasi AI orisinal hanya ketika foto dokumentasi berizin tidak tersedia. Ilustrasi harus fotorealistis namun generik, tidak menyerupai dokumentasi peristiwa, tokoh nyata, merek, atau logo. Caption, alt text, dan metadata wajib menyatakan **"Ilustrasi AI — bukan dokumentasi peristiwa"**.
+Untuk dua ID berita yang secara eksplisit disetujui pada situs utama, hasil build juga wajib menyimpan frasa Unicode yang sama persis di EXIF `UserComment`. `ImageDescription` EXIF menggunakan fallback ASCII; helper build hanya menormalkan dua file allowlist tersebut dan tidak mengubah payload piksel. Ketentuan ini tidak mengubah kewajiban memverifikasi fakta dan sumber berita.
 
 
 

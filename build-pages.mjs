@@ -3,6 +3,7 @@ import {build} from 'vite';
 import {isNewsArticle,makeNewsSitemap,getFreshNewsArticles} from './static-source/lib/news.mjs';
 import {mergeEditorialPosts} from './static-source/lib/editorial-posts.mjs';
 import {assessEditorialIndexReadiness} from './static-source/lib/editorial-quality.mjs';
+import {approvedAiNewsExifDescriptions,patchWebpExifDisclosure,readWebpExifMetadata} from './static-source/lib/editorial-webp-metadata.mjs';
 import {geoGuideArticles} from './static-source/lib/geo-guides.mjs';
 import {cityLandingPages} from './static-source/lib/city-pages.mjs';
 import {provincePages,localityPages,provinceBySlug,localityByPath} from './static-source/lib/geo-pages.mjs';
@@ -258,7 +259,9 @@ const editorialCoverSpecs=[
 ];
 await mkdir('site-dist/editorial-covers',{recursive:true});
 for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){
-  const coverBytes=await readFile('public-assets/editorial-covers/'+file);
+  let coverBytes=await readFile('public-assets/editorial-covers/'+file);
+  const approvedAiDisclosure=approvedAiNewsExifDescriptions[file];
+  if(approvedAiDisclosure)coverBytes=patchWebpExifDisclosure(coverBytes,approvedAiDisclosure);
   if(coverBytes.subarray(0,4).toString()!=='RIFF'||coverBytes.subarray(8,12).toString()!=='WEBP')throw new Error(file+' is not a repository-backed WebP');
   if(coverBytes.subarray(12,16).toString()!=='VP8X')throw new Error(file+' must retain its WebP metadata container');
   const width=1+coverBytes[24]+(coverBytes[25]<<8)+(coverBytes[26]<<16);
@@ -272,9 +275,13 @@ for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){
     offset+=8+size+(size%2);
   }
   if(!chunkTypes.includes('EXIF'))throw new Error(file+' is missing its EXIF metadata chunk');
+  if(approvedAiDisclosure){
+    const metadata=readWebpExifMetadata(coverBytes);
+    if(metadata.userComment!==approvedAiDisclosure)throw new Error(file+' is missing the exact Unicode AI-news disclosure in EXIF UserComment');
+  }
   const hash=createHash('sha256').update(coverBytes).digest('hex');
   await writeFile('site-dist/editorial-covers/'+file,coverBytes);
-  console.log('Verified editorial cover '+file+': '+width+'x'+height+' WebP, EXIF present, SHA-256 '+hash);
+  console.log('Verified editorial cover '+file+': '+width+'x'+height+' WebP, EXIF '+(approvedAiDisclosure?'exact AI disclosure':'present')+', SHA-256 '+hash);
 }
 await writeFile('site-dist/robots.txt',`User-agent: OpenSEO-Audit\nDisallow: /desain/\nDisallow: /wilayah/\nDisallow: /beli-website/\nDisallow: /harga/\nDisallow: /harga-website/\nDisallow: /jasa/\nDisallow: /kontak/\nDisallow: /merch/\nDisallow: /portfolio/\nDisallow: /privacy/\nDisallow: /redaksi/\nDisallow: /refund/\nDisallow: /shipping/\nDisallow: /tentang/\nDisallow: /terms/\n\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n${freshNewsArticles.length?`Sitemap: ${origin}/news-sitemap.xml\n`:''}`);
 const excludedRoutes=new Set(['/cart','/checkout','/payment','/track-order','/seller','/account','/layanan-digital','/pesan-website','/client/dashboard']);

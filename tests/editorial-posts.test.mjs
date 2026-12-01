@@ -256,3 +256,29 @@ test('same-origin HTTPS article links are rendered as internal anchors',()=>{
   assert.equal(link.external,false);
  }
 });
+
+test('owner-approved AI news WebP covers carry the exact Unicode disclosure in EXIF UserComment',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {approvedAiNewsExifDescriptions,patchWebpExifDisclosure,readWebpExifMetadata}=await import('../static-source/lib/editorial-webp-metadata.mjs');
+ const readChunk=(buffer,name)=>{
+  for(let offset=12;offset+8<=buffer.length;){
+   const type=buffer.subarray(offset,offset+4).toString();
+   const size=buffer.readUInt32LE(offset+4);
+   if(type===name)return buffer.subarray(offset+8,offset+8+size);
+   offset+=8+size+(size%2);
+  }
+  return null;
+ };
+ for(const [file,disclosure] of Object.entries(approvedAiNewsExifDescriptions)){
+  const source=await readFile('public-assets/editorial-covers/'+file);
+  const output=patchWebpExifDisclosure(source,disclosure);
+  const metadata=readWebpExifMetadata(output);
+  assert.equal(metadata.userComment,disclosure);
+  assert.ok(metadata.imageDescription.includes('Ilustrasi AI - bukan dokumentasi peristiwa'));
+  assert.equal(metadata.artist,'OpenAI Image Generation');
+  assert.deepEqual(readChunk(output,'VP8 '),readChunk(source,'VP8 '),'pixel payload must remain unchanged');
+  assert.equal(output.subarray(0,4).toString(),'RIFF');
+  assert.equal(output.subarray(8,12).toString(),'WEBP');
+ }
+});
+
