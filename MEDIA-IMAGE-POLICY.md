@@ -16,6 +16,15 @@ Berlaku untuk konten di `media.bisabikinweb.site` yang berasal dari repository u
 
 Atas arahan editorial eksplisit, berita dapat memakai ilustrasi AI orisinal hanya ketika foto dokumentasi berizin tidak tersedia. Ilustrasi harus fotorealistis namun generik, tidak menyerupai dokumentasi peristiwa, tokoh nyata, merek, atau logo. Caption, alt text, dan metadata wajib menyatakan **"Ilustrasi AI — bukan dokumentasi peristiwa"**. Ketentuan ini tidak mengubah kewajiban memverifikasi fakta dan sumber berita.
 
+
+
+### Pengendalian pengecualian AI untuk berita
+
+- Persetujuan AI untuk gambar berita tidak boleh disimpulkan hanya dari alt text, caption, kredit, atau metadata CMS.
+- Pipeline MediaWeb saat ini memakai allowlist ID artikel yang harus diubah melalui commit kode terpisah setelah persetujuan pemilik/editor. Allowlist produksi saat ini kosong.
+- Tanpa ID yang tercantum pada allowlist tersebut, ilustrasi AI untuk berita tetap ditolak oleh gerbang indeksasi meskipun labelnya lengkap.
+- Perubahan allowlist harus disertai alasan editorial, bukti bahwa foto dokumentasi berizin tidak tersedia, serta tes regresi.
+
 ## Artikel edukasi dan SEO
 
 - Buat gambar orisinal untuk masing-masing judul menggunakan generator gambar yang benar-benar tersedia, bukan menggunakan foto berita tanpa lisensi.
