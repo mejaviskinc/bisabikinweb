@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/build-app.mjs'
       - 'tests/app-subdomain.test.mjs'
+      - 'tests/**'
       - 'subdomains/app/**'
       - 'netlify.app.toml'
       - 'static-source/**'
