@@ -249,16 +249,31 @@ const coverBytes=Buffer.from(coverPart1+coverPart2,'base64');
 const coverHash=createHash('sha256').update(coverBytes).digest('hex');
 if(coverHash!=='1fbaee73e936ba6064cc24c86137184f7ae165be32d7845f5e1c5d06b64ca662')throw new Error('GoJogja collaboration cover integrity check failed');
 await writeFile('site-dist/bisabikinweb-gojogja-travel-collaboration.webp',coverBytes);
-const icaCoverBytes=await readFile('public-assets/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp');
-if(icaCoverBytes.subarray(0,4).toString()!=='RIFF'||icaCoverBytes.subarray(8,12).toString()!=='WEBP')throw new Error('I-CA CEPA cover is not a repository-backed WebP');
-if(icaCoverBytes.subarray(12,16).toString()!=='VP8X')throw new Error('I-CA CEPA cover must retain its WebP metadata container');
-const icaCoverWidth=1+icaCoverBytes[24]+(icaCoverBytes[25]<<8)+(icaCoverBytes[26]<<16);
-const icaCoverHeight=1+icaCoverBytes[27]+(icaCoverBytes[28]<<8)+(icaCoverBytes[29]<<16);
-if(icaCoverWidth*9!==icaCoverHeight*16)throw new Error('I-CA CEPA cover must be exactly 16:9');
-const icaCoverHash=createHash('sha256').update(icaCoverBytes).digest('hex');
+const editorialCoverSpecs=[
+  ['hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp',512,288],
+  ['ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',640,360],
+  ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450]
+];
 await mkdir('site-dist/editorial-covers',{recursive:true});
-await writeFile('site-dist/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',icaCoverBytes);
-console.log('Verified repository I-CA CEPA editorial cover: '+icaCoverWidth+'x'+icaCoverHeight+' WebP, SHA-256 '+icaCoverHash);
+for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){
+  const coverBytes=await readFile('public-assets/editorial-covers/'+file);
+  if(coverBytes.subarray(0,4).toString()!=='RIFF'||coverBytes.subarray(8,12).toString()!=='WEBP')throw new Error(file+' is not a repository-backed WebP');
+  if(coverBytes.subarray(12,16).toString()!=='VP8X')throw new Error(file+' must retain its WebP metadata container');
+  const width=1+coverBytes[24]+(coverBytes[25]<<8)+(coverBytes[26]<<16);
+  const height=1+coverBytes[27]+(coverBytes[28]<<8)+(coverBytes[29]<<16);
+  if(width!==expectedWidth||height!==expectedHeight||width*9!==height*16)throw new Error(file+' has unexpected dimensions or is not 16:9');
+  const chunkTypes=[];
+  for(let offset=12;offset+8<=coverBytes.length;){
+    const type=coverBytes.subarray(offset,offset+4).toString();
+    const size=coverBytes.readUInt32LE(offset+4);
+    chunkTypes.push(type);
+    offset+=8+size+(size%2);
+  }
+  if(!chunkTypes.includes('EXIF'))throw new Error(file+' is missing its EXIF metadata chunk');
+  const hash=createHash('sha256').update(coverBytes).digest('hex');
+  await writeFile('site-dist/editorial-covers/'+file,coverBytes);
+  console.log('Verified editorial cover '+file+': '+width+'x'+height+' WebP, EXIF present, SHA-256 '+hash);
+}
 await writeFile('site-dist/robots.txt',`User-agent: OpenSEO-Audit\nDisallow: /desain/\nDisallow: /wilayah/\nDisallow: /beli-website/\nDisallow: /harga/\nDisallow: /harga-website/\nDisallow: /jasa/\nDisallow: /kontak/\nDisallow: /merch/\nDisallow: /portfolio/\nDisallow: /privacy/\nDisallow: /redaksi/\nDisallow: /refund/\nDisallow: /shipping/\nDisallow: /tentang/\nDisallow: /terms/\n\nUser-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n${freshNewsArticles.length?`Sitemap: ${origin}/news-sitemap.xml\n`:''}`);
 const excludedRoutes=new Set(['/cart','/checkout','/payment','/track-order','/seller','/account','/layanan-digital','/pesan-website','/client/dashboard']);
 const sitemapEntries=Object.keys(pages).filter(path=>!excludedRoutes.has(path)&&!(localityByPath[path]&&!localityByPath[path].indexReady)&&!keywordPageByPath[path]&&!(articleByPath.has(path)&&!editorialIndexReady(articleByPath.get(path)))&&!path.startsWith('/admin')&&!path.startsWith('/demo/')&&!path.startsWith('/seller/')).map(path=>{
