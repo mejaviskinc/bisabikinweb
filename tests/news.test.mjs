@@ -136,7 +136,7 @@ test("I-CA CEPA analysis cover is copied from the committed 16:9 WebP asset, not
  const {readFile}=await import('node:fs/promises');
  const build=await readFile('build-pages.mjs','utf8');
  const cover=await readFile('public-assets/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp');
- assert.match(build,/readFile\\('public-assets\\/editorial-covers\\/ica-cepa-berlaku-eksportir-indonesia-kanada-2026\\.webp'\\)/);
+ assert.match(build,/readFile\('public-assets\/editorial-covers\/ica-cepa-berlaku-eksportir-indonesia-kanada-2026\.webp'\)/);
  assert.doesNotMatch(build,/ica-cepa-cover-\\d+\\.b64/);
  assert.equal(cover.subarray(0,4).toString(),'RIFF');
  assert.equal(cover.subarray(8,12).toString(),'WEBP');
