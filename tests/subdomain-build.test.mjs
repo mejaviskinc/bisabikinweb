@@ -12,7 +12,7 @@ for (const kind of ['media','shop']) {
     try{
       for(const path of ['assets','brand','artikel','berita','redaksi','merch','cart','checkout','track-order','account','admin','seller','auto-artikel','portfolio']){
         await mkdir(join(source,path),{recursive:true});
-        await writeFile(join(source,path,'index.html'),'<html><head><meta name="robots" content="index,follow"><meta name="google-adsense-account" content="ca-pub-123"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-123" crossorigin="anonymous"></script></head><body>'+path+'</body></html>');
+        await writeFile(join(source,path,'index.html'),'<html><head><link rel="canonical" href="https://bisabikinweb.site/'+path+'/"><meta name="robots" content="index,follow"><meta name="google-adsense-account" content="ca-pub-123"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-123" crossorigin="anonymous"></script></head><body>'+path+'</body></html>');
       }
       await writeFile(join(source,'index.html'),'<html><head></head><body>home</body></html>');
       await writeFile(join(source,'assets/client.js'),'test');
