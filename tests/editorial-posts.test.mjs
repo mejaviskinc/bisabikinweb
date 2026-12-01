@@ -205,7 +205,9 @@ test('only the two owner-approved news IDs may index with fully disclosed AI ill
   'Kegiatan tersebut melibatkan pelaku usaha, instansi pemerintah, serta mitra yang relevan dengan isu perdagangan. Rangkaian acara membahas ketentuan, akses pasar, pembiayaan, digitalisasi, dan langkah praktis yang dapat dipersiapkan oleh perusahaan sesuai bidang usahanya.',
   'Bagi pembaca, informasi yang paling penting adalah membedakan keputusan yang sudah berlaku, program yang sedang berjalan, dan rencana kebijakan yang masih memerlukan proses lanjutan. Setiap angka harus dibaca sesuai periode dan definisi yang diterangkan sumber primer.',
   'Pelaku usaha dapat memakai informasi tersebut untuk memeriksa dokumen, kesiapan produk, kapasitas pasokan, arus kas, dan kebutuhan mitra sebelum mengambil keputusan. Artikel tidak menjanjikan izin, kredit, pesanan, ataupun hasil ekspor secara otomatis.',
-  'Sumber primer digunakan untuk memeriksa tanggal, pihak, isi kegiatan, dan konteks kebijakan. Ilustrasi AI hanya menggambarkan suasana generik dan tidak membuktikan lokasi, peserta, penandatangan, atau kejadian tertentu.'
+  'Sumber primer digunakan untuk memeriksa tanggal, pihak, isi kegiatan, dan konteks kebijakan. Ilustrasi AI hanya menggambarkan suasana generik dan tidak membuktikan lokasi, peserta, penandatangan, atau kejadian tertentu.',
+  'Informasi yang disampaikan lembaga harus dipisahkan dari penilaian redaksi. Angka agregat tidak boleh dianggap sebagai hasil setiap perusahaan, dan rencana program tidak boleh ditulis sebagai kewajiban yang telah berlaku. Pembaca perlu memeriksa tanggal efektif serta ruang lingkup ketentuan sebelum menerapkannya.',
+  'Pelaku usaha sebaiknya menyimpan dokumen yang relevan, mencatat pihak yang bertanggung jawab, dan meminta klarifikasi melalui kanal resmi bila terdapat perbedaan informasi. Langkah tersebut membantu mengurangi risiko kesalahan administrasi dan keputusan komersial yang dibuat berdasarkan asumsi.'
  ];
  const makeArticle=id=>{
   const image='https://bisabikinweb.site/editorial-covers/'+id+'.webp';
