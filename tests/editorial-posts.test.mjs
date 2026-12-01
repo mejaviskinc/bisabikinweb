@@ -282,3 +282,24 @@ test('owner-approved AI news WebP covers carry the exact Unicode disclosure in E
  }
 });
 
+
+test('SVLK traceability guide has an index-ready static fallback and verified AI cover metadata',async()=>{
+ const {editorialSvlkTraceability}=await import('../static-source/lib/editorial-svlk-traceability.mjs');
+ assert.equal(editorialSvlkTraceability.id,'traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor');
+ assert.equal(isNewsArticle(editorialSvlkTraceability),false);
+ assert.ok(editorialSvlkTraceability.body.join(' ').split(/\\s+/).length>=180);
+ assert.ok(editorialSvlkTraceability.image_caption.includes('Ilustrasi AI'));
+ assert.ok(editorialSvlkTraceability.image_license.includes('penggunaan editorial dan komersial'));
+ const seo=editorialSeoMap['traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor'];
+ assert.ok(seo);
+ assert.ok(seo.title.length>=25&&seo.title.length<=60);
+ assert.ok(seo.description.length>=120&&seo.description.length<=160);
+ const merged=mergeEditorialPosts([editorialSvlkTraceability]).find(item=>item.id==='traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor');
+ assert.ok(merged.image.endsWith('/traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor.webp'));
+ assert.equal(merged.image_caption,editorialSvlkTraceability.image_caption);
+ const {assessEditorialQuality}=await import('../static-source/lib/editorial-quality.mjs');
+ assert.equal(assessEditorialQuality(editorialSvlkTraceability).indexReady,true);
+ const build=await (await import('node:fs/promises')).readFile('build-pages.mjs','utf8');
+ assert.ok(build.includes("editorialSvlkTraceability"));
+ assert.ok(build.includes("file+'.b64'"));
+});
