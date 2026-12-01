@@ -5,6 +5,13 @@ import {isNewsArticle} from './news.mjs';
 
 const plain=value=>String(value??'').replace(/<[^>]*>/g,' ').replace(/^\s{0,3}#{1,6}\s+/gm,' ').replace(/\s+/g,' ').trim();
 const wordCount=value=>(plain(value).match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)||[]).length;
+const https=value=>/^https:\/\//i.test(String(value??'').trim());
+const commercialReuseLicense=value=>{
+  const license=String(value??'').trim();
+  if(!license||/\bnon[- ]?commercial\b|\bcc\s*by(?:-sa)?-nc\b|\bno commercial use\b/i.test(license))return false;
+  return /\bcc0(?:\s*1\.0)?\b|\bpublic domain\b|\bcc\s*by(?:-sa)?\s*[1-4](?:\.0)?\b/i.test(license)
+    ||/written permission|izin tertulis|commercial use permitted|licensed for commercial use|commercial reuse permitted|izin penggunaan komersial/i.test(license);
+};
 
 export function assessEditorialQuality(article,now=Date.now()){
   const issues=[];
@@ -22,7 +29,7 @@ export function assessEditorialQuality(article,now=Date.now()){
   if(paragraphs.length<3)issues.push('penjelasan utama belum memiliki tiga paragraf substantif');
   if(isNewsArticle(article)){
     const sources=Array.isArray(article?.source_urls)?article.source_urls:[];
-    if(!sources.some(url=>/^https:\/\//i.test(String(url)))&&!body.some(line=>/https?:\/\//i.test(String(line)))){
+    if(!sources.some(url=>https(String(url)))&&!body.some(line=>/https?:\/\//i.test(String(line)))){
       issues.push('sumber berita belum dicantumkan');
     }
   }
@@ -31,4 +38,31 @@ export function assessEditorialQuality(article,now=Date.now()){
     if(Number.isFinite(published)&&published>now)issues.push('tanggal publikasi masih di masa depan');
   }
   return {indexReady:issues.length===0,issues,bodyWords,paragraphs:paragraphs.length};
+}
+
+// News may remain readable while excluded from search until its actual visual and reuse rights
+// have been reviewed. A stock/context image or an AI illustration is not photojournalism.
+export function assessEditorialIndexReadiness(article,now=Date.now()){
+  const quality=assessEditorialQuality(article,now);
+  const issues=[...quality.issues];
+  let visualReady=true;
+  if(isNewsArticle(article)){
+    const image=article?.image||article?.cover_image_url;
+    const caption=String(article?.image_caption??'').trim();
+    const alt=String(article?.image_alt??'').trim();
+    const credit=String(article?.image_credit??'').trim();
+    const license=String(article?.image_license??'').trim();
+    const source=article?.image_source_url;
+    const checked=Date.parse(article?.editorial_checked_at||'');
+    if(!https(image))issues.push('foto berita belum memiliki URL HTTPS');
+    if(!https(source))issues.push('URL sumber visual berita belum dicatat');
+    if(!alt)issues.push('alt foto berita belum diisi');
+    if(!caption)issues.push('caption foto berita belum diisi');
+    if(!credit)issues.push('kredit foto berita belum diisi');
+    if(!commercialReuseLicense(license))issues.push('lisensi/izin penggunaan komersial foto berita belum terverifikasi');
+    if(!Number.isFinite(checked))issues.push('pemeriksaan visual editor belum dicatat');
+    if(/ilustrasi\s+ai/i.test([caption,alt,credit].join(' ')))issues.push('ilustrasi AI tidak dapat menggantikan foto jurnalistik berita');
+    visualReady=issues.length===quality.issues.length;
+  }
+  return {...quality,visualReady,indexReady:issues.length===0,issues};
 }
