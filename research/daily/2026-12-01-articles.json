@@ -805,7 +805,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T11:34:25+07:00",
+  "last_updated_at": "2026-12-01T14:25:16+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1037,6 +1037,11 @@
       "run_id": "2026-12-01-automation-turn-11-news-visual-index-gate",
       "timestamp": "2026-12-01T11:34:25+07:00",
       "action": "Implemented a dedicated news visual-rights indexing gate in editorial-quality.mjs and build-pages.mjs. News now remains readable with noindex,follow and is excluded from canonical/schema/sitemaps until it has an HTTPS cover, HTTPS original-source URL, alt, caption, credit, a recognized commercial-use license, and an editor review timestamp; AI illustrations are rejected for news. Added regression tests and made pages.yml run when tests/news.test.mjs changes. GitHub Pages workflow 46577637222 completed successfully. Artifact 15453491712 was extracted and checked: homepage title/meta/canonical/robots are correct; Nilam WebP is 800x450 with matching SHA-256; all five drafts remain absent from article routes and sitemap. CMS audit: five drafts today, zero new publications; MediaWeb has 98 rows, 93 published, five original drafts and zero original published. Among 20 active main-site news rows, 10 have visual-rights metadata but all 20 fail the existing 180-distinct-word content gate, so no NewsArticle page is indexable. Public domain and cover URLs remain unverified because this execution environment cannot resolve the domain or public DNS resolvers and outbound direct-IP connections are blocked."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
+      "timestamp": "2026-12-01T14:25:16+07:00",
+      "action": "Expanded five high-value published news articles with verified primary-source context, practical business implications, additional source URLs and internal links. No new article or publication was created. All five now pass the automated substantive-content threshold but remain noindex until event-relevant licensed photojournalism replaces their archival/context images."
     }
   ],
   "content_qa": {
@@ -1497,6 +1502,96 @@
       "image_artifact_verified": true,
       "image_url_live_verified": false,
       "reason_pending": "The 800x450 original AI WebP is committed, registered in the editorial cover map, present in the successful Pages artifact, and synchronized to the draft CMS row. The article remains draft/inactive until the public custom-domain URL can be checked; DNS resolution is unavailable from this execution environment."
+    },
+    {
+      "article_id": "neraca-pembayaran-indonesia-triwulan-iii-2026-surplus",
+      "article_type": "news",
+      "word_count": 583,
+      "body_blocks": 16,
+      "h2": 2,
+      "h3": 2,
+      "substantive_paragraphs": 11,
+      "source_count": 2,
+      "primary_source": "Bank Indonesia 20 November 2026",
+      "internal_links_added": 2,
+      "automatic_quality_gate": "pass",
+      "visual_gate": "fail_archive_context_photo",
+      "index_ready": false,
+      "checked_at": "2026-12-01T14:25:16+07:00",
+      "final_qa_complete": false,
+      "reason_pending": "Existing archival/context cover does not satisfy the event-relevant photojournalism gate."
+    },
+    {
+      "article_id": "ieu-cepa-ditandatangani-21-november-2026",
+      "article_type": "news",
+      "word_count": 562,
+      "body_blocks": 15,
+      "h2": 3,
+      "h3": 0,
+      "substantive_paragraphs": 12,
+      "source_count": 3,
+      "primary_source": "Kementerian Perdagangan 21 November 2026",
+      "internal_links_added": 2,
+      "automatic_quality_gate": "pass",
+      "visual_gate": "fail_archive_context_photo",
+      "index_ready": false,
+      "checked_at": "2026-12-01T14:25:16+07:00",
+      "final_qa_complete": false,
+      "reason_pending": "Existing archival/context cover does not satisfy the event-relevant photojournalism gate."
+    },
+    {
+      "article_id": "wamenkomdigi-ai-lapangan-kerja-november-2026",
+      "article_type": "news",
+      "word_count": 597,
+      "body_blocks": 17,
+      "h2": 4,
+      "h3": 0,
+      "substantive_paragraphs": 13,
+      "source_count": 2,
+      "primary_source": "Komdigi Siaran Pers 275/HM-KKD/11/2026, 22 November 2026",
+      "internal_links_added": 2,
+      "automatic_quality_gate": "pass",
+      "visual_gate": "fail_archive_context_photo",
+      "index_ready": false,
+      "checked_at": "2026-12-01T14:25:16+07:00",
+      "final_qa_complete": false,
+      "reason_pending": "Existing archival/context cover does not satisfy the event-relevant photojournalism gate."
+    },
+    {
+      "article_id": "movefest-2026-modest-fashion-pasar-global",
+      "article_type": "news",
+      "word_count": 600,
+      "body_blocks": 16,
+      "h2": 3,
+      "h3": 0,
+      "substantive_paragraphs": 13,
+      "source_count": 2,
+      "primary_source": "Kemenekraf 22 November 2026",
+      "internal_links_added": 2,
+      "automatic_quality_gate": "pass",
+      "visual_gate": "fail_archive_context_photo",
+      "index_ready": false,
+      "checked_at": "2026-12-01T14:25:16+07:00",
+      "final_qa_complete": false,
+      "reason_pending": "Existing archival/context cover does not satisfy the event-relevant photojournalism gate."
+    },
+    {
+      "article_id": "indonesia-dewan-icao-2026-2028",
+      "article_type": "news",
+      "word_count": 543,
+      "body_blocks": 16,
+      "h2": 3,
+      "h3": 0,
+      "substantive_paragraphs": 13,
+      "source_count": 3,
+      "primary_source": "Ditjen Perhubungan Udara 21 November 2026",
+      "internal_links_added": 1,
+      "automatic_quality_gate": "pass",
+      "visual_gate": "fail_archive_context_photo",
+      "index_ready": false,
+      "checked_at": "2026-12-01T14:25:16+07:00",
+      "final_qa_complete": false,
+      "reason_pending": "Existing archival/context cover does not satisfy the event-relevant photojournalism gate."
     }
   ],
   "current_run": {
@@ -1564,7 +1659,11 @@
       "commercial-use license or written permission",
       "editorial_checked_at"
     ],
-    "ai_news_illustration_allowed": false
+    "ai_news_illustration_allowed": false,
+    "content_quality_ready": 5,
+    "index_ready": 0,
+    "last_checked_at": "2026-12-01T14:25:16+07:00",
+    "note": "Five existing articles were expanded and now pass automated substantive-content checks; archival/context images still block indexing."
   },
   "final_duplicate_audit": {
     "checked_at": "2026-12-01T11:34:25+07:00",
@@ -1687,6 +1786,126 @@
             "explicit 'not a stock photo' disclaimer accepted"
           ]
         }
+      },
+      "no_sensitive_changes": true
+    },
+    {
+      "id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
+      "run_id": "2026-12-01-automation-turn-11-1425-existing-news-quality",
+      "completed_at": "2026-12-01T14:25:16+07:00",
+      "scope": "Quality refresh of five existing published news articles; no new content creation.",
+      "changes": [
+        "Added substantive sections and internal links to NPI Q3 2026, I-EU CEPA signing, AI and employment, MOVEFEST 2026, and Indonesia's ICAO Council election.",
+        "Added one official primary source URL per article and preserved existing source URLs.",
+        "Preserved title, slug, category, published_at, status=published and is_active=true.",
+        "Did not modify any image metadata or imply archival/context images are event documentation."
+      ],
+      "qa": [
+        {
+          "article_id": "neraca-pembayaran-indonesia-triwulan-iii-2026-surplus",
+          "article_type": "news",
+          "word_count": 583,
+          "body_blocks": 16,
+          "h2": 2,
+          "h3": 2,
+          "substantive_paragraphs": 11,
+          "source_count": 2,
+          "primary_source": "Bank Indonesia 20 November 2026",
+          "internal_links_added": 2,
+          "automatic_quality_gate": "pass",
+          "visual_gate": "fail_archive_context_photo",
+          "index_ready": false
+        },
+        {
+          "article_id": "ieu-cepa-ditandatangani-21-november-2026",
+          "article_type": "news",
+          "word_count": 562,
+          "body_blocks": 15,
+          "h2": 3,
+          "h3": 0,
+          "substantive_paragraphs": 12,
+          "source_count": 3,
+          "primary_source": "Kementerian Perdagangan 21 November 2026",
+          "internal_links_added": 2,
+          "automatic_quality_gate": "pass",
+          "visual_gate": "fail_archive_context_photo",
+          "index_ready": false
+        },
+        {
+          "article_id": "wamenkomdigi-ai-lapangan-kerja-november-2026",
+          "article_type": "news",
+          "word_count": 597,
+          "body_blocks": 17,
+          "h2": 4,
+          "h3": 0,
+          "substantive_paragraphs": 13,
+          "source_count": 2,
+          "primary_source": "Komdigi Siaran Pers 275/HM-KKD/11/2026, 22 November 2026",
+          "internal_links_added": 2,
+          "automatic_quality_gate": "pass",
+          "visual_gate": "fail_archive_context_photo",
+          "index_ready": false
+        },
+        {
+          "article_id": "movefest-2026-modest-fashion-pasar-global",
+          "article_type": "news",
+          "word_count": 600,
+          "body_blocks": 16,
+          "h2": 3,
+          "h3": 0,
+          "substantive_paragraphs": 13,
+          "source_count": 2,
+          "primary_source": "Kemenekraf 22 November 2026",
+          "internal_links_added": 2,
+          "automatic_quality_gate": "pass",
+          "visual_gate": "fail_archive_context_photo",
+          "index_ready": false
+        },
+        {
+          "article_id": "indonesia-dewan-icao-2026-2028",
+          "article_type": "news",
+          "word_count": 543,
+          "body_blocks": 16,
+          "h2": 3,
+          "h3": 0,
+          "substantive_paragraphs": 13,
+          "source_count": 3,
+          "primary_source": "Ditjen Perhubungan Udara 21 November 2026",
+          "internal_links_added": 1,
+          "automatic_quality_gate": "pass",
+          "visual_gate": "fail_archive_context_photo",
+          "index_ready": false
+        }
+      ],
+      "media_channel_audit": {
+        "exact_id_and_title_matches": 5,
+        "media_original_false": 5,
+        "media_rows_status": "published",
+        "media_rows_is_active": true,
+        "media_rows_changed": 0,
+        "note": "Five pre-existing mirror rows were found in media_articles. All are explicitly media_original=false; they were not created or modified in this run. Their media-site indexing behavior was not independently verified."
+      },
+      "duplicate_audit": {
+        "static_editorial_posts_exact_id_matches": 0,
+        "media_articles_exact_id_or_title_matches": 5,
+        "new_duplicate_created": false,
+        "note": "The five matches are pre-existing CMS mirrors, not new content created by this run."
+      },
+      "validation": {
+        "cms_readback": true,
+        "automated_content_quality_passes": 5,
+        "visual_gate_passes": 0,
+        "index_ready": 0,
+        "reason": "All five still use archival/context images rather than licensed photographs of the reported events.",
+        "full_npm_test": false,
+        "production_build": false,
+        "deployment": false,
+        "live_urls": false
+      },
+      "publication": {
+        "new_articles_created": 0,
+        "new_articles_published": 0,
+        "existing_articles_updated": 5
       },
       "no_sensitive_changes": true
     }
