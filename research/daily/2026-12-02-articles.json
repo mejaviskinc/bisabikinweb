@@ -163,8 +163,8 @@
       "content_angle": "Analisis SEO praktis untuk bisnis Indonesia. Memisahkan fitur yang mulai tersedia global dari fitur yang masih rollout bertahap, serta memberi checklist tanpa menjanjikan visibilitas AI.",
       "keyword_intent": "Google Search Console AI Search clicks CTR; Search Console AI Overviews AI Mode 2026; Google Favorites Search profiles publisher; cara mengukur trafik AI Search website bisnis",
       "editorial_status": "verified",
-      "content_status": "drafted",
-      "image_status": "repository_asset_prepared_predeploy_qa",
+      "content_status": "published",
+      "image_status": "verified_480x270_webp_exif",
       "image_note": "Cover generatif orisinal 480x270 WebP 16:9; EXIF memuat artist, software, copyright dan Unicode UserComment yang menyebut ilustrasi AI, bukan dokumentasi akun/dashboard nyata. Belum tayang sebelum build QA.",
       "media_duplicate_count": 0,
       "main_duplicate_count": 0,
@@ -257,14 +257,14 @@
         ],
         "article_schema": "BlogPosting",
         "editorial_label": "Analisis SEO",
-        "image_status": "repository_asset_prepared_predeploy_qa",
+        "image_status": "verified_480x270_webp_exif",
         "image_repository_path": "public-assets/editorial-covers/google-search-console-ai-search-insights-2026.webp",
         "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
         "media_duplicate_count": 0,
         "main_duplicate_count": 0,
-        "content_status": "drafted",
-        "published_at": null,
-        "published_url": null
+        "content_status": "published",
+        "published_at": "2026-12-01T19:33:04.369215Z",
+        "published_url": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/"
       },
       "internal_links_verified": [
         {
@@ -280,7 +280,9 @@
           "status": "published"
         }
       ],
-      "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4"
+      "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
+      "published_at": "2026-12-01T19:33:04.369215Z",
+      "published_url": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/"
     }
   ],
   "research_run": {
@@ -434,25 +436,31 @@
   "daily_max_new_content": 5,
   "daily_quota_remaining": 3,
   "last_publication": {
-    "id": "hpe-emas-periode-i-desember-2026-eksportir",
-    "published_at": "2026-12-02T01:01:45+07:00",
-    "url": "https://bisabikinweb.site/artikel/hpe-emas-periode-i-desember-2026-eksportir/",
+    "id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
+    "published_at": "2026-12-01T19:33:04.369215Z",
+    "url": "https://bisabikinweb.site/artikel/google-tambah-data-ai-search-console-panduan-seo-bisnis/",
     "schema": "BlogPosting",
     "sitemap_expected": true,
     "news_sitemap_expected": false,
-    "deploy_workflow_run_id": 46713598520,
-    "deploy_status": "success",
-    "artifact_id": 15521708742,
-    "artifact_route_verified": true,
+    "deploy_workflow_run_id": null,
+    "deploy_status": "pending",
+    "artifact_id": null,
+    "artifact_route_verified": false,
     "public_http_verified": false
   },
-  "daily_published_count": 1,
-  "daily_draft_count": 1,
+  "daily_published_count": 2,
+  "daily_draft_count": 0,
   "last_editorial_action": {
-    "action": "repair_cover_exif_user_comment",
-    "at": "2026-12-02T02:27:42+07:00",
+    "action": "publish_after_qa",
+    "at": "2026-12-02T02:33:04+07:00",
     "article_id": "google-tambah-data-ai-search-console-panduan-seo-bisnis",
-    "image_asset_blob_sha": "0f66805cf230a5a7adeffed80fd2219f6f0046d4",
-    "reason": "CI regression test found missing EXIF UserComment; repaired disclosure and preserved 480x270 WebP payload."
+    "qa": {
+      "tests": "passed",
+      "prepublication_build": "success",
+      "cover": "480x270 WebP with EXIF UserComment",
+      "internal_links": "3 verified published targets",
+      "duplicates": "0 main / 0 MediaWeb"
+    },
+    "deploy_status": "pending"
   }
 }
