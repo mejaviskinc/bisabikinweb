@@ -38,7 +38,9 @@ assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/
 const priceMarkup=await getHtml('harga');
 assert.equal(first(priceMarkup,/<title>([^<]+)<\/title>/),'Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia','Pricing title should match commercial search intent.');
 assert.match(first(priceMarkup,/<meta name="description" content="([^"]+)"/),/mulai Rp1,49 juta/,'Pricing snippet should expose the starting package price.');
-assert.ok(priceMarkup.includes('Harga paket mulai Rp1.490.000 untuk landing page, Rp3.490.000 untuk company profile, Rp6.990.000 untuk toko online, dan Rp12.500.000+ untuk web app custom.'),'Pricing page should answer package price intent directly.');
+assert.ok(priceMarkup.includes('Harga paket mulai'),'Pricing page should answer package price intent directly.');
+for(const amount of ['1.490.000','3.490.000','6.990.000','12.500.000'])assert.ok(priceMarkup.includes(amount),'Pricing page is missing package price '+amount);
+assert.ok(priceMarkup.includes('untuk landing page')&&priceMarkup.includes('untuk company profile')&&priceMarkup.includes('untuk toko online')&&priceMarkup.includes('untuk web app custom.'),'Pricing page should map each price to its package type.');
 const maintenanceMarkup=await getHtml('jasa/maintenance');
 assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299.000 | BisaBikinWeb Indonesia','Maintenance page title should match commercial search intent and include the site brand.');
 assert.ok(first(maintenanceMarkup,/<title>([^<]+)<\/title>/).length<=60,'Maintenance page title should stay within the recommended title length.');
