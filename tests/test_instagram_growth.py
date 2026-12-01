@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from instagram_growth import TZ, audit, rank, numeric_metric, collect
+from instagram_growth import TZ, audit, rank, numeric_metric, collect, account_metric_value, follows_and_unfollows_value
 import instagram_autopost as autopost
 
 class GrowthTests(unittest.TestCase):
@@ -20,7 +20,11 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(result["remaining_target"],0)
         self.assertEqual(result["unknown_timestamp"],1)
         self.assertTrue(result["enforced"])
-        self.assertEqual(result["cap_scope"],"shared live_publish attempts only; exact time/content mix remains advisory")
+        self.assertEqual(result["cap_scope"],"shared live_publish gate; legacy high-frequency quote/carousel/recovery schedules are manual-only during this experiment")
+        self.assertEqual(result["publisher_daily_cap"],5)
+        self.assertEqual(result["publisher_daily_news_cap"],2)
+        self.assertEqual(result["publisher_daily_other_cap"],3)
+        self.assertEqual(result["today_attempts"],7)
     def test_missing_is_not_zero(self):
         self.assertIsNone(numeric_metric({"unavailable":"HTTP_400"},"views"))
         self.assertEqual(numeric_metric({"data":[{"name":"views","values":[{"value":0}]}]},"views"),0)
@@ -44,6 +48,8 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(result["total_last_30"],3)
         self.assertEqual(result["active_days_last_30"],3)
         self.assertEqual(result["average_per_day_last_30"],0.1)
+        self.assertEqual(result["today_attempts"],2)
+        self.assertEqual(result["remaining_target"],3)
         self.assertEqual(result["github_published_records"],3)
         self.assertEqual(result["records_with_meta_media_id"],0)
         self.assertEqual(result["unique_meta_media_ids"],0)
@@ -59,6 +65,49 @@ class GrowthTests(unittest.TestCase):
             "pending":{"status":"pending","claimed_at":"2026-11-29T00:30:00+00:00"},
         }
         self.assertEqual(autopost.daily_publish_attempts(entries,now),2)
+
+    def test_account_metric_values(self):
+        total={"data":[{"name":"views","total_value":{"value":120}}]}
+        self.assertEqual(account_metric_value(total,"views"),(120,None))
+        daily={"data":[{"name":"views","values":[{"value":10},{"value":20}]}]}
+        self.assertEqual(account_metric_value(daily,"views","sum"),(30,None))
+        reach={"data":[{"name":"reach","values":[{"value":50},{"value":60}]}]}
+        self.assertEqual(account_metric_value(reach,"reach","range_only"),(None,"NO_TOTAL_OVER_RANGE"))
+        followers={"data":[{"name":"follower_count","values":[{"value":200},{"value":250}]}]}
+        self.assertEqual(account_metric_value(followers,"follower_count","last"),(250,None))
+
+    def test_follows_and_unfollows_metric(self):
+        payload={"data":[{"name":"follows_and_unfollows","values":[
+            {"value":{"follows":5,"unfollows":2}},
+            {"value":{"follows":4,"unfollows":1}},
+        ]}]}
+        self.assertEqual(follows_and_unfollows_value(payload),
+                         ({"follows":9,"unfollows":3,"net":6},None))
+
+    def test_reserved_news_and_non_news_capacity_blocks_before_claim(self):
+        now=dt.datetime.now(TZ)
+        stamp=dt.datetime.now(dt.timezone.utc).isoformat()
+        account_id="123456789012"
+        env={"IG_AUTOPUBLISH_ENABLED":"true","GITHUB_REF":"refs/heads/main",
+             "IG_ACCESS_TOKEN":"mock-token","IG_USER_ID":account_id,
+             "GITHUB_TOKEN":"mock-gh","GITHUB_REPOSITORY":"mejaviskinc/bisabikinweb"}
+        cases=[
+            ({f"other-{i}":{"status":"published","claimed_at":stamp} for i in range(3)},
+             "fresh-other-post","Non-news daily share used"),
+            ({f"bbweb-news-{i}":{"status":"published","claimed_at":stamp} for i in range(2)},
+             "bbweb-news-new","Daily news reservation already used"),
+        ]
+        for entries,item_id,error in cases:
+            with self.subTest(item_id=item_id), \
+                 patch.dict(os.environ,env,clear=True), \
+                 patch.object(autopost,"meta",return_value={"id":account_id,"username":"bisabikinweb.id"}), \
+                 patch.object(autopost,"github_state",return_value=({"entries":entries},"sha0")), \
+                 patch.object(autopost,"write_state") as write, \
+                 patch.object(autopost,"create_media_container") as create:
+                with self.assertRaisesRegex(autopost.SafeStop,error):
+                    autopost.live_publish({"id":item_id,"date":now.date().isoformat(),"slot":"08:00"})
+                write.assert_not_called()
+                create.assert_not_called()
 
     def test_live_publish_daily_cap_blocks_before_claim_or_media_creation(self):
         now=dt.datetime.now(TZ)
