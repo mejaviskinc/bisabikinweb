@@ -154,4 +154,14 @@ export const editorialSeoMap = {
     title: "Analisis Nilam Aceh: Ekspor, SRG & Industri Parfum",
     description: "Ekspor nilam Aceh mencapai Rp33,8 miliar pada 2025. Analisis konsentrasi pasar Prancis, mutu, SRG, dan kesiapan ekspor ke Uni Eropa."
   },
+
+  // 1 December 2026: shorten eight article titles flagged by the latest crawl.
+  "aksesibilitas-website-umkm-wcag": { title: "Aksesibilitas Website UMKM: Checklist Praktis" },
+  "biaya-website-bisnis-domain-hosting-maintenance": { title: "Biaya Website Bisnis: Rincian Awal & Tahunan" },
+  "crm-sederhana-umkm-dari-formulir-website": { title: "CRM UMKM: Ubah Formulir Website Jadi Prospek" },
+  "integrasi-whatsapp-website-bisnis-leads": { title: "WhatsApp di Website Bisnis: CTA & Formulir" },
+  "katalog-b2b-ekspor-rfq-spesifikasi-produk": { title: "Katalog B2B Ekspor: MOQ, Spesifikasi & RFQ" },
+  "struktur-website-company-profile-b2b-rfq": { title: "Website Company Profile B2B: Struktur & RFQ" },
+  "website-fashion-size-chart-stok-preorder": { title: "Website Fashion: Size Chart, Stok & Preorder" },
+  "website-skincare-katalog-komposisi-kepercayaan": { title: "Website Skincare: Katalog, Komposisi & Cara Pakai" },
 };
