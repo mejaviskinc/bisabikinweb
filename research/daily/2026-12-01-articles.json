@@ -953,7 +953,7 @@
       "status": "draft",
       "active": false,
       "body_blocks": 35,
-      "word_count": 1341,
+      "word_count": 1403,
       "source_count": 7,
       "internal_links": 3,
       "answer_first": true,
@@ -1076,12 +1076,12 @@
       "article_id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
       "checked_at": "2026-12-01T07:43:20+07:00",
       "body_blocks": 35,
-      "word_count": 1341,
+      "word_count": 1403,
       "h2_headings": 8,
       "h3_headings": 5,
       "internal_links_verified": 3,
       "primary_sources": 7,
-      "summary_characters": 156,
+      "summary_characters": 151,
       "answer_first": true,
       "five_w_one_h": true,
       "article_type": "news",
@@ -1112,6 +1112,7 @@
     "build_status": "not_verified",
     "public_url_status": "not_verified_dns_resolution_failure",
     "cms_status": "draft_inactive",
-    "content_count_today": 3
+    "content_count_today": 3,
+    "content_word_count": 1403
   }
 }
