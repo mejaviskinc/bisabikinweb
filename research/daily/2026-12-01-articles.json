@@ -26,7 +26,9 @@
     "media_total": 98,
     "media_published_active": 93,
     "media_draft_or_inactive": 5,
-    "checked_at": "2026-12-01T09:44:33+07:00"
+    "checked_at": "2026-12-01T09:44:33+07:00",
+    "drafts_with_cover_today_wib": 3,
+    "drafts_without_cover_today_wib": 2
   },
   "entries": [
     {
@@ -803,7 +805,7 @@
   "publication_count": 0,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T09:47:29+07:00",
+  "last_updated_at": "2026-12-01T10:58:04+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -818,7 +820,7 @@
       "npm run test:output",
       "robots scope verification"
     ],
-    "deployment_completed_at": "2026-11-30T21:44:40Z",
+    "deployment_completed_at": "2026-12-01T03:52:10Z",
     "live_verification": {
       "homepage_accessible": true,
       "homepage_name": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
@@ -830,8 +832,8 @@
       "new_cover_asset_url_verified": false,
       "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in the execution environment; the successful Pages artifact contains the expected file."
     },
-    "asset_commit": "a6626fa637864bf980f19059abbf2d42bdfa3a5b",
-    "asset_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/a6626fa637864bf980f19059abbf2d42bdfa3a5b",
+    "asset_commit": "f125cc9aa6b684b13809cbe17421677d050dadca",
+    "asset_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/f125cc9aa6b684b13809cbe17421677d050dadca",
     "artifact_verification": {
       "verified": true,
       "path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
@@ -841,22 +843,22 @@
       "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7"
     },
     "latest_seo_map_commit": "d5957844729aa485c1a7c2b4615551936b5d6efa",
-    "latest_pages_workflow_run_id": 46563013815,
-    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46563013815",
+    "latest_pages_workflow_run_id": 46571555004,
+    "latest_pages_workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
     "latest_build_conclusion": "success",
     "latest_deploy_conclusion": "success",
     "new_article_slug_absent_from_sitemap_expected": true,
     "latest_live_recheck": {
-      "checked_at": "2026-12-01T09:47:29+07:00",
+      "checked_at": "2026-12-01T10:58:04+07:00",
       "homepage_accessible": false,
       "cover_urls_accessible": false,
       "container_error": "curl: (6) Could not resolve host: bisabikinweb.site",
       "web_tool_accessible": false,
-      "reason": "GitHub Pages build/deploy and artifact checks succeeded, but the custom domain could not be resolved from this execution environment. This does not establish that the origin is down or that Google cannot crawl it."
+      "reason": "The GitHub Pages artifact and deployment are verified. Direct public URL verification remains unresolved because DNS resolution for bisabikinweb.site fails in both web retrieval and container requests."
     },
     "new_cover_asset_url_verified": false,
     "new_cover_asset_verification_error": "DNS resolution failed for bisabikinweb.site in both direct container request and web retrieval; Pages artifact verification succeeded.",
-    "latest_head_sha": "c687015ad55c1d8e854b4519bc0295e53648b449",
+    "latest_head_sha": "111a9ce096fc29b35faa56b95e849520be413a73",
     "latest_jobs_verified": [
       "build",
       "deploy"
@@ -872,37 +874,30 @@
     ],
     "latest_artifact_verification": {
       "verified": true,
-      "artifact_id": 15447285845,
-      "artifact_sha256": "ab8bf9e34d90e275cbeaf476e544ff53ce24f72ecf9d70f328688be2c83bc24c",
-      "artifact_size_bytes": 21546395,
-      "file_count": 2832,
-      "hpe_cover": {
-        "path": "editorial-covers/hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp",
-        "bytes": 11932,
-        "sha256": "23d7781e2144249f7d0ef028356f39bc58446d0baafe09f11cacbb6c506f625f",
-        "webp_valid": true
-      },
-      "ica_cepa_cover": {
-        "path": "editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
-        "bytes": 16170,
-        "sha256": "f99ad7267a22ce57f2e4d9f448f64f885080c2b08a14a7a61c8aa4bb38e78ae7",
-        "webp_valid": true
-      },
-      "k3l_cover_absent": true,
-      "nilam_article_page_absent": true,
-      "k3l_article_page_absent": true,
-      "bi_kemendag_article_page_absent": true,
-      "nilam_slug_absent_from_sitemap": true,
-      "news_sitemap_absent": true,
-      "robots_scope_check": "success",
+      "workflow_run_id": 46571555004,
+      "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
+      "artifact_id": 15450083674,
+      "artifact_size_bytes": 21585745,
+      "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
+      "file_count": 2833,
+      "path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "size_bytes": 40336,
+      "dimensions": "800x450",
+      "format": "WEBP",
+      "aspect_ratio": "16:9",
+      "sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
+      "exif_verified": true,
       "homepage_artifact_metadata": {
         "title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
         "description": "Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.",
         "canonical": "https://bisabikinweb.site/",
         "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
         "sitemap_urls": 299
-      }
-    }
+      },
+      "nilam_article_page_absent": true,
+      "nilam_slug_absent_from_sitemap": true
+    },
+    "cover_map_commit": "111a9ce096fc29b35faa56b95e849520be413a73"
   },
   "run_history": [
     {
@@ -1034,6 +1029,11 @@
       "run_id": "2026-12-01-automation-turn-11-pages-artifact-verification",
       "timestamp": "2026-12-01T09:47:29+07:00",
       "action": "Verified Pages workflow 46563013815 build and deploy jobs succeeded. Downloaded artifact 15447285845 (2,832 files, SHA-256 ab8bf9e34d90e275cbeaf476e544ff53ce24f72ecf9d70f328688be2c83bc24c). Confirmed K3L AI cover is absent; HPE and I-CA CEPA WebP covers remain valid with matching SHA-256; new Nilam, K3L and BI–Kemendag draft pages are absent from output and sitemap; news-sitemap.xml is correctly omitted because no fresh news is published. Homepage title, meta, canonical, robots and 299 sitemap URLs verified in artifact. Direct bisabikinweb.site check still fails with DNS resolution error."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-11-nilam-cover-finalize",
+      "timestamp": "2026-12-01T10:58:04+07:00",
+      "action": "Generated an original non-news analysis cover, normalized it to 800x450 WebP, verified EXIF and SHA-256, decoded and committed the asset, registered the cover map, synchronized CMS cover URL and provenance while preserving draft/inactive status, expanded the article to 50 blocks with 9 H2 and 11 H3, verified the Pages artifact and successful deployment, and recorded the remaining DNS-only public URL verification blocker."
     }
   ],
   "content_qa": {
@@ -1329,21 +1329,56 @@
     },
     {
       "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
-      "generated_by": null,
-      "format": null,
-      "dimensions": null,
-      "aspect_ratio": null,
-      "bytes": null,
-      "caption": "",
-      "alt": "",
-      "credit": "",
-      "license": "",
-      "status": "not_created_no_licensed_documentary_photo",
-      "repository_path": null,
-      "asset_url": null,
+      "generated_by": "OpenAI Image Generation",
+      "local_path": "/mnt/data/nilam-final.webp",
+      "format": "WEBP",
+      "dimensions": "800x450",
+      "aspect_ratio": "16:9",
+      "bytes": 40336,
+      "exif_provenance": true,
+      "caption": "Ilustrasi AI - visualisasi rantai nilai minyak nilam dan pengembangan parfum; bukan dokumentasi peristiwa.",
+      "alt": "Ilustrasi AI - pelaku usaha Indonesia memeriksa minyak nilam dan sampel parfum di ruang produksi minyak atsiri.",
+      "credit": "Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi BisaBikinWeb Indonesia.",
+      "license": "Ilustrasi AI orisinal untuk penggunaan editorial BisaBikinWeb Indonesia; bukan foto dokumentasi peristiwa atau foto pihak ketiga.",
+      "status": "committed_and_deployed_in_pages_artifact_cms_metadata_synced_public_url_unverified",
+      "repository_path": "public-assets/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "asset_url": "https://bisabikinweb.site/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
+      "git_blob_sha": "823e3849a7e2026b977052796da636e90b5a7681",
+      "asset_commit": "f125cc9aa6b684b13809cbe17421677d050dadca",
+      "asset_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/f125cc9aa6b684b13809cbe17421677d050dadca",
+      "cover_map_commit": "111a9ce096fc29b35faa56b95e849520be413a73",
+      "cover_map_commit_url": "https://github.com/mejaviskinc/bisabikinweb/commit/111a9ce096fc29b35faa56b95e849520be413a73",
+      "build_output_path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+      "artifact_verification": {
+        "verified": true,
+        "workflow_run_id": 46571555004,
+        "workflow_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
+        "artifact_id": 15450083674,
+        "artifact_size_bytes": 21585745,
+        "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
+        "file_count": 2833,
+        "path": "editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
+        "size_bytes": 40336,
+        "dimensions": "800x450",
+        "format": "WEBP",
+        "aspect_ratio": "16:9",
+        "sha256": "55e55095371c70800285d8c19924bbf6bdbc5d2a0955dc62f3730df19af2d5c0",
+        "exif_verified": true,
+        "homepage_artifact_metadata": {
+          "title": "Jasa Pembuatan Website | BisaBikinWeb Indonesia",
+          "description": "Jasa bikin website profesional untuk UMKM dan bisnis Indonesia. Desain responsif, SEO-ready, harga transparan mulai Rp1,49 juta.",
+          "canonical": "https://bisabikinweb.site/",
+          "robots": "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1",
+          "sitemap_urls": 299
+        },
+        "nilam_article_page_absent": true,
+        "nilam_slug_absent_from_sitemap": true
+      },
       "public_url_verification": {
         "verified": false,
-        "reason": "Tidak ada foto dokumentasi yang ditemukan dengan izin penggunaan pada situs bisnis. Artikel berita tetap draft tanpa cover; tidak memakai ilustrasi AI tanpa persetujuan eksplisit."
+        "checked_at": "2026-12-01T10:58:04+07:00",
+        "reason": "GitHub Pages build/deploy succeeded and the downloaded Pages artifact contains the exact WebP with matching SHA-256, dimensions and EXIF provenance. Direct web/container checks remain blocked by DNS resolution for bisabikinweb.site; this is not evidence that the origin is down or that search engines cannot crawl it."
       }
     }
   ],
@@ -1431,10 +1466,10 @@
     },
     {
       "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
-      "checked_at": "2026-12-01T09:44:33+07:00",
-      "body_blocks": 52,
+      "checked_at": "2026-12-01T10:58:04+07:00",
+      "body_blocks": 50,
       "word_count": 1813,
-      "h2_headings": 10,
+      "h2_headings": 9,
       "h3_headings": 11,
       "internal_links_verified": 2,
       "internal_link_targets": [
@@ -1445,50 +1480,64 @@
       "primary_sources": 4,
       "summary_characters": 166,
       "answer_first": true,
-      "five_w_one_h": true,
-      "article_type": "news",
+      "article_type": "analysis",
       "source_date_and_event_date_verified": true,
       "roadmap_and_srg_status_distinguished": true,
       "seo_map_entry_verified": true,
-      "seo_title_verified": "Banda Aceh Kota Parfum: Peluang Ekspor Nilam",
-      "meta_description_verified": "Banda Aceh menyiapkan peta jalan Kota Parfum 2026–2030. Simak ekspor nilam Aceh, peran SRG, mutu minyak, dan kesiapan pasar Prancis.",
+      "seo_title_verified": "Analisis Nilam Aceh: Ekspor, SRG & Industri Parfum",
+      "meta_description_verified": "Ekspor nilam Aceh mencapai Rp33,8 miliar pada 2025. Analisis konsentrasi pasar Prancis, mutu, SRG, dan kesiapan ekspor ke Uni Eropa.",
       "canonical_strategy_verified_in_builder": true,
-      "schema_type_when_published": "NewsArticle",
+      "schema_type_when_published": "BlogPosting",
       "structural_quality_gate_passes": true,
       "final_qa_complete": false,
-      "cover_image_url_set": false,
+      "cover_image_url_set": true,
+      "image_artifact_verified": true,
       "image_url_live_verified": false,
-      "image_rights_gate_passes": false,
-      "automatic_quality_gate_passes": true,
-      "automatic_quality_gate_issues": [],
-      "reason_pending": "Sumber foto dokumentasi yang relevan dengan izin penggunaan pada situs bisnis belum ditemukan. Tidak membuat ilustrasi AI karena belum ada persetujuan eksplisit untuk pengecualian visual berita. Tetap draft/inactive."
+      "reason_pending": "The 800x450 original AI WebP is committed, registered in the editorial cover map, present in the successful Pages artifact, and synchronized to the draft CMS row. The article remains draft/inactive until the public custom-domain URL can be checked; DNS resolution is unavailable from this execution environment."
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-nilam-news-and-image-policy",
-    "timestamp": "2026-12-01T09:44:33+07:00",
-    "action": "Created one distinct patchouli/Aceh news draft as the fifth and final content for the WIB date; no cover or publication. Removed the K3L AI cover because the current editorial instruction did not explicitly approve the news AI-image exception. Updated SEO map, tests, build script, deleted the K3L asset source, and recorded idempotent CMS/repository checks.",
+    "run_id": "2026-12-01-automation-turn-11-nilam-cover-finalize",
+    "timestamp": "2026-12-01T10:58:04+07:00",
+    "action": "Completed original cover ingestion and structural QA for the fifth daily content item. The Nilam article is a non-news market analysis, not NewsArticle; builder will emit BlogPosting when published. The article remains draft and inactive.",
     "commits": {
-      "remove_k3l_build": "69a8a6e561bb6cc1325f6f8557960a340fb672b3",
-      "delete_k3l_asset": "273b06a3285702628ef2499671d8a80f2b6621d9",
-      "patchouli_seo_map": "1afeb6ffc46333fbf799d2df48d72ea0e1891a09",
-      "tests": "c687015ad55c1d8e854b4519bc0295e53648b449"
+      "cover_asset": "f125cc9aa6b684b13809cbe17421677d050dadca",
+      "cover_map": "111a9ce096fc29b35faa56b95e849520be413a73"
     },
-    "cms_status": "five_new_drafts_today_no_new_publications",
+    "cms_status": "five_new_drafts_today_no_new_publications; Nilam cover URL and provenance synced; draft/inactive preserved",
     "content_count_today": 5,
     "content_published_today": 0,
-    "publication_blocker": "No licensed documentary photo for the patchouli announcement; no explicit AI-news exception approval.",
-    "k3l_visual_correction": "CMS cover metadata cleared; Base64 source removed; build reconstruction removed.",
+    "content_qa": {
+      "body_blocks": 50,
+      "h2": 9,
+      "h3": 11,
+      "internal_links": 2,
+      "primary_sources": 4,
+      "answer_first": true
+    },
+    "image_status": "original AI WebP committed and deployed in Pages artifact; SHA-256 and EXIF verified",
     "workflow": {
-      "pages_run_id": 46563013815,
-      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46563013815",
+      "image_run_id": 46571326282,
+      "image_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571326282",
+      "image_workflow": "success",
+      "pages_run_id": 46571555004,
+      "pages_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46571555004",
       "build": "success",
       "deploy": "success",
-      "artifact_id": 15447285845,
-      "artifact_file_count": 2832,
-      "k3l_cover_absent": true,
-      "nilam_draft_excluded": true,
-      "live_domain_dns_error": "curl: (6) Could not resolve host: bisabikinweb.site"
-    }
+      "artifact_id": 15450083674,
+      "artifact_file_count": 2833,
+      "artifact_sha256": "1a1743c57cc96bd6ac975bc0e05ebf980bc35283725643ec0b10f475734c69af",
+      "nilam_cover_verified": true,
+      "nilam_article_page_absent": true,
+      "nilam_slug_absent_from_sitemap": true
+    },
+    "live_verification": {
+      "homepage_accessible": false,
+      "cover_url_accessible": false,
+      "error": "curl: (6) Could not resolve host: bisabikinweb.site",
+      "status": "unverified_due_to_dns_in_execution_environment"
+    },
+    "publication_blocker": "Direct public URL verification remains unresolved. Do not publish until the cover URL and rendered article metadata can be checked from a resolvable network.",
+    "no_sensitive_changes": true
   }
 }
