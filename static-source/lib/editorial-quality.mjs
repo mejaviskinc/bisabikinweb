@@ -13,6 +13,35 @@ const commercialReuseLicense=value=>{
     ||/written permission|izin tertulis|commercial use permitted|licensed for commercial use|commercial reuse permitted|izin penggunaan komersial/i.test(license);
 };
 
+
+const OWNER_APPROVED_AI_NEWS_IDS = new Set([
+  // Owner explicitly approved generic photorealistic, disclosed AI illustrations on 2026-12-01
+  // after commercial reuse permission for event photos could not be verified.
+  'bimtek-k3l-kemendag-surabaya-206-peserta-2026',
+  'bi-kemendag-mou-umkm-ekspor-2031-2026'
+]);
+const AI_NEWS_DISCLOSURE = 'Ilustrasi AI — bukan dokumentasi peristiwa';
+
+
+const isOwnerApprovedAiNewsVisual=article=>{
+  if(!OWNER_APPROVED_AI_NEWS_IDS.has(String(article?.id??'')))return false;
+  const image=String(article?.image||article?.cover_image_url||'').trim();
+  const source=String(article?.image_source_url??'').trim();
+  const alt=String(article?.image_alt??'').trim();
+  const caption=String(article?.image_caption??'').trim();
+  const credit=String(article?.image_credit??'').trim();
+  const license=String(article?.image_license??'').trim();
+  return image.startsWith('https://bisabikinweb.site/editorial-covers/')
+    &&source===image
+    &&alt.includes(AI_NEWS_DISCLOSURE)
+    &&caption.startsWith(AI_NEWS_DISCLOSURE)
+    &&credit.includes(AI_NEWS_DISCLOSURE)
+    &&/OpenAI Image Generation/i.test(credit)
+    &&license.includes(AI_NEWS_DISCLOSURE)
+    &&/ilustrasi ai orisinal/i.test(license)
+    &&/bukan foto pihak ketiga/i.test(license);
+};
+
 const isDisallowedNewsVisual=value=>{
   const text=String(value??'').toLocaleLowerCase('id-ID');
   const pattern=/\b(?:foto\s+(?:arsip|ilustrasi|stok)|stock\s+photo)\b/g;
@@ -51,8 +80,9 @@ export function assessEditorialQuality(article,now=Date.now()){
   return {indexReady:issues.length===0,issues,bodyWords,paragraphs:paragraphs.length};
 }
 
-// News may remain readable while excluded from search until its actual visual and reuse rights
-// have been reviewed. A stock/context image or an AI illustration is not photojournalism.
+// News may remain readable while excluded from search until visual rights and editor review pass.
+// AI illustrations never count as event evidence; only the two exact owner-approved IDs below can
+// pass with full disclosure and a same-origin, repository-backed cover.
 export function assessEditorialIndexReadiness(article,now=Date.now()){
   const quality=assessEditorialQuality(article,now);
   const issues=[...quality.issues];
@@ -65,14 +95,15 @@ export function assessEditorialIndexReadiness(article,now=Date.now()){
     const license=String(article?.image_license??'').trim();
     const source=article?.image_source_url;
     const checked=Date.parse(article?.editorial_checked_at||'');
+    const ownerApprovedAiNews=isOwnerApprovedAiNewsVisual(article);
     if(!https(image))issues.push('foto berita belum memiliki URL HTTPS');
     if(!https(source))issues.push('URL sumber visual berita belum dicatat');
     if(!alt)issues.push('alt foto berita belum diisi');
     if(!caption)issues.push('caption foto berita belum diisi');
     if(!credit)issues.push('kredit foto berita belum diisi');
-    if(!commercialReuseLicense(license))issues.push('lisensi/izin penggunaan komersial foto berita belum terverifikasi');
+    if(!commercialReuseLicense(license)&&!ownerApprovedAiNews)issues.push('lisensi/izin penggunaan komersial foto berita belum terverifikasi');
     if(!Number.isFinite(checked))issues.push('pemeriksaan visual editor belum dicatat');
-    if(/ilustrasi\s+ai/i.test([caption,alt,credit].join(' ')))issues.push('ilustrasi AI tidak dapat menggantikan foto jurnalistik berita');
+    if(/ilustrasi\s+ai/i.test([caption,alt,credit].join(' '))&&!ownerApprovedAiNews)issues.push('ilustrasi AI tidak dapat menggantikan foto jurnalistik berita');
     if(isDisallowedNewsVisual([caption,alt].join(' ')))issues.push('foto arsip/ilustrasi konteks bukan dokumentasi peristiwa berita');
     visualReady=issues.length===quality.issues.length;
   }

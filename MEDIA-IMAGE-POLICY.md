@@ -24,6 +24,7 @@ Atas arahan editorial eksplisit, berita dapat memakai ilustrasi AI orisinal hany
 - Pipeline MediaWeb saat ini memakai allowlist ID artikel yang harus diubah melalui commit kode terpisah setelah persetujuan pemilik/editor. Allowlist produksi saat ini kosong.
 - Tanpa ID yang tercantum pada allowlist tersebut, ilustrasi AI untuk berita tetap ditolak oleh gerbang indeksasi meskipun labelnya lengkap.
 - Perubahan allowlist harus disertai alasan editorial, bukti bahwa foto dokumentasi berizin tidak tersedia, serta tes regresi.
+- Persetujuan pemilik untuk dua ID berita di situs utama pada 1 Desember 2026 hanya berlaku pada `bisabikinweb.site`; persetujuan itu **tidak** mengubah allowlist MediaWeb yang tetap kosong dan tidak memberi hak indeksasi pada `media.bisabikinweb.site`.
 
 ## Artikel edukasi dan SEO
 

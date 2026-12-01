@@ -195,3 +195,44 @@ test('K3L news no longer reconstructs an unapproved AI cover in the Pages build'
  const build=await readFile('build-pages.mjs','utf8');
  assert.doesNotMatch(build,/registrasi-k3l-umkm-2026/);
 });
+
+
+test('only the two owner-approved news IDs may index with fully disclosed AI illustrations',async()=>{
+ const {assessEditorialIndexReadiness}=await import('../static-source/lib/editorial-quality.mjs');
+ const disclosure='Ilustrasi AI — bukan dokumentasi peristiwa';
+ const body=[
+  'Kementerian dan mitra terkait menyelenggarakan kegiatan resmi di Indonesia pada akhir November 2026 untuk memperkuat kesiapan pelaku usaha. Informasi waktu, lokasi, pihak yang terlibat, dan tujuan kegiatan dijelaskan dalam rilis primer lembaga penyelenggara.',
+  'Kegiatan tersebut melibatkan pelaku usaha, instansi pemerintah, serta mitra yang relevan dengan isu perdagangan. Rangkaian acara membahas ketentuan, akses pasar, pembiayaan, digitalisasi, dan langkah praktis yang dapat dipersiapkan oleh perusahaan sesuai bidang usahanya.',
+  'Bagi pembaca, informasi yang paling penting adalah membedakan keputusan yang sudah berlaku, program yang sedang berjalan, dan rencana kebijakan yang masih memerlukan proses lanjutan. Setiap angka harus dibaca sesuai periode dan definisi yang diterangkan sumber primer.',
+  'Pelaku usaha dapat memakai informasi tersebut untuk memeriksa dokumen, kesiapan produk, kapasitas pasokan, arus kas, dan kebutuhan mitra sebelum mengambil keputusan. Artikel tidak menjanjikan izin, kredit, pesanan, ataupun hasil ekspor secara otomatis.',
+  'Sumber primer digunakan untuk memeriksa tanggal, pihak, isi kegiatan, dan konteks kebijakan. Ilustrasi AI hanya menggambarkan suasana generik dan tidak membuktikan lokasi, peserta, penandatangan, atau kejadian tertentu.'
+ ];
+ const makeArticle=id=>{
+  const image='https://bisabikinweb.site/editorial-covers/'+id+'.webp';
+  return {
+   id,title:'Berita Bisnis: Informasi Resmi untuk Pelaku Usaha',
+   category:'Berita Bisnis',author_type:'editorial',
+   summary:'Ringkasan informatif tentang perkembangan resmi, konteks kebijakan, dan dampak praktis bagi pelaku usaha Indonesia.',
+   body,source_urls:['https://www.kemendag.go.id/','https://www.bi.go.id/'],
+   image,cover_image_url:image,image_source_url:image,
+   image_alt:disclosure+'. Visualisasi generik kegiatan bisnis.',
+   image_caption:disclosure+'. Visualisasi generik, bukan foto kegiatan sebenarnya.',
+   image_credit:disclosure+'. Ilustrasi AI orisinal: OpenAI Image Generation; dikurasi Redaksi BisaBikinWeb Indonesia.',
+   image_license:disclosure+'. Ilustrasi AI orisinal dibuat untuk BisaBikinWeb Indonesia; bukan foto pihak ketiga.',
+   editorial_checked_at:'2026-12-01T22:30:00+07:00',
+   published_at:'2026-12-01T22:30:00+07:00'
+  };
+ };
+ for(const id of [
+  'bimtek-k3l-kemendag-surabaya-206-peserta-2026',
+  'bi-kemendag-mou-umkm-ekspor-2031-2026'
+ ]){
+  const result=assessEditorialIndexReadiness(makeArticle(id));
+  assert.equal(result.indexReady,true,result.issues.join('; '));
+  assert.equal(result.visualReady,true);
+ }
+ const approved=makeArticle('bimtek-k3l-kemendag-surabaya-206-peserta-2026');
+ assert.equal(assessEditorialIndexReadiness({...approved,id:'news-lainnya'}).indexReady,false);
+ assert.equal(assessEditorialIndexReadiness({...approved,image_caption:'Visualisasi kegiatan bisnis.'}).indexReady,false);
+ assert.equal(assessEditorialIndexReadiness({...approved,image_source_url:'https://example.com/photo.webp'}).indexReady,false);
+});

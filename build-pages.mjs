@@ -252,7 +252,9 @@ await writeFile('site-dist/bisabikinweb-gojogja-travel-collaboration.webp',cover
 const editorialCoverSpecs=[
   ['hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp',512,288],
   ['ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',640,360],
-  ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450]
+  ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450],
+  ['bimtek-k3l-kemendag-surabaya-206-peserta-2026.webp',480,270],
+  ['bi-kemendag-mou-umkm-ekspor-2031-2026.webp',480,270]
 ];
 await mkdir('site-dist/editorial-covers',{recursive:true});
 for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){

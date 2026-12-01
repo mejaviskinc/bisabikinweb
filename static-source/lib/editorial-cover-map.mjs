@@ -46,6 +46,10 @@ export const editorialCoverMap = {
   "banda-aceh-kota-parfum-nilam-ekspor-2026": "https://bisabikinweb.site/editorial-covers/banda-aceh-kota-parfum-nilam-ekspor-2026.webp",
   // 1 December 2026: original AI-generated 640x360 WebP for non-news I-CA CEPA readiness analysis; EXIF provenance verified; not event documentation.
   "ica-cepa-berlaku-eksportir-indonesia-kanada-2026": "https://bisabikinweb.site/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp",
+
+  // 1 December 2026: owner-approved generic AI news illustrations; exact disclosure is mandatory.
+  "bimtek-k3l-kemendag-surabaya-206-peserta-2026": "https://bisabikinweb.site/editorial-covers/bimtek-k3l-kemendag-surabaya-206-peserta-2026.webp",
+  "bi-kemendag-mou-umkm-ekspor-2031-2026": "https://bisabikinweb.site/editorial-covers/bi-kemendag-mou-umkm-ekspor-2031-2026.webp",
 };
 
 // Editorial cover asset refresh 2026-11-29: Perpres 98 analysis cover normalized to 640x360 WebP.
