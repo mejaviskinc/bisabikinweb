@@ -2,6 +2,7 @@ import {createHash} from 'node:crypto';
 import {build} from 'vite';
 import {isNewsArticle,makeNewsSitemap,getFreshNewsArticles} from './static-source/lib/news.mjs';
 import {mergeEditorialPosts} from './static-source/lib/editorial-posts.mjs';
+import {editorialSvlkTraceability} from './static-source/lib/editorial-svlk-traceability.mjs';
 import {assessEditorialIndexReadiness} from './static-source/lib/editorial-quality.mjs';
 import {approvedAiNewsExifDescriptions,patchWebpExifDisclosure,readWebpExifMetadata} from './static-source/lib/editorial-webp-metadata.mjs';
 import {geoGuideArticles} from './static-source/lib/geo-guides.mjs';
@@ -75,6 +76,7 @@ async function fetchPublishedArticles(){
 }
 const liveArticles=await fetchPublishedArticles();
 const buildArticles=mergeEditorialPosts(liveArticles?.length?liveArticles:defaults.articles);
+if(!buildArticles.some(article=>article.id===editorialSvlkTraceability.id))buildArticles.push(editorialSvlkTraceability);
 // Panduan editorial bermutu tetap tersedia pada hasil build, termasuk saat fetch Supabase gagal.
 for(const guide of geoGuideArticles){
   if(!buildArticles.some(article=>article.id===guide.id))buildArticles.push(guide);
@@ -255,11 +257,21 @@ const editorialCoverSpecs=[
   ['ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',640,360],
   ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450],
   ['bimtek-k3l-kemendag-surabaya-206-peserta-2026.webp',480,270],
-  ['bi-kemendag-mou-umkm-ekspor-2031-2026.webp',480,270]
+  ['bi-kemendag-mou-umkm-ekspor-2031-2026.webp',480,270],
+  ['traceability-dan-keberlanjutan-cara-menyiapkan-rantai-pasok-ekspor.webp',640,360]
 ];
 await mkdir('site-dist/editorial-covers',{recursive:true});
 for(const [file,expectedWidth,expectedHeight] of editorialCoverSpecs){
-  let coverBytes=await readFile('public-assets/editorial-covers/'+file);
+  let coverBytes;
+  try{coverBytes=await readFile('public-assets/editorial-covers/'+file);}
+  catch(error){
+    if(error?.code!=='ENOENT')throw error;
+    const encoded=await readFile('public-assets/editorial-covers/'+file+'.b64','utf8');
+    const base64=encoded.replace(/\\s+/g,'');
+    if(!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))throw new Error(file+' has an invalid base64 source');
+    coverBytes=Buffer.from(base64,'base64');
+    console.log('Decoded repository-backed base64 source for '+file);
+  }
   const approvedAiDisclosure=approvedAiNewsExifDescriptions[file];
   if(approvedAiDisclosure)coverBytes=patchWebpExifDisclosure(coverBytes,approvedAiDisclosure);
   if(coverBytes.subarray(0,4).toString()!=='RIFF'||coverBytes.subarray(8,12).toString()!=='WEBP')throw new Error(file+' is not a repository-backed WebP');
