@@ -132,12 +132,35 @@ test('archive or stock context images do not qualify as news photojournalism',()
 });
 
 
-test("I-CA CEPA analysis cover is copied from the committed 16:9 WebP asset, not stale base64 parts",async()=>{
+test("published editorial analysis covers are committed 16:9 WebP files with EXIF and build-time verification",async()=>{
  const {readFile}=await import('node:fs/promises');
  const build=await readFile('build-pages.mjs','utf8');
- const cover=await readFile('public-assets/editorial-covers/ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp');
- assert.match(build,/readFile\('public-assets\/editorial-covers\/ica-cepa-berlaku-eksportir-indonesia-kanada-2026\.webp'\)/);
+ const specs=[
+  ['hpe-desember-2026-cpo-kakao-getah-pinus-kayu.webp',512,288],
+  ['ica-cepa-berlaku-eksportir-indonesia-kanada-2026.webp',640,360],
+  ['banda-aceh-kota-parfum-nilam-ekspor-2026.webp',800,450]
+ ];
+ assert.match(build,/readFile\('public-assets\/editorial-covers\/'\+file\)/);
+ assert.match(build,/chunkTypes\.includes\('EXIF'\)/);
+ assert.match(build,/writeFile\('site-dist\/editorial-covers\/'\+file/);
  assert.doesNotMatch(build,/ica-cepa-cover-\\d+\\.b64/);
- assert.equal(cover.subarray(0,4).toString(),'RIFF');
- assert.equal(cover.subarray(8,12).toString(),'WEBP');
+ for(const [file,width,height] of specs){
+  const cover=await readFile('public-assets/editorial-covers/'+file);
+  assert.equal(cover.subarray(0,4).toString(),'RIFF',file+' RIFF header');
+  assert.equal(cover.subarray(8,12).toString(),'WEBP',file+' WEBP header');
+  assert.equal(cover.subarray(12,16).toString(),'VP8X',file+' extended WebP header');
+  const actualWidth=1+cover[24]+(cover[25]<<8)+(cover[26]<<16);
+  const actualHeight=1+cover[27]+(cover[28]<<8)+(cover[29]<<16);
+  assert.equal(actualWidth,width,file+' width');
+  assert.equal(actualHeight,height,file+' height');
+  assert.equal(actualWidth*9,actualHeight*16,file+' 16:9 ratio');
+  const chunks=[];
+  for(let offset=12;offset+8<=cover.length;){
+   const type=cover.subarray(offset,offset+4).toString();
+   const size=cover.readUInt32LE(offset+4);
+   chunks.push(type);
+   offset+=8+size+(size%2);
+  }
+  assert.ok(chunks.includes('EXIF'),file+' EXIF chunk');
+ }
 });
