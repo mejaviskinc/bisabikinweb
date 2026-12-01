@@ -319,11 +319,11 @@
       "content_angle": "Berita kebijakan dengan penjelasan lima tahun kerja sama, data ekspor UMKM, perbedaan rencana bisnis dan omzet, serta checklist kesiapan eksportir.",
       "keyword_intent": "program UMKM ekspor; Kemendag BI UMKM",
       "editorial_status": "verified",
-      "content_status": "drafted",
-      "published_url": null,
+      "content_status": "live",
+      "published_url": "https://bisabikinweb.site/artikel/bi-kemendag-mou-umkm-ekspor-2031-2026/",
       "recheck_after": "2026-12-08",
-      "image_status": "blocked_by_news_photo_license",
-      "image_policy_note": "News cover must be a legally reusable documentary photo; no explicit reuse permission was found for the official BI event image. AI-generated cover rejected."
+      "image_status": "owner_approved_ai_illustration_published_main_site",
+      "image_policy_note": "Ilustrasi AI generik 480x270 WebP dengan EXIF dan disclosure wajib; pengecualian disetujui pemilik hanya untuk situs utama. Tidak berlaku untuk MediaWeb."
     },
     {
       "id": "2026-12-01-pertanian-buah",
@@ -738,27 +738,37 @@
     "distinction": "Artikel lama tentang kakao membahas pilihan komoditas/produk olahan; draft baru membahas HR/HPE resmi Desember 2026 dan implikasi BK/PE."
   },
   "media_channel_audit": {
-    "total": 98,
+    "total": 100,
     "published_active": 93,
-    "draft_or_inactive": 5,
-    "original_total": 5,
+    "draft_or_inactive": 7,
+    "original_total": 7,
     "original_published": 0,
-    "note": "Audit terpisah melalui CMS: 98 artikel, 93 published aktif mirror, lima original masih draft/nonaktif, nol original published.",
-    "last_checked_at": "2026-12-01T16:53:42+07:00",
-    "visual_blocker": "Kelima artikel original masih memakai ilustrasi SVG generik, bukan WebP 16:9 yang lolos QA visual dan sumber/lisensi. Tetap draft sampai gambar dan pemeriksaan lengkap.",
+    "note": "Audit terpisah: 93 baris published aktif adalah mirror non-original; tujuh original masih draft/inaktif; nol original published. Tidak ada K3L atau MoU BI–Kemendag di Media CMS.",
+    "last_checked_at": "2026-12-01T23:00:53+07:00",
+    "visual_blocker": "Ketujuh artikel original MediaWeb merupakan berita; enam memakai SVG generik dan satu belum memiliki cover. Bukti izin foto jurnalistik komersial belum lengkap dan allowlist AI berita MediaWeb tetap kosong. Semua tetap draft/inaktif.",
     "original_drafts": [
+      {
+        "id": "portal-nadi-ekspor-batu-bara-sawit-ferroalloy-januari-2027",
+        "image_format": "none",
+        "status": "draft"
+      },
+      {
+        "id": "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
+        "image_format": "SVG",
+        "status": "draft"
+      },
       {
         "id": "rasio-kewirausahaan-kur-2026",
         "image_format": "SVG",
         "status": "draft"
       },
       {
-        "id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
         "image_format": "SVG",
         "status": "draft"
       },
       {
-        "id": "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "id": "knmp-katapiang-layanan-perizinan-kusuka-2026",
         "image_format": "SVG",
         "status": "draft"
       },
@@ -777,17 +787,19 @@
       "media_cms_match": false,
       "static_editorial_posts_match": false
     },
-    "checked_at": "2026-12-01T15:34:00+07:00",
+    "checked_at": "2026-12-01T23:00:53+07:00",
     "cms_counts": {
       "published_active_mirror_rows": 93,
       "media_original_false": 93,
-      "original_draft_rows": 5,
+      "original_draft_rows": 7,
       "original_published_rows": 0
     },
     "original_draft_ids": [
+      "portal-nadi-ekspor-batu-bara-sawit-ferroalloy-januari-2027",
+      "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
       "rasio-kewirausahaan-kur-2026",
-      "knmp-katapiang-layanan-perizinan-kusuka-2026",
       "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+      "knmp-katapiang-layanan-perizinan-kusuka-2026",
       "campuspreneur-kemendag-ui-akses-ekspor-2026",
       "ekspor-kayu-manis-jambi-rp275-miliar-2026"
     ],
@@ -854,8 +866,13 @@
       "current_published_originals": 0,
       "article_routes_expected": 0,
       "draft_visual_blocker": "Lima cover masih SVG grafis; belum WebP 16:9 yang memenuhi gerbang visual berita.",
-      "build_deploy_verified": false,
-      "last_updated_at": "2026-12-01T16:53:42+07:00"
+      "build_deploy_verified": true,
+      "last_updated_at": "2026-12-01T23:00:53+07:00",
+      "last_successful_workflow_run_id": 46647326931
+    },
+    "bi_kemendag_mou_duplicate_check": {
+      "media_cms_match": false,
+      "static_editorial_posts_match": false
     }
   },
   "image": {
@@ -882,10 +899,10 @@
   "daily_new_content_created": 5,
   "new_articles_created_this_run": 0,
   "new_articles_published_this_run": 0,
-  "publication_count": 3,
+  "publication_count": 5,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T22:50:00+07:00",
+  "last_updated_at": "2026-12-01T23:00:53+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1198,6 +1215,11 @@
       "run_id": "2026-12-01-automation-turn-1-2233-main-editorial-publish",
       "timestamp": "2026-12-01T22:50:00+07:00",
       "action": "Owner-approved AI illustration exception was implemented for exactly two main-site news IDs after documentary-photo commercial reuse permission remained unverified. Two existing drafts were published after image metadata, WebP/EXIF, code allowlist, regression tests and pre-publication Pages asset build passed. No sixth article was created."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+      "timestamp": "2026-12-01T23:00:53+07:00",
+      "action": "Verified main Pages build/deploy 46684728642 and two published NewsArticle artifacts; normalized four MoU internal links in CMS; audited MediaWeb's seven held originals; no new article created. Direct custom-domain HTTP remains unverified."
     }
   ],
   "content_qa": {
@@ -1286,7 +1308,7 @@
       "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
       "schema_strategy": "NewsArticle",
       "published_url": "https://bisabikinweb.site/artikel/bimtek-k3l-kemendag-surabaya-206-peserta-2026/",
-      "publication_gate": "CMS published/active after the exact owner-approved AI-news allowlist, 480x270 WebP/EXIF cover, exact disclosure metadata, regression tests and successful Pages build/deploy. Post-CMS article-page artifact verification pending; direct custom-domain HTTP unverified.",
+      "publication_gate": "CMS published/active; post-publication Pages artifact 46684728642 contains NewsArticle schema, self-canonical, SEO title/meta, index,follow, cover image, sitemap and News Sitemap entries. Custom-domain HTTP remains unverified.",
       "cover_image_url": "https://bisabikinweb.site/editorial-covers/bimtek-k3l-kemendag-surabaya-206-peserta-2026.webp"
     },
     {
@@ -1318,7 +1340,7 @@
       "canonical_strategy": "Generated by build-pages.mjs at /artikel/{id}/",
       "schema_strategy": "NewsArticle",
       "published_url": "https://bisabikinweb.site/artikel/bi-kemendag-mou-umkm-ekspor-2031-2026/",
-      "publication_gate": "CMS published/active after the exact owner-approved AI-news allowlist, 480x270 WebP/EXIF cover, exact disclosure metadata, regression tests and successful Pages build/deploy. Post-CMS article-page artifact verification pending; direct custom-domain HTTP unverified.",
+      "publication_gate": "CMS published/active; post-publication Pages artifact 46684728642 contains NewsArticle schema, self-canonical, SEO title/meta, index,follow, cover image, sitemap and News Sitemap entries. Four same-origin article links were normalized to absolute HTTPS in CMS after this artifact; a subsequent build is pending. Custom-domain HTTP remains unverified.",
       "source_urls": [
         "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
         "https://www.kemendag.go.id/berita/foto/penandatanganan-nota-kesepahaman-antara-kemendag-dengan-bank-indonesia-1796046478",
@@ -1641,7 +1663,16 @@
       "reason_pending": "Post-CMS publication build must verify the two NewsArticle pages, canonical/meta/schema, rendered image and sitemap; custom-domain HTTP remains unverified.",
       "image_source_integrity_verified": true,
       "image_in_successful_pages_artifact": false,
-      "visual_policy_exception": "owner-approved generic AI illustration, main-site-only exact ID allowlist"
+      "visual_policy_exception": "owner-approved generic AI illustration, main-site-only exact ID allowlist",
+      "page_artifact_verified": true,
+      "schema_verified": "NewsArticle",
+      "canonical_verified": true,
+      "meta_verified": true,
+      "robots_verified": "index,follow",
+      "sitemap_included": true,
+      "news_sitemap_included": true,
+      "cover_artifact_verified": true,
+      "custom_domain_http": "not_verified_due_to_DNS_resolution"
     },
     {
       "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
@@ -1670,7 +1701,18 @@
       "reason_pending": "Post-CMS publication build must verify the two NewsArticle pages, canonical/meta/schema, rendered image and sitemap; custom-domain HTTP remains unverified.",
       "image_source_integrity_verified": true,
       "image_in_successful_pages_artifact": false,
-      "visual_policy_exception": "owner-approved generic AI illustration, main-site-only exact ID allowlist"
+      "visual_policy_exception": "owner-approved generic AI illustration, main-site-only exact ID allowlist",
+      "page_artifact_verified": true,
+      "schema_verified": "NewsArticle",
+      "canonical_verified": true,
+      "meta_verified": true,
+      "robots_verified": "index,follow",
+      "sitemap_included": true,
+      "news_sitemap_included": true,
+      "cover_artifact_verified": true,
+      "custom_domain_http": "not_verified_due_to_DNS_resolution",
+      "internal_link_targets_verified": true,
+      "internal_link_rendering": "CMS relative URLs normalized to absolute same-origin HTTPS; post-update rendering check pending next Pages build."
     },
     {
       "article_id": "banda-aceh-kota-parfum-nilam-ekspor-2026",
@@ -1805,17 +1847,17 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-1-2233-main-editorial-publish",
-    "timestamp": "2026-12-01T22:50:00+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2233",
-    "action": "Published two existing main-site news drafts after owner-approved AI illustration exception, full metadata, code allowlist, regression tests and successful asset build; no sixth article created.",
+    "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+    "timestamp": "2026-12-01T23:00:53+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2300",
+    "action": "Post-publication verification and one targeted internal-link correction; no new content or publication.",
     "cms_snapshot": {
       "main": {
         "total": 106,
         "published_active": 93,
         "draft_or_inactive": 13,
         "created_today_wib": 5,
-        "published_today_wib": 5
+        "published_today_wib": 6
       },
       "media": {
         "total": 100,
@@ -1827,13 +1869,13 @@
         "original_draft_inactive": 7,
         "original_published_active": 0
       },
-      "checked_at": "2026-12-01T22:50:00+07:00"
+      "checked_at": "2026-12-01T23:00:53+07:00"
     },
     "new_articles_created": 0,
-    "new_articles_published": 2,
+    "new_articles_published": 0,
     "daily_main_site_new_content_total": 5,
-    "main_pages_workflow_run_id": 46683526395,
-    "media_pages_workflow_run_id": 46680153620,
+    "main_pages_workflow_run_id": 46684728642,
+    "media_pages_workflow_run_id": 46647326931,
     "media_original_published_active": 0,
     "no_sensitive_changes": true
   },
@@ -2458,6 +2500,79 @@
         "custom_domain_http": "not verified"
       },
       "no_new_content": true
+    },
+    {
+      "id": "2026-12-01-run-1-post-publication-verification",
+      "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+      "completed_at": "2026-12-01T23:00:53+07:00",
+      "scope": "Idempotent post-publication QA and separate MediaWeb audit; no new content created or published.",
+      "findings": [
+        "All 15 research clusters were already complete earlier on 1 December WIB; no repeated research or sixth new article was created.",
+        "Main CMS read-back: 106 total, 93 published/active, 13 draft/inactive, five records created today WIB. Six records have a publication date today, but one is the older APEC draft created on 20 November; the five-new-content cap remains exactly 5/5.",
+        "Main Pages workflow 46684728642 completed build and deploy successfully. Its artifact verifies both new NewsArticle pages, self-canonical, SEO title/description, index,follow, 480x270 WebP covers with exact AI disclosure, and inclusion in both sitemap.xml and news-sitemap.xml.",
+        "Build logs confirm 129/129 main tests, output/security and SEO checks, and all five editorial WebP/EXIF asset checks passed.",
+        "MoU article CMS body contained four relative internal article links that the current renderer did not convert into anchors. The four targets are published/active; their URLs were normalized to absolute same-origin HTTPS in the CMS. A follow-up build is required to verify the rendered links.",
+        "Media CMS remains separate: 100 total, 93 published mirror rows, seven original drafts, zero original published. No exact K3L or BI–Kemendag duplicate was found.",
+        "MediaWeb's last verified build/deploy 46647326931 succeeded with 24/24 tests and zero mirror article routes. The latest media repository commit 40ba5394 only changes deploy workflow verification; a later deployment for that workflow-only commit has not been observed.",
+        "Direct custom-domain HTTP for bisabikinweb.site and media.bisabikinweb.site remains unverified because DNS resolution is unavailable in this execution environment; this is not evidence of an origin outage."
+      ],
+      "changes": [
+        "Normalized four same-origin internal links in the published MoU article CMS body so EditorialText can render them as links; title, slug, sources and publication status were unchanged.",
+        "Reconciled the daily archive to mark the MoU cluster as live and both news records as published, with the post-publication artifact evidence and remaining DNS limitation.",
+        "Refreshed the separate MediaWeb audit to seven held original news drafts and confirmed its AI-news exception remains unavailable there."
+      ],
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 93,
+          "draft_or_inactive": 13,
+          "created_today_wib": 5,
+          "published_today_wib": 6
+        },
+        "media": {
+          "total": 100,
+          "published_active": 93,
+          "draft_or_inactive": 7,
+          "created_today_wib": 2,
+          "published_today_wib": 0,
+          "mirror_published_active": 93,
+          "original_draft_inactive": 7,
+          "original_published_active": 0
+        }
+      },
+      "publication": {
+        "new_articles_created": 0,
+        "new_articles_published_this_run": 0,
+        "daily_main_site_new_content_total": 5,
+        "daily_cap": "5/5",
+        "published_today_wib": 6,
+        "published_today_note": "Includes one previously created APEC article; only five new content records were created on 1 December WIB."
+      },
+      "validation": {
+        "main_pages_workflow": {
+          "run_id": 46684728642,
+          "build": "success",
+          "deploy": "success",
+          "tests": "129/129",
+          "artifact_id": 15507607457,
+          "sitemap_urls": 294,
+          "news_sitemap_urls": 2
+        },
+        "media_pages_workflow": {
+          "run_id": 46647326931,
+          "build": "success",
+          "deploy": "success",
+          "tests": "24/24",
+          "artifact_id": 15487064475,
+          "mirror_articles_included": 0,
+          "published_original_articles": 0
+        },
+        "custom_domain_http": {
+          "main": "not verified: DNS resolution unavailable",
+          "media": "not verified: DNS resolution unavailable"
+        }
+      },
+      "no_sensitive_changes": true
     }
   ],
   "execution_log": [
@@ -3115,17 +3230,32 @@
         "Direct custom-domain HTTP verification remains unavailable from this environment; no DNS changes were made."
       ],
       "no_sensitive_changes": true
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+      "executed_at": "2026-12-01T23:00:53+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial-2300",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "published_from_existing_drafts": 0,
+      "actions": [
+        "Verified post-publication main-site artifact and NewsArticle sitemap inclusion.",
+        "Corrected four same-origin MoU article links in CMS for actual anchor rendering.",
+        "Audited MediaWeb separately; seven original news drafts remain held, no original published.",
+        "No new research set, sixth article, backend/login/payment change, or DNS change."
+      ],
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-1-2233-main-editorial-publish",
-  "latest_run_at": "2026-12-01T22:50:00+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+  "latest_run_at": "2026-12-01T23:00:53+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
       "published_active": 93,
       "draft_or_inactive": 13,
       "created_today_wib": 5,
-      "published_today_wib": 5
+      "published_today_wib": 6
     },
     "media": {
       "total": 100,
@@ -3137,7 +3267,7 @@
       "original_draft_inactive": 7,
       "original_published_active": 0
     },
-    "checked_at": "2026-12-01T22:50:00+07:00"
+    "checked_at": "2026-12-01T23:00:53+07:00"
   },
   "media_photo_permission_audit": {
     "checked_at": "2026-12-01T17:26:13+07:00",
@@ -3301,16 +3431,20 @@
     }
   ],
   "latest_publication_verification": {
-    "checked_at": "2026-12-01T20:33:20+07:00",
+    "checked_at": "2026-12-01T23:00:53+07:00",
     "main_site": {
-      "workflow_run_id": 46648499547,
+      "workflow_run_id": 46684728642,
+      "commit": "adbe1534ee8365916fbf7c9a9a19028ca562a8e1",
       "jobs": {
         "build": "success",
         "deploy": "success"
       },
-      "tests": "128/128",
-      "artifact_id": 15488517354,
-      "sitemap_urls": 291,
+      "tests": "129/129 passed",
+      "output_security_and_SEO_tests": "passed",
+      "artifact_id": 15507607457,
+      "artifact_sha256": "91b529e08e725999feb2a383c69f88c4ecde9799dff827ce78317d40b171586f",
+      "sitemap_url_count": 294,
+      "news_sitemap_url_count": 2,
       "published_articles": [
         {
           "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -3338,60 +3472,96 @@
           "meta": true,
           "image": true,
           "sitemap": true
+        },
+        {
+          "id": "bimtek-k3l-kemendag-surabaya-206-peserta-2026",
+          "url": "https://bisabikinweb.site/artikel/bimtek-k3l-kemendag-surabaya-206-peserta-2026/",
+          "schema": "NewsArticle",
+          "canonical": true,
+          "meta": true,
+          "robots": "index,follow",
+          "image": true,
+          "ai_disclosure": true,
+          "sitemap": true,
+          "news_sitemap": true
+        },
+        {
+          "id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+          "url": "https://bisabikinweb.site/artikel/bi-kemendag-mou-umkm-ekspor-2031-2026/",
+          "schema": "NewsArticle",
+          "canonical": true,
+          "meta": true,
+          "robots": "index,follow",
+          "image": true,
+          "ai_disclosure": true,
+          "sitemap": true,
+          "news_sitemap": true
         }
       ],
-      "custom_domain_http": "not_verified"
+      "custom_domain_http": "not_verified: DNS resolution failed for bisabikinweb.site in the execution environment.",
+      "post_link_update_build": "pending"
     },
     "media_site": {
+      "repository": "mejaviskinc/bisabikinweb-media",
       "workflow_run_id": 46647326931,
       "jobs": {
         "build": "success",
         "deploy": "success"
       },
-      "tests": "24/24",
+      "tests": "24/24 passed",
+      "artifact_id": 15487064475,
       "mirror_articles_included": 0,
       "published_original_articles": 0,
-      "article_routes": 0
+      "original_drafts": 7,
+      "article_routes": 0,
+      "sitemap_article_urls": 0,
+      "custom_domain_http": "not_verified: media.bisabikinweb.site could not be resolved from the execution environment.",
+      "latest_repository_commit": "40ba5394dd824d83a22c4d41b82b833750ccb70a",
+      "latest_repository_commit_scope": "Only .github/workflows/deploy-pages.yml admin-configuration verification changed after the last successful deployment; next scheduled workflow has not yet been observed."
     }
   },
   "latest_execution_checkpoint": {
-    "run_id": "2026-12-01-automation-turn-1-2233-main-editorial-publish",
-    "executed_at": "2026-12-01T22:33:05+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2233",
+    "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
+    "executed_at": "2026-12-01T23:00:53+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2300",
     "research": {
       "clusters_expected": 15,
       "clusters_present": 15,
       "clusters_complete": true,
       "repeated_research": false,
-      "late_new_research_items": 0,
-      "note": "15-cluster research already completed earlier today. Fresh targeted checks verified BI–Kemendag and K3L primary sources; HPE gold remains the distinct 2 December research candidate. No duplicate research set or sixth article was created."
+      "note": "15-cluster research was completed earlier today; this run did not repeat the daily research."
     },
     "main_cms": {
       "total": 106,
       "published_active": 93,
       "draft_or_inactive": 13,
       "created_today_wib": 5,
-      "published_today_wib": 5,
+      "published_today_wib": 6,
       "daily_cap": 5,
       "cap_reached": true,
       "new_content_created_this_run": 0,
-      "new_content_published_this_run": 2,
-      "published_from_existing_drafts": 2,
-      "held_draft_ids": []
+      "new_content_published_this_run": 0,
+      "published_from_existing_drafts_this_run": 0,
+      "published_today_note": "Six published today includes one older APEC draft; five new records were created today."
     },
     "media_cms_separate": {
       "total": 100,
       "published_active": 93,
       "draft_or_inactive": 7,
-      "published_mirrors": 93,
-      "original_drafts": 7,
-      "original_published_active": 0,
       "created_today_wib": 2,
       "published_today_wib": 0,
+      "mirror_published_active": 93,
+      "original_draft_inactive": 7,
+      "original_published_active": 0,
       "exact_id_or_title_matches_with_today_main_items": 0,
       "held_original_drafts": [
+        "portal-nadi-ekspor-batu-bara-sawit-ferroalloy-januari-2027",
         "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
-        "portal-nadi-ekspor-batu-bara-sawit-ferroalloy-januari-2027"
+        "rasio-kewirausahaan-kur-2026",
+        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
+        "knmp-katapiang-layanan-perizinan-kusuka-2026",
+        "campuspreneur-kemendag-ui-akses-ekspor-2026",
+        "ekspor-kayu-manis-jambi-rp275-miliar-2026"
       ]
     },
     "repository_checks": {
@@ -3400,32 +3570,37 @@
       "media_image_policy_read": true,
       "research_readme_read": true,
       "daily_archive_read": true,
-      "main_site_ai_allowlist_exact_ids": true,
-      "mediaweb_ai_allowlist_unchanged": true,
-      "regression_tests_added": true,
+      "main_ai_allowlist_exact_ids": true,
+      "media_ai_allowlist_unchanged": true,
       "cover_specs_verified": true
     },
     "github_pages": {
       "main_repository": "mejaviskinc/bisabikinweb",
-      "main_workflow_run_id": 46683526395,
+      "main_workflow_run_id": 46684728642,
       "main_build": "success",
       "main_deploy": "success",
       "main_tests": "129/129",
-      "subdomain_workflow_run_id": 46683526793,
-      "subdomain_build": "success",
-      "app_workflow_run_id": 46683526656,
-      "app_build": "success",
+      "main_artifact_id": 15507607457,
+      "main_sitemap_urls": 294,
+      "main_news_sitemap_urls": 2,
       "media_repository": "mejaviskinc/bisabikinweb-media",
-      "media_workflow_run_id": 46680153620,
+      "media_workflow_run_id": 46647326931,
       "media_build": "success",
       "media_deploy": "success",
-      "post_cms_publication_build": "pending"
+      "media_tests": "24/24",
+      "media_original_routes": 0
+    },
+    "content_update": {
+      "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
+      "same_origin_internal_links_normalized": 4,
+      "targets_published_active": true,
+      "post_update_render_verification": "pending next Pages build"
     },
     "public_http_verification": {
       "status": "not_verified",
-      "reason": "Direct custom-domain HTTP access remained unavailable from the runtime; Pages workflow success and artifact verification do not prove DNS or custom-domain response."
+      "reason": "DNS resolution for both custom domains unavailable in the execution environment; no DNS changes made."
     },
-    "action": "Two previously created drafts were published after the narrowly scoped owner-approved AI illustration exception passed code, metadata, image and pre-publication build checks. No new content, backend/login/payment change or DNS mutation."
+    "action": "Verified two published main-site news pages in the successful artifact and sitemap; corrected four internal links in the MoU article CMS body; kept all seven MediaWeb originals as drafts; no new article, backend/login/payment or DNS change."
   },
   "image_rights_research": {
     "checked_at": "2026-12-01T22:10:00+07:00",
@@ -3562,6 +3737,9 @@
     "code_commit": "db29a65f58b799b7b6318d8c4f220e8220fe9a75",
     "test_fix_commit": "7b4f0abcf0eb5c81a3098c7e653d7d5b1de1b3e7",
     "prepublication_workflow_run": 46683526395,
-    "mediaweb_allowlist_remains_empty": true
+    "mediaweb_allowlist_remains_empty": true,
+    "post_publication_artifact_workflow_run_id": 46684728642,
+    "post_publication_artifact_verified": true,
+    "custom_domain_http": "not_verified_due_to_DNS_resolution"
   }
 }
