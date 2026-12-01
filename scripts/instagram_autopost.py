@@ -11,12 +11,12 @@ STATE = "social/instagram/state.json"
 class SafeStop(Exception):
     pass
 
-# Owner-approved growth target: up to 25 total daily attempts, reserving two slots for news.
-# Planned maximum: 72 quote slots (20-minute cadence) + 24 carousel slots (hourly) + 2 news slots.
-# Keep two posts below Meta's commonly enforced 100-publish rolling 24h ceiling.
-DAILY_PUBLISH_LIMIT = 98
+# Organic growth experiment: at most five shared-publisher attempts per WIB day.
+# Reserve two slots for the existing two-news-carousel task and allow at most three non-news posts.
+# Legacy high-frequency queues stay intact but are manual-only until approved Reels/Gen-Z slots exist.
+DAILY_PUBLISH_LIMIT = 5
 DAILY_NEWS_LIMIT = 2
-DAILY_OTHER_LIMIT = 96
+DAILY_OTHER_LIMIT = 3
 NEWS_ID_PREFIX = "bbweb-news-"
 WIB = ZoneInfo("Asia/Jakarta")
 
