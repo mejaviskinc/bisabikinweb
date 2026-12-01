@@ -62,6 +62,7 @@ export function assessEditorialIndexReadiness(article,now=Date.now()){
     if(!commercialReuseLicense(license))issues.push('lisensi/izin penggunaan komersial foto berita belum terverifikasi');
     if(!Number.isFinite(checked))issues.push('pemeriksaan visual editor belum dicatat');
     if(/ilustrasi\s+ai/i.test([caption,alt,credit].join(' ')))issues.push('ilustrasi AI tidak dapat menggantikan foto jurnalistik berita');
+    if(/\\b(?:foto\\s+arsip|foto\\s+ilustrasi|foto\\s+stok|stock\\s+photo)\\b/i.test([caption,alt].join(' ')))issues.push('foto arsip/ilustrasi konteks bukan dokumentasi peristiwa berita');
     visualReady=issues.length===quality.issues.length;
   }
   return {...quality,visualReady,indexReady:issues.length===0,issues};
