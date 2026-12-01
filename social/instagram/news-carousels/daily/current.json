@@ -1,247 +1,159 @@
 {
-  "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-11-30",
-  "date_label": "30 November 2026",
+  "date_wib": "2026-12-01",
+  "date_label": "1 DESEMBER 2026",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
-  "canvas": {
-    "width": 1080,
-    "height": 1350,
-    "aspect_ratio": "4:5"
-  },
-  "typography": {
-    "family": "Inter if installed, otherwise DejaVu Sans",
-    "headline_px": 60,
-    "headline_weight": 800,
-    "headline_line_height": 70,
-    "category_px": 30,
-    "category_weight": 800,
-    "body_px": 32,
-    "body_line_height": 39,
-    "footer_px": 30,
-    "footer_website_weight": 700,
-    "footer_date_weight": 400,
-    "auto_fit": false
-  },
-  "style": {
-    "photo_height": 850,
-    "gradient": "black fade to solid black",
-    "lime": "#B6FF00",
-    "no_logo": true,
-    "no_slide_number_badges": true,
-    "no_credit_text_on_image": true
-  },
   "topics": [
     {
-      "id": "bbweb-news-20261130-bi-rate",
-      "slug": "bi-rate",
-      "category": "EKONOMI",
-      "source_url": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx",
-      "source_dates": [
-        "18 November 2026",
-        "23 November 2026"
-      ],
+      "id": "bbweb-news-20261201-ica-cepa",
+      "slug": "ica-cepa-kanada",
+      "category": "EKSPOR",
+      "source_url": "https://ftasupportcenter.kemendag.go.id/i-ca-cepa",
       "fact_checked": true,
       "rights_verified": true,
       "photos": [
         {
-          "file": "Gedung_Bank_Indonesia_di_Jakarta_(2026)_01.jpg",
-          "author": "Medelam",
-          "date": "28 June 2026",
-          "context": "Gedung Bank Indonesia, Jakarta",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Gedung_Bank_Indonesia_di_Jakarta_(2026)_01.jpg",
-          "centering": [
-            0.5,
-            0.48
-          ]
-        },
-        {
-          "file": "Rupiah_swath.jpg",
-          "author": "Jonny-mt",
-          "date": "10 September 2007",
-          "context": "Susunan uang Rp50.000",
-          "license": "CC BY 3.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Rupiah_swath.jpg",
+          "file": "Container_Port_Palaran,_Samarinda.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Jakarta_Skyline.jpeg",
-          "author": "Applaused",
-          "date": "12 May 2022",
-          "context": "Pemandangan gedung-gedung Jakarta",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Jakarta_Skyline.jpeg",
+          "file": "Oil_palm_plantation_in_Indonesia.jpg",
           "centering": [
             0.5,
-            0.58
+            0.5
           ]
         },
         {
-          "file": "Food_cart_with_QRIS_on_window.jpg",
-          "author": "VulcanSphere",
-          "date": "21 August 2025",
-          "context": "Gerobak makanan dengan QRIS",
-          "license": "CC BY 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Food_cart_with_QRIS_on_window.jpg",
+          "file": "Remco_Rubber_Factory_-_Pelayangan,_Kota_Jambi,_JA.jpg",
           "centering": [
             0.5,
-            0.36
+            0.5
           ]
         },
         {
-          "file": "Tranksaksi_di_Kasir_Supermarket.jpg",
-          "author": "Dyalim",
-          "date": "21 January 2026",
-          "context": "Transaksi kasir supermarket di Medan",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Tranksaksi_di_Kasir_Supermarket.jpg",
+          "file": "Yogyakarta_Indonesia_Taman-Sari-Batik-manufacturing-02.jpg",
           "centering": [
             0.5,
-            0.48
+            0.5
+          ]
+        },
+        {
+          "file": "Bata_factory,_Know_Indonesia..._Know_Your_Friend,_p17.jpg",
+          "centering": [
+            0.5,
+            0.5
           ]
         }
       ],
       "slides": [
         {
-          "headline": "BI NAIKKAN SUKU BUNGA ACUAN JADI 6%",
-          "body": "Langkah ini diarahkan untuk menjaga stabilitas rupiah di tengah ketidakpastian global.",
+          "headline": "AKSES PASAR KANADA TERBUKA BAGI PRODUK INDONESIA",
+          "body": "I-CA CEPA mulai berlaku hari ini, membuka jalur tarif preferensial dan peluang baru bagi eksportir Indonesia.",
           "photo_index": 0
         },
         {
-          "headline": "KEPUTUSAN DIAMBIL PADA 17–18 NOVEMBER",
-          "body": "RDG menaikkan BI-Rate 25 basis poin; Deposit Facility menjadi 5,25% dan Lending Facility 6,75%.",
+          "headline": "PERUNDINGAN BERJALAN SEJAK 2021",
+          "body": "Negosiasi diluncurkan 21 Juni 2021, berlangsung 10 putaran hingga November 2024, lalu ditandatangani 24 September 2025.",
           "photo_index": 1
         },
         {
-          "headline": "INFLASI OKTOBER 3,23%, KREDIT TUMBUH 13,21%",
-          "body": "Inflasi tahunan turun dari 3,28% pada September. Kredit investasi tumbuh 21,32% secara tahunan.",
-          "photo_index": 2
-        },
-        {
-          "headline": "TRANSAKSI DIGITAL TUMBUH 31,47%",
-          "body": "Volume pembayaran digital mencapai 6,18 miliar transaksi pada Oktober. QRIS tumbuh 70,95% yoy.",
+          "headline": "90,55% POS TARIF KANADA DILIBERALISASI",
+          "body": "Perdagangan kedua negara mencapai US$3,51 miliar pada Januari–Agustus 2026. Ekspor Indonesia tercatat US$1,12 miliar.",
           "photo_index": 3
         },
         {
-          "headline": "STABILITAS DAN KREDIT HARUS BERJALAN BERSAMA",
-          "body": "BI tetap mendorong pembiayaan sektor riil melalui kebijakan makroprudensial longgar, sambil menjaga inflasi dan rupiah.",
+          "headline": "PELUANG MELUAS DARI BARANG KE JASA",
+          "body": "Perjanjian juga mencakup jasa, investasi, perdagangan digital, dan dukungan UKM. Eksportir tetap wajib memenuhi rules of origin serta standar Kanada.",
+          "photo_index": 2
+        },
+        {
+          "headline": "TARIF PREFERENSIAL BUKAN JAMINAN EKSPOR NAIK",
+          "body": "Pelaku usaha perlu menyiapkan dokumen asal barang, mutu, sertifikasi, dan calon pembeli. Manfaat CEPA bergantung pada kesiapan produk.",
           "photo_index": 4
         }
       ],
-      "caption": "Bank Indonesia menaikkan BI-Rate 25 basis poin menjadi 6,00% setelah RDG 17–18 November 2026. Deposit Facility naik ke 5,25% dan Lending Facility ke 6,75%. BI menyebut langkah ini untuk stabilisasi rupiah dan menjaga inflasi 2026–2027 pada sasaran 2,5±1%.\n\nData Oktober: inflasi IHK 3,23% yoy (September 3,28%); kredit perbankan tumbuh 13,21% yoy dan kredit investasi 21,32%. Pembayaran digital mencapai 6,18 miliar transaksi (+31,47% yoy); QRIS tumbuh 70,95% yoy. BI tetap mempertahankan kebijakan makroprudensial akomodatif untuk pembiayaan sektor riil.\n\nAngka mengacu pada periode rilis BI, bukan data real-time 30 November.\n\nSumber: Bank Indonesia, 18 dan 23 November 2026.\nhttps://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx\nhttps://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx\n\nFoto arsip/konteks, bukan dokumentasi rapat RDG: Medelam (Gedung BI Jakarta, 2026, CC BY-SA 4.0); Jonny-mt (susunan uang Rp50.000, 2007, CC BY 3.0); Applaused (Jakarta skyline, 2022, CC BY-SA 4.0); VulcanSphere (gerobak QRIS, 2025, CC BY 4.0); Dyalim (transaksi kasir, 2026, CC BY-SA 4.0). Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Gedung_Bank_Indonesia_di_Jakarta_(2026)_01.jpg\nhttps://commons.wikimedia.org/wiki/File:Old_Indonesian_Rupiah_banknotes.jpg\nhttps://commons.wikimedia.org/wiki/File:Jakarta_Skyline.jpeg\nhttps://commons.wikimedia.org/wiki/File:Food_cart_with_QRIS_on_window.jpg\nhttps://commons.wikimedia.org/wiki/File:Tranksaksi_di_Kasir_Supermarket.jpg\nLisensi: https://creativecommons.org/licenses/by-sa/4.0/ https://creativecommons.org/licenses/by/3.0/ https://creativecommons.org/licenses/by/4.0/\n\nbisabikinweb.site\n#BankIndonesia #BIRate #EkonomiIndonesia #BisaBikinWeb",
-      "rights_note": "Five verified Wikimedia Commons archive/context photographs; individual author, license and file links are in caption. Cropped with gradient and text; not documentation of the RDG."
+      "caption": "I-CA CEPA mulai berlaku 1 Desember 2026. Ini FTA bilateral pertama Indonesia dengan mitra Amerika Utara.\n\nKronologi: perundingan diluncurkan 21 Juni 2021; 10 putaran berlangsung Maret 2022–November 2024; ditandatangani di Ottawa pada 24 September 2025; lalu diratifikasi melalui Perpres No. 57 Tahun 2026. Notifikasi ratifikasi disampaikan Kanada pada 1 Oktober dan Indonesia pada 20 Oktober 2026.\n\nKemendag menyebut Kanada meliberalisasi 90,55% pos tarif bagi produk Indonesia. Pada Januari–Agustus 2026, perdagangan bilateral mencapai US$3,51 miliar (+15,50% yoy): ekspor Indonesia US$1,12 miliar dan impor US$2,39 miliar. Ekspor utama RI meliputi mesin/peralatan listrik, karet, alas kaki, barang rajutan, dan pakaian.\n\nCEPA juga mencakup jasa, investasi, perdagangan digital, dan UKM. Tarif preferensial mengikuti jadwal; eksportir tetap harus memenuhi Rules of Origin, standar teknis, dan regulasi Kanada. Peluang terbuka, tetapi kenaikan ekspor tidak otomatis.\n\nSumber: FTA Support Center dan Kementerian Perdagangan RI.\nhttps://ftasupportcenter.kemendag.go.id/i-ca-cepa\nhttps://www.kemendag.go.id/index.php/berita/siaran-pers/implementasi-indonesia-canada-cepa-pada-1-desember-2026-mendag-busan-optimistis-ekspor-ke-kanada-menguat\n\nFoto arsip/konteks, bukan dokumentasi pemberlakuan CEPA: Arief Rahman Saan/Ezagren, Pelabuhan Palaran (2011; izin atribusi); Rasyid Ridha, perkebunan sawit (2016; CC BY-SA 4.0); Firzafp, pabrik karet Jambi (2022; CC BY-SA 4.0); CEphoto/Uwe Aranas, produksi batik Yogyakarta (2015; CC BY-SA 4.0); Kementerian Penerangan RI, pabrik Bata (1951; domain publik Indonesia). Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Container_Port_Palaran,_Samarinda.jpg\nhttps://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg\nhttps://commons.wikimedia.org/wiki/File:Remco_Rubber_Factory_-_Pelayangan,_Kota_Jambi,_JA.jpg\nhttps://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Taman-Sari-Batik-manufacturing-02.jpg\nhttps://commons.wikimedia.org/wiki/File:Bata_factory,_Know_Indonesia..._Know_Your_Friend,_p17.jpg\n\nbisabikinweb.site\n#ICACEPA #EksporIndonesia #Kanada #PerdaganganInternasional #BisaBikinWeb",
+      "rights_note": "Five individually checked archive/context photographs. Credits and original file links are in caption. The Palaran image permits commercial reuse with attribution; palm, rubber and batik images are CC BY-SA 4.0; the 1951 government-published Bata factory image is public domain in Indonesia. Cropped and overlaid with gradient and text; none depicts the CEPA entry-into-force event."
     },
     {
-      "id": "bbweb-news-20261130-ieu-cepa",
-      "slug": "ieu-cepa",
-      "category": "EKSPOR",
-      "source_url": "https://www.kemendag.go.id/berita/pojok-media/ekspor-ri-ke-eropa-ditargetkan-naik-rp-105-t-usai-perjanjian-dagang-diteken",
-      "source_dates": [
-        "21 November 2026",
-        "25 November 2026",
-        "28 November 2026"
-      ],
+      "id": "bbweb-news-20261201-lps-tbp",
+      "slug": "lps-tbp-desember-2026",
+      "category": "KEUANGAN",
+      "source_url": "https://www.cnnindonesia.com/ekonomi/20261130180238-83-1433382/jaga-penjaminan-simpanan-lps-naikkan-tbp-rupiah-mulai-desember-2026",
       "fact_checked": true,
       "rights_verified": true,
       "photos": [
         {
-          "file": "ContainerShip.jpg",
-          "author": "Syukrimsw",
-          "date": "29 June 2021",
-          "context": "Kapal kontainer",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:ContainerShip.jpg",
+          "file": "Ketua_DK_OJK_Mahendra_Siregar,_Menkeu_Purbaya_Yudhi_Sadewa,_Gubernur_BI_Perry_Warjiyo,_dan_Ketua_DK_LPS_Anggito_Abimanyu_dalam_forum_KSSK_(November_2025).jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Tanjung_Priok_container_terminal_2006.jpg",
-          "author": "Niels Johannes",
-          "date": "7 April 2006",
-          "context": "Terminal peti kemas Tanjung Priok",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg",
+          "file": "RKM_0990.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Pembatik_di_Banyumas.jpg",
-          "author": "Diyah Restiyati",
-          "date": "23 August 2018",
-          "context": "Pembatik di Banyumas",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Pembatik_di_Banyumas.jpg",
-          "centering": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "file": "Panen_Sawit.jpg",
-          "author": "Herusutimbul",
-          "date": "28 March 2010",
-          "context": "Petani memanen sawit di Bogor",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Panen_Sawit.jpg",
+          "file": "Indonesian_Rupiah_(IDR)_banknotes.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Coffee_drying_traditional_Indonesia.jpg",
-          "author": "Okkisafire",
-          "date": "15 July 2016",
-          "context": "Pengeringan kopi tradisional di Kalibaru",
-          "license": "CC BY-SA 4.0",
-          "page_url": "https://commons.wikimedia.org/wiki/File:Coffee_drying_traditional_Indonesia.jpg",
+          "file": "Bank_Indonesia_Museum_-_Jakarta_(2025)_-_img_03.jpg",
           "centering": [
             0.5,
-            0.48
+            0.5
+          ]
+        },
+        {
+          "file": "Kasir_tempo_dulu_Museum_De_Javasche_Bank.jpg",
+          "centering": [
+            0.5,
+            0.5
           ]
         }
       ],
       "slides": [
         {
-          "headline": "EKSPOR RI KE EROPA DITARGETKAN NAIK 50%",
-          "body": "IEU-CEPA telah ditandatangani. Kemendag memproyeksikan tambahan ekspor hingga US$5,78 miliar per tahun.",
+          "headline": "BUNGA PENJAMINAN BANK UMUM NAIK JADI 4,25%",
+          "body": "Ketentuan LPS yang berlaku mulai hari ini ikut menentukan syarat simpanan agar tetap memenuhi kriteria penjaminan.",
           "photo_index": 0
         },
         {
-          "headline": "IEU-CEPA DITANDATANGANI 21 NOVEMBER",
-          "body": "Indonesia dan Uni Eropa menandatangani perjanjian dagang dan perlindungan investasi di Brussels.",
+          "headline": "KEPUTUSAN LPS DIAMBIL 23 NOVEMBER",
+          "body": "Kenaikan berlaku 1 Desember 2026 hingga 31 Januari 2027, setelah evaluasi kondisi bunga simpanan dan likuiditas perbankan.",
           "photo_index": 1
         },
         {
-          "headline": "98,35% POS TARIF UE AKAN DIBUKA",
-          "body": "9.754 pos tarif produk Indonesia mendapat penghapusan atau penurunan bea masuk; 90,42% langsung 0% saat implementasi.",
+          "headline": "BPR 6,50%, VALAS BANK UMUM TETAP 2%",
+          "body": "TBP rupiah bank umum naik 50 bps ke 4,25%; BPR naik 25 bps ke 6,50%; valas bank umum tidak berubah di 2%.",
           "photo_index": 2
         },
         {
-          "headline": "SAWIT, KARET, TEKSTIL HINGGA KOPI DIUNTUNGKAN",
-          "body": "Produk alas kaki, furnitur, perikanan, elektronik, dan baja juga memperoleh kemudahan akses pasar.",
+          "headline": "BUNGA SIMPANAN NAIK, KREDIT TUMBUH LEBIH CEPAT",
+          "body": "Rata-rata bunga simpanan bank umum naik 3,18% ke 3,65% pada Mei–November. Kredit rupiah Oktober tumbuh 13,35% yoy, DPK 5,93%; cakupan penjaminan 95,12%.",
           "photo_index": 3
         },
         {
-          "headline": "MANFAAT BERGANTUNG PADA RATIFIKASI DAN KESIAPAN",
-          "body": "Target tambahan ekspor US$3,82–5,78 miliar per tahun masih berupa proyeksi, bukan hasil yang sudah terealisasi.",
+          "headline": "NASABAH PERLU CEK SYARAT 3T LPS",
+          "body": "Simpanan wajib tercatat, bunganya tidak melebihi TBP, dan nasabah tidak merugikan bank. Batas penjaminan maksimal Rp2 miliar per nasabah per bank.",
           "photo_index": 4
         }
       ],
-      "caption": "Indonesia dan Uni Eropa menandatangani IEU-CEPA serta Investment Protection Agreement di Brussels pada 21 November 2026. Manfaat tarif baru berlaku setelah proses ratifikasi dan implementasi diselesaikan.\n\nKemendag menyebut 98,35% pos tarif UE (9.754 pos) akan dibuka atau diturunkan untuk produk Indonesia. Sebanyak 90,42% langsung menjadi 0% saat implementasi; sebagian lainnya turun bertahap 3–15 tahun, dan 44 pos tarif memakai skema kuota.\n\nProduk yang disebut mencakup sawit, karet, tekstil, pakaian jadi, alas kaki, kopi, kakao, perikanan, elektronik, besi baja, kayu, dan furnitur. Target Kemendag: ekspor ke Eropa naik hingga 50% dalam lima tahun, dengan tambahan US$3,82–5,78 miliar per tahun. Ini proyeksi, bukan realisasi. Ratifikasi dan kesiapan eksportir tetap menentukan.\n\nSumber: Kemendag, 25 November; Kemenko Perekonomian, 28 November; Komisi Eropa, 21 November 2026.\nhttps://www.kemendag.go.id/berita/pojok-media/ekspor-ri-ke-eropa-ditargetkan-naik-rp-105-t-usai-perjanjian-dagang-diteken\nhttps://www.ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa\nhttps://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en\n\nFoto arsip/konteks, bukan dokumentasi penandatanganan: Syukrimsw (kapal kontainer, 2021, CC BY-SA 4.0); Niels Johannes (Tanjung Priok, 2006, CC BY-SA 4.0); Diyah Restiyati (batik Banyumas, 2018, CC BY-SA 4.0); Herusutimbul (panen sawit Bogor, 2010, CC BY-SA 4.0); Okkisafire (pengeringan kopi Kalibaru, 2016, CC BY-SA 4.0). Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:ContainerShip.jpg\nhttps://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg\nhttps://commons.wikimedia.org/wiki/File:Pembatik_di_Banyumas.jpg\nhttps://commons.wikimedia.org/wiki/File:Panen_Sawit.jpg\nhttps://commons.wikimedia.org/wiki/File:Coffee_drying_traditional_Indonesia.jpg\nLisensi: https://creativecommons.org/licenses/by-sa/4.0/\n\nbisabikinweb.site\n#IEUCEPA #EksporIndonesia #PerdaganganInternasional #BisaBikinWeb",
-      "rights_note": "Five verified Wikimedia Commons archive/context photographs, all CC BY-SA 4.0; individual author, license and file links are in caption. Cropped with gradient and text; not documentation of the signing."
+      "caption": "Lembaga Penjamin Simpanan (LPS) menetapkan Tingkat Bunga Penjaminan (TBP) baru untuk 1 Desember 2026–31 Januari 2027:\n• Bank umum rupiah: naik 50 bps menjadi 4,25%.\n• BPR rupiah: naik 25 bps menjadi 6,50%.\n• Bank umum valas: tetap 2,00%.\n\nKeputusan diambil dalam Rapat Dewan Komisioner pada 23 November 2026. Rata-rata bunga simpanan rupiah bank umum naik dari 3,18% pada Mei menjadi 3,65% pada November. Pada Oktober, kredit rupiah tumbuh 13,35% yoy, melampaui DPK rupiah 5,93%; cakupan penjaminan bank umum 95,12%.\n\nTBP bukan bunga yang wajib dibayar bank. Bank boleh menawarkan bunga di atas TBP, tetapi simpanan dengan bunga di atas batas tersebut tidak memenuhi syarat penjaminan LPS. Syarat 3T: simpanan tercatat, bunga tidak melebihi TBP, dan nasabah tidak merugikan bank. Penjaminan maksimal Rp2 miliar per nasabah per bank.\n\nSumber: LPS melalui CNN Indonesia, 30 November 2026; Laporan Tahunan LPS 2023 dan 2021.\nhttps://www.cnnindonesia.com/ekonomi/20261130180238-83-1433382/jaga-penjaminan-simpanan-lps-naikkan-tbp-rupiah-mulai-desember-2026\nhttps://lps.go.id/konten/unggahan/2024/06/AR-LPS-2023.pdf\nhttps://lps.go.id/konten/unggahan/2023/07/Annual-Report-2021a.pdf\n\nFoto arsip/konteks, bukan dokumentasi konferensi pers LPS 30 November: Kementerian Keuangan RI/Cahyo Afif Nugroho, forum KSSK (2025; domain publik); Dody.bukittinggi, teller bank (2020; CC BY-SA 4.0); EvanC0912, uang rupiah (2009; domain publik); Chainwit., Museum BI Jakarta (2025; CC BY 4.0); Ulumarifah, ruang teller Museum De Javasche Bank (2026; CC BY-SA 4.0). Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Ketua_DK_OJK_Mahendra_Siregar,_Menkeu_Purbaya_Yudhi_Sadewa,_Gubernur_BI_Perry_Warjiyo,_dan_Ketua_DK_LPS_Anggito_Abimanyu_dalam_forum_KSSK_(November_2025).jpg\nhttps://commons.wikimedia.org/wiki/File:RKM_0990.jpg\nhttps://commons.wikimedia.org/wiki/File:Indonesian_Rupiah_(IDR)_banknotes.jpg\nhttps://commons.wikimedia.org/wiki/File:Bank_Indonesia_Museum_-_Jakarta_(2025)_-_img_03.jpg\nhttps://commons.wikimedia.org/wiki/File:Kasir_tempo_dulu_Museum_De_Javasche_Bank.jpg\n\nbisabikinweb.site\n#LPS #TingkatBungaPenjaminan #Perbankan #EkonomiIndonesia #BisaBikinWeb",
+      "rights_note": "Five individually checked archive/context photographs. Credits and original file links are in caption. KSSK image is government-published and public domain in Indonesia; teller and historic cashier images are CC BY-SA 4.0; rupiah banknotes are public domain; Bank Indonesia Museum image is CC BY 4.0. Cropped and overlaid with gradient and text; none depicts the LPS press conference."
     }
-  ],
-  "publish_request": "manual-2026-11-30-1623-wib"
+  ]
 }
