@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {isNewsArticle,isFreshNewsArticle,getFreshNewsArticles,makeNewsSitemap} from '../static-source/lib/news.mjs';
-import {assessEditorialQuality} from '../static-source/lib/editorial-quality.mjs';
+import {assessEditorialQuality,assessEditorialIndexReadiness} from '../static-source/lib/editorial-quality.mjs';
 
 const now=Date.parse('2026-10-27T12:00:00Z');
 const news={id:'contoh-kabar',title:'Kabar ekonomi & bisnis <Indonesia>',category:'Berita: Ekonomi',author_type:'editorial',published_at:'2026-10-27T10:00:00Z'};
@@ -68,4 +68,49 @@ test('berita tanpa sumber dan artikel terjadwal belum siap masuk indeks',()=>{
   const newsWithSource={...newsNoSource,source_urls:['https://example.org/berita']};
   assert.equal(assessEditorialQuality(newsWithSource,Date.parse('2026-11-20T00:00:00Z')).indexReady,true);
   assert.equal(assessEditorialQuality({...newsWithSource,published_at:'2026-11-25T08:00:00Z'},Date.parse('2026-11-20T00:00:00Z')).indexReady,false);
+});
+
+
+const licensedNews={
+  ...reviewedArticle,
+  category:'Berita Bisnis',
+  source_urls:['https://example.org/siaran-pers'],
+  cover_image_url:'https://bisabikinweb.site/editorial-covers/contoh-berita.webp',
+  image:'https://bisabikinweb.site/editorial-covers/contoh-berita.webp',
+  image_alt:'Foto dokumentasi kegiatan usaha di lokasi acara.',
+  image_caption:'Foto dokumentasi kegiatan usaha, bukan foto arsip dari acara lain.',
+  image_credit:'Nama fotografer / pemegang hak',
+  image_license:'CC BY 4.0 — penggunaan komersial dengan atribusi.',
+  image_source_url:'https://commons.wikimedia.org/wiki/File:Contoh_foto.jpg',
+  editorial_checked_at:'2026-11-19T12:00:00Z'
+};
+test('berita baru hanya siap indeks setelah foto, sumber, kredit, lisensi komersial dan pemeriksaan visual lengkap',()=>{
+  const ready=assessEditorialIndexReadiness(licensedNews,Date.parse('2026-11-20T00:00:00Z'));
+  assert.equal(ready.visualReady,true,ready.issues.join(', '));
+  assert.equal(ready.indexReady,true,ready.issues.join(', '));
+  const missing=assessEditorialIndexReadiness({...licensedNews,cover_image_url:'',image:'',image_source_url:'',image_credit:'',image_license:'',editorial_checked_at:null},Date.parse('2026-11-20T00:00:00Z'));
+  assert.equal(missing.visualReady,false);
+  assert.equal(missing.indexReady,false);
+  assert.ok(missing.issues.some(issue=>issue.includes('foto berita')));
+  assert.ok(missing.issues.some(issue=>issue.includes('lisensi/izin')));
+});
+test('lisensi nonkomersial dan ilustrasi AI tidak lolos gerbang visual berita',()=>{
+  const nonCommercial=assessEditorialIndexReadiness({...licensedNews,image_license:'CC BY-NC 4.0'},Date.parse('2026-11-20T00:00:00Z'));
+  assert.equal(nonCommercial.visualReady,false);
+  assert.ok(nonCommercial.issues.some(issue=>issue.includes('lisensi/izin')));
+  const ai=assessEditorialIndexReadiness({...licensedNews,image_caption:'Ilustrasi AI — bukan dokumentasi peristiwa.'},Date.parse('2026-11-20T00:00:00Z'));
+  assert.equal(ai.visualReady,false);
+  assert.ok(ai.issues.some(issue=>issue.includes('ilustrasi AI')));
+});
+test('artikel nonberita tidak diwajibkan memiliki foto jurnalistik',()=>{
+  const result=assessEditorialIndexReadiness({...reviewedArticle,category:'Tren & Analisis Pasar'},Date.parse('2026-11-20T00:00:00Z'));
+  assert.equal(result.visualReady,true);
+  assert.equal(result.indexReady,true,result.issues.join(', '));
+});
+test('page build applies visual readiness to indexing and News Sitemap, with noindex follow for news',async()=>{
+  const {readFile}=await import('node:fs/promises');
+  const build=await readFile('build-pages.mjs','utf8');
+  assert.match(build,/assessEditorialIndexReadiness/);
+  assert.match(build,/buildArticles\.filter\(editorialIndexReady\)/);
+  assert.match(build,/editorialNewsNoindexFollow\(article\)\?'noindex,follow'/);
 });
