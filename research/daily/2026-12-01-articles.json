@@ -826,7 +826,23 @@
         ],
         "homepage_and_redaksi_remain_indexable": true
       },
-      "deployment": "not_performed_workflow_has_no_deploy_job"
+      "deployment": "not_performed_workflow_has_no_deploy_job",
+      "test_counts": {
+        "npm_test": {
+          "passed": 127,
+          "failed": 0
+        },
+        "subdomain_build_test": {
+          "passed": 4,
+          "failed": 0
+        },
+        "geo_editorial_integrity_test": {
+          "passed": 1,
+          "failed": 0
+        },
+        "production_subdomain_build": "success",
+        "package_isolation": "success"
+      }
     }
   },
   "image": {
