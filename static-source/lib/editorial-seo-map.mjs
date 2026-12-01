@@ -144,4 +144,9 @@ export const editorialSeoMap = {
     description: "Bimtek Kemendag di Surabaya diikuti 206 peserta. Cek 42 jenis barang wajib K3L, dokumen uji, alur OSS/INATRADE, dan masa berlaku registrasi."
   },
 
+  // 1 December 2026: BI–Kemendag five-year MoU and practical UMKM export implications.
+  "bi-kemendag-mou-umkm-ekspor-2031-2026": {
+    title: "BI–Kemendag Perpanjang MoU UMKM hingga 2031",
+    description: "BI dan Kemendag memperbarui kerja sama lima tahun hingga November 2031. Simak cakupan MoU, data ekspor UMKM, akses pembiayaan, dan langkah eksportir."
+  },
 };
