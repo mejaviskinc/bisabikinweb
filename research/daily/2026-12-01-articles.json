@@ -1500,16 +1500,16 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-11-news-visual-index-gate",
-    "timestamp": "2026-12-01T11:34:25+07:00",
-    "action": "Added and deployed a fail-closed news visual-rights indexing gate with regression tests; verified the artifact and preserved the five-draft daily limit.",
+    "run_id": "2026-12-01-automation-turn-11-1333",
+    "timestamp": "2026-12-01T13:33:06+07:00",
+    "action": "Fixed the archive/stock news-image detector's escaped-regex bug with negation-aware matching; rechecked CMS cap and duplicates; kept all five drafts unpublished.",
     "commits": {
       "editorial_quality": "b99f1c553f4ef2844efa71ab6fa1ac007c27db0e",
       "build_pages": "ab994ce992bc52c55d561999a9e17e35a484dbfc",
       "news_tests": "1e9700d5bc4d9b65cd397dec956daa94ec944618",
       "pages_workflow_test_trigger": "1b8e85762a5aa3acbc4415e7205453e181e36106"
     },
-    "cms_status": "five new drafts today; zero new publications; no CMS row or publication status changed",
+    "cms_status": "five drafts created today WIB; zero published today; MediaWeb has zero new rows today; no duplicate matches",
     "content_count_today": 5,
     "content_published_today": 0,
     "new_articles_created_this_run": 0,
@@ -1543,7 +1543,9 @@
       "media_matches": 0,
       "static_matches": 0,
       "duplicate_found": false
-    }
+    },
+    "followup_commit": "30f63e1538b7cbe5b83eb72bc41523c0bcfc5590",
+    "followup_validation": "source readback succeeded; CI and live URL verification remain unconfirmed"
   },
   "news_index_visual_gate": {
     "checked_at": "2026-12-01T11:34:25+07:00",
@@ -1634,6 +1636,49 @@
         "cms_main_new_drafts_today": 5,
         "cms_media_new_articles_today": 0
       }
+    },
+    {
+      "id": "2026-12-01-run-11-news-visual-regex-fix",
+      "run_id": "2026-12-01-automation-turn-11-1333",
+      "completed_at": "2026-12-01T13:33:06+07:00",
+      "scope": "Follow-up implementation and CMS verification; no new articles and no publication-state changes.",
+      "findings": [
+        "The archive/stock visual detector used double-escaped word-boundary and whitespace tokens, so it matched literal backslash sequences rather than ordinary caption text.",
+        "The existing regression fixture also contains the phrase 'bukan foto arsip' as a negative disclaimer; the detector must reject affirmative archive/stock classifications without rejecting that valid disclaimer.",
+        "A fresh read-only CMS query confirms five drafts created during 1 December WIB, zero new publications, zero MediaWeb articles created today, and zero ID/title duplicate joins.",
+        "The daily research archive already contains all 15 required clusters; no repeat research was performed."
+      ],
+      "changes": [
+        "Corrected the archive/stock detector to use actual regular-expression word boundaries.",
+        "Added negation-aware matching for 'bukan', 'tidak', 'not', and 'no' so captions explicitly stating that an image is not an archive/stock image are not falsely rejected."
+      ],
+      "commits": {
+        "visual_gate_regex": "30f63e1538b7cbe5b83eb72bc41523c0bcfc5590"
+      },
+      "cms_snapshot": {
+        "main_total": 106,
+        "main_published_active": 87,
+        "main_created_today_wib": 5,
+        "main_published_today_wib": 0,
+        "media_total": 98,
+        "media_published_active": 93,
+        "media_created_today_wib": 0,
+        "duplicate_id_or_title_matches": 0
+      },
+      "publication": {
+        "new_articles": 0,
+        "new_publications": 0,
+        "existing_cms_content_changed": false
+      },
+      "validation": {
+        "source_readback": true,
+        "existing_regression_fixtures_cover_archive_stock_and_negative_disclaimer": true,
+        "github_pages_workflow_push_filter_matches": "static-source/lib/editorial-*.mjs",
+        "workflow_run_for_followup_commit": "not independently exposed by the connected status endpoint at verification time",
+        "local_npm_test_build": "not run in this environment",
+        "live_homepage_and_cover": "not verified; public web fetch unavailable, which is not proof that the origin is down"
+      },
+      "no_sensitive_changes": true
     }
   ]
 }
