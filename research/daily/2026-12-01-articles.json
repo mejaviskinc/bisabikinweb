@@ -902,7 +902,7 @@
   "publication_count": 5,
   "scheduling": "Per-post scheduler belum dibuktikan; tidak dijadwalkan.",
   "no_sensitive_changes": true,
-  "last_updated_at": "2026-12-01T23:00:53+07:00",
+  "last_updated_at": "2026-12-01T23:30:24+07:00",
   "deployment": {
     "repository": "mejaviskinc/bisabikinweb",
     "seo_map_commit": "34aee8d773986dc42d0a7a96fb1a813814c4d7b4",
@@ -1220,6 +1220,11 @@
       "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
       "timestamp": "2026-12-01T23:00:53+07:00",
       "action": "Verified main Pages build/deploy 46684728642 and two published NewsArticle artifacts; normalized four MoU internal links in CMS; audited MediaWeb's seven held originals; no new article created. Direct custom-domain HTTP remains unverified."
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+      "timestamp": "2026-12-01T23:30:24+07:00",
+      "action": "Verified successful post-link-fix Pages build/deploy; inspected the extracted production artifact for all five new article pages, SEO metadata, BlogPosting/NewsArticle schema, canonical, sitemap membership and unique 16:9 WebP/EXIF images. Four MoU internal links render as anchors and all targets exist. MediaWeb separately verified with zero article routes and seven original drafts held. No new content created because the daily cap is 5/5; custom-domain HTTP remains unverified."
     }
   ],
   "content_qa": {
@@ -1847,10 +1852,10 @@
     }
   ],
   "current_run": {
-    "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
-    "timestamp": "2026-12-01T23:00:53+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2300",
-    "action": "Post-publication verification and one targeted internal-link correction; no new content or publication.",
+    "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+    "timestamp": "2026-12-01T23:30:24+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2330-artifact-qa",
+    "action": "Post-deploy artifact QA, CMS reconciliation and separate MediaWeb audit; no new content or publication.",
     "cms_snapshot": {
       "main": {
         "total": 106,
@@ -1869,13 +1874,13 @@
         "original_draft_inactive": 7,
         "original_published_active": 0
       },
-      "checked_at": "2026-12-01T23:00:53+07:00"
+      "checked_at": "2026-12-01T23:30:24+07:00"
     },
     "new_articles_created": 0,
     "new_articles_published": 0,
     "daily_main_site_new_content_total": 5,
-    "main_pages_workflow_run_id": 46684728642,
-    "media_pages_workflow_run_id": 46647326931,
+    "main_pages_workflow_run_id": 46688091580,
+    "media_pages_workflow_run_id": 46680153620,
     "media_original_published_active": 0,
     "no_sensitive_changes": true
   },
@@ -2573,6 +2578,78 @@
         }
       },
       "no_sensitive_changes": true
+    },
+    {
+      "id": "2026-12-01-run-2-post-link-fix-artifact-qa",
+      "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+      "completed_at": "2026-12-01T23:30:24+07:00",
+      "scope": "Idempotent post-deploy QA; no new content or publication because the five-content daily cap was already reached.",
+      "findings": [
+        "Main CMS read-back confirms 106 total, 93 published/active, 13 draft/inactive, and exactly five records created on 1 December WIB. Six records have publication dates today, one being the older APEC article; daily new-content cap remains 5/5.",
+        "Main Pages workflow 46688091580 completed build and deploy successfully. The extracted artifact contains all five new article pages, each with one H1, canonical, SEO title/description, index,follow and the correct BlogPosting or NewsArticle schema.",
+        "All five unique editorial covers are WebP, 16:9 and include EXIF provenance. The two news illustrations disclose 'Ilustrasi AI — bukan dokumentasi peristiwa' in visible image metadata; the exception remains limited to the two owner-approved main-site IDs.",
+        "The MoU page now renders four same-origin internal links as anchors; all four destination pages are present in the production artifact.",
+        "Main sitemap contains 294 URLs and includes all five new article URLs. News sitemap contains the two NewsArticle URLs.",
+        "Media CMS read-back confirms 100 rows: 93 published mirror rows and seven original drafts; zero original articles are published. Latest Media workflow 46680153620 succeeded with 28/28 tests; extracted artifact has zero article routes and zero sitemap article URLs.",
+        "Direct custom-domain HTTP remains unverified because both domains are unavailable via DNS from this execution environment; no DNS changes were made."
+      ],
+      "changes": [
+        "Read back the five article pages and image files from the latest successful Pages artifact.",
+        "Verified the four corrected MoU internal anchors and their published destination pages.",
+        "Updated the daily archive with the latest CMS snapshot, main and Media workflow IDs, artifact QA and idempotency key.",
+        "No new article, publication, backend, login, payment or DNS changes."
+      ],
+      "cms_snapshot": {
+        "main": {
+          "total": 106,
+          "published_active": 93,
+          "draft_or_inactive": 13,
+          "created_today_wib": 5,
+          "published_today_wib": 6
+        },
+        "media": {
+          "total": 100,
+          "published_active": 93,
+          "draft_or_inactive": 7,
+          "created_today_wib": 2,
+          "published_today_wib": 0,
+          "mirror_published_active": 93,
+          "original_draft_inactive": 7,
+          "original_published_active": 0
+        },
+        "checked_at": "2026-12-01T23:30:24+07:00"
+      },
+      "publication": {
+        "new_articles_created": 0,
+        "new_articles_published_this_run": 0,
+        "daily_main_site_new_content_total": 5,
+        "daily_cap": "5/5",
+        "published_today_wib": 6,
+        "published_today_note": "Includes one previously created APEC article; only five new records were created on 1 December WIB."
+      },
+      "validation": {
+        "main_pages_workflow": {
+          "run_id": 46688091580,
+          "build": "success",
+          "deploy": "success",
+          "test_batch": "130/130",
+          "artifact_id": 15510067052,
+          "sitemap_urls": 294,
+          "news_sitemap_urls": 2,
+          "mou_internal_links_rendered": 4
+        },
+        "media_pages_workflow": {
+          "run_id": 46680153620,
+          "build": "success",
+          "deploy": "success",
+          "tests": "28/28",
+          "artifact_id": 15504667727,
+          "mirror_articles_included": 0,
+          "published_original_articles": 0,
+          "article_routes": 0
+        }
+      },
+      "no_sensitive_changes": true
     }
   ],
   "execution_log": [
@@ -3245,10 +3322,27 @@
         "No new research set, sixth article, backend/login/payment change, or DNS change."
       ],
       "no_sensitive_changes": true
+    },
+    {
+      "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+      "executed_at": "2026-12-01T23:30:24+07:00",
+      "idempotency_key": "2026-12-01-bisabikinweb-editorial-2330-artifact-qa",
+      "new_articles_created": 0,
+      "daily_new_articles_total": 5,
+      "published_from_existing_drafts": 0,
+      "actions": [
+        "Re-read the CMS, required editorial files and the existing 15-cluster daily archive.",
+        "Confirmed the main-site daily cap remains exactly five new articles; did not create a sixth item.",
+        "Verified Pages workflow 46688091580 build/deploy, all five production article pages, schema, canonical, metadata, sitemap and WebP/EXIF covers.",
+        "Verified all four corrected MoU internal links render as anchors and each target page exists in the artifact.",
+        "Audited MediaWeb separately: 93 mirrors excluded, zero original articles published, seven originals remain drafts; latest workflow 46680153620 passed 28/28 tests.",
+        "Could not verify custom-domain HTTP because DNS resolution was unavailable; no DNS or sensitive-system changes."
+      ],
+      "no_sensitive_changes": true
     }
   ],
-  "latest_run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
-  "latest_run_at": "2026-12-01T23:00:53+07:00",
+  "latest_run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+  "latest_run_at": "2026-12-01T23:30:24+07:00",
   "cms_latest_snapshot": {
     "main": {
       "total": 106,
@@ -3267,7 +3361,7 @@
       "original_draft_inactive": 7,
       "original_published_active": 0
     },
-    "checked_at": "2026-12-01T23:00:53+07:00"
+    "checked_at": "2026-12-01T23:30:24+07:00"
   },
   "media_photo_permission_audit": {
     "checked_at": "2026-12-01T17:26:13+07:00",
@@ -3338,12 +3432,12 @@
     "github_commit_status": "no status checks returned for the latest commit"
   },
   "deployment_verification": {
-    "checked_at": "2026-12-01T20:33:20+07:00",
-    "main_site": "GitHub Pages workflow 46648499547: build and deploy jobs completed successfully; 128/128 tests passed. The artifact contains all three newly published BlogPosting pages with canonical, title/meta, images and index,follow; direct custom-domain HTTP remains unverified.",
-    "main_sitemap": "Artifact sitemap contains 291 URLs and includes the three newly published article URLs.",
-    "media_site": "MediaWeb workflow 46647326931: build and deploy jobs completed successfully; 24/24 tests passed; original-only filter active and zero mirror rows included.",
-    "media_sitemap": "MediaWeb artifact contains zero article routes and zero mirror article URLs; portal pages remain.",
-    "reason": "Direct public URL fetch remains unavailable in this execution environment. GitHub Pages deployment success is not proof that the custom-domain DNS/HTTP path is healthy; no DNS records were changed."
+    "checked_at": "2026-12-01T23:30:24+07:00",
+    "main_site": "GitHub Pages workflow 46688091580: build and deploy success; main test batch 130/130 plus output/security/SEO checks passed; five 1 December articles, their metadata and WebP/EXIF covers verified in extracted artifact.",
+    "main_sitemap": "Artifact sitemap contains 294 URLs, including all five new articles; news-sitemap contains both current NewsArticle URLs.",
+    "media_site": "MediaWeb workflow 46680153620: build/deploy success; 28/28 tests passed; production artifact contains zero article routes and zero mirror articles.",
+    "media_sitemap": "Zero MediaWeb article URLs; no original Media article is published.",
+    "reason": "Direct custom-domain HTTP remains unverified because DNS resolution is unavailable in the execution environment; no DNS changes were made."
   },
   "main_media_image_policy_commit": "44251c1d6d2b913cdff0472fe95fe29dce3bbf6d",
   "media_publication_qa": {
@@ -3431,20 +3525,19 @@
     }
   ],
   "latest_publication_verification": {
-    "checked_at": "2026-12-01T23:00:53+07:00",
+    "checked_at": "2026-12-01T23:30:24+07:00",
     "main_site": {
-      "workflow_run_id": 46684728642,
-      "commit": "adbe1534ee8365916fbf7c9a9a19028ca562a8e1",
+      "workflow_run_id": 46688091580,
+      "commit": "f6c9bcc12f28675b4ebeb44b32537d9bd32ecd5c",
       "jobs": {
         "build": "success",
         "deploy": "success"
       },
-      "tests": "129/129 passed",
-      "output_security_and_SEO_tests": "passed",
-      "artifact_id": 15507607457,
-      "artifact_sha256": "91b529e08e725999feb2a383c69f88c4ecde9799dff827ce78317d40b171586f",
-      "sitemap_url_count": 294,
-      "news_sitemap_url_count": 2,
+      "tests": "130/130 main Node test batch passed; additional test/output/security/SEO checks passed",
+      "artifact_id": 15510067052,
+      "artifact_sha256": "69e4d2b4d4f7a84dadf5f4273d50ae136c5836deec8fe396a026400a67e35968",
+      "sitemap_urls": 294,
+      "news_sitemap_urls": 2,
       "published_articles": [
         {
           "id": "hpe-desember-2026-cpo-kakao-getah-pinus-kayu",
@@ -3452,7 +3545,8 @@
           "schema": "BlogPosting",
           "canonical": true,
           "meta": true,
-          "image": true,
+          "robots": "index,follow",
+          "image": "WebP 512x288 EXIF",
           "sitemap": true
         },
         {
@@ -3461,7 +3555,8 @@
           "schema": "BlogPosting",
           "canonical": true,
           "meta": true,
-          "image": true,
+          "robots": "index,follow",
+          "image": "WebP 640x360 EXIF",
           "sitemap": true
         },
         {
@@ -3470,7 +3565,8 @@
           "schema": "BlogPosting",
           "canonical": true,
           "meta": true,
-          "image": true,
+          "robots": "index,follow",
+          "image": "WebP 800x450 EXIF",
           "sitemap": true
         },
         {
@@ -3480,8 +3576,7 @@
           "canonical": true,
           "meta": true,
           "robots": "index,follow",
-          "image": true,
-          "ai_disclosure": true,
+          "image": "WebP 480x270 EXIF; exact AI illustration disclosure",
           "sitemap": true,
           "news_sitemap": true
         },
@@ -3492,44 +3587,47 @@
           "canonical": true,
           "meta": true,
           "robots": "index,follow",
-          "image": true,
-          "ai_disclosure": true,
+          "image": "WebP 480x270 EXIF; exact AI illustration disclosure",
           "sitemap": true,
           "news_sitemap": true
         }
       ],
-      "custom_domain_http": "not_verified: DNS resolution failed for bisabikinweb.site in the execution environment.",
-      "post_link_update_build": "pending"
+      "post_link_update_build": "success",
+      "mou_internal_links": {
+        "rendered_as_anchors": 4,
+        "targets_present_in_artifact": 4
+      },
+      "custom_domain_http": "not_verified: bisabikinweb.site could not be resolved by the execution environment and direct web fetch was inaccessible."
     },
     "media_site": {
       "repository": "mejaviskinc/bisabikinweb-media",
-      "workflow_run_id": 46647326931,
+      "workflow_run_id": 46680153620,
+      "commit": "40ba5394dd824d83a22c4d41b82b833750ccb70a",
       "jobs": {
         "build": "success",
         "deploy": "success"
       },
-      "tests": "24/24 passed",
-      "artifact_id": 15487064475,
+      "tests": "28/28 passed",
+      "artifact_id": 15504667727,
       "mirror_articles_included": 0,
       "published_original_articles": 0,
       "original_drafts": 7,
       "article_routes": 0,
       "sitemap_article_urls": 0,
-      "custom_domain_http": "not_verified: media.bisabikinweb.site could not be resolved from the execution environment.",
-      "latest_repository_commit": "40ba5394dd824d83a22c4d41b82b833750ccb70a",
-      "latest_repository_commit_scope": "Only .github/workflows/deploy-pages.yml admin-configuration verification changed after the last successful deployment; next scheduled workflow has not yet been observed."
-    }
+      "custom_domain_http": "not_verified: media.bisabikinweb.site DNS/HTTP unavailable from this execution environment."
+    },
+    "note": "GitHub Pages build/deploy and extracted artifacts are verified; custom-domain live HTTP is not verified."
   },
   "latest_execution_checkpoint": {
-    "run_id": "2026-12-01-automation-turn-1-2300-editorial-verification",
-    "executed_at": "2026-12-01T23:00:53+07:00",
-    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2300",
+    "run_id": "2026-12-01-automation-turn-2-2330-editorial-artifact-verification",
+    "executed_at": "2026-12-01T23:30:24+07:00",
+    "idempotency_key": "2026-12-01-bisabikinweb-editorial-2330-artifact-qa",
     "research": {
       "clusters_expected": 15,
       "clusters_present": 15,
       "clusters_complete": true,
       "repeated_research": false,
-      "note": "15-cluster research was completed earlier today; this run did not repeat the daily research."
+      "note": "15-cluster primary-source research and HPE gold follow-up were already archived earlier on 1 December WIB; no duplicate research run."
     },
     "main_cms": {
       "total": 106,
@@ -3542,7 +3640,7 @@
       "new_content_created_this_run": 0,
       "new_content_published_this_run": 0,
       "published_from_existing_drafts_this_run": 0,
-      "published_today_note": "Six published today includes one older APEC draft; five new records were created today."
+      "published_today_note": "Six publications dated today include one older APEC article; five new records were created on 1 December WIB."
     },
     "media_cms_separate": {
       "total": 100,
@@ -3554,15 +3652,7 @@
       "original_draft_inactive": 7,
       "original_published_active": 0,
       "exact_id_or_title_matches_with_today_main_items": 0,
-      "held_original_drafts": [
-        "portal-nadi-ekspor-batu-bara-sawit-ferroalloy-januari-2027",
-        "whatsapp-business-meta-business-agent-balasan-chat-otomatis-2026",
-        "rasio-kewirausahaan-kur-2026",
-        "barantin-periksa-ikan-beku-ekspor-tiongkok-2026",
-        "knmp-katapiang-layanan-perizinan-kusuka-2026",
-        "campuspreneur-kemendag-ui-akses-ekspor-2026",
-        "ekspor-kayu-manis-jambi-rp275-miliar-2026"
-      ]
+      "all_originals_held": true
     },
     "repository_checks": {
       "editorial_posts_read": true,
@@ -3576,31 +3666,33 @@
     },
     "github_pages": {
       "main_repository": "mejaviskinc/bisabikinweb",
-      "main_workflow_run_id": 46684728642,
+      "main_workflow_run_id": 46688091580,
       "main_build": "success",
       "main_deploy": "success",
-      "main_tests": "129/129",
-      "main_artifact_id": 15507607457,
+      "main_tests": "130/130 plus output/security/SEO checks",
+      "main_artifact_id": 15510067052,
       "main_sitemap_urls": 294,
       "main_news_sitemap_urls": 2,
+      "mou_internal_links_rendered": 4,
       "media_repository": "mejaviskinc/bisabikinweb-media",
-      "media_workflow_run_id": 46647326931,
+      "media_workflow_run_id": 46680153620,
       "media_build": "success",
       "media_deploy": "success",
-      "media_tests": "24/24",
+      "media_tests": "28/28",
+      "media_mirror_articles_included": 0,
       "media_original_routes": 0
     },
     "content_update": {
       "article_id": "bi-kemendag-mou-umkm-ekspor-2031-2026",
       "same_origin_internal_links_normalized": 4,
       "targets_published_active": true,
-      "post_update_render_verification": "pending next Pages build"
+      "post_update_render_verification": "passed in Pages artifact; four links are anchors and all four target pages exist"
     },
     "public_http_verification": {
       "status": "not_verified",
-      "reason": "DNS resolution for both custom domains unavailable in the execution environment; no DNS changes made."
+      "reason": "Custom-domain URL fetches failed because bisabikinweb.site and media.bisabikinweb.site could not be resolved from the execution environment; artifact verification is not represented as live-domain verification."
     },
-    "action": "Verified two published main-site news pages in the successful artifact and sitemap; corrected four internal links in the MoU article CMS body; kept all seven MediaWeb originals as drafts; no new article, backend/login/payment or DNS change."
+    "action": "Verified the post-link-fix main Pages deployment and extracted all five new article pages, SEO metadata, schema, sitemap membership and WebP/EXIF images; confirmed four MoU internal anchors; re-audited MediaWeb artifact and seven held original drafts; no new content or publication because daily cap is 5/5."
   },
   "image_rights_research": {
     "checked_at": "2026-12-01T22:10:00+07:00",
