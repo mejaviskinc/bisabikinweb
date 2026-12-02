@@ -84,6 +84,14 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(follows_and_unfollows_value(payload),
                          ({"follows":9,"unfollows":3,"net":6},None))
 
+    def test_follows_and_unfollows_prefers_range_total_without_double_counting(self):
+        payload={"data":[{"name":"follows_and_unfollows","values":[
+            {"value":{"follows":5,"unfollows":2}},
+            {"value":{"follows":4,"unfollows":1}},
+        ],"total_value":{"value":{"follows":9,"unfollows":3}}}]}
+        self.assertEqual(follows_and_unfollows_value(payload),
+                         ({"follows":9,"unfollows":3,"net":6},None))
+
     def test_reserved_news_and_non_news_capacity_blocks_before_claim(self):
         now=dt.datetime.now(TZ)
         stamp=dt.datetime.now(dt.timezone.utc).isoformat()
