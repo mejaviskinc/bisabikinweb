@@ -161,3 +161,16 @@ jobs:
           artifact_name: ${{ needs.build.outputs.artifact_name }}
           # Larger static site may stay in syncing_files beyond the default 10 minutes.
           timeout: "1200000"
+      - name: Checkout source for IndexNow notification
+        if: github.event_name != 'schedule'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Setup Node for IndexNow
+        if: github.event_name != 'schedule'
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Notify participating search engines with IndexNow
+        if: github.event_name != 'schedule'
+        run: node scripts/submit-indexnow.mjs
