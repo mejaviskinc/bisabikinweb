@@ -55,6 +55,11 @@ assert.match(maintenanceMarkup,/maksimal 1 jam\/bulan/,'Website Care support lim
 assert.match(maintenanceMarkup,/maksimal 3 jam\/bulan/,'Business Care content-update limit should be explicit.');
 assert.ok(maintenanceMarkup.includes('href="/artikel/checklist-memilih-jasa-pembuatan-website/"'),'Maintenance page should link to the published, indexable website-vendor guide.');
 assert.match(serviceMarkup,/<h1>Jasa pembuatan website<br\s*\/?><em>|<h1>Jasa pembuatan website<br\s*\/?>untuk <em>/,'Service hub should have a descriptive commercial H1');
+const landingPageMarkup=await getHtml('jasa/landing-page');
+assert.match(landingPageMarkup,/Apa yang perlu disiapkan sebelum membuat landing page\\?/,'Landing page should explain what a buyer must prepare.');
+assert.match(landingPageMarkup,/Apa perbedaan landing page dengan website company profile\\?/,'Landing page should clarify when a focused campaign page is more suitable than a company profile.');
+assert.match(landingPageMarkup,/Apakah pembuatan landing page sudah termasuk iklan dan jaminan penjualan\\?/,'Landing page should distinguish page development from ad spend and avoid conversion guarantees.');
+assert.ok(landingPageMarkup.includes('Jawaban sebelum membuat landing page'),'Landing-page FAQ heading must match the service.');
 const companyMarkup=await getHtml('perusahaan/pt-ghazali-digital-indonesia');
 assert.match(companyMarkup,/<title>Profil PT Ghazali Digital Indonesia/);
 assert.match(companyMarkup,/<h1>PT GHAZALI<br\s*\/?><span|<h1>PT GHAZALI/);
