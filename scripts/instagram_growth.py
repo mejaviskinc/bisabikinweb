@@ -178,11 +178,11 @@ def follows_and_unfollows_value(payload):
     for item in payload.get("data", []):
         if item.get("name") != "follows_and_unfollows":
             continue
-        points = list(item.get("values") or [])
         total_obj = item.get("total_value")
         total = total_obj.get("value") if isinstance(total_obj, dict) else None
-        if isinstance(total, dict):
-            points.append({"value": total})
+        # Meta may return both a daily series and a range total. Prefer the
+        # aggregate when present; adding both would double-count follows.
+        points = [{"value": total}] if isinstance(total, dict) else list(item.get("values") or [])
         follows = 0
         unfollows = 0
         seen = 0
