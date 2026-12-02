@@ -13,8 +13,14 @@ const sitemapResponse=await fetch(sitemapUrl,{headers:{accept:'application/xml,t
 if(!sitemapResponse.ok)throw new Error('Sitemap fetch failed: HTTP '+sitemapResponse.status);
 const xml=await sitemapResponse.text();
 const blocks=xml.split('<url>').slice(1).map(part=>part.split('</url>')[0]);
-const urls=[...new Set(blocks.map(block=>block.split('<loc>')[1]?.split('</loc>')[0]?.trim()).filter(Boolean))];
-if(!urls.length)throw new Error('No canonical URLs found in sitemap');
+const entries=blocks.map(block=>({
+  url:block.split('<loc>')[1]?.split('</loc>')[0]?.trim(),
+  lastmod:block.split('<lastmod>')[1]?.split('</lastmod>')[0]?.trim()||null
+})).filter(entry=>entry.url);
+const fullSubmission=process.env.INDEXNOW_FULL==='true';
+const cutoff=Date.now()-7*24*60*60*1000;
+const urls=[...new Set(entries.filter(entry=>fullSubmission||entry.url===origin+'/'||(entry.lastmod&&Date.parse(entry.lastmod)>=cutoff)).map(entry=>entry.url))];
+if(!urls.length)throw new Error('No recently changed canonical URLs found in sitemap');
 for(const url of urls){
   const parsed=new URL(url);
   if(parsed.protocol!=='https:'||parsed.hostname!=='bisabikinweb.site')throw new Error('Unexpected sitemap URL: '+url);
