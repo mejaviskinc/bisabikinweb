@@ -105,6 +105,44 @@ def audit(entries, now):
         "cap_scope":"shared live_publish gate; legacy high-frequency quote/carousel/recovery schedules are manual-only during this experiment"
     }
 
+def queue_reconciliation(items, entries):
+    """Compare approved queue labels with the publisher ledger; never mutates queues."""
+    queue_statuses = collections.Counter(str(item.get("status", "missing")) for item in items)
+    published_with_media_id = 0
+    stale_approved_labels = 0
+    planned_date_vs_claim_date_mismatches = 0
+    approved_without_ledger = 0
+    published_without_media_id = 0
+    for item in items:
+        item_id = item.get("id")
+        record = entries.get(item_id) if isinstance(item_id, str) else None
+        if item.get("status") == "approved" and not record:
+            approved_without_ledger += 1
+        if not isinstance(record, dict) or record.get("status") != "published":
+            continue
+        media_id = str(record.get("instagram_media_id", ""))
+        if not re.fullmatch(r"[0-9]{8,30}", media_id):
+            published_without_media_id += 1
+            continue
+        published_with_media_id += 1
+        if item.get("status") == "approved":
+            stale_approved_labels += 1
+        when = stamp(record)
+        planned_date = item.get("date")
+        if when and isinstance(planned_date, str) and when.date().isoformat() != planned_date:
+            planned_date_vs_claim_date_mismatches += 1
+    return {
+        "queue_items": len(items),
+        "queue_statuses": dict(queue_statuses),
+        "ledger_published_with_media_id": published_with_media_id,
+        "stale_approved_labels": stale_approved_labels,
+        "approved_without_ledger": approved_without_ledger,
+        "published_without_media_id": published_without_media_id,
+        "planned_date_vs_claim_date_mismatches": planned_date_vs_claim_date_mismatches,
+        "source_note": "Ledger status is written only after Meta media_publish returns a numeric media ID; claimed_at is not an independently verified publish timestamp."
+    }
+
+
 class Meta:
     def __init__(self):
         self.token = os.environ.get("IG_ACCESS_TOKEN","").strip()
@@ -319,6 +357,13 @@ def main():
     now=dt.datetime.now(TZ)
     entries=json.loads((ROOT/"state.json").read_text())["entries"]
     report={"generated_at":now.isoformat(),"audit":audit(entries,now)}
+    queue_reports = {}
+    for queue_name in ("queue.json", "quotes_200_queue.json"):
+        queue_path = ROOT / queue_name
+        if queue_path.is_file():
+            queue_data = json.loads(queue_path.read_text(encoding="utf-8"))
+            queue_reports[queue_name] = queue_reconciliation(queue_data.get("items", []), entries)
+    report["queue_reconciliation"] = queue_reports
     if a.live:
         report["insights"]=collect(entries,now,Meta(),a.limit)
         if not report["insights"]["views_available"] and not report["insights"]["account_views_available"]:
