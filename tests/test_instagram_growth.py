@@ -98,7 +98,7 @@ class GrowthTests(unittest.TestCase):
             {"id":"pending","status":"approved","date":"2026-11-13"},
         ]
         entries={
-            "published":{"status":"published","claimed_at":"2026-11-11T17:00:00+00:00","instagram_media_id":"1234567890"}
+            "published":{"status":"published","claimed_at":"2026-11-10T17:00:00+00:00","instagram_media_id":"1234567890"}
         }
         result=queue_reconciliation(items,entries)
         self.assertEqual(result["queue_items"],2)
