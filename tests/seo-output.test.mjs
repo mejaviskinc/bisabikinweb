@@ -149,10 +149,11 @@ for(const route of ['','jasa','harga','portfolio','kontak']){
 }
 await assert.rejects(getHtml('en'),{code:'ENOENT'},'Standalone /en/ must not be published');
 const robots=await readFile('site-dist/robots.txt','utf8');
-assert.ok(robots.includes('User-agent: OpenSEO-Audit\nDisallow: /desain/\nDisallow: /wilayah/\nDisallow: /beli-website/'),'OpenSEO audit must skip non-editorial sections during article review');
-assert.ok(robots.includes('User-agent: *\nAllow: /'),'Public search crawlers must retain full access');
+assert.ok(robots.includes('User-agent: OpenSEO-Audit\nDisallow: /cart\nDisallow: /checkout\nDisallow: /payment'),'SEO audit may skip transactional routes but must crawl public service pages');
+assert.ok(robots.includes('User-agent: *\nAllow: /'),'Google, Bing and other public search crawlers must retain full access');
 assert.match(robots,/Allow: \//);
-assert.doesNotMatch(robots,/Disallow: \/(admin|seller|account|cart|checkout|track-order)\//,'Do not hide noindex from crawlers');
+assert.doesNotMatch(robots,/User-agent: OpenSEO-Audit[\s\S]*?Disallow: \/(jasa|harga|wilayah|portfolio|kontak)\//,'SEO audit must not block public money and location pages');
+assert.doesNotMatch(robots,/User-agent: \*[\s\S]*?Disallow:/,'Public search crawlers must not be blocked');
 assert.ok(robots.includes('Sitemap: '+origin+'/sitemap.xml'));
 assert.ok(!sitemap.includes('https://media.bisabikinweb.site')&&!sitemap.includes('https://shop.bisabikinweb.site'));
 console.log('SEO output verified:',indexable.length,'unique core menus,',privateRoutes.length,'noindex areas,',locations.length,'canonical sitemap URLs.');
