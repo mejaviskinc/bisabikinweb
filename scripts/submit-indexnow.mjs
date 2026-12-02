@@ -5,8 +5,8 @@ const sitemapUrl=origin+'/sitemap.xml';
 const sitemapResponse=await fetch(sitemapUrl,{headers:{accept:'application/xml,text/xml;q=0.9,*/*;q=0.8'}});
 if(!sitemapResponse.ok)throw new Error('Sitemap fetch failed: HTTP '+sitemapResponse.status);
 const xml=await sitemapResponse.text();
-const blocks=[...xml.matchAll(/<url>([\\s\\S]*?)<\\/url>/g)].map(match=>match[1]);
-const urls=[...new Set(blocks.map(block=>block.match(/<loc>([^<]+)<\\/loc>/)?.[1]?.trim()).filter(Boolean))];
+const blocks=xml.split('<url>').slice(1).map(part=>part.split('</url>')[0]);
+const urls=[...new Set(blocks.map(block=>block.split('<loc>')[1]?.split('</loc>')[0]?.trim()).filter(Boolean))];
 if(!urls.length)throw new Error('No canonical URLs found in sitemap');
 for(const url of urls){
   const parsed=new URL(url);
