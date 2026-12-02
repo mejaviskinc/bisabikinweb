@@ -177,4 +177,6 @@ jobs:
           node-version: "22"
       - name: Notify participating search engines with IndexNow
         if: github.event_name != 'schedule'
+        env:
+          INDEXNOW_FULL: 'true'
         run: node scripts/submit-indexnow.mjs
