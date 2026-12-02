@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from instagram_growth import TZ, audit, rank, numeric_metric, collect, account_metric_value, follows_and_unfollows_value
+from instagram_growth import TZ, audit, rank, numeric_metric, collect, account_metric_value, follows_and_unfollows_value, queue_reconciliation
 import instagram_autopost as autopost
 
 class GrowthTests(unittest.TestCase):
@@ -91,6 +91,21 @@ class GrowthTests(unittest.TestCase):
         ],"total_value":{"value":{"follows":9,"unfollows":3}}}]}
         self.assertEqual(follows_and_unfollows_value(payload),
                          ({"follows":9,"unfollows":3,"net":6},None))
+
+    def test_queue_reconciliation_flags_stale_approved_labels_and_date_mismatch(self):
+        items=[
+            {"id":"published","status":"approved","date":"2026-11-12"},
+            {"id":"pending","status":"approved","date":"2026-11-13"},
+        ]
+        entries={
+            "published":{"status":"published","claimed_at":"2026-11-11T17:00:00+00:00","instagram_media_id":"1234567890"}
+        }
+        result=queue_reconciliation(items,entries)
+        self.assertEqual(result["queue_items"],2)
+        self.assertEqual(result["ledger_published_with_media_id"],1)
+        self.assertEqual(result["stale_approved_labels"],1)
+        self.assertEqual(result["approved_without_ledger"],1)
+        self.assertEqual(result["planned_date_vs_claim_date_mismatches"],1)
 
     def test_reserved_news_and_non_news_capacity_blocks_before_claim(self):
         now=dt.datetime.now(TZ)
