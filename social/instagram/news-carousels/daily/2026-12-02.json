@@ -1,0 +1,182 @@
+{
+  "account": "bisabikinweb.id",
+  "website": "bisabikinweb.site",
+  "date_wib": "2026-12-02",
+  "date_label": "2 DESEMBER 2026",
+  "approved_to_publish": true,
+  "required_carousels": 2,
+  "required_slides_each": 5,
+  "topics": [
+    {
+      "id": "bbweb-news-20261202-trade-surplus",
+      "slug": "surplus-neraca-perdagangan-oktober-2026",
+      "category": "EKSPOR",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
+      "fact_checked": true,
+      "rights_verified": true,
+      "photos": [
+        {
+          "file": "Tanjung_Priok_container_terminal_2006.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Panen_Sawit.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Memuat_batubara.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Oil_palm_plantation_in_Indonesia.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Asia-Raya-Foundry.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "slides": [
+        {
+          "headline": "SURPLUS DAGANG RI MENYUSUT PADA OKTOBER",
+          "body": "Oktober 2026 mencatat surplus US$1,65 miliar, lebih rendah dari US$3,36 miliar pada September.",
+          "photo_index": 0
+        },
+        {
+          "headline": "EKSPOR NAIK, IMPOR TUMBUH LEBIH CEPAT",
+          "body": "Ekspor mencapai US$27,83 miliar atau naik 15,08% yoy. Impor naik 20,03% menjadi US$26,18 miliar.",
+          "photo_index": 1
+        },
+        {
+          "headline": "NONMIGAS MENOPANG SURPLUS PERDAGANGAN",
+          "body": "Surplus nonmigas mencapai US$5,81 miliar. Ekspor nonmigas naik menjadi US$26,75 miliar.",
+          "photo_index": 2
+        },
+        {
+          "headline": "DEFISIT MIGAS MENEKAN HASIL AKHIR",
+          "body": "Defisit migas melebar ke US$4,15 miliar saat impor energi meningkat lebih tinggi akibat harga minyak global.",
+          "photo_index": 3
+        },
+        {
+          "headline": "SURPLUS JANUARI–OKTOBER CAPAI US$12,26 MILIAR",
+          "body": "Surplus tetap positif, tetapi ketahanan eksternal perlu ditopang ekspor bernilai tambah dan pengelolaan impor energi.",
+          "photo_index": 4
+        }
+      ],
+      "caption": "Surplus neraca perdagangan barang RI pada Oktober 2026 masih positif, tetapi menyusut dari US$3,36 miliar (September) menjadi US$1,65 miliar.\n\nBPS mencatat ekspor US$27,83 miliar (+15,08% yoy) dan impor US$26,18 miliar (+20,03% yoy). Surplus nonmigas naik ke US$5,81 miliar; ekspor nonmigas US$26,75 miliar, didukung bahan bakar mineral, besi-baja, dan mesin/perlengkapan elektrik. Sebaliknya, defisit migas melebar ke US$4,15 miliar karena impor migas meningkat lebih tinggi seiring harga minyak global.\n\nJanuari–Oktober 2026 masih surplus US$12,26 miliar. Neraca barang tetap positif, tetapi ekspor bernilai tambah dan pengelolaan impor energi tetap penting.\n\nSumber: BI No.28/261/DKom (1 Des 2026); BPS melalui ANTARA; Satu Data Perdagangan Kemendag.\nhttps://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx\nhttps://www.antaranews.com/berita/5889987/indonesia-cetak-surplus-neraca-dagang-165-miliar-dolar-as-di-oktober\nhttps://satudata.kemendag.go.id/\n\nFoto arsip/konteks, bukan dokumentasi rilis data: Niels Johannes (Tanjung Priok, 2006); Herusutimbul (panen sawit, 2010); Marwan Mohamad (pemuatan batubara, 2015); Rasyid Ridha (perkebunan sawit, 2016); Dickyramadhan514 (pabrik, 2021). Empat foto CC BY-SA 4.0, satu CC0 1.0. Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg\nhttps://commons.wikimedia.org/wiki/File:Panen_Sawit.jpg\nhttps://commons.wikimedia.org/wiki/File:Memuat_batubara.jpg\nhttps://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg\nhttps://commons.wikimedia.org/wiki/File:Asia-Raya-Foundry.jpg\n\nbisabikinweb.site\n#EksporIndonesia #NeracaPerdagangan #EkonomiIndonesia #BPS #BisaBikinWeb",
+      "rights_note": "Five individually checked Wikimedia Commons JPEGs. Four are CC BY-SA 4.0 (Niels Johannes, Herusutimbul, Marwan Mohamad, Rasyid Ridha); Asia-Raya-Foundry by Dickyramadhan514 is CC0 1.0. All are archival/context photographs, not documentation of the 1 Dec 2026 data release. Cropped and overlaid with gradient and text; credits and source links are in the caption. No watermark was removed."
+    },
+    {
+      "id": "bbweb-news-20261202-padat-karya",
+      "slug": "lima-langkah-industri-padat-karya",
+      "category": "INDUSTRI",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx",
+      "fact_checked": true,
+      "rights_verified": true,
+      "photos": [
+        {
+          "file": "Alat_Tenun_Bukan_Mesin_(ATBM)_Khas_Majalaya.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Woman_working_at_shoe_factory,_Wanita_di_Indonesia_p92_(Ministry_of_Information).jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Pembatik_di_Banyumas.jpg",
+          "centering": [
+            0.5,
+            0.38
+          ]
+        },
+        {
+          "file": "Petani_rumput_laut.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Fish_drying,_Java,_Pangandaran.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "slides": [
+        {
+          "headline": "PEMERINTAH DAN BI DORONG INDUSTRI PADAT KARYA",
+          "body": "Lima langkah disepakati untuk memperkuat produksi, tenaga kerja, pembiayaan, pasar, dan digitalisasi.",
+          "photo_index": 0
+        },
+        {
+          "headline": "RAKOR PUSAT–DAERAH SEPAKATI ARAH BARU",
+          "body": "Kesepakatan lahir dari Rakorpusda Pertumbuhan Ekonomi 2026 di Jakarta pada 1 Desember.",
+          "photo_index": 1
+        },
+        {
+          "headline": "TARGET KREDIT INDUSTRI CAPAI RP600 MILIAR",
+          "body": "KIPK ditargetkan Rp600 miliar pada 2027. Uji coba pelatihan vokasi dimulai Desember 2026 hingga triwulan I 2027.",
+          "photo_index": 2
+        },
+        {
+          "headline": "PROGRAM MENYASAR 11 PROVINSI PERCONTOHAN",
+          "body": "Fokusnya tekstil, alas kaki, elektronik, perikanan, dan rumput laut. Sekitar 56% aktivitas ekonomi masih di Jawa.",
+          "photo_index": 3
+        },
+        {
+          "headline": "DAMPAK DITENTUKAN EKSEKUSI DI DAERAH",
+          "body": "Ada 12 rencana aksi di 11 provinsi. Pembiayaan Rp45,63 miliar telah disalurkan kepada pelaku usaha.",
+          "photo_index": 4
+        }
+      ],
+      "caption": "BI dan Pemerintah menyepakati lima langkah 4P+1D untuk industri padat karya: Produksi, People/SDM, Pembiayaan, Pasar, dan Digitalisasi. Kesepakatan dibuat dalam Rakorpusda Pertumbuhan Ekonomi 2026 di Jakarta, 1 Desember.\n\nUji coba vokasi terintegrasi direncanakan Desember 2026–TW I 2027: alas kaki (Banten), tekstil (Jateng), elektronik (Kepri), serta perikanan dan rumput laut (Sulsel, Kaltara, NTT). KIPK ditargetkan Rp600 miliar pada 2027.\n\nAda 12 rencana aksi di 11 provinsi percontohan. BI menyebut 56% aktivitas ekonomi masih terkonsentrasi di Jawa. Pembiayaan Rp45,63 miliar juga diserahkan secara simbolis kepada pelaku UMKM, koperasi, dan industri padat karya.\n\nTarget belum otomatis tercapai. Dampak bergantung pada pelaksanaan insentif, pelatihan, pembiayaan, akses pasar, dan evaluasi di daerah.\n\nSumber: BI No.28/260/DKom dan Kemenko Perekonomian HM.02.04/451/SET.M.EKON.3/12/2026 (1 Des 2026).\nhttps://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx\nhttps://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya\n\nFoto arsip/konteks, bukan dokumentasi rapat: Reival Akbar Rivawan/ANTARA FOTO (tenun Majalaya, 2019); Ch Sj Dt Tumenggung/Kementerian Penerangan RI (pabrik sepatu, 1950; PD Indonesia); Diyah Restiyati (batik Banyumas, 2018); RaiyaniM (rumput laut Nusa Penida, 2021); Ekaterina Kvelidze (ikan Pangandaran, 2020). Empat foto CC BY-SA 4.0; foto sepatu domain publik Indonesia. Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Alat_Tenun_Bukan_Mesin_(ATBM)_Khas_Majalaya.jpg\nhttps://commons.wikimedia.org/wiki/File:Woman_working_at_shoe_factory,_Wanita_di_Indonesia_p92_(Ministry_of_Information).jpg\nhttps://commons.wikimedia.org/wiki/File:Pembatik_di_Banyumas.jpg\nhttps://commons.wikimedia.org/wiki/File:Petani_rumput_laut.jpg\nhttps://commons.wikimedia.org/wiki/File:Fish_drying,_Java,_Pangandaran.jpg\n\nbisabikinweb.site\n#IndustriPadatKarya #TenagaKerja #UMKM #Digitalisasi #BisaBikinWeb",
+      "rights_note": "Five individually checked Wikimedia Commons JPEGs. Four are CC BY-SA 4.0 (Reival Akbar Rivawan/ANTARA FOTO, Diyah Restiyati, RaiyaniM, Ekaterina Kvelidze); the 1950 shoe-factory image is public domain in Indonesia. All are archival/context photographs, not documentation of the 1 Dec 2026 Rakorpusda. Cropped and overlaid with gradient and text; credits and source links are in the caption. No watermark was removed."
+    }
+  ],
+  "publication_verified": true,
+  "publication": {
+    "workflow_run_id": 46794935702,
+    "workflow_run_url": "https://github.com/mejaviskinc/bisabikinweb/actions/runs/46794935702",
+    "published_items": [
+      {
+        "id": "bbweb-news-20261202-trade-surplus",
+        "status": "published",
+        "published_at_wib": "2026-12-02T09:27:16+07:00",
+        "instagram_media_id": "18655764139037031"
+      },
+      {
+        "id": "bbweb-news-20261202-padat-karya",
+        "status": "published",
+        "published_at_wib": "2026-12-02T09:28:15+07:00",
+        "instagram_media_id": "18459296530124623"
+      }
+    ],
+    "rendered_slides": 10,
+    "dimensions": "1080x1350",
+    "font_family": "Inter",
+    "assets_branch": "instagram-assets"
+  }
+}
