@@ -50,3 +50,14 @@
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.in-view{opacity:1;transform:none}.delay-1{transition-delay:.12s}
 
+
+
+/* Google Maps business location */
+.location-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:stretch;margin-top:54px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow)}
+.location-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:12px}
+.location-copy h3{font-family:Manrope,sans-serif;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.08;letter-spacing:-.04em;margin:0 0 14px}
+.location-copy p{color:var(--muted);font-size:.92rem;line-height:1.7;margin:0 0 12px}
+.location-copy p strong{color:var(--ink)}
+.location-copy .btn{margin-top:10px}
+.location-map{min-height:340px;border-radius:18px;overflow:hidden;background:#eee}
+.location-map iframe{display:block;width:100%;height:100%;min-height:340px;border:0}
