@@ -90,7 +90,7 @@ def download_photo(photo):
                 f"PHOTO_SOURCE_QC file={name} format={image.format} size={image.size}",
                 flush=True,
             )
-            if image.format != "JPEG" or min(image.size) < 700:
+            if image.format not in ("JPEG", "MPO") or min(image.size) < 700:
                 raise SafeStop("Foto sumber bukan JPEG layak atau resolusinya terlalu kecil: " + name)
             return ImageOps.exif_transpose(image).convert("RGB")
     except (OSError, ValueError):
