@@ -38,3 +38,14 @@
 }
 
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+@media(max-width:820px){
+  .location-panel{grid-template-columns:1fr;gap:18px;margin-top:38px;padding:18px}
+  .location-map,.location-map iframe{min-height:320px}
+}
+@media(max-width:620px){
+  .location-panel{margin-top:28px;padding:12px;border-radius:20px}
+  .location-copy{padding:10px 8px}
+  .location-copy .btn{width:100%;justify-content:center;text-align:center}
+  .location-map,.location-map iframe{min-height:280px;border-radius:14px}
+}
