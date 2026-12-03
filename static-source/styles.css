@@ -1048,3 +1048,17 @@
  .ig-ads-card{padding:24px}
 }
 @media(prefers-reduced-motion:reduce){.ig-preview{transform:none}}
+
+
+/* Google Maps location in the public site footer */
+.footer-location{display:grid;grid-template-columns:minmax(250px,.75fr) minmax(0,1.25fr);gap:clamp(22px,4vw,56px);align-items:stretch;padding:34px 0 42px;border-bottom:1px solid rgba(255,255,255,.13)}
+.footer-location-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.footer-location-copy h2{margin:10px 0 16px;font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.05;letter-spacing:-.045em}
+.footer-location-copy p{margin:0 0 12px;color:rgba(255,255,255,.7);font-size:.92rem;line-height:1.75}
+.footer-location-copy p strong{color:#fff}
+.footer-location-copy>a{display:inline-flex;align-items:center;gap:8px;margin-top:8px;color:#c6ff4d;text-decoration:none;font-weight:700}
+.footer-location-copy>a:hover{text-decoration:underline}
+.footer-location-map{min-height:300px;overflow:hidden;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:#242424}
+.footer-location-map iframe{display:block;width:100%;height:100%;min-height:300px;border:0;filter:saturate(.82)}
+@media(max-width:760px){.footer-location{grid-template-columns:1fr;gap:20px;padding:28px 0 32px}.footer-location-map,.footer-location-map iframe{min-height:260px}}
+@media(max-width:420px){.footer-location-map,.footer-location-map iframe{min-height:230px;border-radius:14px}}
