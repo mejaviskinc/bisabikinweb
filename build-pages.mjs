@@ -126,6 +126,7 @@ const pages={
 };
 pages['/beli-website']=['Katalog Desain Website untuk Bisnis','Jelajahi desain website untuk UMKM, company profile, ekspor, toko online, fashion, travel, restoran, dan pendidikan. Pilih desain dan minta penawaran.'];
 pages['/harga-website']=['Paket Harga Website & Fitur','Lihat harga mulai dan fitur jasa pembuatan website BisaBikinWeb. Bandingkan paket sebelum memesan website online.'];
+pages['/jasa-bikin-web-indonesia']=['Jasa Bikin Web Indonesia | BisaBikinWeb Indonesia','BisaBikinWeb Indonesia melayani jasa bikin web profesional untuk UMKM, brand, profesional, dan perusahaan di seluruh Indonesia. Website responsif, SEO-ready, dan sesuai kebutuhan bisnis.'];
 pages['/pesan-website']=['Formulir Pemesanan Website','Isi brief website dan pilih paket untuk menerima penawaran dari BisaBikinWeb.'];
 pages['/admin/digital-store']=['Admin Layanan Digital — BisaBikinWeb','Pantau permintaan pembelian game, pulsa, data, PLN, dan voucher di dashboard admin.'];
 pages['/admin/website-store']=['Website Store Admin','Kelola desain, paket, dan pesanan website melalui dashboard admin yang aman.'];
@@ -188,7 +189,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
   const article=articleByPath.get(path);
   const title=article?(name.length<=30?name+' | '+brand:name):(path==='/'?name:(name.toLowerCase().includes('bisabikinweb')?name:name+' | '+brand));
   const url=origin+(path==='/'?'/':path+'/');
-  const isService=path.startsWith('/jasa/')||Boolean(industryByPath[path]);
+  const isService=path.startsWith('/jasa/')||Boolean(industryByPath[path])||path==='/jasa-bikin-web-indonesia';
   const cityPage=cityLandingPages.find(city=>path==='/wilayah/'+city.slug);
   const geoProvince=path.startsWith('/wilayah/provinsi/')&&path.split('/').length===4?provinceBySlug[path.split('/')[3]]:null;
   const geoLocality=localityByPath[path]||null;
@@ -209,7 +210,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
     // Pertanyaan dan jawaban ini tampil sebagai teks di beranda dan halaman harga.
     if(path==='/'||path==='/harga')schemas.push({'@context':'https://schema.org','@type':'FAQPage','@id':url+'#faq',mainEntity:buildData.faq.map(([question,answer])=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))});
     if(path==='/'||path==='/wilayah')schemas.push({'@context':'https://schema.org','@type':'Service','@id':url+'#nationwide-web-development',name:'Jasa Bikin Website Seluruh Indonesia',serviceType:'Jasa pembuatan website',description:metaDescription,url,provider:{'@id':origin+'/#organization'},areaServed:{'@type':'Country',name:'Indonesia'},availableLanguage:['id','en']});
-    const section=article?(isNewsArticle(article)?'/berita':'/artikel'):(cityPage||geoProvince||geoLocality)?'/wilayah':(path.startsWith('/jasa/')||industryByPath[path])?'/jasa':path.startsWith('/portfolio/')?'/portfolio':path.startsWith('/merch/')?'/merch':path.startsWith('/perusahaan/')?'/tentang':null;
+    const section=article?(isNewsArticle(article)?'/berita':'/artikel'):(cityPage||geoProvince||geoLocality)?'/wilayah':(path.startsWith('/jasa/')||industryByPath[path]||path==='/jasa-bikin-web-indonesia')?'/jasa':path.startsWith('/portfolio/')?'/portfolio':path.startsWith('/merch/')?'/merch':path.startsWith('/perusahaan/')?'/tentang':null;
     const crumbs=path==='/'?[]:[{name:'Beranda',url:origin+'/'}];
     if(section)crumbs.push({name:pages[section][0],url:origin+section+'/'});
     if(geoLocality)crumbs.push({name:geoLocality.province,url:origin+geoLocality.provincePath+'/'});
