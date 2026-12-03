@@ -88,6 +88,15 @@ const locations=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 assert.equal(new Set(locations).size,locations.length,'Sitemap contains duplicate URLs');
 assert.ok(locations.every(url=>url.startsWith(origin+'/')),'Sitemap must not include other hosts');
 const indexedLocations=new Set(locations);
+const nationalPage=await getHtml('jasa-bikin-web-indonesia');
+assert.equal(first(nationalPage,/<title>([^<]+)<\\/title>/),'Jasa Bikin Web Indonesia | BisaBikinWeb Indonesia','National service landing title must match its buying intent.');
+assert.match(first(nationalPage,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'National service snippet should expose the verified starting package price.');
+assert.match(nationalPage,/<h1>Jasa Bikin Web Indonesia untuk/,'National service page must render its dedicated H1.');
+assert.match(nationalPage,/Paket pembuatan website tersedia mulai Rp1\\.490\\.000/,'National service FAQ must answer price intent with the current entry package.');
+assert.ok(nationalPage.includes('href="/harga/"'),'National service page must link to the detailed pricing page.');
+assert.ok(nationalPage.includes('href="/kontak/?estimate='),'National service page must provide a consultation route.');
+assert.ok(scripts(nationalPage).some(schema=>schema['@type']==='Service'),'National service page must publish one matching Service entity.');
+assert.ok(indexedLocations.has(origin+'/jasa-bikin-web-indonesia/'),'National service page must be present in the generated sitemap.');
 
 for(const route of indexable){
  const html=await getHtml(route);
