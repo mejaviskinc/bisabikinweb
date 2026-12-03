@@ -96,6 +96,8 @@ assert.match(nationalPage,/Paket pembuatan website tersedia mulai Rp1\.490\.000/
 assert.ok(nationalPage.includes('href="/harga/"'),'National service page must link to the detailed pricing page.');
 assert.ok(nationalPage.includes('href="/kontak/?estimate='),'National service page must provide a consultation route.');
 assert.ok(scripts(nationalPage).some(schema=>schema['@type']==='Service'),'National service page must publish one matching Service entity.');
+const nationalServiceSchema=scripts(nationalPage).find(schema=>schema['@type']==='Service');
+assert.deepEqual(nationalServiceSchema.areaServed,{'@type':'Country',name:'Indonesia'},'National service schema must not claim worldwide service coverage.');
 assert.ok(indexedLocations.has(origin+'/jasa-bikin-web-indonesia/'),'National service page must be present in the generated sitemap.');
 
 for(const route of indexable){
