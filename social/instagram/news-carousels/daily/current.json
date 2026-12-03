@@ -1,50 +1,70 @@
 {
+  "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-02",
-  "date_label": "2 DESEMBER 2026",
+  "date_wib": "2026-12-03",
+  "date_label": "3 DESEMBER 2026",
+  "requested_at_wib": "2026-12-03T09:34:50+07:00",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
+  "master_template": "Screenshot reference 2026-11-27 esports; 1080x1350; photo 850px; black fade; lime category; 60px headline/70 leading; 32px body/39 leading; fixed footer; no logos or extra badges",
+  "research_pool_status": "RESEARCH_DRAFTS_ONLY_NOT_POSTABLE; candidates independently re-verified; none reused without checks",
   "topics": [
     {
-      "id": "bbweb-news-20261202-trade-surplus",
-      "slug": "surplus-neraca-perdagangan-oktober-2026",
-      "category": "EKSPOR",
-      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
+      "id": "bbweb-news-20261203-geothermal-177mt",
+      "slug": "panas-bumi-potensi-emisi-177-juta-ton",
+      "category": "ENERGI BERSIH",
+      "source_url": "https://www.antaranews.com/berita/5895111/pemanfaatan-panas-bumi-dapat-pangkas-177-juta-ton-emisi",
       "fact_checked": true,
       "rights_verified": true,
+      "rights_note": "Lima foto arsip/konteks dari Wikimedia Commons dengan lisensi CC BY 4.0 atau CC BY-SA 4.0; atribusi nama kreator, tautan file, dan lisensi dicantumkan dalam caption. Foto Dieng menunjukkan lokasi di Indonesia; foto lain adalah konteks panas bumi/aktivitas sekitar Dieng. Bukan foto acara Kompas.com Talks 2 Desember 2026.",
       "photos": [
         {
-          "file": "Tanjung_Priok_container_terminal_2006.jpg",
+          "file": "Energi panas bumi.jpg",
+          "author": "Devanocturno",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Energi_panas_bumi.jpg",
+          "centering": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "file": "Energi Panas Bumi dan Gugusan Bintang.jpg",
+          "author": "Mamoxfwidayat",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Energi_Panas_Bumi_dan_Gugusan_Bintang.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Panen_Sawit.jpg",
+          "file": "Pembangkit Listrik Tenaga Panas Bumi.jpg",
+          "author": "Ngatmow al azis",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pembangkit_Listrik_Tenaga_Panas_Bumi.jpg",
+          "centering": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "file": "Instalasi Pipa Gas Panas Bumi.jpg",
+          "author": "Haridi123",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Instalasi_Pipa_Gas_Panas_Bumi.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Memuat_batubara.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Oil_palm_plantation_in_Indonesia.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Asia-Raya-Foundry.jpg",
+          "file": "Panen Kentang Melimpah.jpg",
+          "author": "Arief1802",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Panen_Kentang_Melimpah.jpg",
           "centering": [
             0.5,
             0.5
@@ -53,72 +73,87 @@
       ],
       "slides": [
         {
-          "headline": "SURPLUS DAGANG RI MENYUSUT PADA OKTOBER",
-          "body": "Oktober 2026 mencatat surplus US$1,65 miliar, lebih rendah dari US$3,36 miliar pada September.",
-          "photo_index": 0
+          "photo_index": 0,
+          "headline": "PANAS BUMI RI BERPOTENSI PANGKAS 177 JUTA TON EMISI",
+          "body": "Geo Dipa menyebut pemanfaatan panas bumi dapat menekan emisi hingga 170–177 juta ton CO₂e per tahun. Angka ini merupakan estimasi potensi, bukan capaian pengurangan emisi saat ini."
         },
         {
-          "headline": "EKSPOR NAIK, IMPOR TUMBUH LEBIH CEPAT",
-          "body": "Ekspor mencapai US$27,83 miliar atau naik 15,08% yoy. Impor naik 20,03% menjadi US$26,18 miliar.",
-          "photo_index": 1
+          "photo_index": 1,
+          "headline": "POTENSI BESAR KEMBALI DISOROT",
+          "body": "Dalam diskusi Kompas.com Talks di Jakarta pada 2 Desember, Geo Dipa mengaitkan panas bumi dengan transisi energi, sertifikat energi terbarukan, dan daya saing produk ekspor."
         },
         {
-          "headline": "NONMIGAS MENOPANG SURPLUS PERDAGANGAN",
-          "body": "Surplus nonmigas mencapai US$5,81 miliar. Ekspor nonmigas naik menjadi US$26,75 miliar.",
-          "photo_index": 2
+          "photo_index": 2,
+          "headline": "MANFAATNYA TAK HANYA LISTRIK",
+          "body": "Geo Dipa menyebut proyek Dieng 2 dan Patuha 2 dapat menyerap hingga 1.900 pekerja selama konstruksi. Masa pembangunan diperkirakan berlangsung 2–3 tahun."
         },
         {
-          "headline": "DEFISIT MIGAS MENEKAN HASIL AKHIR",
-          "body": "Defisit migas melebar ke US$4,15 miliar saat impor energi meningkat lebih tinggi akibat harga minyak global.",
-          "photo_index": 3
+          "photo_index": 3,
+          "headline": "RANTAI EKONOMI LOKAL IKUT BERGERAK",
+          "body": "Perputaran uang lokal selama konstruksi disebut hampir Rp80 miliar. Hampir 300 pengusaha lokal dengan sekitar 700 tenaga kerja turut diberdayakan."
         },
         {
-          "headline": "SURPLUS JANUARI–OKTOBER CAPAI US$12,26 MILIAR",
-          "body": "Surplus tetap positif, tetapi ketahanan eksternal perlu ditopang ekspor bernilai tambah dan pengelolaan impor energi.",
-          "photo_index": 4
+          "photo_index": 4,
+          "headline": "TANTANGAN BERIKUTNYA: PERLUAS PEMANFAATAN",
+          "body": "Panas bumi juga berpotensi dimanfaatkan untuk silika, pupuk, dan pengeringan komoditas. Pemerintah masih merampungkan aturan agar manfaat langsungnya lebih luas."
         }
       ],
-      "caption": "Surplus neraca perdagangan barang RI pada Oktober 2026 masih positif, tetapi menyusut dari US$3,36 miliar (September) menjadi US$1,65 miliar.\n\nBPS mencatat ekspor US$27,83 miliar (+15,08% yoy) dan impor US$26,18 miliar (+20,03% yoy). Surplus nonmigas naik ke US$5,81 miliar; ekspor nonmigas US$26,75 miliar, didukung bahan bakar mineral, besi-baja, dan mesin/perlengkapan elektrik. Sebaliknya, defisit migas melebar ke US$4,15 miliar karena impor migas meningkat lebih tinggi seiring harga minyak global.\n\nJanuari–Oktober 2026 masih surplus US$12,26 miliar. Neraca barang tetap positif, tetapi ekspor bernilai tambah dan pengelolaan impor energi tetap penting.\n\nSumber: BI No.28/261/DKom (1 Des 2026); BPS melalui ANTARA; Satu Data Perdagangan Kemendag.\nhttps://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx\nhttps://www.antaranews.com/berita/5889987/indonesia-cetak-surplus-neraca-dagang-165-miliar-dolar-as-di-oktober\nhttps://satudata.kemendag.go.id/\n\nFoto arsip/konteks, bukan dokumentasi rilis data: Niels Johannes (Tanjung Priok, 2006); Herusutimbul (panen sawit, 2010); Marwan Mohamad (pemuatan batubara, 2015); Rasyid Ridha (perkebunan sawit, 2016); Dickyramadhan514 (pabrik, 2021). Empat foto CC BY-SA 4.0, satu CC0 1.0. Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg\nhttps://commons.wikimedia.org/wiki/File:Panen_Sawit.jpg\nhttps://commons.wikimedia.org/wiki/File:Memuat_batubara.jpg\nhttps://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg\nhttps://commons.wikimedia.org/wiki/File:Asia-Raya-Foundry.jpg\n\nbisabikinweb.site\n#EksporIndonesia #NeracaPerdagangan #EkonomiIndonesia #BPS #BisaBikinWeb",
-      "rights_note": "Five individually checked Wikimedia Commons JPEGs. Four are CC BY-SA 4.0 (Niels Johannes, Herusutimbul, Marwan Mohamad, Rasyid Ridha); Asia-Raya-Foundry by Dickyramadhan514 is CC0 1.0. All are archival/context photographs, not documentation of the 1 Dec 2026 data release. Cropped and overlaid with gradient and text; credits and source links are in the caption. No watermark was removed."
+      "caption": "PANAS BUMI BUKAN CUMA SOAL LISTRIK. Geo Dipa Energi menyebut pemanfaatan panas bumi di Indonesia berpotensi menekan emisi hingga 170–177 juta ton ekuivalen CO₂ per tahun. Angka tersebut adalah estimasi potensi yang disampaikan Direktur Utama Geo Dipa, bukan realisasi pengurangan emisi yang sudah tercapai.\n\nDalam diskusi Kompas.com Talks pada 2 Desember 2026, Geo Dipa juga memaparkan dampak ekonomi proyek Dieng 2 dan Patuha 2. Selama konstruksi 2–3 tahun, proyek disebut dapat menyerap hingga 1.900 pekerja dan menggerakkan perputaran uang lokal hampir Rp80 miliar. Perusahaan menyatakan hampir 300 pengusaha lokal dengan sekitar 700 tenaga kerja ikut diberdayakan.\n\nPanas bumi juga sedang dikembangkan untuk pemanfaatan langsung, termasuk pengolahan silika menjadi pupuk dan penggunaan panas sisa untuk pengeringan teh serta kopi. Pemerintah disebut masih merampungkan revisi aturan terkait pemanfaatan langsung dan mineral ikutan panas bumi.\n\nCatatan: angka dan proyeksi di atas merupakan keterangan narasumber Geo Dipa sebagaimana diberitakan ANTARA, bukan audit independen. Foto adalah arsip/konteks berlisensi, bukan dokumentasi diskusi 2 Desember 2026.\n\nSUMBER BERITA:\nANTARA, 3 Desember 2026: https://www.antaranews.com/berita/5895111/pemanfaatan-panas-bumi-dapat-pangkas-177-juta-ton-emisi\n\nKREDIT FOTO & LISENSI:\nDevanocturno — Energi panas bumi.jpg (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Energi_panas_bumi.jpg\nMamoxfwidayat — Energi Panas Bumi dan Gugusan Bintang.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Energi_Panas_Bumi_dan_Gugusan_Bintang.jpg\nNgatmow al azis — Pembangkit Listrik Tenaga Panas Bumi.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Pembangkit_Listrik_Tenaga_Panas_Bumi.jpg\nHaridi123 — Instalasi Pipa Gas Panas Bumi.jpg (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Instalasi_Pipa_Gas_Panas_Bumi.jpg\nArief1802 — Panen Kentang Melimpah.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Panen_Kentang_Melimpah.jpg\n\nPerubahan: foto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by/4.0/ dan https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
-      "id": "bbweb-news-20261202-padat-karya",
-      "slug": "lima-langkah-industri-padat-karya",
-      "category": "INDUSTRI",
-      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx",
+      "id": "bbweb-news-20261203-low-altitude-drone",
+      "slug": "kemenhub-transformasi-ruang-udara-rendah",
+      "category": "TEKNOLOGI",
+      "source_url": "https://hubud.kemenhub.go.id/berita/4927",
       "fact_checked": true,
       "rights_verified": true,
+      "rights_note": "Lima foto konteks drone dari Wikimedia Commons dengan lisensi CC BY-SA 4.0 atau CC BY 2.0. Foto diambil di India, Jerman, Amerika Serikat, dan Jepang; caption menyatakan foto arsip/konteks, bukan dokumentasi kebijakan atau lokasi Indonesia.",
       "photos": [
         {
-          "file": "Alat_Tenun_Bukan_Mesin_(ATBM)_Khas_Majalaya.jpg",
+          "file": "Agricultural drone spraying on paddy field.jpg",
+          "author": "Shreesha Sharma",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Agricultural_drone_spraying_on_paddy_field.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Woman_working_at_shoe_factory,_Wanita_di_Indonesia_p92_(Ministry_of_Information).jpg",
+          "file": "Agriculture drone new technology.jpg",
+          "author": "Shreesha Sharma",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Agriculture_drone_new_technology.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Pembatik_di_Banyumas.jpg",
-          "centering": [
-            0.5,
-            0.38
-          ]
-        },
-        {
-          "file": "Petani_rumput_laut.jpg",
+          "file": "XAG drone, Agritechnica 2023, Hanover (P1160326).jpg",
+          "author": "MB-one",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:XAG_drone,_Agritechnica_2023,_Hanover_(P1160326).jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Fish_drying,_Java,_Pangandaran.jpg",
+          "file": "Drone in Field (48743493743).jpg",
+          "author": "United Soybean Board",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Drone_in_Field_(48743493743).jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Quadcopter Drone in flight.jpg",
+          "author": "Project Kei",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg",
           "centering": [
             0.5,
             0.5
@@ -127,33 +162,32 @@
       ],
       "slides": [
         {
-          "headline": "PEMERINTAH DAN BI DORONG INDUSTRI PADAT KARYA",
-          "body": "Lima langkah disepakati untuk memperkuat produksi, tenaga kerja, pembiayaan, pasar, dan digitalisasi.",
-          "photo_index": 0
+          "photo_index": 0,
+          "headline": "KEMENHUB SIAPKAN ATURAN BARU RUANG UDARA RENDAH",
+          "body": "Pemerintah menyiapkan tata kelola ruang udara rendah untuk mengatur perkembangan drone dan teknologi penerbangan. Tujuannya membuka peluang ekonomi tanpa mengabaikan keselamatan."
         },
         {
-          "headline": "RAKOR PUSAT–DAERAH SEPAKATI ARAH BARU",
-          "body": "Kesepakatan lahir dari Rakorpusda Pertumbuhan Ekonomi 2026 di Jakarta pada 1 Desember.",
-          "photo_index": 1
+          "photo_index": 1,
+          "headline": "PERMOHONAN OPERASI DRONE MELONJAK",
+          "body": "Data Ditjen Perhubungan Udara mencatat permohonan persetujuan operasi drone naik dari 33 pada 2015 menjadi 562 pada 2025, atau meningkat 1.603 persen."
         },
         {
-          "headline": "TARGET KREDIT INDUSTRI CAPAI RP600 MILIAR",
-          "body": "KIPK ditargetkan Rp600 miliar pada 2027. Uji coba pelatihan vokasi dimulai Desember 2026 hingga triwulan I 2027.",
-          "photo_index": 2
+          "photo_index": 2,
+          "headline": "PERTANIAN JADI PENGGUNA TERBESAR",
+          "body": "Pemanfaatan drone tercatat pada pertanian 30 persen, konstruksi 16 persen, hiburan dan media 12 persen, serta pemetaan dan geospasial 11 persen."
         },
         {
-          "headline": "PROGRAM MENYASAR 11 PROVINSI PERCONTOHAN",
-          "body": "Fokusnya tekstil, alas kaki, elektronik, perikanan, dan rumput laut. Sekitar 56% aktivitas ekonomi masih di Jawa.",
-          "photo_index": 3
+          "photo_index": 3,
+          "headline": "IZIN DAN PETA RUANG UDARA AKAN DIHUBUNGKAN",
+          "body": "Kemenhub menyiapkan integrasi perizinan SIDOPI-GO dengan NAV EARTH milik AirNav. Hingga Agustus 2026 ada 392 permohonan; jumlah tahunan diproyeksikan 1.305 pada 2030."
         },
         {
-          "headline": "DAMPAK DITENTUKAN EKSEKUSI DI DAERAH",
-          "body": "Ada 12 rencana aksi di 11 provinsi. Pembiayaan Rp45,63 miliar telah disalurkan kepada pelaku usaha.",
-          "photo_index": 4
+          "photo_index": 4,
+          "headline": "ZONA DRONE MASIH DALAM KAJIAN",
+          "body": "Konsep zona hijau, kuning, dan merah sedang dikaji bersama skema operasi bertahap. Pembagian ini belum menjadi aturan final; keselamatan dan perlindungan warga tetap jadi syarat."
         }
       ],
-      "caption": "BI dan Pemerintah menyepakati lima langkah 4P+1D untuk industri padat karya: Produksi, People/SDM, Pembiayaan, Pasar, dan Digitalisasi. Kesepakatan dibuat dalam Rakorpusda Pertumbuhan Ekonomi 2026 di Jakarta, 1 Desember.\n\nUji coba vokasi terintegrasi direncanakan Desember 2026–TW I 2027: alas kaki (Banten), tekstil (Jateng), elektronik (Kepri), serta perikanan dan rumput laut (Sulsel, Kaltara, NTT). KIPK ditargetkan Rp600 miliar pada 2027.\n\nAda 12 rencana aksi di 11 provinsi percontohan. BI menyebut 56% aktivitas ekonomi masih terkonsentrasi di Jawa. Pembiayaan Rp45,63 miliar juga diserahkan secara simbolis kepada pelaku UMKM, koperasi, dan industri padat karya.\n\nTarget belum otomatis tercapai. Dampak bergantung pada pelaksanaan insentif, pelatihan, pembiayaan, akses pasar, dan evaluasi di daerah.\n\nSumber: BI No.28/260/DKom dan Kemenko Perekonomian HM.02.04/451/SET.M.EKON.3/12/2026 (1 Des 2026).\nhttps://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx\nhttps://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya\n\nFoto arsip/konteks, bukan dokumentasi rapat: Reival Akbar Rivawan/ANTARA FOTO (tenun Majalaya, 2019); Ch Sj Dt Tumenggung/Kementerian Penerangan RI (pabrik sepatu, 1950; PD Indonesia); Diyah Restiyati (batik Banyumas, 2018); RaiyaniM (rumput laut Nusa Penida, 2021); Ekaterina Kvelidze (ikan Pangandaran, 2020). Empat foto CC BY-SA 4.0; foto sepatu domain publik Indonesia. Foto dipotong dan diberi gradasi/teks.\nhttps://commons.wikimedia.org/wiki/File:Alat_Tenun_Bukan_Mesin_(ATBM)_Khas_Majalaya.jpg\nhttps://commons.wikimedia.org/wiki/File:Woman_working_at_shoe_factory,_Wanita_di_Indonesia_p92_(Ministry_of_Information).jpg\nhttps://commons.wikimedia.org/wiki/File:Pembatik_di_Banyumas.jpg\nhttps://commons.wikimedia.org/wiki/File:Petani_rumput_laut.jpg\nhttps://commons.wikimedia.org/wiki/File:Fish_drying,_Java,_Pangandaran.jpg\n\nbisabikinweb.site\n#IndustriPadatKarya #TenagaKerja #UMKM #Digitalisasi #BisaBikinWeb",
-      "rights_note": "Five individually checked Wikimedia Commons JPEGs. Four are CC BY-SA 4.0 (Reival Akbar Rivawan/ANTARA FOTO, Diyah Restiyati, RaiyaniM, Ekaterina Kvelidze); the 1950 shoe-factory image is public domain in Indonesia. All are archival/context photographs, not documentation of the 1 Dec 2026 Rakorpusda. Cropped and overlaid with gradient and text; credits and source links are in the caption. No watermark was removed."
+      "caption": "RUANG UDARA RENDAH MULAI DISIAPKAN UNTUK EKONOMI DRONE. Kementerian Perhubungan melalui Ditjen Perhubungan Udara sedang menyiapkan transformasi tata kelola low-altitude airspace untuk merespons pertumbuhan pesawat udara tanpa awak (drone) dan teknologi penerbangan baru.\n\nData Ditjen Hubud menunjukkan permohonan persetujuan pengoperasian drone meningkat dari 33 permohonan pada 2015 menjadi 562 pada 2025, atau naik 1.603 persen. Hingga Agustus 2026 tercatat 392 permohonan. Jumlah permohonan tahunan diproyeksikan mencapai 1.305 pada 2030.\n\nPemanfaatan drone yang disebut Kemenhub mencakup pertanian (30%), konstruksi (16%), hiburan dan media (12%), serta pemetaan/geospasial (11%). Ke depan, teknologi ini juga berpotensi membantu logistik, pemantauan infrastruktur, pelayanan publik, dan kebencanaan.\n\nKemenhub tengah mengkaji pengaturan operasi bertahap, integrasi SIDOPI-GO dengan NAV EARTH milik AirNav Indonesia, serta konsep zona hijau, kuning, dan merah berbasis risiko. Penting: pembagian zona tersebut masih konsep kajian, bukan aturan final yang sudah berlaku.\n\nSUMBER PRIMER:\nDitjen Perhubungan Udara Kemenhub, 1 Desember 2026: https://hubud.kemenhub.go.id/berita/4927\n\nSUMBER PENDUKUNG:\nANTARA, 2 Desember 2026: https://www.antaranews.com/berita/5895011/kemenhub-transformasi-tata-ruang-udara-rendah-untuk-buka-ekonomi-baru\n\nKREDIT FOTO & LISENSI:\nShreesha Sharma — Agricultural drone spraying on paddy field.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Agricultural_drone_spraying_on_paddy_field.jpg\nShreesha Sharma — Agriculture drone new technology.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Agriculture_drone_new_technology.jpg\nMB-one — XAG drone, Agritechnica 2023, Hanover (P1160326).jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:XAG_drone,_Agritechnica_2023,_Hanover_(P1160326).jpg\nUnited Soybean Board — Drone in Field (48743493743).jpg (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Drone_in_Field_(48743493743).jpg\nProject Kei — Quadcopter Drone in flight.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg\n\nFoto merupakan arsip/konteks dari lokasi di luar Indonesia, bukan dokumentasi kebijakan Kemenhub. Foto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by-sa/4.0/ dan https://creativecommons.org/licenses/by/2.0/"
     }
   ]
 }
