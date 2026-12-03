@@ -35,6 +35,7 @@ import {IndustryLinks,IndustryPage} from './IndustrySolutions';
 import {ServiceGuidance,PricingGuidance} from './ServiceGuidance';
 import EcommerceShowcase from './EcommerceShowcase';
 import {SeoSolutionsIndex,SeoSolutionPage,keywordPageByPath} from './SeoSolutions';
+import NationalServiceLanding from './NationalServiceLanding';
 const nav=[['Beranda','/'],['Beli Website','/beli-website/'],['Pesanan Website','/client/dashboard/'],['Jasa Website','/jasa/'],['Kelola Instagram','/jasa/kelola-instagram/'],['Harga Website','/harga/'],['Toko Online','/jasa/ecommerce/'],['Portofolio','/portfolio/'],['Wilayah Layanan','/wilayah/'],['Merch','/merch/'],['Layanan Digital','/layanan-digital/'],['Jadi Seller','/seller/'],['Tentang','/tentang/'],['Artikel','/artikel/'],['Berita','/berita/'],['Kontak','/kontak/']];
 type HeaderLink = {label:string;href:string;icon?:string;badge?:'New'|'Promo';children?:HeaderLink[]};
 const headerNav:HeaderLink[]=[
@@ -42,6 +43,7 @@ const headerNav:HeaderLink[]=[
   {label:'Portofolio',href:'/portfolio/'},
   {label:'Layanan',href:'/jasa/',children:[
     {label:'Website Development',href:'/jasa/',icon:'monitor',children:[
+      {label:'Jasa Bikin Web Indonesia',href:'/jasa-bikin-web-indonesia/',icon:'globe'},
       {label:'Profile Business Website',href:'/jasa/company-profile/',icon:'building'},
       {label:'Landing Page Website',href:'/jasa/landing-page/',icon:'layout'},
       {label:'Toko Online WhatsApp',href:'/kontak/?estimate=Toko%20Online%20WhatsApp',icon:'message',badge:'New'},
@@ -389,6 +391,7 @@ if(['/privacy','/terms','/refund','/shipping'].includes(path))return <Legal path
 if(path==='/kontak')return <section className="section contact-page"><div><span className="eyebrow">YOUR NEXT BIG THING STARTS HERE.</span><h1>Konsultasi pembuatan<br/><em>website bisnis.</em></h1><p>Konsultasikan kebutuhan website baru atau pengembangan website yang sudah ada. Ceritakan jenis usaha, tujuan website, fitur utama, perkiraan anggaran, dan target waktu agar kami bisa memahami kebutuhan proyek Anda.</p><p>Belum tahu paket yang cocok? <a href="/jasa/">Bandingkan jenis layanan website</a>, <a href="/harga/">pelajari paket dan biaya</a>, atau <a href="/portfolio/">lihat contoh proyek</a> sebelum mengisi formulir. Ruang lingkup, estimasi biaya dan jadwal disepakati setelah kebutuhan ditinjau.</p><div className="contact-notes"><p><Check size={17}/>Konsultasi tanpa biaya</p><p><Check size={17}/>Nggak harus paham teknis</p><p><Check size={17}/>Scope dan harga jelas sebelum mulai</p></div>{data.settings.whatsapp&&<a href={whatsapp(data.settings.whatsapp,'Halo Bisabikinweb, saya ingin konsultasi pembuatan website.')} className="text-link" onClick={()=>event('whatsapp_click')}><MessageCircle size={18}/>WhatsApp: {data.settings.whatsapp.replace(/^62/,'0')} ↗</a>}{data.settings.email&&<p><a href={'mailto:'+data.settings.email}>{data.settings.email}</a></p>}</div><Consultation/></section>;
 if(path==='/wilayah')return <ServiceAreasPage/>;
 if(industryByPath[path])return <IndustryPage page={industryByPath[path]} data={data}/>;
+if(path==='/jasa-bikin-web-indonesia')return <NationalServiceLanding/>;
 if(path==='/solusi')return <SeoSolutionsIndex/>;
 if(keywordPageByPath[path])return <SeoSolutionPage path={path}/>;
 if(parts[0]==='wilayah'&&parts[1]==='provinsi'&&parts.length===3&&provinceBySlug[parts[2]])return <ProvinceSEOPage page={provinceBySlug[parts[2]]}/>;
