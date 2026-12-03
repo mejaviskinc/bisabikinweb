@@ -191,5 +191,6 @@
     }
   ],
   "retry_after_photo_path_fix": true,
-  "retry_after_commons_storage_normalization": true
+  "retry_after_commons_storage_normalization": true,
+  "retry_after_resolver_syntax_fix": true
 }
