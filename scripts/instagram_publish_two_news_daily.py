@@ -68,10 +68,8 @@ def wrap_text(draw, text, font, max_width):
 
 def download_photo(photo):
     name = photo["file"]
-    digest = hashlib.md5(name.encode("utf-8")).hexdigest()
-    url = (
-        "https://upload.wikimedia.org/wikipedia/commons/"
-        + digest[0] + "/" + digest[:2] + "/" + urllib.parse.quote(name)
+    # Resolve exact Commons title through its canonical redirect; do not guess storage hashes.
+    url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(name, safe="")
     )
     request = urllib.request.Request(
         url,
