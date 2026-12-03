@@ -74,7 +74,6 @@ def download_photo(photo):
         "https://upload.wikimedia.org/wikipedia/commons/"
         + digest[0] + "/" + digest[:2] + "/" + urllib.parse.quote(storage_name)
     )
-    )
     request = urllib.request.Request(
         url,
         headers={"User-Agent": "BisaBikinWebEditorial/1.0 (https://bisabikinweb.site; Wikimedia Commons licensed-photo use)"}
