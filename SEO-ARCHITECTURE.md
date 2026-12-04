@@ -118,3 +118,31 @@ Perubahan ini merapikan arsitektur dan kesesuaian konten; bukan laporan keberhas
 - Konten unik mencakup bisnis Kutoarjo, katalog UMKM, layanan rental/antar-jemput, jasa pindahan, dan pertanyaan pembayaran/SEO. Referensi administratif: BPS Kabupaten Purworejo Dalam Angka 2026.
 - Tautan dari homepage dan direktori wilayah, canonical dan sitemap otomatis mengikuti sistem build. Schema `Service.areaServed` memakai `AdministrativeArea` untuk kabupaten, tidak memalsukan alamat usaha.
 - Direktori 189 lokasi tidak diubah agar data editorial dan halaman draft yang telah diaudit tetap konsisten. Halaman Purworejo hadir sebagai prioritas baru di luar daftar contoh tersebut.
+
+## Kebijakan batch build halaman SEO (mulai 5 Desember 2026)
+
+Setiap batch produksi SEO wajib memuat **minimal 1 dan maksimal 10 halaman**. Batas ini berlaku untuk halaman baru atau revisi halaman yang ditargetkan dalam satu batch; jangan membuat ratusan URL sekaligus hanya karena daftar keyword tersedia.
+
+### Aturan pemilihan
+- Pilih 1–10 halaman berdasarkan intent pencarian, potensi leads, kecocokan layanan, dan kemampuan menyediakan informasi yang benar-benar berbeda.
+- Satu halaman harus memiliki satu intent utama, keyword primer, judul, meta description, H1, isi yang menjawab kebutuhan, CTA konsultasi, canonical, internal link, dan status index yang disengaja.
+- Jangan menerbitkan halaman lokasi/industri yang hanya mengganti nama kota atau kata kunci. Gunakan noindex sampai konten unik dan bukti pendukung layak.
+- Jangan mengubah 600 brief noindex menjadi halaman indexable massal. Daftar keyword adalah peta target, bukan izin untuk membuat doorway pages.
+
+### Gate sebelum selesai
+1. Build HTML statis berhasil.
+2. Tes title, description, H1, canonical, robots, sitemap, internal links, dan JSON-LD lulus.
+3. Tidak ada slug duplikat, title/description duplikat, klaim cabang/testimoni/hasil palsu, atau harga yang tidak sesuai paket aktif.
+4. Status deploy diverifikasi dari workflow/deployment; jika belum, tulis **belum deploy**.
+5. Status indeks Google hanya boleh disebut setelah diperiksa di Search Console; build dan deploy bukan bukti sudah terindeks.
+
+### Laporan wajib per batch
+Setiap batch menghasilkan seo/reports/SEO-BATCH-YYYY-MM-DD.md berisi:
+- ID batch, tanggal, branch/PR/commit, jumlah halaman (1–10), dan tujuan bisnis.
+- Tabel per halaman: URL, keyword primer, intent, title, meta description, status konten, canonical, index/noindex, dan CTA.
+- Hasil build dan setiap tes (pass/fail), jumlah URL sitemap, serta pemeriksaan duplikasi.
+- Status deploy dan bukti workflow; status indeks Search Console ditulis terpisah atau **belum diperiksa**.
+- Leads/klik/impresi/CTR hanya diisi dari sumber analitik aktual; jangan mengarang angka.
+- Daftar blocker dan tindakan batch berikutnya.
+
+Batch tidak boleh ditandai selesai jika laporan tidak tersedia. Jika tidak ada halaman baru yang lolos gate, laporan tetap dibuat dan menjelaskan alasan batch tertahan; jangan memaksakan halaman tipis demi mengejar kuota.
