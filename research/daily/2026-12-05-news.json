@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Jakarta",
+  "researched_at": "2026-12-05T09:00:00+07:00",
+  "purpose": "Riset kandidat konten berita untuk Instagram BisaBikinWeb dan Media Web",
+  "items": [
+    {
+      "id": "harbolnas-2026-target-transaksi-rp40-triliun",
+      "category": "Ekonomi dan Bisnis",
+      "topic": "Harbolnas 2026 menargetkan transaksi Rp40 triliun dan berlangsung 10–16 Desember 2026",
+      "summary": "Pemerintah menargetkan transaksi Harbolnas 2026 mencapai Rp40 triliun, naik dari realisasi Rp36,4 triliun pada 2025. Kegiatan berlangsung selama tujuh hari pada 10–16 Desember 2026. Kemendag menyebut lebih dari 1.200 pelaku usaha telah mendaftar hingga penutupan pendaftaran 28 November 2026; promosi juga diperluas ke jasa pariwisata, transportasi, dan hiburan digital.",
+      "event_date": "2026-12-04",
+      "source_published_at": "2026-12-04",
+      "researched_at": "2026-12-05T09:00:00+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Target transaksi Harbolnas 2026 adalah Rp40 triliun, dibandingkan realisasi Rp36,4 triliun pada 2025.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+            "https://www.antaranews.com/berita/5898807/mendag-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun"
+          ]
+        },
+        {
+          "claim": "Harbolnas 2026 dijadwalkan berlangsung pada 10–16 Desember 2026.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+            "https://www.ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun"
+          ]
+        },
+        {
+          "claim": "Lebih dari 1.200 pelaku usaha mendaftar sebagai peserta hingga 28 November 2026; cakupan promosi juga meliputi jasa pariwisata, transportasi, dan hiburan digital.",
+          "source_urls": [
+            "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+            "https://www.antaranews.com/berita/5898807/mendag-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+          "publisher": "Kementerian Perdagangan RI",
+          "accessed_at": "2026-12-05T09:00:00+07:00"
+        },
+        {
+          "url": "https://www.ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun",
+          "publisher": "Kementerian Koordinator Bidang Perekonomian RI",
+          "accessed_at": "2026-12-05T09:00:00+07:00"
+        },
+        {
+          "url": "https://www.antaranews.com/berita/5898807/mendag-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun",
+          "publisher": "ANTARA",
+          "accessed_at": "2026-12-05T09:00:00+07:00"
+        }
+      ],
+      "practical_impact": "UMKM peserta perlu memastikan katalog, stok, foto produk, informasi ongkir, metode pembayaran, layanan pelanggan, dan kanal penjualan siap sebelum 10 Desember. Website mandiri dapat berfungsi sebagai pusat informasi merek dan kanal inquiry di luar marketplace.",
+      "content_angle": "Apa yang perlu disiapkan UMKM sebelum Harbolnas 10–16 Desember? Pisahkan fakta target transaksi pemerintah dari prediksi omzet masing-masing toko.",
+      "keyword_intent": "Harbolnas 2026; persiapan toko online; website UMKM; promosi produk lokal",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-10",
+      "visual_rights_status": "not_verified",
+      "publication_hold": "Belum ada bukti izin/lisensi foto dokumentasi yang cocok. Jangan gunakan foto media atau foto acara tanpa izin eksplisit."
+    },
+    {
+      "id": "pemerintah-bi-perkuat-sektor-padat-karya-digitalisasi-umkm",
+      "category": "Ekonomi dan Kebijakan Publik",
+      "topic": "Pemerintah dan Bank Indonesia menyepakati lima langkah untuk memperkuat sektor padat karya",
+      "summary": "Dalam Rakorpusda Pertumbuhan Ekonomi 2026 pada 1 Desember, pemerintah dan Bank Indonesia menyepakati lima fokus penguatan sektor padat karya: produksi, tenaga kerja, pembiayaan, akses pasar, dan digitalisasi. Langkah digitalisasi mencakup perluasan QRIS dan pemanfaatan rekam transaksi untuk membantu akses pembiayaan UMKM.",
+      "event_date": "2026-12-01",
+      "source_published_at": "2026-12-01",
+      "researched_at": "2026-12-05T09:00:00+07:00",
+      "geography": "Indonesia",
+      "facts": [
+        {
+          "claim": "Pemerintah dan BI menyepakati lima fokus penguatan sektor padat karya: produksi, SDM, pembiayaan, pasar, dan digitalisasi.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "Uji coba pelatihan vokasi terintegrasi direncanakan pada Desember 2026 hingga triwulan I 2027 di beberapa provinsi dan sektor industri.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        },
+        {
+          "claim": "BI akan memperluas penggunaan QRIS dan mendorong pemanfaatan rekam jejak transaksi keuangan untuk mempermudah akses pembiayaan UMKM.",
+          "source_urls": [
+            "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx",
+          "publisher": "Bank Indonesia",
+          "accessed_at": "2026-12-05T09:00:00+07:00"
+        }
+      ],
+      "practical_impact": "Pelaku usaha di sektor padat karya perlu menata pencatatan transaksi, pembayaran digital, data penjualan, dan informasi produk agar lebih siap mengakses pembiayaan dan peluang rantai pasok. Kebijakan tersebut merupakan rencana penguatan, bukan jaminan UMKM otomatis memperoleh kredit.",
+      "content_angle": "Lima langkah pemerintah-BI dan arti digitalisasi bagi UMKM: dari QRIS sampai pencatatan transaksi yang rapi.",
+      "keyword_intent": "digitalisasi UMKM; QRIS UMKM; pembiayaan usaha; sektor padat karya",
+      "editorial_status": "verified",
+      "content_status": "research_only",
+      "published_url": null,
+      "recheck_after": "2026-12-15",
+      "visual_rights_status": "not_verified",
+      "publication_hold": "Belum ada bukti izin/lisensi foto dokumentasi yang cocok. Jangan gunakan foto media atau foto acara tanpa izin eksplisit."
+    }
+  ],
+  "note": "Fakta berita sudah diverifikasi dari sumber resmi/primer. Status research_only karena hak visual belum diverifikasi; ini bukan bukti artikel atau carousel sudah dipublikasikan."
+}
