@@ -33,7 +33,8 @@ for(const target of searchIntentTargets){
 }
 assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebutuhan bisnismu\.<\/h2>/);
 const serviceMarkup=await getHtml('jasa');
-assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
+assert.equal(first(serviceMarkup,/<title>([^<]+)<\\/title>/),'Jasa Bikin Web Mulai Rp1,49 Juta | BisaBikinWeb','Service hub title should include the high-intent jasa bikin web phrase and starting price.');
+assert.match(serviceMarkup,/jasa pembuatan website untuk UMKM dan bisnis/i);
 assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'Service hub snippet should expose a concrete starting price.');
 const priceMarkup=await getHtml('harga');
 assert.equal(first(priceMarkup,/<title>([^<]+)<\/title>/),'Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia','Pricing title should match commercial search intent.');
