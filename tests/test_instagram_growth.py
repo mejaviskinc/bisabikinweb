@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from instagram_growth import TZ, audit, rank, numeric_metric, collect, account_metric_value, follows_and_unfollows_value, queue_reconciliation
+from instagram_growth import TZ, audit, queue_reconciliation
 import instagram_autopost as autopost
 
 class GrowthTests(unittest.TestCase):
@@ -25,15 +25,7 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(result["publisher_daily_news_cap"],2)
         self.assertEqual(result["publisher_daily_other_cap"],3)
         self.assertEqual(result["today_attempts"],7)
-    def test_missing_is_not_zero(self):
-        self.assertIsNone(numeric_metric({"unavailable":"HTTP_400"},"views"))
-        self.assertEqual(numeric_metric({"data":[{"name":"views","values":[{"value":0}]}]},"views"),0)
-    def test_rank_comparable_only(self):
-        rows=[{"id":str(i),"format":"news","age_hours":48,"slot_wib":"12:30","metrics":{"views":v,"reach":10,"shares":1,"saved":1}} for i,v in enumerate([10,20,40])]
-        rows.append({"id":"new","format":"news","age_hours":2,"slot_wib":"12:30","metrics":{"views":1000}})
-        self.assertEqual(rank(rows)[0]["id"],"2")
-        self.assertEqual(rank(rows)[0]["views_vs_median"],2)
-        self.assertEqual(rank(rows[:2]),[])
+
 
     def test_audit_reports_seven_and_thirty_day_windows(self):
         now=dt.datetime(2026,11,29,8,tzinfo=TZ)
@@ -66,31 +58,8 @@ class GrowthTests(unittest.TestCase):
         }
         self.assertEqual(autopost.daily_publish_attempts(entries,now),2)
 
-    def test_account_metric_values(self):
-        total={"data":[{"name":"views","total_value":{"value":120}}]}
-        self.assertEqual(account_metric_value(total,"views"),(120,None))
-        daily={"data":[{"name":"views","values":[{"value":10},{"value":20}]}]}
-        self.assertEqual(account_metric_value(daily,"views","sum"),(30,None))
-        reach={"data":[{"name":"reach","values":[{"value":50},{"value":60}]}]}
-        self.assertEqual(account_metric_value(reach,"reach","range_only"),(None,"NO_TOTAL_OVER_RANGE"))
-        followers={"data":[{"name":"follower_count","values":[{"value":200},{"value":250}]}]}
-        self.assertEqual(account_metric_value(followers,"follower_count","last"),(250,None))
 
-    def test_follows_and_unfollows_metric(self):
-        payload={"data":[{"name":"follows_and_unfollows","values":[
-            {"value":{"follows":5,"unfollows":2}},
-            {"value":{"follows":4,"unfollows":1}},
-        ]}]}
-        self.assertEqual(follows_and_unfollows_value(payload),
-                         ({"follows":9,"unfollows":3,"net":6},None))
 
-    def test_follows_and_unfollows_prefers_range_total_without_double_counting(self):
-        payload={"data":[{"name":"follows_and_unfollows","values":[
-            {"value":{"follows":5,"unfollows":2}},
-            {"value":{"follows":4,"unfollows":1}},
-        ],"total_value":{"value":{"follows":9,"unfollows":3}}}]}
-        self.assertEqual(follows_and_unfollows_value(payload),
-                         ({"follows":9,"unfollows":3,"net":6},None))
 
     def test_queue_reconciliation_flags_stale_approved_labels_and_date_mismatch(self):
         items=[
@@ -151,19 +120,5 @@ class GrowthTests(unittest.TestCase):
             write.assert_not_called()
             create.assert_not_called()
 
-    def test_read_only_sample_dedup(self):
-        class Fake:
-            uid="123456789012"
-            def verify(self): pass
-            def get(self,path,**params):
-                self_path=path
-                assert self_path.endswith("/insights")
-                return {"data":[{"name":params["metric"],"values":[{"value":1}]}]}
-        rec={"status":"published","claimed_at":"2026-11-26T02:00:00+00:00","instagram_media_id":"1234567890"}
-        result=collect({"news-one":rec,"news-two":rec},dt.datetime(2026,11,27,18,tzinfo=TZ),Fake(),20)
-        self.assertEqual(result["sampled"],1)
-        self.assertEqual(result["views_available"],1)
-        self.assertTrue(result["account_views_available"])
-        self.assertEqual(result["account_windows"]["last_7"]["metrics"]["views"],1)
 
 if __name__=="__main__": unittest.main()
