@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Jakarta",
+  "brand": "BisaBikinWeb Indonesia",
+  "campaign_goal": "Reach calon klien UMKM dan bisnis, membangun kepercayaan, menghasilkan konsultasi WhatsApp, dan mendorong proposal/closing.",
+  "status": "draft_content_not_published",
+  "news_carousels": [
+    {
+      "id": "harbolnas-2026-umkm-persiapan-digital",
+      "title": "HARBOLNAS 2026 BIDIK TRANSAKSI RP40 TRILIUN",
+      "funnel": "reach_to_consideration",
+      "slides": [
+        {
+          "headline": "HARBOLNAS 2026 BIDIK RP40 TRILIUN",
+          "body": "Pemerintah menargetkan transaksi Harbolnas 2026 mencapai Rp40 triliun. Ajang belanja online ini berlangsung 10–16 Desember 2026."
+        },
+        {
+          "headline": "TARGET NAIK DARI TAHUN LALU",
+          "body": "Realisasi Harbolnas 2025 tercatat Rp36,4 triliun. Target tahun ini meningkat sekitar 5–10 persen menurut Kementerian Perdagangan."
+        },
+        {
+          "headline": "LEBIH DARI 1.200 USAHA MENDAFTAR",
+          "body": "Kemendag menyebut lebih dari 1.200 pelaku usaha telah mendaftar hingga 28 November 2026. Cakupan promosi juga meluas ke jasa pariwisata, transportasi, dan hiburan digital."
+        },
+        {
+          "headline": "APA ARTINYA BAGI UMKM?",
+          "body": "Momentum promosi makin dekat. Pelaku usaha perlu memastikan stok, katalog, foto produk, harga, pengiriman, pembayaran, dan layanan pelanggan siap."
+        },
+        {
+          "headline": "JANGAN HANYA SIAP DI MARKETPLACE",
+          "body": "Pastikan informasi merek dan produk juga rapi di kanal milik sendiri. Website dapat menjadi pusat katalog, profil usaha, dan jalur inquiry pelanggan."
+        }
+      ],
+      "caption": "Harbolnas 2026 dijadwalkan berlangsung pada 10–16 Desember dengan target transaksi Rp40 triliun. Target tersebut lebih tinggi dibandingkan realisasi Rp36,4 triliun pada 2025. Kemendag juga menyebut lebih dari 1.200 pelaku usaha telah mendaftar hingga 28 November.\n\nBuat UMKM, pekerjaan rumahnya bukan cuma memberi diskon. Pastikan stok, foto produk, katalog, informasi pengiriman, pembayaran, dan respons pelanggan siap sebelum kampanye dimulai.\n\nPunya toko online atau website bisnis yang belum siap? Konsultasikan kebutuhan digital bisnismu melalui WhatsApp BisaBikinWeb: https://wa.me/62882003740969\n\nSumber: Kementerian Perdagangan RI; Kementerian Koordinator Bidang Perekonomian RI; ANTARA. #Harbolnas2026 #UMKMIndonesia #BisnisDigital #TokoOnline #BisaBikinWeb",
+      "visual_brief": "Master carousel berita BisaBikinWeb 4:5 hitam dengan aksen lime. Karena izin foto acara belum diverifikasi, jangan memakai foto media. Buat versi grafis data/typography original atau tahan publikasi sampai visual yang legal tersedia.",
+      "sources": [
+        "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+        "https://www.ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun",
+        "https://www.antaranews.com/berita/5898807/mendag-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun"
+      ],
+      "visual_rights": "not_verified",
+      "publish_gate": "hold_until_visual_rights_or_approved_original_data_graphic"
+    },
+    {
+      "id": "pemerintah-bi-lima-langkah-umkm-digital",
+      "title": "PEMERINTAH DAN BI PERKUAT SEKTOR PADAT KARYA",
+      "funnel": "reach_to_trust",
+      "slides": [
+        {
+          "headline": "PEMERINTAH DAN BI SIAPKAN 5 LANGKAH",
+          "body": "Pemerintah dan Bank Indonesia menyepakati lima fokus untuk memperkuat sektor padat karya dan memperluas kesempatan kerja."
+        },
+        {
+          "headline": "FOKUSNYA BUKAN CUMA PRODUKSI",
+          "body": "Lima area yang disepakati meliputi produksi, people atau tenaga kerja, pembiayaan, pasar, dan digitalisasi."
+        },
+        {
+          "headline": "PELATIHAN DAN PEMBIAYAAN IKUT DIDORONG",
+          "body": "Uji coba pelatihan vokasi terintegrasi direncanakan di sejumlah provinsi. Kredit Industri Padat Karya ditargetkan mencapai Rp600 miliar pada 2027."
+        },
+        {
+          "headline": "DIGITALISASI JADI SALAH SATU KUNCI",
+          "body": "BI akan memperluas penggunaan QRIS dan mendorong pemanfaatan rekam transaksi keuangan untuk membantu akses pembiayaan UMKM."
+        },
+        {
+          "headline": "CATATAN PRAKTIS UNTUK PELAKU USAHA",
+          "body": "Rapikan pencatatan transaksi, data produk, pembayaran, dan profil usaha. Data yang tertata membantu bisnis lebih siap mengikuti rantai pasok dan mengajukan pembiayaan."
+        }
+      ],
+      "caption": "Pemerintah dan Bank Indonesia menyepakati lima fokus penguatan sektor padat karya: produksi, tenaga kerja, pembiayaan, pasar, dan digitalisasi.\n\nSalah satu langkah digitalisasi yang disebut BI adalah memperluas penggunaan QRIS serta mendorong pemanfaatan rekam jejak transaksi keuangan untuk mempermudah akses pembiayaan UMKM.\n\nCatatan untuk pelaku usaha: mulai rapikan pencatatan transaksi, data produk, dan profil bisnis. Digitalisasi yang berguna bukan sekadar punya akun media sosial, tetapi juga punya proses dan data yang siap dipakai.\n\nSumber: Bank Indonesia, Siaran Pers No.28/260/DKom, 1 Desember 2026. https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx\n\n#UMKM #DigitalisasiUMKM #QRIS #EkonomiIndonesia #BisaBikinWeb",
+      "visual_brief": "Gunakan grafis original berbasis lima ikon sederhana dan tipografi. Jangan memakai foto dokumentasi Bank Indonesia sebelum izin visual diverifikasi.",
+      "sources": [
+        "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826026.aspx"
+      ],
+      "visual_rights": "not_verified",
+      "publish_gate": "hold_until_visual_rights_or_approved_original_data_graphic"
+    }
+  ],
+  "non_news_content": [
+    {
+      "id": "reels-website-bukan-sekadar-brosur",
+      "format": "Reels 25-30 detik",
+      "funnel": "awareness_to_consideration",
+      "hook": "Orang sudah lihat Instagram bisnismu, tapi mereka masih ragu buat order?",
+      "scenes": [
+        {
+          "time": "0-4s",
+          "visual": "Pemilik usaha melihat DM berisi pertanyaan berulang.",
+          "voiceover": "Calon pelanggan tertarik, tapi masih harus tanya satu-satu?"
+        },
+        {
+          "time": "4-10s",
+          "visual": "Tampilkan demo website responsif di HP.",
+          "voiceover": "Website bisa merangkum produk, layanan, harga yang disetujui, lokasi, dan cara pesan dalam satu tempat."
+        },
+        {
+          "time": "10-18s",
+          "visual": "Close-up halaman katalog, profil bisnis, dan tombol WhatsApp.",
+          "voiceover": "Mereka bisa memahami bisnismu lebih cepat, lalu menghubungi tim lewat jalur yang jelas."
+        },
+        {
+          "time": "18-25s",
+          "visual": "Tampilan desktop dan mobile berdampingan.",
+          "voiceover": "Bukan berarti website otomatis menjamin penjualan. Tapi website yang dirancang baik membantu bisnis terlihat lebih siap dan profesional."
+        },
+        {
+          "time": "25-30s",
+          "visual": "Brand card BisaBikinWeb.",
+          "voiceover": "Sedang menyiapkan website bisnis? Konsultasikan kebutuhanmu dengan BisaBikinWeb."
+        }
+      ],
+      "caption": "Instagram membantu orang menemukan bisnismu. Website membantu mereka memahami bisnis, melihat informasi penting, dan mengambil langkah berikutnya.\n\nWebsite yang efektif harus jelas: apa yang kamu tawarkan, siapa yang dilayani, apa keunggulannya, dan bagaimana cara menghubungi.\n\nKonsultasi kebutuhan website: https://wa.me/62882003740969\nhttps://bisabikinweb.site\n\n#WebsiteBisnis #WebsiteUMKM #DigitalisasiBisnis #BisaBikinWeb",
+      "cta": "Kirim pesan WhatsApp dengan kata WEBSITE untuk mulai konsultasi.",
+      "assets_needed": "Rekaman demo website milik BisaBikinWeb yang benar-benar tersedia; jangan menampilkan dashboard atau proyek fiktif."
+    },
+    {
+      "id": "carousel-5-elemen-website-meyakinkan",
+      "format": "Carousel edukasi 5 slide",
+      "funnel": "trust_to_consideration",
+      "slides": [
+        {
+          "headline": "5 ELEMEN WEBSITE YANG BIKIN BISNIS LEBIH MEYAKINKAN",
+          "body": "Bukan soal efek animasi. Pengunjung perlu menemukan informasi yang membuat mereka yakin."
+        },
+        {
+          "headline": "1. IDENTITAS BISNIS JELAS",
+          "body": "Nama usaha, bidang, lokasi/area layanan, dan siapa yang dilayani harus mudah dipahami."
+        },
+        {
+          "headline": "2. PRODUK DAN LAYANAN TERSTRUKTUR",
+          "body": "Tampilkan detail, manfaat, foto yang relevan, dan informasi harga hanya jika sudah pasti."
+        },
+        {
+          "headline": "3. BUKTI DAN INFORMASI KONTAK",
+          "body": "Portofolio asli, proses kerja, FAQ, alamat atau kanal kontak aktif membantu membangun kepercayaan."
+        },
+        {
+          "headline": "4. NYAMAN DI HP + CTA JELAS",
+          "body": "Pastikan halaman cepat dibuka, mudah dibaca, dan tombol WhatsApp/formulir mudah ditemukan. 5. UJI SEBELUM TAYANG."
+        }
+      ],
+      "caption": "Website bisnis bukan sekadar pajangan online. Pengunjung perlu memahami usaha kamu, melihat informasi yang relevan, dan tahu langkah berikutnya.\n\nSimpan checklist ini sebelum membuat atau memperbarui website. Kalau ingin membahas kebutuhan website perusahaan, toko online, atau landing page, konsultasi melalui WhatsApp BisaBikinWeb.\n\nhttps://wa.me/62882003740969\n#TipsWebsite #WebsiteProfesional #UMKMGoDigital #BisaBikinWeb",
+      "cta": "Simpan postingan ini dan kirim pesan untuk konsultasi."
+    },
+    {
+      "id": "feed-cta-checkup-website",
+      "format": "Single feed penawaran",
+      "funnel": "lead_to_conversion",
+      "headline": "WEBSITE BISNISMU SUDAH SIAP MENGUBAH PENGUNJUNG JADI CALON PELANGGAN?",
+      "body": "Kami bantu petakan kebutuhan website, halaman penting, fitur, dan jalur kontak yang sesuai dengan proses bisnismu.",
+      "offer": "Konsultasi awal kebutuhan website bersama BisaBikinWeb.",
+      "caption": "Punya bisnis, tapi website belum ada atau sudah ada namun informasinya belum rapi?\n\nMulai dari konsultasi kebutuhan. Kita petakan tujuan website, fitur yang benar-benar diperlukan, struktur halaman, dan langkah pengembangan yang sesuai anggaran.\n\nTidak perlu langsung memilih paket sebelum kebutuhannya jelas.\n\nHubungi BisaBikinWeb: https://wa.me/62882003740969\nLihat layanan: https://bisabikinweb.site\n\n#JasaWebsite #JasaPembuatanWebsite #WebsiteUMKM #BisaBikinWeb",
+      "cta": "WhatsApp dengan pesan: Saya ingin konsultasi website untuk bisnis saya.",
+      "guardrail": "Jangan mengklaim audit teknis gratis atau menjanjikan kenaikan penjualan; penawaran ini adalah konsultasi awal kebutuhan."
+    }
+  ],
+  "stories": [
+    {
+      "frame": 1,
+      "text": "Lagi menyiapkan bisnis untuk penjualan akhir tahun?",
+      "interaction": "Poll: Sudah siap / Masih beres-beres"
+    },
+    {
+      "frame": 2,
+      "text": "Katalog produk, stok, harga, dan informasi pengiriman harus konsisten."
+    },
+    {
+      "frame": 3,
+      "text": "Pelanggan harus mudah menemukan profil usaha dan cara menghubungi."
+    },
+    {
+      "frame": 4,
+      "text": "Website bisa menjadi pusat informasi resmi bisnis kamu."
+    },
+    {
+      "frame": 5,
+      "text": "Apa kendala website bisnismu sekarang?",
+      "interaction": "Question sticker"
+    },
+    {
+      "frame": 6,
+      "text": "Butuh mulai dari nol atau rapikan website yang sudah ada?"
+    },
+    {
+      "frame": 7,
+      "text": "Konsultasikan kebutuhan website bersama BisaBikinWeb.",
+      "link": "https://wa.me/62882003740969"
+    }
+  ],
+  "seo_article_brief": {
+    "title": "Checklist Website UMKM Menjelang Harbolnas 2026: Katalog, Pembayaran, dan Layanan Pelanggan",
+    "intent": "informational_to_commercial",
+    "target_keywords": [
+      "persiapan toko online Harbolnas",
+      "website UMKM",
+      "katalog produk online",
+      "website toko online"
+    ],
+    "outline": [
+      "Apa yang perlu disiapkan sebelum kampanye",
+      "Katalog dan halaman produk",
+      "Informasi stok, harga, dan pengiriman",
+      "Pembayaran dan keamanan",
+      "WhatsApp dan layanan pelanggan",
+      "Analitik dan evaluasi",
+      "Kapan UMKM membutuhkan website mandiri"
+    ],
+    "cta": "Konsultasi kebutuhan website tanpa memaksa memilih paket.",
+    "status": "draft_outline_only",
+    "publish_gate": "Tulis dan QA artikel lengkap, periksa artikel duplikat, lalu deploy hanya melalui PR dan tes lulus."
+  },
+  "notes": [
+    "Konten ini disusun sebagai draft; belum ada publikasi Instagram terkonfirmasi.",
+    "Koneksi Instagram/Meta tidak tersedia melalui Windsor.ai pada akun yang diperiksa; hanya Search Console yang terhubung.",
+    "Hak visual foto berita belum diverifikasi, sehingga dua carousel berita ditahan dari publikasi sampai aset visual legal tersedia.",
+    "Tidak ada testimoni, angka hasil, atau harga paket yang dibuat-buat."
+  ]
+}
