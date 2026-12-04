@@ -2,69 +2,69 @@
   "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-03",
-  "date_label": "3 DESEMBER 2026",
-  "requested_at_wib": "2026-12-03T09:34:50+07:00",
+  "date_wib": "2026-12-04",
+  "date_label": "4 DESEMBER 2026",
+  "requested_at_wib": "2026-12-04T16:29:00+07:00",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
   "master_template": "Screenshot reference 2026-11-27 esports; 1080x1350; photo 850px; black fade; lime category; 60px headline/70 leading; 32px body/39 leading; fixed footer; no logos or extra badges",
-  "research_pool_status": "RESEARCH_DRAFTS_ONLY_NOT_POSTABLE; candidates independently re-verified; none reused without checks",
+  "research_pool_status": "Candidate stories independently verified against primary government/company source and ANTARA; image rights checked from Wikimedia Commons file pages; no unverified RSS draft reused.",
   "topics": [
     {
-      "id": "bbweb-news-20261203-geothermal-177mt",
-      "slug": "panas-bumi-potensi-emisi-177-juta-ton",
-      "category": "ENERGI BERSIH",
-      "source_url": "https://www.antaranews.com/berita/5895111/pemanfaatan-panas-bumi-dapat-pangkas-177-juta-ton-emisi",
+      "id": "bbweb-news-20261204-malangkreatif-upcycling-35",
+      "slug": "malang-35-pelaku-fesyen-upcycling",
+      "category": "EKONOMI KREATIF",
+      "source_url": "https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Lima foto arsip/konteks dari Wikimedia Commons dengan lisensi CC BY 4.0 atau CC BY-SA 4.0; atribusi nama kreator, tautan file, dan lisensi dicantumkan dalam caption. Foto Dieng menunjukkan lokasi di Indonesia; foto lain adalah konteks panas bumi/aktivitas sekitar Dieng. Bukan foto acara Kompas.com Talks 2 Desember 2026.",
+      "rights_note": "Lima foto arsip/konteks berlisensi Creative Commons dari Wikimedia Commons. Foto menunjukkan praktik daur ulang tekstil, menjahit, dan pakaian pakai ulang di lokasi berbeda; bukan dokumentasi pelatihan Kemenekraf di Malang. Nama kreator, tautan file, lisensi, dan keterangan pemotongan dicantumkan dalam caption.",
       "photos": [
         {
-          "file": "Energi panas bumi.jpg",
-          "author": "Devanocturno",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Energi_panas_bumi.jpg",
-          "centering": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "file": "Energi Panas Bumi dan Gugusan Bintang.jpg",
-          "author": "Mamoxfwidayat",
+          "file": "Upcycled dress made from a woven polypropylene sack.jpg",
+          "author": "Senator Choko",
           "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Energi_Panas_Bumi_dan_Gugusan_Bintang.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Upcycled_dress_made_from_a_woven_polypropylene_sack.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Pembangkit Listrik Tenaga Panas Bumi.jpg",
-          "author": "Ngatmow al azis",
+          "file": "Clothing recycle bin.jpg",
+          "author": "Magnolia677",
           "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Pembangkit_Listrik_Tenaga_Panas_Bumi.jpg",
-          "centering": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "file": "Instalasi Pipa Gas Panas Bumi.jpg",
-          "author": "Haridi123",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Instalasi_Pipa_Gas_Panas_Bumi.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Clothing_recycle_bin.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Panen Kentang Melimpah.jpg",
-          "author": "Arief1802",
+          "file": "Recycled clothing sold at a farmers' market.jpg",
+          "author": "Nielsoncaetanosalmeron",
+          "license": "CC BY 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Recycled_clothing_sold_at_a_farmers%27_market.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Cutting materials to make clothes.jpg",
+          "author": "Martin Hipangwa",
           "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Panen_Kentang_Melimpah.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Cutting_materials_to_make_clothes.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Old clothes reuse donation.jpg",
+          "author": "Shyamal",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Old_clothes_reuse_donation.jpg",
           "centering": [
             0.5,
             0.5
@@ -74,86 +74,86 @@
       "slides": [
         {
           "photo_index": 0,
-          "headline": "PANAS BUMI RI BERPOTENSI PANGKAS 177 JUTA TON EMISI",
-          "body": "Geo Dipa menyebut pemanfaatan panas bumi dapat menekan emisi hingga 170–177 juta ton CO₂e per tahun. Angka ini merupakan estimasi potensi, bukan capaian pengurangan emisi saat ini."
+          "headline": "35 PELAKU FESYEN MALANG DILATIH UBAH LIMBAH JADI PRODUK BERNILAI",
+          "body": "Kemenekraf membekali 35 penjahit dan pemilik jenama lokal dengan strategi upcycling agar kain sisa punya nilai jual lebih tinggi."
         },
         {
           "photo_index": 1,
-          "headline": "POTENSI BESAR KEMBALI DISOROT",
-          "body": "Dalam diskusi Kompas.com Talks di Jakarta pada 2 Desember, Geo Dipa mengaitkan panas bumi dengan transisi energi, sertifikat energi terbarukan, dan daya saing produk ekspor."
+          "headline": "PELATIHAN BERLANGSUNG DI CREATIVE HUB KEPANJEN",
+          "body": "Program berlangsung 29 November hingga 1 Desember 2026 di Gedung PLUT KUKM Kepanjen, Kabupaten Malang."
         },
         {
           "photo_index": 2,
-          "headline": "MANFAATNYA TAK HANYA LISTRIK",
-          "body": "Geo Dipa menyebut proyek Dieng 2 dan Patuha 2 dapat menyerap hingga 1.900 pekerja selama konstruksi. Masa pembangunan diperkirakan berlangsung 2–3 tahun."
+          "headline": "MATERINYA BUKAN SEKADAR MENJAHIT ULANG",
+          "body": "Peserta belajar eksplorasi bahan, pengolahan tekstil, branding, serta teknik pola minim limbah atau zero waste."
         },
         {
           "photo_index": 3,
-          "headline": "RANTAI EKONOMI LOKAL IKUT BERGERAK",
-          "body": "Perputaran uang lokal selama konstruksi disebut hampir Rp80 miliar. Hampir 300 pengusaha lokal dengan sekitar 700 tenaga kerja turut diberdayakan."
+          "headline": "FASILITAS UMKM IKUT DIPERKUAT",
+          "body": "Creative Hub dilengkapi mesin jahit, laboratorium komputer pemasaran digital, dan studio foto produk untuk mendukung usaha."
         },
         {
           "photo_index": 4,
-          "headline": "TANTANGAN BERIKUTNYA: PERLUAS PEMANFAATAN",
-          "body": "Panas bumi juga berpotensi dimanfaatkan untuk silika, pupuk, dan pengeringan komoditas. Pemerintah masih merampungkan aturan agar manfaat langsungnya lebih luas."
+          "headline": "TARGET BERIKUTNYA: PASAR NASIONAL HINGGA EKSPOR",
+          "body": "Produk peserta akan dikurasi untuk peluang program open call. Pemkab Malang juga memfasilitasi merek, NIB, dan sertifikasi halal."
         }
       ],
-      "caption": "PANAS BUMI BUKAN CUMA SOAL LISTRIK. Geo Dipa Energi menyebut pemanfaatan panas bumi di Indonesia berpotensi menekan emisi hingga 170–177 juta ton ekuivalen CO₂ per tahun. Angka tersebut adalah estimasi potensi yang disampaikan Direktur Utama Geo Dipa, bukan realisasi pengurangan emisi yang sudah tercapai.\n\nDalam diskusi Kompas.com Talks pada 2 Desember 2026, Geo Dipa juga memaparkan dampak ekonomi proyek Dieng 2 dan Patuha 2. Selama konstruksi 2–3 tahun, proyek disebut dapat menyerap hingga 1.900 pekerja dan menggerakkan perputaran uang lokal hampir Rp80 miliar. Perusahaan menyatakan hampir 300 pengusaha lokal dengan sekitar 700 tenaga kerja ikut diberdayakan.\n\nPanas bumi juga sedang dikembangkan untuk pemanfaatan langsung, termasuk pengolahan silika menjadi pupuk dan penggunaan panas sisa untuk pengeringan teh serta kopi. Pemerintah disebut masih merampungkan revisi aturan terkait pemanfaatan langsung dan mineral ikutan panas bumi.\n\nCatatan: angka dan proyeksi di atas merupakan keterangan narasumber Geo Dipa sebagaimana diberitakan ANTARA, bukan audit independen. Foto adalah arsip/konteks berlisensi, bukan dokumentasi diskusi 2 Desember 2026.\n\nSUMBER BERITA:\nANTARA, 3 Desember 2026: https://www.antaranews.com/berita/5895111/pemanfaatan-panas-bumi-dapat-pangkas-177-juta-ton-emisi\n\nKREDIT FOTO & LISENSI:\nDevanocturno — Energi panas bumi.jpg (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Energi_panas_bumi.jpg\nMamoxfwidayat — Energi Panas Bumi dan Gugusan Bintang.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Energi_Panas_Bumi_dan_Gugusan_Bintang.jpg\nNgatmow al azis — Pembangkit Listrik Tenaga Panas Bumi.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Pembangkit_Listrik_Tenaga_Panas_Bumi.jpg\nHaridi123 — Instalasi Pipa Gas Panas Bumi.jpg (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Instalasi_Pipa_Gas_Panas_Bumi.jpg\nArief1802 — Panen Kentang Melimpah.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Panen_Kentang_Melimpah.jpg\n\nPerubahan: foto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by/4.0/ dan https://creativecommons.org/licenses/by-sa/4.0/"
+      "caption": "PELUANG BARU UNTUK FESYEN DAUR ULANG DI MALANG. Kementerian Ekonomi Kreatif membekali 35 penjahit dan pemilik jenama lokal dengan strategi upcycling dan tata kelola bisnis agar produk dari kain bekas atau bahan sisa memiliki nilai tambah.\\n\\nPelatihan Aktivasi Creative Hub Fesyen berlangsung pada 29 November–1 Desember 2026 di Gedung PLUT KUKM Kepanjen, Kabupaten Malang. Materinya meliputi eksplorasi bahan, pengolahan tekstil, strategi branding, dan pola minim limbah (zero waste).\\n\\nFasilitas Creative Hub mencakup mesin jahit, laboratorium komputer pemasaran digital, dan studio foto produk. Pemerintah Kabupaten Malang juga memfasilitasi pendaftaran merek gratis bagi 100 pelaku UMKM, pendampingan NIB, serta sertifikasi halal.\\n\\nProduk hasil pelatihan akan dikurasi untuk peluang mengikuti program open call Kementerian agar dapat menjangkau pasar nasional hingga ekspor. Ini adalah peluang, bukan jaminan ekspor.\\n\\nSUMBER PRIMER: Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif RI, 1 Desember 2026: https://ekraf.go.id/news/kementerian-ekraf-dongkrak-nilai-jual-fesyen-daur-ulang-di\\nSumber pendukung: ANTARA, 4 Desember 2026: https://www.antaranews.com/berita/5897927/kemenekraf-dongkrak-nilai-jual-produk-fesyen-daur-ulang-di-malang\\n\\nKREDIT FOTO & LISENSI (foto arsip/konteks, bukan dokumentasi kegiatan Malang):\\nSenator Choko — Upcycled dress made from a woven polypropylene sack.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Upcycled_dress_made_from_a_woven_polypropylene_sack.jpg\\nMagnolia677 — Clothing recycle bin.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Clothing_recycle_bin.jpg\\nNielsoncaetanosalmeron — Recycled clothing sold at a farmers' market.jpg (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Recycled_clothing_sold_at_a_farmers%27_market.jpg\\nMartin Hipangwa — Cutting materials to make clothes.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Cutting_materials_to_make_clothes.jpg\\nShyamal — Old clothes reuse donation.jpg (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Old_clothes_reuse_donation.jpg\\n\\nFoto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by/4.0/ dan https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
-      "id": "bbweb-news-20261203-low-altitude-drone",
-      "slug": "kemenhub-transformasi-ruang-udara-rendah",
-      "category": "TEKNOLOGI",
-      "source_url": "https://hubud.kemenhub.go.id/berita/4927",
+      "id": "bbweb-news-20261204-pelindo-mengajar-125-siswa",
+      "slug": "pelindo-mengajar-125-siswa-semarang",
+      "category": "BISNIS & KARIER",
+      "source_url": "https://www.antaranews.com/berita/5897723/pelindo-kenalkan-industri-pelabuhan-pada-generasi-muda-semarang",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Lima foto konteks drone dari Wikimedia Commons dengan lisensi CC BY-SA 4.0 atau CC BY 2.0. Foto diambil di India, Jerman, Amerika Serikat, dan Jepang; caption menyatakan foto arsip/konteks, bukan dokumentasi kebijakan atau lokasi Indonesia.",
+      "rights_note": "Lima foto arsip/konteks pelabuhan dari Wikimedia Commons dengan lisensi Creative Commons. Foto menggambarkan terminal/pelabuhan di Southampton, Rotterdam, Seattle, Gdynia, dan Kochi; bukan foto Pelindo Mengajar atau Pelabuhan Tanjung Emas. Atribusi lengkap dan keterangan konteks dicantumkan dalam caption.",
       "photos": [
         {
-          "file": "Farmer Flying Drone (48766601332).jpg",
-          "author": "United Soybean Board",
+          "file": "130 container port cranes.JPG",
+          "author": "Geni",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:130_container_port_cranes.JPG",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Container crane @ Container terminal @ Harbour Tour @ Spido @ Rotterdam (30530447836).jpg",
+          "author": "Guilhem Vellut",
           "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Farmer_Flying_Drone_(48766601332).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Container_crane_%40_Container_terminal_%40_Harbour_Tour_%40_Spido_%2830530447836%29.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Agriculture drone new technology.jpg",
-          "author": "Shreesha Sharma",
+          "file": "Cargo ship docked at the Pier 86 grain terminal.jpg",
+          "author": "Andrew Kvalheim",
           "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Agriculture_drone_new_technology.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Cargo_ship_docked_at_the_Pier_86_grain_terminal.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "XAG drone, Agritechnica 2023, Hanover (P1160326).jpg",
-          "author": "MB-one",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:XAG_drone,_Agritechnica_2023,_Hanover_(P1160326).jpg",
+          "file": "Container crane in Gdynia.JPG",
+          "author": "Boatbuilder",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Container_crane_in_Gdynia.JPG",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "UAV-IQ's BioDrop over strawberries.jpg",
-          "author": "Trusted user53",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:UAV-IQ's_BioDrop_over_strawberries.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Quadcopter Drone in flight.jpg",
-          "author": "Project Kei",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg",
+          "file": "Vallarpadam Container Terminal.JPG",
+          "author": "Bharat S Raj",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Vallarpadam_Container_Terminal.JPG",
           "centering": [
             0.5,
             0.5
@@ -163,35 +163,31 @@
       "slides": [
         {
           "photo_index": 0,
-          "headline": "KEMENHUB SIAPKAN ATURAN BARU RUANG UDARA RENDAH",
-          "body": "Pemerintah menyiapkan tata kelola ruang udara rendah untuk mengatur perkembangan drone dan teknologi penerbangan. Tujuannya membuka peluang ekonomi tanpa mengabaikan keselamatan."
+          "headline": "125 SISWA SEMARANG DIAJAK MENGENAL INDUSTRI PELABUHAN",
+          "body": "Pelindo Sinergi Lokaseva memperkenalkan ekosistem kepelabuhanan dan peluang karier melalui program Pelindo Mengajar 2026."
         },
         {
           "photo_index": 1,
-          "headline": "PERMOHONAN OPERASI DRONE MELONJAK",
-          "body": "Data Ditjen Perhubungan Udara mencatat permohonan persetujuan operasi drone naik dari 33 pada 2015 menjadi 562 pada 2025, atau meningkat 1.603 persen."
+          "headline": "KEGIATAN MELIBATKAN 25 TENAGA PENDIDIK",
+          "body": "Program digelar di SMAN 14 Semarang, sekolah yang berada di sekitar kawasan Pelabuhan Tanjung Emas."
         },
         {
           "photo_index": 2,
-          "headline": "PERTANIAN JADI PENGGUNA TERBESAR",
-          "body": "Pemanfaatan drone tercatat pada pertanian 30 persen, konstruksi 16 persen, hiburan dan media 12 persen, serta pemetaan dan geospasial 11 persen."
+          "headline": "PELABUHAN BUKAN HANYA TEMPAT KAPAL BERSANDAR",
+          "body": "Siswa dikenalkan pada peran pelabuhan dalam konektivitas, perdagangan, distribusi barang, dan aktivitas ekonomi antardaerah."
         },
         {
           "photo_index": 3,
-          "headline": "IZIN DAN PETA RUANG UDARA AKAN DIHUBUNGKAN",
-          "body": "Kemenhub menyiapkan integrasi perizinan SIDOPI-GO dengan NAV EARTH milik AirNav. Hingga Agustus 2026 ada 392 permohonan; jumlah tahunan diproyeksikan 1.305 pada 2030."
+          "headline": "SISWA JUGA MENDAPAT GAMBARAN JALUR MAGANG",
+          "body": "Pelindo memperkenalkan MAGENTA, program magang resmi BUMN, serta MagangHub dari Kementerian Ketenagakerjaan."
         },
         {
           "photo_index": 4,
-          "headline": "ZONA DRONE MASIH DALAM KAJIAN",
-          "body": "Konsep zona hijau, kuning, dan merah sedang dikaji bersama skema operasi bertahap. Pembagian ini belum menjadi aturan final; keselamatan dan perlindungan warga tetap jadi syarat."
+          "headline": "PENGENALAN INDUSTRI JADI BEKAL KESIAPAN KERJA",
+          "body": "Program turut memberi bantuan sarana pembelajaran dan hadiah siswa berprestasi. Pengalaman praktik diharapkan memperluas wawasan karier."
         }
       ],
-      "caption": "RUANG UDARA RENDAH MULAI DISIAPKAN UNTUK EKONOMI DRONE. Kementerian Perhubungan melalui Ditjen Perhubungan Udara menyiapkan tata kelola low-altitude airspace untuk merespons pertumbuhan drone dan teknologi penerbangan baru.\n\nPermohonan persetujuan operasi drone meningkat dari 33 pada 2015 menjadi 562 pada 2025, naik 1.603 persen. Hingga Agustus 2026 tercatat 392 permohonan; jumlah tahunan diproyeksikan mencapai 1.305 pada 2030.\n\nPemanfaatan drone menurut Kemenhub mencakup pertanian (30%), konstruksi (16%), hiburan dan media (12%), serta pemetaan/geospasial (11%). Teknologi ini juga berpotensi membantu logistik, pemantauan infrastruktur, layanan publik, dan penanganan bencana.\n\nKemenhub mengkaji operasi bertahap, integrasi SIDOPI-GO dengan NAV EARTH milik AirNav, serta konsep zona hijau, kuning, dan merah berbasis risiko. Pembagian zona ini masih konsep kajian, belum aturan final.\n\nSUMBER PRIMER: Ditjen Perhubungan Udara Kemenhub, 1 Desember 2026: https://hubud.kemenhub.go.id/berita/4927\nSumber pendukung: ANTARA, 2 Desember 2026: https://www.antaranews.com/berita/5895011/kemenhub-transformasi-tata-ruang-udara-rendah-untuk-buka-ekonomi-baru\n\nKREDIT FOTO & LISENSI:\nUnited Soybean Board — Farmer Flying Drone (48766601332).jpg (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Farmer_Flying_Drone_(48766601332).jpg\nShreesha Sharma — Agriculture drone new technology.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Agriculture_drone_new_technology.jpg\nMB-one — XAG drone, Agritechnica 2023 (P1160326).jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:XAG_drone,_Agritechnica_2023,_Hanover_(P1160326).jpg\nTrusted user53 — UAV-IQ's BioDrop over strawberries.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:UAV-IQ's_BioDrop_over_strawberries.jpg\nProject Kei — Quadcopter Drone in flight.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg\n\nFoto arsip/konteks dari lokasi di luar Indonesia, bukan dokumentasi kebijakan Kemenhub. Foto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by-sa/4.0/ dan https://creativecommons.org/licenses/by/2.0/"
+      "caption": "MENGENALKAN DUNIA KERJA MARITIM SEJAK SEKOLAH. PT Pelindo Sinergi Lokaseva (PSL) memperkenalkan industri kepelabuhanan dan peluang karier kepada 125 siswa SMAN 14 Semarang melalui program Pelindo Mengajar 2026. Kegiatan ini juga melibatkan 25 tenaga pendidik.\\n\\nSekolah tersebut berada di sekitar kawasan Pelabuhan Tanjung Emas. Para siswa mendapat gambaran bahwa pelabuhan berperan sebagai simpul konektivitas, perdagangan, distribusi barang, dan aktivitas ekonomi antardaerah.\\n\\nSelain pengenalan industri, PSL memperkenalkan program Magang Generasi Bertalenta (MAGENTA), program magang resmi BUMN, serta MagangHub dari Kementerian Ketenagakerjaan. Kegiatan juga disertai bantuan sarana pendukung pembelajaran dan hadiah bagi siswa berprestasi.\\n\\nInformasi ini bersumber dari keterangan PT Pelindo Sinergi Lokaseva yang diberitakan ANTARA. Foto dalam carousel adalah arsip/konteks pelabuhan di luar Semarang, bukan dokumentasi kegiatan Pelindo Mengajar maupun Pelabuhan Tanjung Emas.\\n\\nSUMBER: ANTARA, 4 Desember 2026: https://www.antaranews.com/berita/5897723/pelindo-kenalkan-industri-pelabuhan-pada-generasi-muda-semarang\\n\\nKREDIT FOTO & LISENSI (foto arsip/konteks):\\nGeni — 130 container port cranes.JPG (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:130_container_port_cranes.JPG\\nGuilhem Vellut — Container crane @ Container terminal @ Harbour Tour @ Spido @ Rotterdam (30530447836).jpg (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Container_crane_%40_Container_terminal_%40_Harbour_Tour_%40_Spido_%2830530447836%29.jpg\\nAndrew Kvalheim — Cargo ship docked at the Pier 86 grain terminal.jpg (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Cargo_ship_docked_at_the_Pier_86_grain_terminal.jpg\\nBoatbuilder — Container crane in Gdynia.JPG (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Container_crane_in_Gdynia.JPG\\nBharat S Raj — Vallarpadam Container Terminal.JPG (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Vallarpadam_Container_Terminal.JPG\\n\\nFoto dipotong ke format 4:5 dan diberi tata letak editorial. Lisensi: https://creativecommons.org/licenses/by/2.0/, https://creativecommons.org/licenses/by-sa/3.0/, dan https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  ],
-  "retry_after_photo_path_fix": true,
-  "retry_after_commons_storage_normalization": true,
-  "retry_after_resolver_syntax_fix": true,
-  "retry_after_mpo_compatibility": true
+  ]
 }
