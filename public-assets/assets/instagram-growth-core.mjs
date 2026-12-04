@@ -15,12 +15,3 @@ export function reviewDraft({headline='',caption='',topic='',kind='education',ri
  return {score:Math.round(100*checks.filter(x=>x[1]).length/checks.length),checks,reviewReady:rights&&original&&!!h&&!!c&&(kind!=='news'||/https:\/\/[^\s]+/i.test(c))};
 }
 export function headlines(topic,kind){const t=topic.trim().slice(0,100);if(!t)return [];const templates=kind==='news'?['Apa yang perlu diketahui tentang ','Mengapa perkembangan ini penting: ']:kind==='portfolio'?['Di balik proses: ','Apa yang berubah setelah ']:kind==='relatable'?['Kalau kamu pernah mengalami ini: ','Realita di balik ']:kind==='promotion'?['Pertimbangkan ini sebelum memilih ','Cara mengevaluasi ']:['Panduan praktis: ','Yang perlu kamu ketahui tentang '];return templates.map(x=>x+t)}
-export function parseReport(obj){
- const i=obj?.insights;if(!i||!Array.isArray(i.posts)||i.posts.length>50||!Array.isArray(i.top_comparable))throw Error('Gunakan laporan JSON Insights V1 yang sudah didekripsi');
- const posts=i.posts.filter(p=>p&&typeof p.id==='string'&&typeof p.format==='string'&&count(p.age_hours)!==null&&p.metrics&&typeof p.metrics==='object');
- const views=posts.map(p=>count(p.metrics.views)).filter(v=>v!==null);
- const ranked=i.top_comparable.filter(p=>p&&typeof p.id==='string'&&count(p.views)!==null&&count(p.sample)>=3).slice(0,5);
- const groups=new Map();for(const p of posts){if(p.age_hours<24||count(p.metrics.views)===null||!/^([01]\d|2[0-3]):[0-5]\d$/.test(p.slot_wib))continue;const band=p.age_hours<72?'1–3d':p.age_hours<168?'3–7d':'7–30d';const bucket=p.slot_wib.slice(0,2)+':00';const key=JSON.stringify([p.format,band]);if(!groups.has(key))groups.set(key,new Map());const m=groups.get(key);if(!m.has(bucket))m.set(bucket,[]);m.get(bucket).push(p.metrics.views)}
- const slots=[];for(const [key,m] of groups){const eligible=[...m].filter(x=>x[1].length>=3);if(eligible.length<2)continue;const [format,band]=JSON.parse(key);const med=x=>{const v=x.slice().sort((a,b)=>a-b);return (v[Math.floor((v.length-1)/2)]+v[Math.floor(v.length/2)])/2};const sorted=eligible.map(([slot,v])=>({slot,n:v.length,median:med(v)})).sort((a,b)=>b.median-a.median);slots.push({format,band,...sorted[0]})}
- return {sample:posts.length,coverage:views.length,views:views.length?views.reduce((a,b)=>a+b,0):null,ranked,slots};
-}
