@@ -33,7 +33,8 @@ for(const target of searchIntentTargets){
 }
 assert.match(homeMarkup,/<h2 id="sitelinks-title">Jasa bikin website untuk kebutuhan bisnismu\.<\/h2>/);
 const serviceMarkup=await getHtml('jasa');
-assert.match(serviceMarkup,/jasa pembuatan website untuk bisnis/i);
+assert.equal(first(serviceMarkup,/<title>([^<]+)<\/title>/),'Jasa Bikin Web Mulai Rp1,49 Juta | BisaBikinWeb Indonesia','Service hub title should include the high-intent jasa bikin web phrase and starting price.');
+assert.match(serviceMarkup,/jasa pembuatan website untuk UMKM dan bisnis/i);
 assert.match(first(serviceMarkup,/<meta name="description" content="([^"]+)"/),/Paket mulai Rp1,49 juta/,'Service hub snippet should expose a concrete starting price.');
 const priceMarkup=await getHtml('harga');
 assert.equal(first(priceMarkup,/<title>([^<]+)<\/title>/),'Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia','Pricing title should match commercial search intent.');
@@ -326,7 +327,7 @@ const portfolioHtml=await getHtml('portfolio');
 const kontakHtml=await getHtml('kontak');
 assert.ok(kontakHtml.includes('<title>Konsultasi Jasa Website | BisaBikinWeb Indonesia</title>'),'Contact title should match website-service consultation intent');
 assert.ok(kontakHtml.includes('Konsultasikan pembuatan website untuk bisnis atau UMKM.'),'Contact description should explain the commercial next step');
-assert.ok(jasaHtml.includes('<title>Jasa Pembuatan Website Bisnis | BisaBikinWeb Indonesia</title>'),'Jasa page must use the exact website-development search intent');
+assert.ok(jasaHtml.includes('<title>Jasa Bikin Web Mulai Rp1,49 Juta | BisaBikinWeb Indonesia</title>'),'Jasa page must use the high-intent jasa bikin web phrase and verified starting price');
 assert.ok(hargaHtml.includes('<title>Harga Jasa Pembuatan Website | BisaBikinWeb Indonesia</title>'),'Harga page must use the pricing-intent commercial title');
 for(const href of ['/harga/','/portfolio/','/artikel/struktur-website-company-profile-b2b-rfq/','/artikel/biaya-website-bisnis-domain-hosting-maintenance/']){
  assert.ok(jasaHtml.includes('href="'+href+'"'),'Jasa page should link to '+href);
