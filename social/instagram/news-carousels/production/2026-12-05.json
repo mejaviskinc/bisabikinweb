@@ -1,0 +1,154 @@
+{
+  "brand": "BisaBikinWeb Indonesia",
+  "date_wib": "2026-12-05",
+  "daily_target": {
+    "posts": 2,
+    "slides_per_post": 5,
+    "total_slides": 10
+  },
+  "status": "EDITORIAL_COPY_READY_DESIGN_HOLD_NOT_POSTABLE",
+  "research_pool": {
+    "latest_date_available": "2026-12-04",
+    "latest_status": "RESEARCH_DRAFTS_ONLY_NOT_POSTABLE",
+    "dated_file_2026_12_05": "NOT_FOUND",
+    "candidate_pool_used_as_duplicate_check_only": true,
+    "facts_reverified_against_primary_sources": true
+  },
+  "template": {
+    "requested_master": "Screenshot_20261127-033217.jpg",
+    "master_asset_accessible": false,
+    "layout_spec_locked": "1080x1350; 4:5; realistic full-bleed photo top ~60%; soft black gradient to black lower panel; lime category pill; thin lime vertical headline rule; white uppercase bold headline; light narrative; fixed footer bisabikinweb.site | date | dark circular arrow",
+    "typography_locked": {
+      "headline": "60px/800, line-height 70px",
+      "category": "30px/800",
+      "narrative": "32px/400, line-height 39px",
+      "footer": "30px; website 700, date 400"
+    },
+    "design_status": "HOLD: exact reference screenshot unavailable in accessible files; no substitute template used"
+  },
+  "rights": {
+    "documentary_photo_rights_verified": false,
+    "candidate_pool_photo_rights_verified": false,
+    "no_unlicensed_photos_used": true,
+    "no_ai_visuals_misrepresented_as_documentary": true,
+    "design_export_blocked_until_visual_asset_has_explicit_license_or_is_clearly_labeled_original_ai_illustration_in_caption": true
+  },
+  "posts": [
+    {
+      "id": "harbolnas-2026-target-rp40-triliun-peluang-umkm",
+      "category": "BISNIS",
+      "headline": "HARBOLNAS 2026 BIDIK TRANSAKSI RP40 TRILIUN",
+      "article": {
+        "id": "harbolnas-2026-target-rp40-triliun-peluang-umkm",
+        "status": "draft",
+        "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun: Apa Artinya bagi UMKM dan Penjual Online?"
+      },
+      "sources": [
+        {
+          "publisher": "Kementerian Perdagangan",
+          "date": "2026-12-04",
+          "url": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun"
+        },
+        {
+          "publisher": "Kemenko Perekonomian",
+          "date": "2026-12-04",
+          "url": "https://www.ekon.go.id/publikasi/1/siaran-pers"
+        }
+      ],
+      "slides": [
+        {
+          "headline": "HARBOLNAS 2026 BIDIK RP40 TRILIUN",
+          "narrative": "Pemerintah memasang target transaksi Hari Belanja Online Nasional sebesar Rp40 triliun. Angka ini adalah sasaran program, bukan hasil transaksi yang sudah tercapai."
+        },
+        {
+          "headline": "TARGET NAIK DARI TAHUN LALU",
+          "narrative": "Menteri Perdagangan Budi Santoso menyampaikan target itu saat peluncuran Harbolnas di Jakarta, 4 Desember 2026. Target 2026 tumbuh sekitar 5–10% dibanding realisasi 2025 sebesar Rp36,4 triliun."
+        },
+        {
+          "headline": "SELISIH TARGET MENCAPAI RP3,6 TRILIUN",
+          "narrative": "Jika dibandingkan dengan realisasi tahun sebelumnya, target baru lebih tinggi Rp3,6 triliun. Pemerintah mendorong belanja digital dan perluasan pasar produk lokal, terutama produk UMKM."
+        },
+        {
+          "headline": "PELUANG BESAR, MARGIN TETAP HARUS DIJAGA",
+          "narrative": "Lonjakan trafik tidak otomatis menjadi laba. Diskon, iklan, biaya platform, pengiriman, stok, dan retur perlu dihitung agar kenaikan omzet tidak menggerus keuntungan."
+        },
+        {
+          "headline": "UMKM: SIAPKAN TOKO SEBELUM TRAFIK NAIK",
+          "narrative": "Rapikan katalog, foto, stok, harga, checkout, dan layanan pelanggan. Ukur pesanan selesai serta laba bersih, bukan hanya transaksi kotor. Sumber: Kemendag, 4 Desember 2026."
+        }
+      ],
+      "caption": "Target Harbolnas 2026 mencapai Rp40 triliun. Apa dampaknya bagi penjual online dan UMKM?\n\nKementerian Perdagangan menyampaikan target tersebut pada peluncuran Harbolnas di Jakarta, Jumat (4/12/2026). Target itu naik sekitar 5–10% dibanding realisasi Harbolnas 2025 sebesar Rp36,4 triliun. Perlu dicatat: Rp40 triliun masih target, bukan realisasi.\n\nInsight bisnis: sebelum ikut perang diskon, hitung margin setelah biaya platform, iklan, pengemasan, dan pengiriman. Pastikan stok serta informasi produk akurat. Ukur pesanan selesai dan laba bersih agar kampanye tidak sekadar ramai di omzet.\n\nSumber: Kementerian Perdagangan, siaran pers 4 Desember 2026.\nhttps://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun\n\nVisual: belum dibuat. Kredit/status foto belum tersedia karena belum ada aset foto dengan hak penggunaan eksplisit yang terverifikasi. Jangan terbitkan sebelum visual lolos pemeriksaan hak.\n\nSimpan sebagai checklist persiapan promo dan bagikan ke rekan UMKM.",
+      "visual_status": "HOLD_NO_LICENSED_VISUAL",
+      "duplicate_check": "No matching published item found in latest available Media Web records or dated research file; Instagram ledger not accessible"
+    },
+    {
+      "id": "ica-cepa-indonesia-kanada-berlaku-desember-2026",
+      "category": "EKSPOR",
+      "headline": "ICA-CEPA MULAI BERLAKU, PELUANG EKSPOR KE KANADA TERBUKA",
+      "article": {
+        "id": "ica-cepa-indonesia-kanada-berlaku-desember-2026",
+        "status": "draft",
+        "title": "ICA-CEPA Mulai Berlaku: Kanada Buka Penurunan Tarif untuk Lebih dari 90% Pos Tarif Produk Indonesia"
+      },
+      "sources": [
+        {
+          "publisher": "Kemenko Perekonomian",
+          "date": "2026-12-04",
+          "url": "https://www.ekon.go.id/publikasi/detail/7281/menko-airlangga-dorong-optimalisasi-ica-cepa-perkuat-peluang-perdagangan-dan-investasi-indonesia-kanada"
+        },
+        {
+          "publisher": "Kemenko Perekonomian",
+          "date": "2026-12-01",
+          "url": "https://www.ekon.go.id/publikasi/detail/7264/wamenko-dradjad-paparkan-empat-mesin-pertumbuhan-ekonomi-menuju-2027"
+        }
+      ],
+      "slides": [
+        {
+          "headline": "AKSES PASAR KANADA MAKIN TERBUKA",
+          "narrative": "Perjanjian dagang Indonesia–Kanada atau ICA-CEPA mulai berlaku pada 1 Desember 2026. Kesepakatan ini membuka peluang baru bagi produk Indonesia memasuki pasar Kanada."
+        },
+        {
+          "headline": "PERJANJIAN EFEKTIF 1 DESEMBER 2026",
+          "narrative": "Pada 4 Desember, Menko Perekonomian Airlangga Hartarto bertemu delegasi Canada-ASEAN Business Council di Bali. Pembahasan mencakup implementasi perjanjian, perdagangan, dan investasi."
+        },
+        {
+          "headline": "LEBIH DARI 90% POS TARIF TERDAMPAK",
+          "narrative": "Menurut pemerintah, Kanada akan menghapus atau menurunkan tarif untuk lebih dari 90% pos tarif produk asal Indonesia. Pemerintah menyebut potensi ekspor hingga USD11,8 miliar pada 2030."
+        },
+        {
+          "headline": "TARIF TURUN BUKAN BERARTI EKSPOR OTOMATIS NAIK",
+          "narrative": "Eksportir tetap harus memenuhi standar teknis, aturan asal barang, dokumen, kualitas, kapasitas pasokan, dan kebutuhan pembeli. Angka USD11,8 miliar adalah potensi, bukan realisasi atau jaminan."
+        },
+        {
+          "headline": "EKSPORTIR PERLU SIAPKAN PRODUK DAN DOKUMEN",
+          "narrative": "Petakan kode HS dan jadwal tarif, hitung landed cost, siapkan spesifikasi serta katalog berbahasa Inggris. Sumber: Kemenko Perekonomian, 4 Desember 2026."
+        }
+      ],
+      "caption": "Pasar Kanada mendapat aturan tarif baru untuk produk Indonesia. ICA-CEPA resmi berlaku sejak 1 Desember 2026.\n\nKementerian Koordinator Bidang Perekonomian menyebut Kanada akan menghapus atau menurunkan tarif untuk lebih dari 90% pos tarif produk Indonesia. Pemerintah juga menyampaikan potensi ekspor hingga USD11,8 miliar pada 2030. Angka tersebut merupakan potensi, bukan realisasi ekspor saat ini.\n\nInsight eksportir: cek kode HS dan jadwal tarif produk secara spesifik, pahami aturan asal barang, hitung landed cost, dan pastikan standar serta kapasitas pasokan siap sebelum menawarkan harga ke importir.\n\nSumber: Kemenko Perekonomian, 4 Desember 2026.\nhttps://www.ekon.go.id/publikasi/detail/7281/menko-airlangga-dorong-optimalisasi-ica-cepa-perkuat-peluang-perdagangan-dan-investasi-indonesia-kanada\n\nVisual: belum dibuat. Kredit/status foto belum tersedia karena belum ada aset foto dengan hak penggunaan eksplisit yang terverifikasi. Jangan terbitkan sebelum visual lolos pemeriksaan hak.\n\nSimpan panduan awal ini dan bagikan kepada pelaku usaha yang sedang menjajaki ekspor.",
+      "visual_status": "HOLD_NO_LICENSED_VISUAL",
+      "duplicate_check": "No matching published item found in latest available Media Web records or dated research file; Instagram ledger not accessible"
+    }
+  ],
+  "publishing": {
+    "target": "Instagram @bisabikinweb.id",
+    "attempted": false,
+    "status": "NOT_PUBLISHED",
+    "reason": [
+      "Instagram publishing connection/account was not available in connected accounts.",
+      "The workflow instagram-news-carousel-daily.yml is explicitly research-only and contains no posting step.",
+      "Published-media ledger could not be located or read, so a definitive Instagram duplicate check is unavailable.",
+      "The exact master screenshot was not available in accessible files.",
+      "No photo asset had explicit verified usage rights."
+    ]
+  },
+  "metrics": {
+    "instagram_media_ids": [],
+    "clicks": null,
+    "saves": null,
+    "shares": null,
+    "profile_visits": null,
+    "whatsapp_clicks": null,
+    "leads": null,
+    "note": "No post was published; no performance metrics exist for this production package."
+  }
+}
