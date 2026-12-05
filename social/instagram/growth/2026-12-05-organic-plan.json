@@ -1,0 +1,222 @@
+{
+  "brand": "BisaBikinWeb Indonesia",
+  "account": "@bisabikinweb.id",
+  "date_wib": "2026-12-05",
+  "status": "DRAFT_NOT_APPROVED_NOT_POSTABLE",
+  "purpose": "Prepare three unique non-news assets to complement the separate two-news-carousel workflow. This file is a planning draft only and is not read by AutoPost.",
+  "guardrails": [
+    "Do not publish from this file; require separate approval and queue integration.",
+    "Do not alter the existing design hold, old schedules, queues, or news workflow.",
+    "Do not claim client results, testimonials, analytics, rankings, or before-after outcomes.",
+    "Any demo screen must be visibly labelled DEMO / SIMULASI and use dummy data.",
+    "Use original brand artwork, lime accent #B6FF00, no fabricated journalistic imagery.",
+    "Website CTAs must use distinct UTM content tags; WhatsApp CTA uses the official business number."
+  ],
+  "daily_target": {
+    "total": 5,
+    "news_carousels_reserved": 2,
+    "non_news_growth_assets": 3,
+    "slots_wib": [
+      {
+        "time": "07:00",
+        "type": "news carousel 5 slides",
+        "owner": "separate two-news daily workflow",
+        "status": "WAITING_FOR_TODAY_APPROVED_ASSETS"
+      },
+      {
+        "time": "10:00",
+        "type": "educational Reels",
+        "owner": "Growth",
+        "status": "DRAFT"
+      },
+      {
+        "time": "12:30",
+        "type": "news carousel 5 slides",
+        "owner": "separate two-news daily workflow",
+        "status": "WAITING_FOR_TODAY_APPROVED_ASSETS"
+      },
+      {
+        "time": "16:30",
+        "type": "proof/trust demo single-feed or 3-slide carousel",
+        "owner": "Growth",
+        "status": "DRAFT"
+      },
+      {
+        "time": "19:30",
+        "type": "offer/lead Reels",
+        "owner": "Growth",
+        "status": "DRAFT"
+      }
+    ]
+  },
+  "content": [
+    {
+      "id": "bbweb-growth-20261205-reel-website-friction",
+      "slot_wib": "10:00",
+      "format": "Reels",
+      "funnel": "reach",
+      "topic": "3 tanda website bisnis membuat calon pelanggan ragu",
+      "status": "DRAFT_NOT_APPROVED_NOT_POSTABLE",
+      "hook": "Calon pelanggan sudah tertarik, tapi batal menghubungi bisnis kamu? Cek tiga hal ini.",
+      "script": [
+        {
+          "time": "0-3s",
+          "visual": "Close-up layar ponsel, teks besar: 'Calon pelanggan batal sebelum chat?'",
+          "voice": "Bisa jadi masalahnya ada di website."
+        },
+        {
+          "time": "3-9s",
+          "visual": "Tampilkan contoh DEMO halaman yang lambat / elemen terlalu padat, beri label SIMULASI.",
+          "voice": "Pertama, halaman sulit dibuka atau terlalu berat."
+        },
+        {
+          "time": "9-15s",
+          "visual": "Tampilkan contoh DEMO tombol kontak yang tidak jelas.",
+          "voice": "Kedua, pengunjung tidak tahu harus klik apa untuk bertanya atau membeli."
+        },
+        {
+          "time": "15-22s",
+          "visual": "Tampilkan contoh DEMO halaman layanan dengan harga/fitur dan CTA jelas.",
+          "voice": "Ketiga, informasi layanan, harga, dan langkah berikutnya tidak tersusun rapi."
+        },
+        {
+          "time": "22-27s",
+          "visual": "Brand end-card lime #B6FF00, footer bisabikinweb.site.",
+          "voice": "Rapikan alurnya sebelum calon pelanggan pergi. Cek layanan di BisaBikinWeb."
+        }
+      ],
+      "caption": "Website bisnis bukan cuma soal terlihat bagus. Pengunjung perlu bisa memahami layanan, menemukan informasi penting, dan tahu langkah berikutnya tanpa menebak-nebak.\\n\\nCek tiga hal ini: kejelasan layanan, kemudahan navigasi, dan tombol kontak yang mudah ditemukan.\\n\\nContoh visual dalam video adalah DEMO/SIMULASI, bukan data klien atau hasil pengujian website tertentu.\\n\\nButuh website yang lebih jelas alur informasinya? Lihat layanan BisaBikinWeb: https://bisabikinweb.site/?utm_source=instagram&utm_medium=organic_social&utm_campaign=growth_20261205&utm_content=reel_website_friction",
+      "cta": "Lihat layanan website di BisaBikinWeb",
+      "asset_requirements": "Screen recording demo lokal/dummy, subtitle besar, cut cepat, cover dengan satu hook. Jangan memakai screenshot website klien tanpa izin.",
+      "approval_checks": [
+        "Video final tersedia",
+        "Semua contoh berlabel DEMO/SIMULASI",
+        "Tautan diuji",
+        "Caption dan hak aset disetujui"
+      ]
+    },
+    {
+      "id": "bbweb-growth-20261205-demo-order-flow",
+      "slot_wib": "16:30",
+      "format": "Single-feed atau carousel edukasi 3 slide",
+      "funnel": "trust",
+      "topic": "Demo alur website dari melihat layanan sampai menghubungi bisnis",
+      "status": "DRAFT_NOT_APPROVED_NOT_POSTABLE",
+      "hook": "Website yang rapi membantu pengunjung tahu langkah berikutnya.",
+      "slides": [
+        {
+          "headline": "1. PENGUNJUNG PAHAM APA YANG KAMU TAWARKAN",
+          "body": "Tampilkan layanan, manfaat, dan informasi penting dengan urutan yang mudah dipahami.",
+          "visual": "Mockup halaman layanan dummy, label DEMO."
+        },
+        {
+          "headline": "2. PENGUNJUNG MENEMUKAN LANGKAH BERIKUTNYA",
+          "body": "CTA, formulir, atau tombol WhatsApp ditempatkan secara jelas dan konsisten.",
+          "visual": "Mockup tombol CTA dan form dummy, label SIMULASI."
+        },
+        {
+          "headline": "3. BISNIS MENERIMA PERTANYAAN YANG LEBIH TERARAH",
+          "body": "Formulir dapat meminta kebutuhan dasar agar percakapan awal lebih fokus. Hasil akhirnya bergantung pada implementasi dan respons bisnis.",
+          "visual": "Mockup ringkasan permintaan dummy, label DEMO."
+        }
+      ],
+      "caption": "Ini contoh alur DEMO, bukan studi kasus klien: pengunjung memahami layanan, menemukan tombol tindakan, lalu mengirim kebutuhan awal.\\n\\nWebsite yang efektif perlu menyambungkan informasi dengan langkah berikutnya. Struktur dan fitur harus disesuaikan dengan proses bisnis, bukan sekadar menambah elemen.\\n\\nLihat layanan BisaBikinWeb: https://bisabikinweb.site/?utm_source=instagram&utm_medium=organic_social&utm_campaign=growth_20261205&utm_content=demo_order_flow",
+      "cta": "Kunjungi website untuk melihat pilihan layanan",
+      "asset_requirements": "Gunakan mockup website dummy yang dibuat khusus. Beri label DEMO pada setiap slide. Jangan menyebutnya portofolio klien atau mengklaim peningkatan konversi.",
+      "approval_checks": [
+        "Mockup dummy selesai",
+        "Label DEMO terlihat",
+        "Tidak ada nama/logo klien tanpa izin",
+        "Tautan diuji"
+      ]
+    },
+    {
+      "id": "bbweb-growth-20261205-reel-free-audit",
+      "slot_wib": "19:30",
+      "format": "Reels",
+      "funnel": "lead",
+      "topic": "Penawaran audit awal website gratis dengan ruang lingkup transparan",
+      "status": "DRAFT_NOT_APPROVED_NOT_POSTABLE",
+      "hook": "Punya website, tapi belum yakin bagian mana yang perlu dibenahi?",
+      "script": [
+        {
+          "time": "0-4s",
+          "visual": "Teks hook di atas tampilan laptop.",
+          "voice": "Punya website tapi bingung harus mulai memperbaiki dari mana?"
+        },
+        {
+          "time": "4-11s",
+          "visual": "Checklist tiga poin: tampilan mobile, kejelasan informasi, CTA/kontak.",
+          "voice": "Mulai dari tiga pemeriksaan dasar: tampilan mobile, kejelasan layanan, dan kemudahan menghubungi bisnis."
+        },
+        {
+          "time": "11-19s",
+          "visual": "Tampilkan kartu 'Audit awal gratis: maksimal 3 temuan prioritas'.",
+          "voice": "BisaBikinWeb menyiapkan audit awal gratis berupa maksimal tiga temuan prioritas dari halaman yang kamu kirim."
+        },
+        {
+          "time": "19-25s",
+          "visual": "Tampilkan tombol WhatsApp dan website.",
+          "voice": "Kirim alamat website dan jenis bisnismu melalui WhatsApp untuk memulai."
+        }
+      ],
+      "caption": "Belum yakin apa yang perlu dibenahi dari website bisnis kamu?\\n\\nAjukan audit awal gratis. Pemeriksaan awal dibatasi pada maksimal 3 temuan prioritas dari halaman yang kamu kirim, seperti tampilan mobile, kejelasan informasi, dan CTA/kontak. Audit awal bukan audit keamanan menyeluruh, bukan jaminan peringkat Google, dan tidak termasuk pengerjaan perbaikan.\\n\\nKirim URL website dan jenis bisnismu melalui WhatsApp: https://wa.me/62882003740969?text=Halo%20BisaBikinWeb%2C%20saya%20ingin%20mengajukan%20audit%20awal%20website.",
+      "cta": "Kirim URL website melalui WhatsApp",
+      "asset_requirements": "Gunakan checklist grafis/rekaman demo, bukan klaim hasil. Pastikan kapasitas tim menerima audit awal sebelum konten disetujui.",
+      "approval_checks": [
+        "Kapasitas audit awal dikonfirmasi tim",
+        "Batasan layanan tercantum",
+        "WhatsApp diuji",
+        "Tautan dan caption disetujui"
+      ]
+    }
+  ],
+  "stories_recommendations": [
+    {
+      "sequence": 1,
+      "format": "Story text",
+      "purpose": "engagement",
+      "copy": "Bisnis kamu sudah punya website?",
+      "interaction": "Poll: Sudah / Belum"
+    },
+    {
+      "sequence": 2,
+      "format": "Story quiz",
+      "purpose": "education",
+      "copy": "Bagian mana yang paling sering bikin pengunjung bingung?",
+      "interaction": "Poll: Info layanan / Tombol kontak"
+    },
+    {
+      "sequence": 3,
+      "format": "Story demo",
+      "purpose": "trust",
+      "copy": "Contoh alur website yang jelas: layanan → CTA → pertanyaan awal.",
+      "disclosure": "Visual DEMO/SIMULASI"
+    },
+    {
+      "sequence": 4,
+      "format": "Story FAQ",
+      "purpose": "consideration",
+      "copy": "Website bisnis perlu mulai dari mana? Mulai dari tujuan, layanan, dan langkah pelanggan berikutnya."
+    },
+    {
+      "sequence": 5,
+      "format": "Story CTA",
+      "purpose": "lead",
+      "copy": "Mau audit awal gratis maksimal 3 temuan prioritas?",
+      "link": "https://wa.me/62882003740969?text=Halo%20BisaBikinWeb%2C%20saya%20ingin%20audit%20awal%20website."
+    },
+    {
+      "sequence": 6,
+      "format": "Repost",
+      "purpose": "reach",
+      "copy": "Repost Reels edukasi 10:00 setelah benar-benar terbit; jangan repost konsep."
+    }
+  ],
+  "reporting": {
+    "meta_insights": "NOT_AVAILABLE: Instagram/Windsor connector has no connected Instagram account; prior Growth workflow has been changed to GitHub publication-state audit only.",
+    "github_ledger": "Repository state records contain publication claims and Meta media IDs after successful media_publish; they do not contain reach, views, non-follower reach, saves, shares, watch time, profile visits, website clicks, leads, or conversions.",
+    "publication_rule": "Never infer Instagram performance from GitHub publication records.",
+    "stories": "Recommendations only; not published."
+  }
+}
