@@ -1,7 +1,8 @@
 // Transactional email worker for website orders. No browser access or public mail-sending API.
 // Required secret: HOSTINGER_MAIL_API_TOKEN (Hostinger Panel scoped to bussines@bisabikinweb.site).
-const SENDER='bussines@bisabikinweb.site';
-const MAILBOX_ID='AC5774d7c90567091132114c549377';
+const BUSINESS_SENDER='bussines@bisabikinweb.site';
+const BUSINESS_MAILBOX_ID='AC5774d7c90567091132114c549377';
+const SALES_SENDER='sales@bisabikinweb.site';
 const SITE='https://bisabikinweb.site';
 const esc=(x:unknown)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
 const cash=(n:unknown)=>n==null?'Menunggu penawaran':new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n));
@@ -36,7 +37,7 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
   ['Nomor pesanan',order.order_no],['Nama klien',order.full_name],['Nama bisnis',order.company],
   ['Email klien',order.email],['WhatsApp',order.phone],['Industri',order.category],
   ['Paket',order.package_slug],['Desain',order.template_slug||'Custom / belum dipilih'],
-  ['Domain diinginkan',order.requested_domain||'Belum ditentukan'],
+  ['Domain diinginkan',order.requested_domain||'Belum ditentukan'],['Biaya registrasi domain',Number(order.domain_sale_price)>0?cash(order.domain_sale_price)+' · '+clean(order.domain_registration_years)+' tahun':'Tidak termasuk'],
   ...(paid&&paymentDetails?.merchant_order_id?[['Nomor invoice DOKU',paymentDetails.merchant_order_id]]:[]),
   [paid?'Total pembayaran':quoteReady?'Penawaran final':instantOrder?'Total paket standar':'Harga awal',(paid||quoteReady||instantOrder)?cash(order.quoted_total):cash(order.base_price_snapshot)]
  ];
@@ -60,16 +61,16 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
  '<p style="font-size:12px;line-height:1.7;color:#666d60">Untuk layanan pelanggan dan konsultasi, balas email ini atau kunjungi website resmi BisaBikinWeb. Kami tidak pernah meminta PIN, OTP, atau kata sandi melalui email.</p>'+
  '</td></tr><tr><td style="background:#f5f5ef;padding:25px 32px;border-top:1px solid #e6e9df">'+
  '<div style="color:#222820;font-size:12px;font-weight:700">PT GHAZALI DIGITAL INDONESIA</div>'+
- '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
+ '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(paid?SALES_SENDER:BUSINESS_SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
  '<p style="margin:12px 0 0;font-size:10px;color:#858b80">Email transaksional terkait pesanan website, bukan pesan promosi massal.</p>'+
  '</td></tr></table></td></tr></table></body></html>';
  const text=[heading,intro,isSandbox?'PERHATIAN: Ini transaksi sandbox / uji coba, bukan pembayaran nyata.':'','',
   ...lines.map(([k,v])=>k+': '+clean(v)), '', 'Lihat detail proyek: '+SITE+'/client/dashboard/',
-  'Pengirim: '+SENDER,'PT GHAZALI DIGITAL INDONESIA'].join('\n');
+  'Pengirim: '+(paid?SALES_SENDER:BUSINESS_SENDER),'PT GHAZALI DIGITAL INDONESIA'].join('\n');
  return {subject,html,text};
 }
-async function sendMail(to:string,mail:{subject:string,html:string,text:string},apiToken:string){
- const response=await fetch('https://api.mail.hostinger.com/api/v1/mailboxes/'+encodeURIComponent(MAILBOX_ID)+'/send',{
+async function sendMail(to:string,mail:{subject:string,html:string,text:string},apiToken:string,mailboxId:string){
+ const response=await fetch('https://api.mail.hostinger.com/api/v1/mailboxes/'+encodeURIComponent(mailboxId)+'/send',{
   method:'POST',headers:{Authorization:'Bearer '+apiToken,'Content-Type':'application/json',Accept:'application/json'},
   body:JSON.stringify({to:[to],subject:mail.subject,html:mail.html,text:mail.text,displayName:'BisaBikinWeb'}),
   signal:AbortSignal.timeout(15000)
@@ -80,8 +81,8 @@ Deno.serve(async(req:Request)=>{
  if(req.method!=='POST')return reply({error:'Method not allowed'},405);
  const secret=serviceKey(),authorization=req.headers.get('authorization')||'';
  if(!secret||authorization!=='Bearer '+secret)return reply({error:'Unauthorized'},401);
- const apiToken=Deno.env.get('HOSTINGER_MAIL_API_TOKEN')||'';
- if(!apiToken)return reply({configured:false,message:'HOSTINGER_MAIL_API_TOKEN not set; notifications remain queued.'},503);
+ const businessToken=Deno.env.get('HOSTINGER_MAIL_API_TOKEN')||'';
+ if(!businessToken)return reply({configured:false,message:'HOSTINGER_MAIL_API_TOKEN not set; notifications remain queued.'},503);
  let input:any;try{input=await req.json()}catch{return reply({error:'Invalid JSON'},400)}
  const orderId=clean(input?.order_id);
  if(orderId&&!/^[a-f0-9-]{36}$/i.test(orderId))return reply({error:'Invalid order id'},400);
@@ -91,7 +92,7 @@ Deno.serve(async(req:Request)=>{
   const jobs=Array.isArray(claim)?claim:[];
   for(const job of jobs){
    try{
-    const orders=await database('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,base_price_snapshot,quoted_total,status,payment_status&id=eq.'+encodeURIComponent(job.order_id)+'&limit=1');
+    const orders=await database('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_sale_price,domain_registration_years,order_total_breakdown,base_price_snapshot,quoted_total,status,payment_status&id=eq.'+encodeURIComponent(job.order_id)+'&limit=1');
     const order=Array.isArray(orders)?orders[0]:null;
     if(!order||job.event_type==='payment_paid'&&order.payment_status!=='paid')throw Error('ORDER_STATUS_NOT_VERIFIED');
     if(job.event_type==='quote_ready'&&(!['proposal','awaiting_payment'].includes(order.status)||!(Number(order.quoted_total)>0)))throw Error('QUOTE_NOT_READY');
@@ -103,7 +104,11 @@ Deno.serve(async(req:Request)=>{
      sandbox=payment.environment!=='production';paymentDetails=payment;
     }
     const mail=emailContent(job,order,sandbox,paymentDetails);
-    await sendMail(job.recipient_email,mail,apiToken);
+    const paidEvent=job.event_type==='payment_paid';
+    const apiToken=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
+    const mailboxId=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
+    if(paidEvent&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
+    await sendMail(job.recipient_email,mail,apiToken,mailboxId);
     await database('bbweb_website_email_outbox?id=eq.'+encodeURIComponent(job.id)+'&status=eq.sending','PATCH',{status:'sent',sent_at:new Date().toISOString(),last_error:''});
     sent++;
    }catch(error){
