@@ -105,7 +105,8 @@ Deno.serve(async(req:Request)=>{
     p_payment_type:String(input?.channel?.id||input?.service?.id||'').slice(0,100)
   })});
   if(!settled?.id)throw Error('No settlement response');
-  if(status==='paid'&&payment.order_id){await notifyWebsiteEmail(payment.order_id);await fulfillBundledDomain(payment.order_id,payment.environment);}
+  if(status==='paid'&&payment.order_id)await notifyWebsiteEmail(payment.order_id);
+  if(status==='paid'&&payment.order_id)await fulfillBundledDomain(payment.order_id,payment.environment);
   return answer({message:'Notification received'});
  }catch(error){
   console.error('Website DOKU settlement error',String(error).slice(0,140));
