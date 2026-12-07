@@ -142,16 +142,16 @@ export function WebsiteCheckout(){
  const [packageSlug,setPackageSlug]=useState('starter'),[templateSlug,setTemplateSlug]=useState('');
  const [packages,setPackages]=useState<Package[]>(basePackages);
  const [fields,setFields]=useState({full_name:'',email:'',phone:'',company:'',category:'umkm',domain:'',reference_url:'',brief:''});
- const [step,setStep]=useState(0),[startingPoint,setStartingPoint]=useState<'domain'|'design'>('design');
+ const [step,setStep]=useState(0);
  const [serviceTerm,setServiceTerm]=useState('12'),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[paymentError,setPaymentError]=useState(''),[result,setResult]=useState<any>(null),[logged,setLogged]=useState<boolean|null>(null);
  useEffect(()=>{
   const query=new URLSearchParams(location.search);
   const pkg=query.get('paket'),design=query.get('desain'),fromDomain=query.get('mulai')==='domain';
   if(pkg&&/^[a-z0-9-]+$/.test(pkg))setPackageSlug(pkg);
-  if(fromDomain)setStartingPoint('domain');
+  if(fromDomain)setStep(0);
   if(design&&/^[a-z0-9-]+$/.test(design)){
-   setTemplateSlug(design);setStartingPoint('design');
+   setTemplateSlug(design);
    const chosen=websiteDemos.find(d=>d.slug===design);
    if(chosen){setFields(f=>({...f,category:chosen.category}));if(!pkg)setPackageSlug(chosen.packageSlug)}
   }
@@ -230,7 +230,7 @@ export function WebsiteCheckout(){
   finally{setBusy(false)}
  }
  if(result)return <section className="section ws-root ws-confirmation"><ShieldCheck size={42}/><small>PESANAN BERHASIL DIBUAT</small><h1>{result.checkout_ready?'Lanjut ke pembayaran DOKU.':'Pesanan Custom diterima.'}</h1>
-  <p>Nomor pesanan: <strong>{result.order_no}</strong>. {result.checkout_ready?'Harga paket telah dikunci pada pesanan. Domain dan layanan tambahan tetap perlu pengecekan terpisah.':'Tim akan meninjau kebutuhan website Custom dan mengirim penawaran sebelum pembayaran.'}</p>
+  <p>Nomor pesanan: <strong>{result.order_no}</strong>. {result.checkout_ready?'Total paket website dan domain yang dipilih telah dikunci pada pesanan. Setelah pembayaran terverifikasi, sistem memproses registrasi domain dan mengirim email konfirmasi.':'Tim akan meninjau kebutuhan website Custom dan mengirim penawaran sebelum pembayaran.'}</p>
   {result.checkout_ready&&<p role="status">{busy?'Menyiapkan halaman pembayaran DOKU...':'Apabila belum dialihkan, lanjutkan pembayaran dari tombol berikut.'}</p>}
   {paymentError&&<p className="ws-error" role="alert">{paymentError}</p>}
   <div className="ws-actions">
