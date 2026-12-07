@@ -7,7 +7,7 @@ const labels:Record<string,string>={awaiting_payment:'Menunggu pembayaran',paid:
 export default function DomainOrderStatus(){
  const [order,setOrder]=useState<any>(null),[loading,setLoading]=useState(true),[error,setError]=useState('');
  async function refresh(){
-  const params=new URLSearchParams(window.location.search),fragment=new URLSearchParams(window.location.hash.replace(/^#/,' ')),order_no=params.get('order')||'',access_token=fragment.get('key')||'';
+  const params=new URLSearchParams(window.location.search),fragment=new URLSearchParams(window.location.hash.replace(/^#/,'')),order_no=params.get('order')||'',access_token=fragment.get('key')||'';
   if(!order_no||!access_token){setError('Tautan status pesanan tidak lengkap.');setLoading(false);return}
   setLoading(true);setError('');
   try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'order_status',order_no,access_token}),cache:'no-store'});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.message||'Status pesanan belum tersedia.');setOrder(d.order)}
