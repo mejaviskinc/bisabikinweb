@@ -13,6 +13,7 @@
   - `bbweb-payment-status`
   - `bbweb-merch-checkout`
   - `bbweb-doku-webhook`
+- Additional function deployed after this baseline: `bbweb-domain-check` (Hostinger availability checks and domain inquiry lead capture), tracked at `supabase/functions/bbweb-domain-check/index.ts`.
 - The active DOKU Edge Functions are now also tracked under `supabase/functions/` on `main` and were redeployed after the branded payment-page change. The checkout guard refuses checkout **before** storing an order when DOKU credentials are absent.
 - Frontend library source files under `static-source/lib/` now use the new project. Client-side session keys were changed for admin, customer and seller to invalidate the old Supabase sessions.
 
