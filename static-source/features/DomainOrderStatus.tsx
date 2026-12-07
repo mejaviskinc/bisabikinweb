@@ -5,7 +5,7 @@ import {CheckCircle2,Clock3,AlertCircle,RefreshCw,Globe2} from 'lucide-react';
 const ENDPOINT='https://kdlrobdzlxpjlkxbvzsd.supabase.co/functions/v1/bbweb-domain-sales';
 const labels:Record<string,string>={awaiting_payment:'Menunggu pembayaran',paid:'Pembayaran diterima',registering:'Sedang mendaftarkan domain',registered:'Domain berhasil terdaftar',registration_failed:'Registrasi perlu ditinjau',registration_unknown:'Menunggu konfirmasi Hostinger',expired:'Invoice kedaluwarsa',refund_review:'Perlu pemeriksaan pembayaran',cancelled:'Dibatalkan'};
 export default function DomainOrderStatus(){
- const [order,setOrder]=useState<any>(null),[loading,setLoading]=useState(true),[error,setError]=useState('');
+ const [order,setOrder]=useState<any>(null),[loading,setLoading]=useState(true),[error,setError]=useState(''),[pollCount,setPollCount]=useState(0);
  async function refresh(){
   const params=new URLSearchParams(window.location.search),fragment=new URLSearchParams(window.location.hash.replace(/^#/,'')),order_no=params.get('order')||'',access_token=fragment.get('key')||params.get('key')||'';
   if(!order_no||!access_token){setError('Tautan status pesanan tidak lengkap.');setLoading(false);return}
@@ -15,6 +15,7 @@ export default function DomainOrderStatus(){
   finally{setLoading(false)}
  }
  useEffect(()=>{void refresh()},[]);
+ useEffect(()=>{if(loading||!order||!['pending_hostinger','unknown'].includes(order.fulfillment_status)||pollCount>=12)return;const timer=window.setTimeout(()=>{setPollCount(v=>v+1);void refresh()},15000);return()=>window.clearTimeout(timer)},[order?.fulfillment_status,loading,pollCount]);
  const registered=order?.status==='registered';
  const failed=order?.status==='registration_failed'||order?.status==='refund_review';
  return <section className="section narrow domain-order-status">
