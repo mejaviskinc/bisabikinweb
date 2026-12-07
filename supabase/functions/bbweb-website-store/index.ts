@@ -189,7 +189,7 @@ Deno.serve(async(req:Request)=>{
    if(!/^[a-f0-9-]{36}$/i.test(id))fail('ID pesanan tidak valid.');
    const settings=dokuSettings();
    if(!settings.clientId||!settings.secret)fail('Pembayaran DOKU belum aktif di server. Hubungi admin.',503);
-   const rows=await db('bbweb_website_orders?select=id,order_no,user_id,full_name,email,phone,company,package_slug,quoted_total,status,payment_status&id=eq.'+encodeURIComponent(id)+'&user_id=eq.'+encodeURIComponent(user.id)+'&limit=1');
+   const rows=await db('bbweb_website_orders?select=id,order_no,user_id,full_name,email,phone,company,package_slug,base_price_snapshot,requested_domain,domain_sale_price,domain_tld,domain_registration_years,order_total_breakdown,quoted_total,status,payment_status&id=eq.'+encodeURIComponent(id)+'&user_id=eq.'+encodeURIComponent(user.id)+'&limit=1');
    const order=Array.isArray(rows)?rows[0]:null;
    if(!order)fail('Pesanan tidak ditemukan atau bukan milik akun ini.',404);
    if(order.status!=='awaiting_payment'||order.payment_status==='paid'||!Number.isSafeInteger(Number(order.quoted_total))||Number(order.quoted_total)<1)fail('Pesanan belum siap dibayar atau sudah lunas.',409);
@@ -206,7 +206,7 @@ Deno.serve(async(req:Request)=>{
    const notification=(Deno.env.get('SUPABASE_URL')||'')+'/functions/v1/bbweb-website-doku-webhook';
    const body={
     order:{invoice_number:invoice,amount:Number(payment.amount),currency:'IDR',callback_url:callback,callback_url_cancel:callback,callback_url_result:callback,auto_redirect:true,disable_retry_payment:true,
-      line_items:[{name:'Jasa website - '+clean(order.package_slug,70),price:Number(payment.amount),quantity:1}]},
+      line_items:[{name:'Paket website - '+clean(order.package_slug,70),price:Number(order.base_price_snapshot),quantity:1},...(Number(order.domain_sale_price)>0?[{name:'Registrasi domain '+clean(order.requested_domain,253)+' ('+clean(order.domain_registration_years,3)+' tahun)',price:Number(order.domain_sale_price),quantity:1}]:[])]},
     payment:{payment_due_date:60,type:'SALE'},
     customer:{name:clean(order.full_name,120),email:clean(order.email,254),phone:phoneForDoku(clean(order.phone,40))},
     additional_info:{override_notification_url:notification}
