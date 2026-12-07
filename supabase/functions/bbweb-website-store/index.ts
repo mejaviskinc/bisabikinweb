@@ -117,9 +117,9 @@ Deno.serve(async(req:Request)=>{
    }
    const name=clean(input.full_name,120),phone=clean(input.phone,32),company=clean(input.company,160),brief=clean(input.brief,3500);
    const domain=clean(input.domain,253).toLowerCase(),category=clean(input.category,80),reference=input.reference_url?url(input.reference_url,500):'';
-   if(name.length<2||company.length<2||!/^\\+?[0-9()\\s.-]{7,32}$/.test(phone)||brief.length<20)fail('Lengkapi nama, nomor kontak, bisnis, dan brief minimal 20 karakter.');
+   if(name.length<2||company.length<2||!/^\+?[0-9()\s.-]{7,32}$/.test(phone)||brief.length<20)fail('Lengkapi nama, nomor kontak, bisnis, dan brief minimal 20 karakter.');
    if(!categories.has(category))fail('Kategori bisnis tidak valid.');
-   if(domain&&!/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(domain))fail('Format domain yang diminta belum valid.');
+   if(domain&&!/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(domain))fail('Format domain yang diminta belum valid.');
    let domainProduct:any=null,domainRegistrant:any={};
    if(input.domain_purchase===true){
     if(!domain)fail('Masukkan domain yang ingin dibeli.');
