@@ -4,10 +4,12 @@ import {RefreshCw,Save,ShieldCheck,AlertTriangle,CheckCircle2,RotateCw} from 'lu
 import type {AdminSession} from '../lib/supabase';
 const ENDPOINT='https://kdlrobdzlxpjlkxbvzsd.supabase.co/functions/v1/bbweb-domain-sales';
 const money=(v:any)=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(v||0));
+const marginFor=(cost:number)=>cost<=100000?15000:cost<=200000?25000:cost<=350000?35000:45000;
+const suggestedPrice=(cost:number)=>Math.ceil((cost+marginFor(cost))/1000)*1000;
 type Props={session:AdminSession|null};
 export default function DomainSalesDashboard({session}:Props){
  const [preview,setPreview]=useState<any>(null),[catalog,setCatalog]=useState<any[]>([]),[orders,setOrders]=useState<any[]>([]);
- const [tld,setTld]=useState('com'),[itemId,setItemId]=useState(''),[sale,setSale]=useState(''),[years,setYears]=useState('1'),[active,setActive]=useState(false),[automatic,setAutomatic]=useState(false);
+ const [tld,setTld]=useState('com'),[itemId,setItemId]=useState(''),[sale,setSale]=useState(''),[costIdr,setCostIdr]=useState(''),[years,setYears]=useState('1'),[active,setActive]=useState(false),[automatic,setAutomatic]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[message,setMessage]=useState('');
  const call=useCallback(async(action:string,extra:any={})=>{
   if(!session?.access_token)throw new Error('Sesi admin tidak tersedia.');
@@ -25,7 +27,12 @@ export default function DomainSalesDashboard({session}:Props){
  useEffect(()=>{void refresh()},[refresh]);
  const priceOptions=useMemo(()=>{const out:any[]=[];for(const item of preview?.catalog||[]){const category=String(item.category||'').toLowerCase(),name=String(item.name||'').toLowerCase();if(!category.includes('domain')&&!name.includes('domain'))continue;for(const price of item.prices||[]){if(price?.id)out.push({id:String(price.id),name:item.name||item.id,currency:String(price.currency||'').toUpperCase(),cost:Number(price.first_period_price??price.price)/100,period:price.period,period_unit:price.period_unit})}}return out},[preview]);
  const selected=priceOptions.find(x=>x.id===itemId);
- function chooseItem(id:string){setItemId(id);const p=priceOptions.find(x=>x.id===id);if(p){setTld((p.name.match(/\.([a-z]{2,12}(?:\.[a-z]{2,12})?)/i)||[])[1]?.toLowerCase()||tld);setYears(String(p.period_unit&&String(p.period_unit).toLowerCase().startsWith('month')?Number(p.period)/12:p.period||1));}}
+ function chooseItem(id:string){setItemId(id);const p=priceOptions.find(x=>x.id===id);if(p){setTld((p.name.match(/\.([a-z]{2,12}(?:\.[a-z]{2,12})?)/i)||[])[1]?.toLowerCase()||tld);setYears(String(p.period_unit&&String(p.period_unit).toLowerCase().startsWith('month')?Number(p.period)/12:p.period||1));setCostIdr(p.currency==='IDR'?String(Math.round(p.cost)):'' );if(p.currency==='IDR')setSale(String(suggestedPrice(p.cost)));else setSale('');}}
+ const modalIdr=selected?(selected.currency==='IDR'?selected.cost:Number(costIdr)):0;
+ const hasIdrCost=Boolean(selected&&Number.isFinite(modalIdr)&&modalIdr>0);
+ const suggested=hasIdrCost?suggestedPrice(modalIdr):0;
+ const margin=hasIdrCost?marginFor(modalIdr):0;
+ useEffect(()=>{if(selected){if(selected.currency==='IDR')setSale(String(suggestedPrice(selected.cost)));else if(Number(costIdr)>0)setSale(String(suggestedPrice(Number(costIdr))));else setSale('')}},[selected?.id,selected?.cost,selected?.currency,costIdr]);
  async function saveCatalog(e:any){e.preventDefault();if(!selected){setError('Pilih item harga Hostinger terlebih dahulu.');return}setBusy(true);setError('');setMessage('');try{await call('admin_save_catalog',{tld,hostinger_item_id:itemId,hostinger_cost:selected.cost,hostinger_currency:selected.currency,sale_price_idr:Number(sale),registration_years:Number(years),is_active:active,auto_registration_enabled:automatic});setMessage('Harga dan pengaturan ekstensi berhasil disimpan.');const c=await call('admin_catalog');setCatalog(c.catalog||[])}catch(e:any){setError(e?.message||'Harga belum berhasil disimpan.')}finally{setBusy(false)}}
  async function reconcile(id:string){setBusy(true);setError('');setMessage('Memeriksa status registrasi melalui Hostinger.');try{const result=await call('admin_reconcile',{order_id:id});setMessage(result.status==='registered'?'Domain telah terkonfirmasi terdaftar.':'Status Hostinger belum final. Tidak ada pembelian kedua yang dikirim.');const o=await call('admin_orders');setOrders(o.orders||[])}catch(e:any){setError(e?.message||'Rekonsiliasi gagal.')}finally{setBusy(false)}}
  const defaultPayment=(preview?.payment_methods||[]).find((x:any)=>x.is_default===true&&!x.is_expired&&!x.is_suspended);const canEnableAutomatic=Boolean(defaultPayment&&preview?.doku?.environment==='production'&&preview?.doku?.configured===true);
@@ -53,7 +60,9 @@ export default function DomainSalesDashboard({session}:Props){
     <label className="wide">Item harga Hostinger<select required value={itemId} onChange={e=>chooseItem(e.target.value)}><option value="">Pilih item katalog</option>{priceOptions.map(x=><option key={x.id} value={x.id}>{x.name} · {x.currency} {Number.isFinite(x.cost)?x.cost.toFixed(2):'—'} · {x.id}</option>)}</select></label>
     <label>Ekstensi TLD<input required value={tld} onChange={e=>setTld(e.target.value.toLowerCase().replace(/[^a-z.]/g,''))} placeholder="com"/></label>
     <label>Harga modal Hostinger<input readOnly value={selected?selected.currency+' '+selected.cost.toFixed(2):'Pilih item katalog'}/></label>
-    <label>Harga jual (IDR)<input required type="number" min="1" step="1" value={sale} onChange={e=>setSale(e.target.value)} placeholder="250000"/></label>
+    {selected&&selected.currency!=='IDR'&&<label>Konversi modal ke IDR<input required type="number" min="1" step="1" value={costIdr} onChange={e=>setCostIdr(e.target.value)} placeholder="Masukkan modal hasil konversi IDR"/><small>Gunakan nilai konversi terbaru dari kurs pembayaran Hostinger.</small></label>}
+    <label>Harga jual rekomendasi (IDR)<input required type="number" min="1" step="1000" value={sale} onChange={e=>setSale(e.target.value)} placeholder="Harga jual"/></label>
+    {hasIdrCost&&<div className="domain-sales-margin-note wide"><strong>Rekomendasi otomatis: {money(suggested)}</strong><span>Modal {money(modalIdr)} + margin {money(margin)}. Harga dibulatkan ke atas per Rp1.000. Harga jual bisa disesuaikan manual.</span></div>}
     <label>Masa registrasi (tahun)<input required type="number" min="1" max="10" step="1" value={years} onChange={e=>setYears(e.target.value)}/></label>
     <label className="admin-check"><input type="checkbox" checked={active} onChange={e=>setActive(e.target.checked)}/><span>Aktifkan ekstensi di katalog publik</span></label>
     <label className="admin-check"><input type="checkbox" checked={automatic} disabled={!canEnableAutomatic} onChange={e=>setAutomatic(e.target.checked)}/><span>Izinkan pembelian dan registrasi otomatis</span></label>
