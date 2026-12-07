@@ -116,6 +116,7 @@ const pages={
   '/cart':['Keranjang','Tinjau wishlist dan produk Anda.'],
   '/checkout':['Checkout Merchandise','Selesaikan detail pengiriman dan lanjutkan pembayaran merchandise Bisabikinweb.'],
   '/payment':['Pengalihan Pembayaran DOKU — BisaBikinWeb','Pengalihan aman tautan pembayaran lama ke DOKU Checkout resmi.'],
+  '/domain/order':['Status Pesanan Domain — BisaBikinWeb','Periksa status pembayaran dan registrasi domain yang dipesan melalui BisaBikinWeb.'],
   '/track-order':['Lacak Pesanan Merchandise','Periksa status pembayaran dan pengiriman pesanan Bisabikinweb.'],
   '/account':['Akun Pembeli — BisaBikinWeb','Login pembeli, profil, riwayat pesanan, dan status pembayaran merchandise BisaBikinWeb.'],
   '/admin':['Admin Bisabikinweb','Panel admin Bisabikinweb untuk lead, portfolio, dan pengaturan website.'],
@@ -193,7 +194,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
   const cityPage=cityLandingPages.find(city=>path==='/wilayah/'+city.slug);
   const geoProvince=path.startsWith('/wilayah/provinsi/')&&path.split('/').length===4?provinceBySlug[path.split('/')[3]]:null;
   const geoLocality=localityByPath[path]||null;
-  const noindex=Boolean((geoLocality&&!geoLocality.indexReady)||keywordPageByPath[path]||(article&&!editorialIndexReady(article)))||path==='/cart'||path==='/checkout'||path==='/payment'||path==='/track-order'||path==='/account'||path==='/seller'||path==='/layanan-digital'||path==='/pesan-website'||path==='/client/dashboard'||path.startsWith('/demo/')||path.startsWith('/admin');
+  const noindex=Boolean((geoLocality&&!geoLocality.indexReady)||keywordPageByPath[path]||(article&&!editorialIndexReady(article)))||path==='/cart'||path==='/checkout'||path==='/payment'||path==='/domain/order'||path==='/track-order'||path==='/account'||path==='/seller'||path==='/layanan-digital'||path==='/pesan-website'||path==='/client/dashboard'||path.startsWith('/demo/')||path.startsWith('/admin');
   const robotsDirective=editorialNewsNoindexFollow(article)?'noindex,follow':noindex?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1';
   const metaDescription=snippet(description);
   const articleImage=safeHttpsUrl(article?.image);
