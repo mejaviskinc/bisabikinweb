@@ -45,7 +45,7 @@ export default function DomainSalesDashboard({session}:Props){
     <div><span className="domain-readiness-icon"><ShieldCheck size={18}/></span><div><strong>{defaultPayment?'Metode pembayaran default tersedia':'Metode pembayaran default belum terdeteksi'}</strong><small>{defaultPayment?'Akun memiliki metode pembayaran default untuk order Hostinger.':'Tambahkan dan tetapkan metode pembayaran di hPanel sebelum mengaktifkan registrasi otomatis.'}</small></div></div>
     <div><span className="domain-readiness-icon"><CheckCircle2 size={18}/></span><div><strong>{preview?.doku?.configured?'DOKU terkonfigurasi':'DOKU belum siap'}</strong><small>Mode: {preview?.doku?.environment||'tidak diketahui'}. Webhook domain memakai override URL khusus setiap transaksi.</small></div></div>
    </div>
-   {!defaultPayment&&<p className="domain-sales-warning"><AlertTriangle size={16}/> Jangan aktifkan penjualan otomatis sampai metode pembayaran Hostinger default tersedia dan terverifikasi.</p>}
+   {!canEnableAutomatic&&<p className="domain-sales-warning"><AlertTriangle size={16}/> Penjualan otomatis terkunci sampai DOKU memakai mode production dan akun Hostinger memiliki metode pembayaran default yang aktif.</p>}
   </section>
   <section className="admin-panel domain-sales-panel">
    <div className="admin-panel-head"><div><span className="admin-section-kicker">SELLING PRICE</span><h2>Atur katalog dan margin</h2><p>Pilih item registrasi dari katalog Hostinger, lalu tetapkan harga jual dalam rupiah.</p></div></div>
