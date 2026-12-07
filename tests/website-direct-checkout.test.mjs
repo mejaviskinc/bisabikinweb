@@ -28,7 +28,9 @@ test('server accepts only fixed, active, unchanged catalog prices and never clie
  assert.match(backend,/instantCheckoutPackages=new Set\(\['starter','business','commerce'\]\)/);
  assert.match(backend,/input\.checkout_mode==='instant'/);
  assert.match(backend,/Number\(input\.expected_base_price\)!==listedPrice/);
- assert.match(backend,/quoted_total:directCheckout\?listedPrice:null/);
+ assert.match(backend,/quoted_total:total/);
+ assert.match(backend,/order_total_breakdown:breakdown/);
+ assert.match(backend,/domain_purchase===true/);
  assert.match(backend,/status:directCheckout\?'awaiting_payment':'requested'/);
  assert.match(backend,/payment_status:'not_invoiced'/);
  assert.match(backend,/bbweb_claim_website_doku_payment/);
