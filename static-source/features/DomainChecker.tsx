@@ -10,7 +10,6 @@ export default function DomainChecker(){
   const [status,setStatus]=useState<'idle'|'checking'|'available'|'unavailable'|'error'>('idle');
   const [message,setMessage]=useState('');
   const [sending,setSending]=useState(false);
-  const [submitted,setSubmitted]=useState(false);
 
   async function call(payload:any){
     const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),cache:'no-store'});
@@ -22,7 +21,7 @@ export default function DomainChecker(){
   async function check(event:FormEvent){
     event.preventDefault();
     if(!domain.trim())return;
-    setStatus('checking');setMessage('Sedang memeriksa ketersediaan melalui Hostinger.');setChecked('');setSubmitted(false);
+    setStatus('checking');setMessage('Sedang memeriksa ketersediaan melalui Hostinger.');setChecked('');
     try{
       const result=await call({action:'check',domain:domain.trim().toLowerCase()});
       setChecked(result.domain);
@@ -34,7 +33,8 @@ export default function DomainChecker(){
   async function submitLead(event:FormEvent<HTMLFormElement>){
     event.preventDefault();
     if(!checked||status!=='available')return;
-    const form=new FormData(event.currentTarget);
+    const formElement=event.currentTarget;
+    const form=new FormData(formElement);
     setSending(true);setMessage('Memeriksa ulang domain dan menyimpan permintaan.');
     try{
       const result=await call({
@@ -42,9 +42,9 @@ export default function DomainChecker(){
         name:form.get('name'),company:form.get('company'),phone:form.get('phone'),
         email:form.get('email'),request_type:form.get('request_type'),notes:form.get('notes')
       });
-      setSubmitted(true);setStatus('idle');setChecked('');
+      setStatus('idle');setChecked('');
       setMessage(result.message||'Permintaan berhasil dikirim. Tim kami akan menghubungi kamu.');
-      event.currentTarget.reset();
+      formElement.reset();
     }catch(error:any){
       const text=error?.message||'Permintaan belum berhasil dikirim.';
       setMessage(text);
