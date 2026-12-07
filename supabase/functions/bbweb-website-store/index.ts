@@ -107,44 +107,49 @@ Deno.serve(async(req:Request)=>{
   if(action==='create_order'){
    const packageSlug=slug(input.package_slug),templateSlug=input.template_slug?slug(input.template_slug):null;
    const found=await db('bbweb_website_packages?select=slug,base_price,is_active&slug=eq.'+encodeURIComponent(packageSlug)+'&is_active=eq.true&limit=1');
-   const pack=Array.isArray(found)?found[0]:null;
-   if(!pack)fail('Paket website belum tersedia.');
-   // Only predefined standard packages can skip quotation. Server catalog price is the sole payment amount.
-   const listedPrice=pack.base_price==null?null:Number(pack.base_price);
-   const directCheckout=input.checkout_mode==='instant';
-   if(directCheckout){
-    if(!instantCheckoutPackages.has(packageSlug)||!Number.isSafeInteger(listedPrice)||listedPrice===null||listedPrice<1||listedPrice>999999999999)
-     fail('Paket ini membutuhkan penawaran manual sebelum pembayaran.',409);
-    if(Number(input.expected_base_price)!==listedPrice)
-     fail('Harga paket berubah. Muat ulang halaman dan periksa nominal sebelum pembayaran.',409);
-   }
+   const pack=Array.isArray(found)?found[0]:null;if(!pack)fail('Paket website belum tersedia.');
+   const listedPrice=pack.base_price==null?null:Number(pack.base_price),directCheckout=input.checkout_mode==='instant';
+   if(directCheckout&&(!instantCheckoutPackages.has(packageSlug)||!Number.isSafeInteger(listedPrice)||listedPrice===null||listedPrice<1||listedPrice>999999999999))fail('Paket ini membutuhkan penawaran manual sebelum pembayaran.',409);
+   if(directCheckout&&Number(input.expected_base_price)!==listedPrice)fail('Harga paket berubah. Muat ulang halaman dan periksa nominal sebelum pembayaran.',409);
    if(templateSlug&&!builtInConcepts.has(templateSlug)){
     const rows=await db('bbweb_website_templates?select=slug&slug=eq.'+encodeURIComponent(templateSlug)+'&is_active=eq.true&limit=1');
     if(!Array.isArray(rows)||!rows[0])fail('Desain yang dipilih belum tersedia.');
    }
-   const name=clean(input.full_name,120),phone=clean(input.phone,32),company=clean(input.company,160);
-   const brief=clean(input.brief,3500),domain=clean(input.domain,253).toLowerCase(),category=clean(input.category,80);
-   const reference=input.reference_url?url(input.reference_url,500):'';
-   if(name.length<2||company.length<2||!/^\+?[0-9()\s.-]{7,32}$/.test(phone)||brief.length<20)fail('Lengkapi nama, nomor kontak, bisnis, dan brief minimal 20 karakter.');
+   const name=clean(input.full_name,120),phone=clean(input.phone,32),company=clean(input.company,160),brief=clean(input.brief,3500);
+   const domain=clean(input.domain,253).toLowerCase(),category=clean(input.category,80),reference=input.reference_url?url(input.reference_url,500):'';
+   if(name.length<2||company.length<2||!/^\\+?[0-9()\\s.-]{7,32}$/.test(phone)||brief.length<20)fail('Lengkapi nama, nomor kontak, bisnis, dan brief minimal 20 karakter.');
    if(!categories.has(category))fail('Kategori bisnis tidak valid.');
-   if(domain&&!/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(domain))fail('Format domain yang diminta belum valid.');
+   if(domain&&!/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(domain))fail('Format domain yang diminta belum valid.');
+   let domainProduct:any=null,domainRegistrant:any={};
+   if(input.domain_purchase===true){
+    if(!domain)fail('Masukkan domain yang ingin dibeli.');
+    if(!directCheckout)fail('Pembelian domain otomatis saat ini hanya tersedia bersama paket website Starter, Business, atau Commerce.',409);
+    const checkResponse=await fetch((Deno.env.get('SUPABASE_URL')||'')+'/functions/v1/bbweb-domain-sales',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'check',domain}),signal:AbortSignal.timeout(18000)});
+    const check=await checkResponse.json().catch(()=>null);
+    if(!checkResponse.ok||!check?.ok||check.status!=='available'||!check.product)fail(check?.message||'Domain tidak tersedia untuk pembelian otomatis. Periksa kembali nama domain.',409);
+    const products=await db('bbweb_domain_catalog?select=tld,hostinger_item_id,hostinger_cost,hostinger_currency,sale_price_idr,registration_years&is_active=eq.true&auto_registration_enabled=eq.true&tld=eq.'+encodeURIComponent(check.tld)+'&limit=1');
+    domainProduct=Array.isArray(products)?products[0]:null;
+    if(!domainProduct||Number(domainProduct.sale_price_idr)!==Number(check.product.sale_price_idr))fail('Ekstensi domain belum siap dijual otomatis atau harganya berubah. Muat ulang katalog domain.',409);
+    const r=input.domain_registrant||{},country=clean(r.country,2).toUpperCase(),address=clean(r.address,240),city=clean(r.city,100),state=clean(r.state,100),zip=clean(r.zip,24);
+    if(!/^[A-Z]{2}$/.test(country)||address.length<5||city.length<2||state.length<2||zip.length<3)fail('Lengkapi alamat pemilik domain, kota, provinsi, negara, dan kode pos.');
+    const names=name.split(/\\s+/);
+    domainRegistrant={full_name:name,email:String(user.email).toLowerCase(),phone:phone.startsWith('+')?phone:'+'+phone.replace(/\\D/g,''),country,address,city,state,zip,first_name:names[0],last_name:names.slice(1).join(' ')||names[0]};
+    const settings=dokuSettings();if(settings.environment!=='production')fail('Pembelian domain dalam satu transaksi hanya dibuka saat DOKU production aktif.',409);
+   }
+   const domainPrice=domainProduct?Number(domainProduct.sale_price_idr):0;
+   const total=directCheckout?Number(listedPrice)+domainPrice:null;
+   if(total!==null&&(!Number.isSafeInteger(total)||total<1||total>999999999999))fail('Total pembayaran melewati batas transaksi DOKU.');
    const since=new Date(Date.now()-60*60*1000).toISOString();
    const existing=await db('bbweb_website_orders?select=id&user_id=eq.'+encodeURIComponent(user.id)+'&created_at=gte.'+encodeURIComponent(since)+'&limit=4');
    if(Array.isArray(existing)&&existing.length>=3)fail('Maksimal tiga permintaan website per jam. Coba lagi nanti.',429);
-   const now=new Date().toISOString();
-   const orderNo='BW-'+shortHex();
-   const payload={order_no:orderNo,user_id:user.id,package_slug:packageSlug,template_slug:templateSlug,
-    category,full_name:name,email:String(user.email).toLowerCase(),phone,company,requested_domain:domain,
-    reference_url:reference,brief,base_price_snapshot:pack.base_price,
-    quoted_total:directCheckout?listedPrice:null,status:directCheckout?'awaiting_payment':'requested',
-    domain_status:domain?'manual_review':'unchecked',payment_status:'not_invoiced',updated_at:now};
+   const now=new Date().toISOString(),orderNo='BW-'+shortHex();
+   const breakdown={package:{slug:packageSlug,name:pack.name,price:listedPrice},domain:domainProduct?{domain,tld:domainProduct.tld,registration_years:domainProduct.registration_years,price:domainPrice}:null,total};
+   const payload={order_no:orderNo,user_id:user.id,package_slug:packageSlug,template_slug:templateSlug,category,full_name:name,email:String(user.email).toLowerCase(),phone,company,requested_domain:domain,domain_status:domainProduct?'available':domain?'manual_review':'unchecked',reference_url:reference,brief,base_price_snapshot:pack.base_price,quoted_total:total,status:directCheckout?'awaiting_payment':'requested',payment_status:'not_invoiced',domain_hostinger_item_id:domainProduct?.hostinger_item_id||null,domain_tld:domainProduct?.tld||null,domain_sale_price:domainProduct?domainPrice:null,domain_registration_years:domainProduct?.registration_years||null,domain_registrant:domainRegistrant,order_total_breakdown:breakdown,updated_at:now};
    const inserted=await db('bbweb_website_orders',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(payload)});
    const order=Array.isArray(inserted)?inserted[0]:null;if(!order)fail('Permintaan belum tersimpan.',503);
-   await db('bbweb_website_order_events',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({order_id:order.id,actor_user_id:user.id,event_type:'requested',
-    note:directCheckout?'Paket standar siap dibayar. Biaya domain/hosting dan add-on belum termasuk; domain masih perlu pemeriksaan.':'Brief custom diterima untuk penawaran.'})}).catch(()=>{});
+   await db('bbweb_website_order_events',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({order_id:order.id,actor_user_id:user.id,event_type:'requested',note:directCheckout?'Paket website'+(domainProduct?' dan registrasi domain':'')+' siap dibayar melalui DOKU. Total dikunci oleh server.':'Brief custom diterima untuk penawaran.'})}).catch(()=>{});
    await notifyWebsiteEmail(order.id);
-   return response({order:{id:order.id,order_no:orderNo,status:payload.status,payment_status:'not_invoiced',
-    quoted_total:payload.quoted_total,checkout_ready:directCheckout}},200,origin);
+   return response({order:{id:order.id,order_no:orderNo,status:payload.status,payment_status:'not_invoiced',quoted_total:total,order_total_breakdown:breakdown,checkout_ready:directCheckout}},200,origin);
   }
   if(action==='my_orders'){
    const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_status,quoted_total,status,payment_status,created_at,updated_at&user_id=eq.'+encodeURIComponent(user.id)+'&order=created_at.desc&limit=100');
