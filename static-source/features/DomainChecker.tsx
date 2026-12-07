@@ -10,6 +10,7 @@ export default function DomainChecker(){
   const [status,setStatus]=useState<'idle'|'checking'|'available'|'unavailable'|'error'>('idle');
   const [message,setMessage]=useState('');
   const [sending,setSending]=useState(false);
+  const [submitted,setSubmitted]=useState(false);
 
   async function call(payload:any){
     const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),cache:'no-store'});
@@ -21,7 +22,7 @@ export default function DomainChecker(){
   async function check(event:FormEvent){
     event.preventDefault();
     if(!domain.trim())return;
-    setStatus('checking');setMessage('Sedang memeriksa ketersediaan melalui Hostinger.');setChecked('');
+    setStatus('checking');setMessage('Sedang memeriksa ketersediaan melalui Hostinger.');setChecked('');setSubmitted(false);
     try{
       const result=await call({action:'check',domain:domain.trim().toLowerCase()});
       setChecked(result.domain);
@@ -42,7 +43,7 @@ export default function DomainChecker(){
         name:form.get('name'),company:form.get('company'),phone:form.get('phone'),
         email:form.get('email'),request_type:form.get('request_type'),notes:form.get('notes')
       });
-      setStatus('idle');setChecked('');
+      setSubmitted(true);setStatus('idle');setChecked('');
       setMessage(result.message||'Permintaan berhasil dikirim. Tim kami akan menghubungi kamu.');
       formElement.reset();
     }catch(error:any){
