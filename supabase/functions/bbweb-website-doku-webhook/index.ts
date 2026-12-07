@@ -44,6 +44,32 @@ async function notifyWebsiteEmail(orderId:string){
    body:JSON.stringify({order_id:orderId}),signal:AbortSignal.timeout(9000)});
  }catch(error){console.error('Website payment email queued; worker unavailable',String(error).slice(0,80));}
 }
+async function fulfillBundledDomain(websiteOrderId:string,environment:string){
+ const root=Deno.env.get('SUPABASE_URL')||'',secret=key();
+ const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,requested_domain,domain_tld,domain_hostinger_item_id,domain_sale_price,domain_registration_years,domain_registrant,domain_fulfillment_order_id& id=eq.'+encodeURIComponent(websiteOrderId)+'&limit=1'.replace(' & ','&'));
+ const website=Array.isArray(orders)?orders[0]:null;
+ if(!website||!(Number(website.domain_sale_price)>0)||!website.domain_hostinger_item_id||!website.domain_tld)return {skipped:true};
+ if(website.domain_fulfillment_order_id){
+  const existingId=String(website.domain_fulfillment_order_id);
+  const run=await fetch(root+'/functions/v1/bbweb-domain-sales',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+secret},body:JSON.stringify({action:'fulfill',order_id:existingId}),signal:AbortSignal.timeout(25000)});
+  if(!run.ok)throw Error('DOMAIN_FULFILLMENT_RETRY_'+run.status);
+  return await run.json().catch(()=>({ok:true}));
+ }
+ const catalog=await db('bbweb_domain_catalog?select=hostinger_cost,hostinger_currency,sale_price_idr,registration_years,auto_registration_enabled&tld=eq.'+encodeURIComponent(website.domain_tld)+'&limit=1');
+ const product=Array.isArray(catalog)?catalog[0]:null;
+ if(!product||product.auto_registration_enabled!==true||Number(product.sale_price_idr)!==Number(website.domain_sale_price))throw Error('DOMAIN_CATALOG_CHANGED_AFTER_PAYMENT');
+ const id=crypto.randomUUID(),invoice='BWD'+id.replaceAll('-','').slice(0,23).toUpperCase();
+ const orderNo='BD-'+Array.from(crypto.getRandomValues(new Uint8Array(7))).map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();
+ const payload={id,order_no:orderNo,source_website_order_id:websiteOrderId,domain:website.requested_domain,tld:website.domain_tld,buyer_name:website.full_name,buyer_email:website.email,buyer_phone:website.phone,registrant:website.domain_registrant,hostinger_item_id:website.domain_hostinger_item_id,registration_years:website.domain_registration_years||product.registration_years,hostinger_cost:product.hostinger_cost,hostinger_currency:product.hostinger_currency,sale_price_idr:website.domain_sale_price,status:'paid',payment_status:'paid',fulfillment_status:'queued',paid_at:new Date().toISOString()};
+ const inserted=await db('bbweb_domain_orders?on_conflict=source_website_order_id',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=representation'},body:JSON.stringify(payload)});
+ const domainOrder=Array.isArray(inserted)?inserted[0]:null;
+ if(!domainOrder?.id)throw Error('DOMAIN_ORDER_CREATE_FAILED');
+ await db('bbweb_domain_payments?on_conflict=order_id',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({order_id:domainOrder.id,merchant_order_id:invoice,amount:website.domain_sale_price,currency:'IDR',environment,status:'paid',transaction_status:'SUCCESS',payment_type:'WEBSITE_BUNDLE',paid_at:new Date().toISOString()})});
+ await db('bbweb_website_orders?id=eq.'+encodeURIComponent(websiteOrderId)+'&domain_fulfillment_order_id=is.null',{method:'PATCH',body:JSON.stringify({domain_fulfillment_order_id:domainOrder.id,updated_at:new Date().toISOString()})});
+ const run=await fetch(root+'/functions/v1/bbweb-domain-sales',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+secret},body:JSON.stringify({action:'fulfill',order_id:domainOrder.id}),signal:AbortSignal.timeout(25000)});
+ if(!run.ok)throw Error('DOMAIN_FULFILLMENT_RETRY_'+run.status);
+ return await run.json().catch(()=>({ok:true}));
+}
 function classify(result:any){
  const status=String(result?.transaction?.status||'').toUpperCase(),type=String(result?.transaction?.type||'').toUpperCase();
  // DOKU Checkout supports retrying FAILED channels. FAILED must not close the order.
@@ -79,7 +105,7 @@ Deno.serve(async(req:Request)=>{
     p_payment_type:String(input?.channel?.id||input?.service?.id||'').slice(0,100)
   })});
   if(!settled?.id)throw Error('No settlement response');
-  if(status==='paid'&&payment.order_id)await notifyWebsiteEmail(payment.order_id);
+  if(status==='paid'&&payment.order_id){await fulfillBundledDomain(payment.order_id,payment.environment);await notifyWebsiteEmail(payment.order_id);}
   return answer({message:'Notification received'});
  }catch(error){
   console.error('Website DOKU settlement error',String(error).slice(0,140));
