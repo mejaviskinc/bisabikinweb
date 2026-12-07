@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useState,type FormEvent} from 'react';
 import {Search,CheckCircle2,AlertCircle,LoaderCircle,ArrowUpRight} from 'lucide-react';
 import './domain-checker.css';
 
@@ -19,7 +19,7 @@ export default function DomainChecker(){
     return data;
   }
 
-  async function check(event:React.FormEvent){
+  async function check(event:FormEvent){
     event.preventDefault();
     if(!domain.trim())return;
     setStatus('checking');setMessage('Sedang memeriksa ketersediaan melalui Hostinger.');setChecked('');setSubmitted(false);
@@ -31,7 +31,7 @@ export default function DomainChecker(){
     }catch(error:any){setStatus('error');setMessage(error?.message||'Pengecekan gagal. Coba lagi beberapa saat.');}
   }
 
-  async function submitLead(event:React.FormEvent<HTMLFormElement>){
+  async function submitLead(event:FormEvent<HTMLFormElement>){
     event.preventDefault();
     if(!checked||status!=='available')return;
     const form=new FormData(event.currentTarget);
