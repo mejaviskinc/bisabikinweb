@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="style-base.css" />
   <link rel="stylesheet" href="style-components.css" />
   <link rel="stylesheet" href="style-responsive.css" />
+  <link rel="stylesheet" href="domain-checker.css" />
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -147,6 +148,49 @@
             </div>
           </div>
           <div class="stage-badge">Modern • Responsive • Conversion-ready</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="domain-checker-section" id="cek-domain">
+      <div class="container">
+        <div class="domain-checker-card reveal">
+          <div class="domain-checker-heading">
+            <p class="kicker">DOMAIN CHECKER</p>
+            <h2>Temukan Nama Domain untuk Bisnismu</h2>
+            <p>Cek ketersediaan domain melalui Hostinger. Jika tersedia, kirim permintaan dan tim kami akan membantu proses selanjutnya.</p>
+          </div>
+          <form class="domain-search" id="domainSearchForm">
+            <input id="domainName" name="domain" type="text" inputmode="url" autocomplete="url" placeholder="contoh: namabisnis.com" aria-label="Nama domain yang ingin diperiksa" required />
+            <button class="btn btn-dark" id="domainCheckButton" type="submit">Cek Domain</button>
+          </form>
+          <p class="domain-hint">Ekstensi yang didukung: .com, .id, .co.id, .net, .org, .site, .online, .store, .web.id</p>
+          <div class="domain-result" id="domainCheckResult" role="status" aria-live="polite"></div>
+          <div class="domain-lead-wrap" id="domainLeadWrap">
+            <h3>Domain tersedia. Lanjutkan permintaan.</h3>
+            <p>Isi kontak agar sales BisaBikinWeb dapat menghubungi kamu. Ketersediaan akan diperiksa ulang sebelum permintaan disimpan.</p>
+            <div class="domain-selected"><span>Domain yang dipilih</span><strong id="domainSelectedValue"></strong></div>
+            <form class="domain-lead-form" id="domainLeadForm">
+              <div class="field-row">
+                <label>Nama Lengkap<input name="name" type="text" autocomplete="name" placeholder="Nama kamu" required minlength="2" maxlength="120" /></label>
+                <label>Nama Bisnis (opsional)<input name="company" type="text" autocomplete="organization" placeholder="Nama bisnis / brand" maxlength="160" /></label>
+              </div>
+              <div class="field-row">
+                <label>WhatsApp<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required minlength="8" maxlength="40" /></label>
+                <label>Email (opsional)<input name="email" type="email" autocomplete="email" placeholder="email@contoh.com" maxlength="160" /></label>
+              </div>
+              <label>Kebutuhan
+                <select name="request_type" required>
+                  <option value="">Pilih kebutuhan</option>
+                  <option value="Domain saja">Domain saja</option>
+                  <option value="Domain + Website">Domain + Website</option>
+                </select>
+              </label>
+              <label>Catatan (opsional)<textarea name="notes" rows="3" maxlength="1200" placeholder="Ceritakan kebutuhan tambahan jika ada."></textarea></label>
+              <button class="btn btn-dark full-btn" type="submit">Kirim Permintaan</button>
+              <p class="domain-lead-status" id="domainLeadStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -414,5 +458,6 @@
 
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="domain-checker.js" defer></script>
 </body>
 </html>
