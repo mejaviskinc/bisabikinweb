@@ -19,6 +19,8 @@ import {money} from '../lib/data';
 import {maintenancePlans,priceAddons,commercialRules} from '../lib/commercial-offers';
 import './pricing-policy.css';
 import './homepage-conversion.css';
+import DomainChecker from './DomainChecker';
+import './domain-checker.css';
 import {legalDocuments,legalReviewedOn,legalOperatorName,legalOperatorAddress} from '../lib/legal-policies';
 import {isNewsArticle} from '../lib/news.mjs';
 import BuyerDashboard from './BuyerDashboard';
@@ -243,6 +245,7 @@ function Home({data,wish,toggleWish}:{data:any,wish:string[],toggleWish:(id:stri
   </div>
   <div className="hero-bottom"><span>DESIGNED FOR YOUR BUSINESS. BUILT TO WORK.</span><span>WEBSITE / E-COMMERCE / SOCIAL MEDIA</span><span>BUILD WITH CONFIDENCE ↗</span></div>
  </section>
+ <DomainChecker/>
  <section className="bbw-fast-path" aria-label="Cara mudah memulai website">
   <div className="bbw-fast-step"><span>01</span><div><strong>Pilih paket</strong><small>Bandingkan fitur dan harga</small></div></div>
   <div className="bbw-fast-step"><span>02</span><div><strong>Isi kebutuhan</strong><small>Ceritakan website yang kamu mau</small></div></div>
