@@ -1,6 +1,6 @@
 name: Deploy GitHub Pages
 on:
-  # Frequent content commits were repeatedly replacing the pending deploy run.
+  # Production deploy trigger: include domain checker integration updates.
   # Deploy immediately when this workflow or legal policy changes, otherwise on a timed cadence.
   push:
     branches: [main]
