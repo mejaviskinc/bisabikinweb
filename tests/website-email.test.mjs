@@ -43,7 +43,10 @@ test('Mail delivery is secret-guarded, official, and branded',()=>{
  assert.match(worker,/authorization!=='Bearer '\+secret/);
  assert.match(worker,/https:\/\/api.mail.hostinger.com\/api\/v1\/mailboxes\//);
  assert.match(worker,/response.status!==204/);
- assert.match(worker,/MAILBOX_ID='AC5774d7c90567091132114c549377'/);
+ assert.match(worker,/BUSINESS_MAILBOX_ID='AC5774d7c90567091132114c549377'/);
+ assert.match(worker,/SALES_SENDER='sales@bisabikinweb.site'/);
+ assert.match(worker,/HOSTINGER_SALES_MAIL_API_TOKEN/);
+ assert.match(worker,/HOSTINGER_SALES_MAILBOX_ID/);
  for(const str of ['#080a09','#c3f85c','PT GHAZALI DIGITAL INDONESIA',
   'Nomor pesanan','Nama klien','Nama bisnis','Domain diinginkan','Lihat detail proyek']){
   assert.ok(worker.includes(str),'Missing '+str);
