@@ -19,7 +19,8 @@ test('standard website packages redirect automatically through DOKU, custom rema
  assert.match(client,/if\(busy\|\|result\)return/);
  assert.match(client,/if\(result\)return/);
  assert.match(client,/result\.checkout_ready&&<button/);
- assert.match(client,/Biaya domain, hosting, perpanjangan, dan fitur tambahan tidak termasuk/);
+ assert.match(client,/domainProduct&&<p>Domain/);
+ assert.match(client,/Total pembayaran paket/);
  assert.match(client,/Paket Custom tetap melalui penawaran manual/);
  assert.match(page,/Paket <strong>Custom<\/strong> masih melalui penawaran/);
 });
