@@ -19,3 +19,11 @@
 .bbw-terms{padding-left:22px;display:grid;gap:11px;max-width:1000px}
 .bbw-terms li{line-height:1.65}
 @media(max-width:850px){.bbw-care-grid{grid-template-columns:1fr}.bbw-addons{grid-template-columns:1fr}.bbw-care-card{padding:20px}.bbw-addon-row{font-size:14px}}
+
+/* Bundled domain + website checkout */
+.ws-domain-check-row{display:flex;gap:10px;align-items:stretch}
+.ws-domain-check-row input{flex:1;min-width:0}
+.ws-domain-check-row .btn{white-space:nowrap;align-self:stretch}
+.ws-domain-check-result{padding:12px 14px;border:1px solid #dce5d0;border-radius:10px;background:#f7faef;font-size:13px}
+.ws-summary-total{display:block;margin:14px 0;padding:14px 0;border-top:1px solid #dfe4d9;font-size:1.15rem}
+@media(max-width:560px){.ws-domain-check-row{flex-direction:column}.ws-domain-check-row .btn{width:100%;justify-content:center}}
