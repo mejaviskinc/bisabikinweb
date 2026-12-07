@@ -142,6 +142,8 @@ export function WebsiteCheckout(){
  const [packageSlug,setPackageSlug]=useState('starter'),[templateSlug,setTemplateSlug]=useState('');
  const [packages,setPackages]=useState<Package[]>(basePackages);
  const [fields,setFields]=useState({full_name:'',email:'',phone:'',company:'',category:'umkm',domain:'',reference_url:'',brief:''});
+ const [domainProduct,setDomainProduct]=useState<any>(null),[domainChecking,setDomainChecking]=useState(false),[domainMessage,setDomainMessage]=useState('');
+ const [domainRegistrant,setDomainRegistrant]=useState({country:'ID',address:'',city:'',state:'',zip:''}),[customDesign,setCustomDesign]=useState(false);
  const [step,setStep]=useState(0);
  const [serviceTerm,setServiceTerm]=useState('12'),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[paymentError,setPaymentError]=useState(''),[result,setResult]=useState<any>(null),[logged,setLogged]=useState<boolean|null>(null);
@@ -168,15 +170,20 @@ export function WebsiteCheckout(){
  const setField=(key:keyof typeof fields,value:string)=>setFields(p=>({...p,[key]:value}));
  const normalizedDomain=fields.domain.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
  const domainValid=!normalizedDomain||/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(normalizedDomain);
- const stepNames=['Domain & desain','Paket layanan','Data bisnis','Tinjau pesanan'];
+ const stepNames=['Domain','Paket website','Template website','Data bisnis','Tinjau pesanan'];
  function validate(index:number){
   if(index===0){
    if(!domainValid)return 'Format domain tidak valid. Contoh: bisnisanda.com.';
-   if(!templateSlug&&!normalizedDomain&&!domainLater&&packageSlug!=='custom')return 'Pilih desain, isi domain, atau centang bahwa domain akan ditentukan kemudian.';
-   if(templateSlug&&!selectedDesign)return 'Pilih desain yang tersedia dari katalog 60 website.';
+   if(!normalizedDomain&&!domainLater)return 'Pilih domain atau tandai bahwa domain akan ditentukan nanti.';
+   if(normalizedDomain&&!domainProduct)return 'Cek dan pilih domain yang tersedia sebelum melanjutkan, atau kosongkan domain dan pilih menentukan nanti.';
+   if(domainProduct&&(!domainRegistrant.address.trim()||!domainRegistrant.city.trim()||!domainRegistrant.state.trim()||!domainRegistrant.zip.trim()))return 'Lengkapi alamat pemilik domain untuk pendaftaran.';
   }
-  if(index===1&&!current)return 'Pilih salah satu paket website yang tersedia.';
-  if(index===2){
+  if(index===1){
+   if(!current)return 'Pilih salah satu paket website yang tersedia.';
+   if(domainProduct&&!['starter','business','commerce'].includes(packageSlug))return 'Pembelian domain otomatis hanya tersedia bersama paket Starter, Business, atau Commerce.';
+  }
+  if(index===2&&!templateSlug&&!customDesign)return 'Pilih salah satu template website atau desain custom.';
+  if(index===3){
    if(fields.full_name.trim().length<2||fields.company.trim().length<2)return 'Nama lengkap dan nama bisnis wajib diisi.';
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()))return 'Email akun belum valid.';
    if(!/^\+?[0-9()\s.-]{7,32}$/.test(fields.phone.trim()))return 'Nomor WhatsApp belum valid.';
@@ -188,7 +195,7 @@ export function WebsiteCheckout(){
  function goNext(){
   const message=validate(step);
   if(message){setError(message);return}
-  setError('');setStep(s=>Math.min(s+1,3));
+  setError('');setStep(s=>Math.min(s+1,4));
   if(typeof window!=='undefined')window.scrollTo({top:0,behavior:'smooth'});
  }
  function goBack(){setError('');setStep(s=>Math.max(s-1,0))}
@@ -208,7 +215,7 @@ export function WebsiteCheckout(){
  }
  async function submit(e:React.FormEvent<HTMLFormElement>){
   e.preventDefault();if(busy||result)return;
-  for(let i=0;i<3;i++){const message=validate(i);if(message){setStep(i);setError(message);return}}
+  for(let i=0;i<4;i++){const message=validate(i);if(message){setStep(i);setError(message);return}}
   if(!acceptedTerms){setError('Setujui syarat layanan dan kebijakan privasi sebelum memesan.');return}
   if(!logged){setError('Silakan masuk ke akun pembeli terlebih dahulu.');return}
   setBusy(true);setError('');setPaymentError('');
@@ -218,7 +225,7 @@ export function WebsiteCheckout(){
     checkout_mode:directCheckout?'instant':'quote',
     expected_base_price:directCheckout?Number(current?.base_price):null,
     package_slug:packageSlug,template_slug:templateSlug||null,
-    ...fields,domain:normalizedDomain,brief
+    ...fields,domain:normalizedDomain,domain_purchase:Boolean(domainProduct),domain_registrant:domainRegistrant,brief
    });
    const order=response.order;
    setResult(order);
