@@ -38,7 +38,7 @@ async function fulfill(orderId:string){if(dokuConfig().environment!=="production
  }catch(e){const msg=String(e instanceof Error?e.message:e).slice(0,300);await db("bbweb_domain_orders?id=eq."+encodeURIComponent(orderId),{method:"PATCH",body:JSON.stringify({status:"registration_failed",fulfillment_status:"failed",registration_error:msg,updated_at:new Date().toISOString()})}).catch(()=>{});await markWebsiteDomainStatus(order.source_website_order_id,"manual_review");return {ok:false,status:"registration_failed",message:msg}}
 }
 async function reconcileOrder(orderId:string){
- const rows=await db("bbweb_domain_orders?select=id,domain,hostinger_whois_id,payment_status,fulfillment_status&id=eq."+encodeURIComponent(orderId)+"&limit=1");
+ const rows=await db("bbweb_domain_orders?select=id,domain,hostinger_whois_id,payment_status,fulfillment_status,source_website_order_id&id=eq."+encodeURIComponent(orderId)+"&limit=1");
  const order=Array.isArray(rows)?rows[0]:null;if(!order)return {ok:false,status:"not_found"};
  if(order.payment_status!=="paid"||!["pending_hostinger","unknown","failed"].includes(order.fulfillment_status))return {ok:true,status:order.fulfillment_status};
  const details=await hostinger("/api/domains/v1/portfolio/"+encodeURIComponent(order.domain));
