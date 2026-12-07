@@ -34,11 +34,24 @@ export default function DomainSalesDashboard({session}:Props){
  const margin=hasIdrCost?marginFor(modalIdr):0;
  useEffect(()=>{if(selected){if(selected.currency==='IDR')setSale(String(suggestedPrice(selected.cost)));else if(Number(costIdr)>0)setSale(String(suggestedPrice(Number(costIdr))));else setSale('')}},[selected?.id,selected?.cost,selected?.currency,costIdr]);
  async function saveCatalog(e:any){e.preventDefault();if(!selected){setError('Pilih item harga Hostinger terlebih dahulu.');return}setBusy(true);setError('');setMessage('');try{await call('admin_save_catalog',{tld,hostinger_item_id:itemId,hostinger_cost:selected.cost,hostinger_currency:selected.currency,sale_price_idr:Number(sale),registration_years:Number(years),is_active:active,auto_registration_enabled:automatic});setMessage('Harga dan pengaturan ekstensi berhasil disimpan.');const c=await call('admin_catalog');setCatalog(c.catalog||[])}catch(e:any){setError(e?.message||'Harga belum berhasil disimpan.')}finally{setBusy(false)}}
+ async function bulkSync(){
+  setBusy(true);setError('');setMessage('Mengambil katalog domain Hostinger dan menghitung harga jual otomatis…');
+  try{
+   const result=await call('admin_bulk_sync_catalog');
+   const [c,p]=await Promise.all([call('admin_catalog'),call('admin_hostinger_preview')]);
+   setCatalog(c.catalog||[]);setPreview(p);
+   const skipped=(result.skipped||[]).length;
+   setMessage(result.auto_ready
+    ? result.synced+' ekstensi berhasil disinkronkan dan dipublikasikan. '+(skipped?skipped+' ekstensi dilewati karena harga perlu konversi manual.':'')
+    : result.synced+' ekstensi berhasil disinkronkan. Belum dipublikasikan untuk pembelian otomatis karena DOKU production dan metode pembayaran default Hostinger belum sama-sama siap. '+(skipped?skipped+' ekstensi dilewati karena harga perlu konversi manual.':''));
+  }catch(e:any){setError(e?.message||'Sinkronisasi massal gagal.')}
+  finally{setBusy(false)}
+ }
  async function reconcile(id:string){setBusy(true);setError('');setMessage('Memeriksa status registrasi melalui Hostinger.');try{const result=await call('admin_reconcile',{order_id:id});setMessage(result.status==='registered'?'Domain telah terkonfirmasi terdaftar.':'Status Hostinger belum final. Tidak ada pembelian kedua yang dikirim.');const o=await call('admin_orders');setOrders(o.orders||[])}catch(e:any){setError(e?.message||'Rekonsiliasi gagal.')}finally{setBusy(false)}}
  const defaultPayment=(preview?.payment_methods||[]).find((x:any)=>x.is_default===true&&!x.is_expired&&!x.is_suspended);const canEnableAutomatic=Boolean(defaultPayment&&preview?.doku?.environment==='production'&&preview?.doku?.configured===true);
  const pending=orders.filter(x=>['pending_hostinger','unknown','failed'].includes(x.fulfillment_status)&&x.payment_status==='paid').length;
  return <div className="domain-sales-admin">
-  <div className="domain-sales-admin-actions"><div><span className="admin-section-kicker">HOSTINGER API · DOKU CHECKOUT</span><p>Sinkronkan katalog, tentukan harga jual, dan pantau registrasi domain otomatis.</p></div><button className="admin-btn" onClick={refresh} disabled={busy}><RefreshCw size={15} className={busy?'domain-spin':''}/> Sinkronkan data</button></div>
+  <div className="domain-sales-admin-actions"><div><span className="admin-section-kicker">HOSTINGER API · DOKU CHECKOUT</span><p>Sinkronkan katalog, tentukan harga jual, dan pantau registrasi domain otomatis.</p></div><button className="admin-btn" onClick={refresh} disabled={busy}><RefreshCw size={15} className={busy?'domain-spin':''}/> Sinkronkan data</button><button className="admin-btn primary" onClick={bulkSync} disabled={busy}><RefreshCw size={15} className={busy?'domain-spin':''}/> Sinkronkan & Publikasikan Semua</button></div>
   {error&&<div className="admin-alert error">{error}</div>}{message&&<div className="admin-alert success">{message}</div>}
   <div className="admin-stats domain-sales-stats">
    <div className="admin-stat"><span>Ekstensi aktif</span><strong>{catalog.filter(x=>x.is_active&&x.auto_registration_enabled).length}</strong><small>Dapat dipesan otomatis</small></div>
