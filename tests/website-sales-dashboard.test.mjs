@@ -17,7 +17,7 @@ test('Main Bisabikinweb admin has a dedicated website-sales tab and real statist
  assert.match(admin,/Orders Merchandise/);
 });
 test('Admin lists all kinds of website purchases with identity, design, category and payment truth',()=>{
- for(const label of ['60 desain demo','Website custom','Paket website','Nama Desain','Nama Pelanggan','WhatsApp','Domain Permintaan','Harga Awal','Status Pembayaran']){
+ for(const label of ['60 desain demo','Website custom','Paket website','Nama Desain','Nama Pelanggan','WhatsApp','Domain Bundling','Harga Awal','Status Pembayaran']){
    assert.ok(board.includes(label),'Missing '+label);
  }
  assert.match(board,/admin_list/);

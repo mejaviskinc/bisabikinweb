@@ -52,3 +52,13 @@ test('Mail delivery is secret-guarded, official, and branded',()=>{
   assert.ok(worker.includes(str),'Missing '+str);
  }
 });
+
+
+test('Website bundle webhook reads the website order and creates one stable linked domain order',()=>{
+ assert.ok(webhook.includes("domain_fulfillment_order_id&id=eq.'+encodeURIComponent(websiteOrderId)+'&limit=1"));
+ assert.ok(!webhook.includes("domain_fulfillment_order_id& id=eq."));
+ assert.match(webhook,/resolution=ignore-duplicates,return=representation/);
+ assert.match(webhook,/source_website_order_id=eq\.'\+encodeURIComponent\(websiteOrderId\)/);
+ assert.match(webhook,/const invoice='BWD'\+String\(domainOrder\.id\)\.replaceAll\('-',''\)\.slice\(0,23\)\.toUpperCase\(\)/);
+ assert.match(webhook,/resolution=ignore-duplicates,return=minimal/);
+});
