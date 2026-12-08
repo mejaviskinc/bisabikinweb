@@ -166,7 +166,7 @@ export function WebsiteCheckout(){
    setLogged(Boolean(s));
    if(s?.user?.email)setFields(f=>({...f,email:s.user.email||f.email,full_name:s.user.user_metadata?.full_name||f.full_name,phone:s.user.user_metadata?.phone||f.phone}));
   }).catch(()=>setLogged(false));
-  getWebsiteCatalog().then(rows=>{if(rows?.packages.length)setPackages(rows.packages.map(p=>({...p,base_price:p.base_price==null?null:Number(p.base_price)})))});
+  // Checkout prices are fixed and validated by the server.
  },[]);
   const websiteBasePrice=websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices]||0;
  const promoApplied=promoCode.trim().toUpperCase()===WEBSITE_PROMO_CODE;
