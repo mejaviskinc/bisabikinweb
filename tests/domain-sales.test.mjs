@@ -22,3 +22,11 @@ test('Domain purchase remains gated by production payment readiness',()=>{
   assert.match(backend,/paymentReady/);
   assert.match(backend,/auto_registration_enabled:autoReady/);
 });
+
+
+test('Domain Center lists standalone domain purchases only; website bundles stay in Website Center',()=>{
+  assert.match(backend,/if\(action===\"admin_orders\"\)\{const rows=await db\(\"bbweb_domain_orders\?[^\"]*source_website_order_id=is\.null/);
+  assert.match(backend,/source_website_order_id/);
+  assert.match(dashboard,/Khusus customer yang membeli domain saja/);
+  assert.match(dashboard,/Domain bundling ditampilkan di Website Center/);
+});
