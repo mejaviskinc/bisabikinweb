@@ -58,8 +58,8 @@ async function reconcileOrder(orderId:string){
 }
 Deno.serve(async(req:Request)=>{const origin=req.headers.get("origin");if(req.method==="OPTIONS")return new Response(null,{status:204,headers:{"Access-Control-Allow-Origin":origin&&ORIGINS.has(origin)?origin:"https://bisabikinweb.site","Access-Control-Allow-Headers":"content-type,apikey,authorization","Access-Control-Allow-Methods":"POST,OPTIONS"}});if(req.method!=="POST")return reply({error:"Method tidak diizinkan."},405,origin);if(origin&&!ORIGINS.has(origin))return reply({error:"Origin tidak diizinkan."},403,origin);
  try{const input:any=await req.json().catch(()=>null);if(!input||typeof input!=="object"||Array.isArray(input))fail("Payload tidak valid.");const action=clean(input.action,40);
- if(action==="catalog"){const rows=await db("bbweb_domain_catalog?select=tld,sale_price_idr,registration_years,hostinger_currency&is_active=eq.true&auto_registration_enabled=eq.true&order=sale_price_idr.asc");return reply({ok:true,catalog:rows||[]},200,origin)}
- if(action==="check"){const result=await availability(clean(input.domain,253));const rows=await db("bbweb_domain_catalog?select=tld,sale_price_idr,registration_years&is_active=eq.true&auto_registration_enabled=eq.true&tld=eq."+encodeURIComponent(result.tld)+"&limit=1");return reply({ok:true,...result,product:Array.isArray(rows)?rows[0]||null:null},200,origin)}
+ if(action==="catalog"){const rows=await db("bbweb_domain_catalog?select=tld,sale_price_idr,registration_years,hostinger_currency,auto_registration_enabled&is_active=eq.true&order=sale_price_idr.asc");return reply({ok:true,catalog:rows||[]},200,origin)}
+ if(action==="check"){const result=await availability(clean(input.domain,253));const rows=await db("bbweb_domain_catalog?select=tld,sale_price_idr,registration_years,auto_registration_enabled&is_active=eq.true&tld=eq."+encodeURIComponent(result.tld)+"&limit=1");return reply({ok:true,...result,product:Array.isArray(rows)?rows[0]||null:null},200,origin)}
  if(action==="create_order"){
   const domain=clean(input.domain,253).toLowerCase(),contact=contactData(input.registrant||{});if(input.accepted_terms!==true)fail("Setujui syarat pembelian dan kebijakan privasi terlebih dahulu.");
   const checked=await availability(domain);if(checked.status!=="available")fail("Domain sudah tidak tersedia. Pilih nama lain.",409);
@@ -103,7 +103,7 @@ Deno.serve(async(req:Request)=>{const origin=req.headers.get("origin");if(req.me
     const sale=Math.ceil((cost+margin)/1000)*1000;
     const period=Number(price.period)||1,unit=String(price.period_unit||"").toLowerCase();
     const years=Math.max(1,Math.min(10,Math.round(unit.startsWith("month")?period/12:period)));
-    const payload={tld,hostinger_item_id:id,hostinger_cost:cost,hostinger_currency:currency,sale_price_idr:sale,registration_years:years,is_active:autoReady,auto_registration_enabled:autoReady,last_hostinger_catalog:{item_name:name,category:item.category,price},synced_at:new Date().toISOString(),updated_at:new Date().toISOString()};
+    const payload={tld,hostinger_item_id:id,hostinger_cost:cost,hostinger_currency:currency,sale_price_idr:sale,registration_years:years,is_active:true,auto_registration_enabled:autoReady,last_hostinger_catalog:{item_name:name,category:item.category,price},synced_at:new Date().toISOString(),updated_at:new Date().toISOString()};
     const row=await db("bbweb_domain_catalog?on_conflict=tld",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=representation"},body:JSON.stringify(payload)});
     saved.push(row?.[0]||payload);
    }
