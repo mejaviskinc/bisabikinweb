@@ -110,7 +110,7 @@ Deno.serve(async(req:Request)=>{
   if(action==='create_order'){
    const packageSlug=slug(input.package_slug),templateSlug=input.template_slug?slug(input.template_slug):null;
    if(packageSlug!=='starter')fail('Checkout hanya menggunakan paket website standar BisaBikinWeb.',409);
-   const found=await db('bbweb_website_packages?select=slug,name,is_active&slug=eq.starter&is_active=eq.true&limit=1');
+   const found=await db('bbweb_website_packages?select=slug&slug=eq.starter&limit=1');
    const pack=Array.isArray(found)?found[0]:null;if(!pack)fail('Paket website standar belum tersedia.',503);
    const serviceTerm=Number(input.service_term_months),listedPrice=websiteTermPrices[serviceTerm],directCheckout=input.checkout_mode==='instant';
    if(!directCheckout||!Number.isSafeInteger(listedPrice)||listedPrice<1)fail('Durasi website tidak valid.',409);
