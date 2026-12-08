@@ -150,7 +150,7 @@ export function WebsiteCheckout(){
  useEffect(()=>{
   const query=new URLSearchParams(location.search);
   const pkg=query.get('paket'),design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
-  const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\\/\\//,'').replace(/\\/.*$/,'');
+  const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
   if(pkg&&/^[a-z0-9-]+$/.test(pkg))setPackageSlug(pkg);
   if(requestedDomain&&requestedDomain.length<=253)setFields(f=>({...f,domain:requestedDomain}));
   if(startingPoint==='domain')setStep(0);else if(design)setStep(2);
