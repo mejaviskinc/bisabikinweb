@@ -83,7 +83,7 @@ const instantCheckoutPackages=new Set(['starter','business','commerce']);
 const categories=new Set(['umkm','company-profile','toko-online','ekspor','travel','restoran','fashion','pendidikan']);
 async function notifyWebsiteEmail(orderId:string){
  // No consumer data or email credentials enter the browser.
- if(!Deno.env.get('HOSTINGER_MAIL_API_TOKEN'))return;
+ if(!Deno.env.get('HOSTINGER_MAIL_API_TOKEN')&&!Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN'))return;
  const root=Deno.env.get('SUPABASE_URL')||'',secret=secretKey();
  if(!root||!secret)return;
  try{
