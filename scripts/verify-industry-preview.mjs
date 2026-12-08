@@ -14,12 +14,9 @@ try{
   const page=await context.newPage();
   const errors=[];
   page.on('pageerror',e=>errors.push(String(e.message)));
-  // Keep repository demo data stable while testing. Third-party images are allowed;
-  // dynamic catalog/auth requests would otherwise replace card nodes mid-screenshot.
-  await page.route('**/*',request=>{
-    const u=new URL(request.request().url());
-    return ['127.0.0.1','localhost','images.unsplash.com'].includes(u.hostname)?request.continue():request.abort();
-  });
+  // Exercise the built site with its real browser network behavior. Blocking
+  // catalog/auth requests can leave SSR markup in a state that differs from
+  // the hydrated client tree and produce misleading React hydration failures.
   const response=await page.goto('http://127.0.0.1:4173/beli-website/',{waitUntil:'domcontentloaded',timeout:30000});
   assert.equal(response?.status(),200,device.name+' site HTTP status');
   await page.locator('[data-industry-preview]').first().waitFor({state:'visible'});
