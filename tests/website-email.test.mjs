@@ -36,6 +36,10 @@ test('Only verified DOKU payment can trigger payment email dispatch',()=>{
  assert.match(worker,/job.event_type==='payment_paid'&&order.payment_status!=='paid'/);
  assert.match(worker,/payment.status!=='paid'/);
  assert.match(worker,/payment.environment!=='production'/);
+ assert.match(worker,/order_total_breakdown/);
+ assert.match(worker,/Durasi layanan/);
+ assert.match(worker,/Editing website/);
+ assert.match(worker,/Kode promo/);
 });
 
 test('Mail delivery is secret-guarded, official, and branded',()=>{
