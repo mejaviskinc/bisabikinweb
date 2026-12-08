@@ -14,7 +14,7 @@ export default function DomainChecker(){
 
   async function check(event:FormEvent){
     event.preventDefault();if(!domain.trim())return;
-    setStatus('checking');setMessage('Memeriksa ketersediaan dan harga domain melalui Hostinger.');setChecked('');setProduct(null);
+    setStatus('checking');setMessage('Memeriksa ketersediaan dan harga domain.');setChecked('');setProduct(null);
     try{
       const response=await fetch(SALES,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'check',domain:domain.trim().toLowerCase()}),cache:'no-store'});
       const result=await response.json().catch(()=>({ok:false,message:'Respons server tidak valid.'}));
@@ -30,7 +30,7 @@ export default function DomainChecker(){
   return <section className="section domain-checker" id="cek-domain" aria-labelledby="domain-checker-title">
     <div className="domain-checker-inner">
       <div className="domain-checker-copy">
-        <span className="eyebrow"><i className="status-dot"/> DOMAIN SEARCH / HOSTINGER</span>
+        <span className="eyebrow"><i className="status-dot"/> PENCARIAN DOMAIN</span>
         <h2 id="domain-checker-title">Temukan domain.<br/><em>Bangun website.</em></h2>
         <p>Cari nama domain dan lihat harga registrasinya. Setelah itu, gabungkan domain dengan paket website BisaBikinWeb dalam satu checkout.</p>
         <div className="domain-checker-note"><ShieldCheck size={16}/> Harga domain ditampilkan terpisah dan ditambahkan ke total paket website.</div>
@@ -42,7 +42,7 @@ export default function DomainChecker(){
             <input id="domain-checker-input" value={domain} onChange={e=>{setDomain(e.target.value);setStatus('idle');setChecked('');setProduct(null);setMessage('')}} placeholder="namabisnis.com" autoComplete="url" inputMode="url" required/>
             <button className="btn primary" type="submit" disabled={status==='checking'}>{status==='checking'?<LoaderCircle size={17} className="domain-spin"/>:<Search size={17}/>}Cek domain</button>
           </div>
-          <small>Ketersediaan dan harga mengikuti katalog Hostinger yang tersedia untuk BisaBikinWeb.</small>
+          <small>Ketersediaan dan harga mengikuti katalog domain yang tersedia untuk BisaBikinWeb.</small>
         </form>
         {message&&<div className={'domain-checker-status '+(status==='available'?'is-success':status==='unavailable'||status==='error'?'is-error':'')} role="status" aria-live="polite">
           {status==='available'?<CheckCircle2 size={18}/>:status==='unavailable'||status==='error'?<AlertCircle size={18}/>:null}<span>{message}</span>
