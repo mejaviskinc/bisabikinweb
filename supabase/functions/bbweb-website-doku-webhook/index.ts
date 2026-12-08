@@ -35,7 +35,7 @@ async function verify(req:Request,raw:string){
  return crypto.subtle.verify('HMAC',key,bytes,encoder.encode(payload));
 }
 async function notifyWebsiteEmail(orderId:string){
- if(!Deno.env.get('HOSTINGER_MAIL_API_TOKEN'))return;
+ if(!Deno.env.get('HOSTINGER_MAIL_API_TOKEN')&&!Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN'))return;
  const root=Deno.env.get('SUPABASE_URL')||'',secret=key();
  if(!root||!secret)return;
  try{
