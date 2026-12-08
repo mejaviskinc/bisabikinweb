@@ -68,7 +68,7 @@ export default function DomainSalesDashboard({session}:Props){
    {!canEnableAutomatic&&<p className="domain-sales-warning"><AlertTriangle size={16}/> Penjualan otomatis terkunci sampai DOKU memakai mode production dan akun Hostinger memiliki metode pembayaran default yang aktif.</p>}
   </section>
   <section className="admin-panel domain-sales-panel">
-   <div className="admin-panel-head"><div><span className="admin-section-kicker">SELLING PRICE</span><h2>Atur katalog dan margin</h2><p>Pilih item registrasi dari katalog Hostinger, lalu tetapkan harga jual dalam rupiah. Registrasi otomatis tahap awal hanya untuk .com, .net, .org, .site, .online, dan .store.</p></div></div>
+   <div className="admin-panel-head"><div><span className="admin-section-kicker">SELLING PRICE</span><h2>Atur katalog dan margin</h2><p>Pilih item registrasi dari katalog Hostinger, lalu tetapkan harga jual dalam rupiah. Registrasi otomatis mendukung .com, .net, .org, .site, .online, .store, .id, .co.id, dan .web.id jika tersedia pada katalog Hostinger.</p></div></div>
    <form className="admin-form admin-form-grid" onSubmit={saveCatalog}>
     <label className="wide">Item harga Hostinger<select required value={itemId} onChange={e=>chooseItem(e.target.value)}><option value="">Pilih item katalog</option>{priceOptions.map(x=><option key={x.id} value={x.id}>{x.name} · {x.currency} {Number.isFinite(x.cost)?x.cost.toFixed(2):'—'} · {x.id}</option>)}</select></label>
     <label>Ekstensi TLD<input required value={tld} onChange={e=>setTld(e.target.value.toLowerCase().replace(/[^a-z.]/g,''))} placeholder="com"/></label>
