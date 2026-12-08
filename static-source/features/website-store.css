@@ -150,3 +150,7 @@
 .ws-selected-template-preview{display:grid;gap:12px;margin-top:14px;min-width:0}
 .ws-selected-template-preview .ws-preview{max-width:100%;min-height:180px}
 .ws-selected-template-preview .ws-live-canvas{min-height:180px}
+
+.ws-phone-field{display:grid;grid-template-columns:minmax(145px,.72fr) minmax(0,1.28fr);gap:10px;min-width:0}
+.ws-phone-field label{display:grid;gap:7px;min-width:0}
+@media(max-width:560px){.ws-phone-field{grid-template-columns:1fr}}
