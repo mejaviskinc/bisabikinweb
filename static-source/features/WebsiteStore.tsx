@@ -16,16 +16,14 @@ import IndustrySitePreview from '../components/IndustrySitePreview';
 import DokuPaymentChannels from '../components/DokuPaymentChannels';
 
 type Template={slug:string;title:string;category:string;description:string;features?:string[];image_url?:string;demo_url?:string;theme?:string;concept?:boolean};
-type Package={slug:string;name:string;description:string;base_price:number|null;features:string[]};
-const legacyConcepts:Template[]=websiteConcepts.map(x=>({...x,concept:true}));
+ const legacyConcepts:Template[]=websiteConcepts.map(x=>({...x,concept:true}));
 const conceptTemplates:Template[]=websiteDemos.map(d=>({slug:d.slug,title:d.title,category:d.category,description:d.description,features:d.highlights,image_url:d.image,demo_url:publicDemoUrl(d.slug,{subdomainsReady:TEMPLATE_SUBDOMAINS_READY}),concept:false,theme:d.category}));
-const basePackages:Package[]=websitePackages.map(x=>({...x,features:[...x.features]}));
-const pendingConsultationKey='bbweb_pending_website_consultation';
+ const pendingConsultationKey='bbweb_pending_website_consultation';
 function rememberPaidConsultation(orderId:string){try{sessionStorage.setItem(pendingConsultationKey,orderId)}catch{}}
 function websitePaidConsultationMessage(order:any){
  const category=websiteCategories.find(c=>c.slug===order.category)?.label||order.category||'-';
  const design=websiteDemos.find(d=>d.slug===order.template_slug)?.title||order.template_slug||'Desain custom';
- const selectedPackage=websitePackages.find(p=>p.slug===order.package_slug)?.name||order.package_slug||'-';
+ const selectedPackage=order.order_total_breakdown?.package?.term_months?'Website BisaBikinWeb ('+order.order_total_breakdown.package.term_months+' bulan)':websitePackages.find(p=>p.slug===order.package_slug)?.name||order.package_slug||'-';
  return [
   'Halo tim BisaBikinWeb, saya ingin melanjutkan konsultasi desain website setelah pembayaran terverifikasi.',
   '',
@@ -75,20 +73,18 @@ function Preview({item}:{item:Template}){
   {item.concept?<span className="ws-concept-tag">Ilustrasi konsep</span>:demoUrl&&<span className="ws-concept-tag ws-demo-tag">LIVE DEMO TERSEDIA</span>}
  </div>
 }
-const campaignNormalPrices:Record<string,number>={starter:1490000,business:3490000,commerce:6990000};
-function campaignActive(){const now=Date.now();return now>=Date.parse('2026-11-25T00:00:00+07:00')&&now<Date.parse('2026-12-10T00:00:00+07:00')}
-function campaignDiscount(p:Package|undefined){return Boolean(p&&campaignActive()&&campaignNormalPrices[p.slug]&&p.base_price===campaignNormalPrices[p.slug]-500000)}
-function CampaignPrice({item}:{item:Package}){
- if(campaignDiscount(item))return <><del style={{display:'block',fontSize:'0.8em',opacity:0.75}}>{rupiah(campaignNormalPrices[item.slug])}</del><strong>{rupiah(item.base_price)}</strong><small style={{display:'block',fontWeight:700}}>HEMAT Rp500.000</small></>;
- return <strong>{item.base_price===null?'Mulai '+rupiah(12500000)+' (penawaran)':rupiah(item.base_price)}</strong>;
-}
-function PriceCards({items}:{items:Package[]}){
- const promo=items.some(campaignDiscount);
- return <>{promo&&<div role="status" style={{background:"#111",color:"#fff",padding:"18px",borderRadius:"12px",marginBottom:"20px"}}><strong style={{color:"#b5ff37"}}>WEBSITE UPGRADE FESTIVAL — DISKON Rp500.000</strong><p style={{margin:"8px 0 0"}}>Potongan langsung untuk paket standar hingga 9 Desember 2026, pukul 23.59 WIB. Custom: potongan melalui penawaran tertulis. Tidak berlaku untuk domain, hosting, dan add-on.</p></div>}<div className="ws-package-grid">{items.map(p=><article className="ws-package" key={p.slug}>
-  <small>PAKET / {p.slug.toUpperCase()}</small><h2>{p.name}</h2><CampaignPrice item={p}/>
-  <p>{p.description}</p><ul>{(p.features||[]).map(f=><li key={f}><Check size={14}/>{f}</li>)}</ul>
-  <a className="btn primary" href={'/pesan-website/?paket='+encodeURIComponent(p.slug)}>Pilih paket <ArrowUpRight size={16}/></a>
- </article>)}</div></>
+const websiteTermPrices:Record<string,number>={12:1500000,24:2000000,36:2800000};
+const WEBSITE_EDITING_ADDON=350000;
+const WEBSITE_PROMO_CODE='BISABIKINWEB700';
+const WEBSITE_PROMO_DISCOUNT=700000;
+function PriceCards(){
+ return <div className="ws-package-grid"><article className="ws-package ws-standard-package">
+  <small>PAKET WEBSITE / STANDAR</small><h2>Website BisaBikinWeb</h2>
+  <p>Satu paket website profesional yang dapat dipilih berdasarkan masa layanan. Pilih durasi yang paling sesuai dengan rencana bisnismu.</p>
+  <div className="ws-term-price-list"><div><span>1 tahun</span><strong>Rp1.500.000</strong></div><div><span>2 tahun</span><strong>Rp2.000.000</strong></div><div><span>3 tahun</span><strong>Rp2.800.000</strong></div></div>
+  <ul>{['Website responsif desktop dan mobile','Penyesuaian template dan identitas bisnis','SEO on-page dasar','Konsultasi dan pengerjaan sesuai brief'].map(f=><li key={f}><Check size={14}/>{f}</li>)}</ul>
+  <a className="btn primary" href="/pesan-website/">Pilih paket website <ArrowUpRight size={16}/></a>
+ </article></div>;
 }
 function WebsitePricingDetails(){
  return <>
@@ -98,7 +94,7 @@ function WebsitePricingDetails(){
  </section>
  <section className="section bbw-policy-section" aria-label="Harga fitur tambahan">
   <div className="bbw-policy-heading"><small>ADD-ON</small><h2>Fitur tambahan dengan biaya terpisah.</h2><p>Pilih hanya fitur yang diperlukan. Harga bersifat mulai dari dan dapat berubah menurut kompleksitas teknis.</p></div>
-  <div className="bbw-addons">{priceAddons.map(([label,price])=><div className="bbw-addon-row" key={label}><span>{label}</span><strong>Mulai {rupiah(price)}</strong></div>)}</div>
+  <div className="bbw-addons"><div className="bbw-addon-row"><span>Editing website (opsional)</span><strong>{rupiah(WEBSITE_EDITING_ADDON)}</strong></div>{priceAddons.map(([label,price])=><div className="bbw-addon-row" key={label}><span>{label}</span><strong>Mulai {rupiah(price)}</strong></div>)}</div>
  </section>
  <section className="section bbw-policy-section" aria-label="Syarat paket pembuatan website">
   <div className="bbw-policy-heading"><small>SYARAT LAYANAN</small><h2>Scope jelas. Biaya terukur.</h2></div>
@@ -108,25 +104,23 @@ function WebsitePricingDetails(){
 }
 export default function WebsiteStore({path}:{path:string}){
  const [templates,setTemplates]=useState<Template[]>(conceptTemplates);
- const [packages,setPackages]=useState<Package[]>(basePackages);
- const [search,setSearch]=useState(''),[category,setCategory]=useState(websiteCategories.some(c=>c.slug===path.split('/')[2])?path.split('/')[2]:'semua');
+   const [search,setSearch]=useState(''),[category,setCategory]=useState(websiteCategories.some(c=>c.slug===path.split('/')[2])?path.split('/')[2]:'semua');
  useEffect(()=>{let active=true;getWebsiteCatalog().then(rows=>{
   if(!active||!rows)return;
   if(rows.templates.length)setTemplates(()=>{const remote=rows.templates.filter(t=>/^[a-z0-9-]+$/.test(String(t.slug||''))).map(t=>({...t,concept:false}));const remoteBySlug=new Map(remote.map(t=>[t.slug,t]));return [...conceptTemplates.map(local=>({...local,...(remoteBySlug.get(local.slug)||{}),title:local.title,description:local.description,features:local.features,image_url:local.image_url,demo_url:local.demo_url,category:local.category})),...remote.filter(t=>!conceptTemplates.some(local=>local.slug===t.slug))];});
-  if(rows.packages.length)setPackages(rows.packages.map(p=>({...p,base_price:p.base_price==null?null:Number(p.base_price)})));
- });return()=>{active=false}},[]);
+  });return()=>{active=false}},[]);
  const match=path.match(/^\/desain\/([a-z0-9-]+)$/);
  const item=match?(templates.find(t=>t.slug===match[1])||legacyConcepts.find(t=>t.slug===match[1])):null;
  const categorySlug=path.startsWith('/beli-website/')?path.split('/')[2]:null;
  useEffect(()=>{if(categorySlug&&websiteCategories.some(c=>c.slug===categorySlug))setCategory(categorySlug)},[categorySlug]);
  const visible=useMemo(()=>templates.filter(t=>(category==='semua'||t.category===category)&&[t.title,t.description,t.category].join(' ').toLowerCase().includes(search.toLowerCase().trim())),[templates,category,search]);
- if(path==='/harga-website')return <div className="ws-root"><section className="ws-hero section"><small>PAKET WEBSITE / TRANSPARAN</small><h1>Harga website.<br/><em>Jelas dari awal.</em></h1><p>Pilih Starter, Business, Commerce, atau Custom sesuai kebutuhan. Harga paket standar mengikuti katalog terbaru. Setiap paket punya batas fitur dan revisi yang jelas.</p><div className="ws-actions"><a className="btn primary" href="/beli-website/">Jelajahi desain <ArrowRight size={17}/></a></div></section><section className="section ws-section"><PriceCards items={packages}/><p className="ws-disclaimer">Paket standar dibayar penuh melalui checkout DOKU sesuai nominal yang tampil. Harga belum termasuk domain, hosting, add-on, biaya transaksi dan perpanjangan. Custom membutuhkan penawaran tertulis lebih dulu.</p></section><WebsitePricingDetails/></div>;
+ if(path==='/harga-website')return <div className="ws-root"><section className="ws-hero section"><small>PAKET WEBSITE / TRANSPARAN</small><h1>Harga website.<br/><em>Jelas dari awal.</em></h1><p>Satu paket website profesional dengan tiga pilihan masa layanan. Harga transparan berdasarkan durasi, sedangkan domain dan layanan editing ditampilkan terpisah sebelum pembayaran.</p><div className="ws-actions"><a className="btn primary" href="/beli-website/">Jelajahi desain <ArrowRight size={17}/></a></div></section><section className="section ws-section"><PriceCards/><p className="ws-disclaimer">Harga website: 1 tahun Rp1.500.000, 2 tahun Rp2.000.000, dan 3 tahun Rp2.800.000. Editing website opsional Rp350.000. Gunakan kode BISABIKINWEB700 untuk diskon Rp700.000. Domain, hosting, biaya transaksi, dan perpanjangan ditampilkan atau ditagihkan terpisah sesuai ketentuan.</p></section><WebsitePricingDetails/></div>;
  if(match){
   if(!item)return <section className="section ws-root"><h1>Desain belum tersedia.</h1><p>Desain ini mungkin belum dipublikasikan. Silakan kembali ke katalog.</p><a className="btn primary" href="/beli-website/">Lihat katalog</a></section>;
   const cat=websiteCategories.find(c=>c.slug===item.category);
-  return <div className="ws-root"><section className="section ws-detail"><nav aria-label="Breadcrumb" className="ws-breadcrumb"><a href="/beli-website/">Beli Website</a><span>/</span>{cat?.label||item.category}</nav><div className="ws-detail-grid"><div><small>DESAIN / {String(item.category).toUpperCase()}</small><h1>{item.title}<em>.</em></h1>{safeUrl(item.demo_url)&&<div className="ws-live-status"><span/> Website demo aktif — bisa dibuka di browser</div>}<p>{item.description}</p><ul className="ws-feature-list">{(item.features?.length?item.features:cat?.features||[]).map(f=><li key={f}><Check size={16}/>{f}</li>)}</ul><div className="ws-actions"><a className="btn primary" href={'/pesan-website/?desain='+encodeURIComponent(item.slug)}>Pilih desain <ArrowUpRight size={17}/></a>{safeUrl(item.demo_url)&&<a className="btn ws-live-button" href={safeUrl(item.demo_url)} target="_blank" rel="noopener noreferrer">Buka website demo <ArrowUpRight size={16}/></a>}</div>{item.concept&&<p className="ws-disclaimer">Ini ilustrasi konsep, bukan template siap pakai atau situs live. Detail desain dan ruang lingkup disepakati saat pemesanan.</p>}</div><Preview item={item}/></div></section><section className="section ws-section"><h2>Pilih paket pengerjaan</h2><PriceCards items={packages}/></section></div>;
+  return <div className="ws-root"><section className="section ws-detail"><nav aria-label="Breadcrumb" className="ws-breadcrumb"><a href="/beli-website/">Beli Website</a><span>/</span>{cat?.label||item.category}</nav><div className="ws-detail-grid"><div><small>DESAIN / {String(item.category).toUpperCase()}</small><h1>{item.title}<em>.</em></h1>{safeUrl(item.demo_url)&&<div className="ws-live-status"><span/> Website demo aktif — bisa dibuka di browser</div>}<p>{item.description}</p><ul className="ws-feature-list">{(item.features?.length?item.features:cat?.features||[]).map(f=><li key={f}><Check size={16}/>{f}</li>)}</ul><div className="ws-actions"><a className="btn primary" href={'/pesan-website/?desain='+encodeURIComponent(item.slug)}>Pilih desain <ArrowUpRight size={17}/></a>{safeUrl(item.demo_url)&&<a className="btn ws-live-button" href={safeUrl(item.demo_url)} target="_blank" rel="noopener noreferrer">Buka website demo <ArrowUpRight size={16}/></a>}</div>{item.concept&&<p className="ws-disclaimer">Ini ilustrasi konsep, bukan template siap pakai atau situs live. Detail desain dan ruang lingkup disepakati saat pemesanan.</p>}</div><Preview item={item}/></div></section><section className="section ws-section"><h2>Pilih durasi website</h2><PriceCards/></section></div>;
  }
- return <div className="ws-root"><section className="section ws-hero"><div className="ws-hero-layout"><div><small>BISABIKINWEB.ID / 60 LIVE WEBSITE DEMOS</small><h1>Website impianmu.<br/><em>Pilih, pesan, jadi.</em></h1><p>Jelajahi 60 konsep website multipage dalam delapan industri. Setiap demo memperlihatkan struktur navigasi dan layanan yang relevan dengan cara bisnis bekerja, lalu pilih desain untuk mengirim brief. Pilih paket standar, isi data, lalu langsung diarahkan ke pembayaran DOKU. Paket Custom tetap melalui penawaran manual.</p><div className="ws-actions"><a className="btn primary" href="/pesan-website/?mulai=domain">Mulai dari domain <ArrowRight size={17}/></a><a className="btn" href="#koleksi">Pilih dari 60 desain</a><a className="btn" href="/harga-website/">Bandingkan paket</a></div></div><div className="ws-hero-visual"><Preview item={conceptTemplates[1]}/><span>DESIGN FOR YOUR BUSINESS</span></div></div></section>
+ return <div className="ws-root"><section className="section ws-hero"><div className="ws-hero-layout"><div><small>BISABIKINWEB.ID / 60 LIVE WEBSITE DEMOS</small><h1>Website impianmu.<br/><em>Pilih, pesan, jadi.</em></h1><p>Jelajahi 60 konsep website multipage dalam delapan industri. Setiap demo memperlihatkan struktur navigasi dan layanan yang relevan dengan cara bisnis bekerja, lalu pilih desain untuk mengirim brief. Pilih durasi layanan, isi data bisnis, lalu langsung diarahkan ke pembayaran DOKU.</p><div className="ws-actions"><a className="btn primary" href="/pesan-website/?mulai=domain">Mulai dari domain <ArrowRight size={17}/></a><a className="btn" href="#koleksi">Pilih dari 60 desain</a><a className="btn" href="/harga-website/">Bandingkan paket</a></div></div><div className="ws-hero-visual"><Preview item={conceptTemplates[1]}/><span>DESIGN FOR YOUR BUSINESS</span></div></div></section>
  <section className="ws-steps section" aria-label="Cara memesan website">{[['01','Domain atau desain','Mulai dari domain atau 60 demo website.'],['02','Paket & data bisnis','Pilih paket, durasi, dan isi kebutuhan.'],['03','Konfirmasi nominal','Tinjau harga paket standar dan biaya yang belum termasuk.'],['04','DOKU & progres','Langsung bayar lalu pantau pesanan di akun.']].map(step=><article key={step[0]}><small>{step[0]}</small><h2>{step[1]}</h2><p>{step[2]}</p></article>)}</section>
  <section className="section ws-section" id="koleksi"><div className="ws-section-heading"><div><small>KATALOG DESAIN WEBSITE</small><h2>Desain untuk<br/><em>setiap bisnis.</em></h2><p>60 konsep ini ditata sebagai website multipage sesuai industrinya, dengan halaman katalog, layanan, cerita usaha dan inquiry simulasi. Fitur produksi dan integrasi dijelaskan pada penawaran.</p></div><a className="text-link" href="/harga-website/">Lihat daftar harga <ArrowUpRight size={17}/></a></div><div className="ws-category-quick" role="group" aria-label="Pilih tipe desain website">
    <button type="button" className={category==='semua'?'active':''} aria-pressed={category==='semua'} onClick={()=>setCategory('semua')}><span>SEMUA DESAIN</span><strong>60 Website</strong><small>Jelajahi delapan industri</small></button>
@@ -134,45 +128,49 @@ export default function WebsiteStore({path}:{path:string}){
    <button type="button" className={category==='toko-online'?'active':''} aria-pressed={category==='toko-online'} onClick={()=>setCategory('toko-online')}><span>TOKO ONLINE</span><strong>E-Commerce</strong><small>Produk · Harga · Keranjang Belanja</small></button>
   </div><div className="ws-toolbar"><label><Search size={18}/><input type="search" value={search} onChange={e=>setSearch(e.target.value)} placeholder="Cari desain atau industri..." aria-label="Cari desain website"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter kategori website"><option value="semua">Semua kategori</option>{websiteCategories.map(c=><option value={c.slug} key={c.slug}>{c.label}</option>)}</select></div><div className="ws-template-grid">{visible.map(t=><article className="ws-template" key={t.slug}><div className="ws-template-visual"><Preview item={t}/><a className="ws-template-visual-link" href={safeUrl(t.demo_url)||'/desain/'+t.slug+'/'} target={safeUrl(t.demo_url)?'_blank':undefined} rel={safeUrl(t.demo_url)?'noopener noreferrer':undefined} aria-label={(safeUrl(t.demo_url)?'Buka website demo ':'Detail desain ')+t.title}><span>Buka website <ArrowUpRight size={16}/></span></a></div><div className="ws-template-copy"><span className={"ws-type-badge ws-type-"+t.category}>{t.category==='company-profile'?'COMPANY PROFILE':t.category==='toko-online'?'E-COMMERCE':websiteCategories.find(c=>c.slug===t.category)?.label||t.category}</span><h3>{t.title}</h3><p>{t.description}</p><div>{safeUrl(t.demo_url)&&<a className="ws-live-link" href={safeUrl(t.demo_url)} target="_blank" rel="noopener noreferrer">Buka demo <ArrowUpRight size={15}/></a>}<a href={'/desain/'+t.slug+'/'}>Detail desain <ArrowUpRight size={15}/></a><a href={'/pesan-website/?desain='+encodeURIComponent(t.slug)}>Pesan <ArrowRight size={15}/></a></div></div></article>)}</div>{!visible.length&&<p className="ws-empty">Belum ada desain di kategori ini. Coba kategori lain atau <a href="/kontak/">konsultasikan desain custom.</a></p>}</section>
  <section className="section ws-categories"><div className="ws-section-heading"><div><small>PILIH BERDASARKAN INDUSTRI</small><h2>Website sesuai<br/><em>cara bisnismu bekerja.</em></h2></div></div><div className="ws-category-grid">{websiteCategories.map(c=><a href={'/beli-website/'+c.slug+'/'} key={c.slug}><span>{c.label}</span><p>{c.lead}</p><ArrowUpRight size={19}/></a>)}</div></section>
- <section className="section ws-section"><div className="ws-section-heading"><div><small>PAKET PENGERJAAN</small><h2>Pilih yang masuk<br/><em>ke anggaranmu.</em></h2></div></div><PriceCards items={packages}/></section>
+ <section className="section ws-section"><div className="ws-section-heading"><div><small>PAKET WEBSITE / DURASI</small><h2>Pilih masa layanan<br/><em>sesuai rencanamu.</em></h2></div></div><PriceCards/></section>
  <section className="section ws-closing"><Globe2 size={28}/><h2>Masih belum menemukan desain yang cocok?</h2><p>Website custom selalu bisa dibicarakan. Jelaskan kebutuhanmu, kami bantu susun scope dan penawarannya.</p><a className="btn primary" href="/pesan-website/?paket=custom">Pesan website custom <ArrowUpRight size={17}/></a></section></div>;
 }
 
 export function WebsiteCheckout(){
- const [packageSlug,setPackageSlug]=useState('starter'),[templateSlug,setTemplateSlug]=useState('');
- const [packages,setPackages]=useState<Package[]>(basePackages);
+ const [templateSlug,setTemplateSlug]=useState('');
  const [fields,setFields]=useState({full_name:'',email:'',phone:'',company:'',category:'umkm',domain:'',reference_url:'',brief:''});
  const [domainProduct,setDomainProduct]=useState<any>(null),[domainManualReview,setDomainManualReview]=useState(false),[domainChecking,setDomainChecking]=useState(false),[domainMessage,setDomainMessage]=useState('');
- const [domainRegistrant,setDomainRegistrant]=useState({country:'ID',address:'',city:'',state:'',zip:''}),[customDesign,setCustomDesign]=useState(false);
+ const [domainRegistrant,setDomainRegistrant]=useState({country:'ID',address:'',city:'',state:'',zip:''});
  const [step,setStep]=useState(0);
- const [serviceTerm,setServiceTerm]=useState('12'),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
+ const [serviceTerm,setServiceTerm]=useState('12'),[editingAddon,setEditingAddon]=useState(false),[promoCode,setPromoCode]=useState(''),[phoneCountryCode,setPhoneCountryCode]=useState('+62'),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[paymentError,setPaymentError]=useState(''),[result,setResult]=useState<any>(null),[logged,setLogged]=useState<boolean|null>(null);
  useEffect(()=>{
   const query=new URLSearchParams(location.search);
-  const pkg=query.get('paket'),design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
+  const design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
   const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
-  if(pkg&&/^[a-z0-9-]+$/.test(pkg))setPackageSlug(pkg);
+  // The legacy package query is ignored: checkout now has one standard website offer.
   if(requestedDomain&&requestedDomain.length<=253)setFields(f=>({...f,domain:requestedDomain}));
-  if(startingPoint==='domain')setStep(0);else if(design)setStep(2);
+  if(startingPoint==='domain')setStep(0);else if(design)setStep(1);
   if(design&&/^[a-z0-9-]+$/.test(design)){
    setTemplateSlug(design);
    const chosen=websiteDemos.find(d=>d.slug===design);
-   if(chosen){setFields(f=>({...f,category:chosen.category}));if(!pkg)setPackageSlug(chosen.packageSlug)}
+   if(chosen)setFields(f=>({...f,category:chosen.category}))
   }
   customerGetSession().then(s=>{
    setLogged(Boolean(s));
    if(s?.user?.email)setFields(f=>({...f,email:s.user.email||f.email,full_name:s.user.user_metadata?.full_name||f.full_name,phone:s.user.user_metadata?.phone||f.phone}));
   }).catch(()=>setLogged(false));
-  getWebsiteCatalog().then(rows=>{if(rows?.packages.length)setPackages(rows.packages.map(p=>({...p,base_price:p.base_price==null?null:Number(p.base_price)})))});
+  // Checkout prices are fixed and validated by the server.
  },[]);
- const current=packages.find(p=>p.slug===packageSlug);
- const directCheckout=Boolean(current&&['starter','business','commerce'].includes(packageSlug)&&current.base_price!==null&&Number.isSafeInteger(Number(current.base_price))&&Number(current.base_price)>0);
+  const websiteBasePrice=websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices]||0;
+ const promoApplied=promoCode.trim().toUpperCase()===WEBSITE_PROMO_CODE;
+ const promoDiscount=promoApplied?Math.min(WEBSITE_PROMO_DISCOUNT,websiteBasePrice):0;
+ const checkoutSubtotal=websiteBasePrice+(editingAddon?WEBSITE_EDITING_ADDON:0);
+ const checkoutTotal=checkoutSubtotal-promoDiscount+Number(domainProduct?.sale_price_idr||0);
+ const directCheckout=websiteBasePrice>0;
  const selectedDesign=websiteDemos.find(d=>d.slug===templateSlug);
  const safeDokuUrl=(raw:unknown,mode:string)=>{try{const u=new URL(String(raw||''));return u.protocol==='https:'&&!u.username&&!u.password&&(mode==='production'?['checkout.doku.com','jokul.doku.com']:['sandbox.doku.com']).includes(u.hostname)?u.href:''}catch{return ''}};
  const setField=(key:keyof typeof fields,value:string)=>setFields(p=>({...p,[key]:value}));
  const normalizedDomain=fields.domain.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
+ const normalizedPhone=fields.phone.trim().startsWith('+')?'+'+fields.phone.replace(/\D/g,''):phoneCountryCode+fields.phone.replace(/\D/g,'').replace(/^0/,'');
  const domainValid=!normalizedDomain||/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(normalizedDomain);
- const stepNames=['Domain','Paket website','Template website','Data bisnis','Tinjau pesanan'];
+ const stepNames=['Domain','Template website','Data bisnis','Paket website','Tinjau pesanan'];
  function validate(index:number){
   if(index===0){
    if(!domainValid)return 'Format domain tidak valid. Contoh: bisnisanda.com.';
@@ -180,17 +178,17 @@ export function WebsiteCheckout(){
    if(normalizedDomain&&!domainProduct&&!domainManualReview)return 'Periksa domain terlebih dahulu. Jika belum mendukung pembayaran otomatis, sistem akan mencatatnya untuk konsultasi manual.';
    if(domainProduct&&(!domainRegistrant.address.trim()||!domainRegistrant.city.trim()||!domainRegistrant.state.trim()||!domainRegistrant.zip.trim()))return 'Lengkapi alamat pemilik domain untuk pendaftaran.';
   }
-  if(index===1){
-   if(!current)return 'Pilih salah satu paket website yang tersedia.';
-   if(domainProduct&&!['starter','business','commerce'].includes(packageSlug))return 'Pembelian domain otomatis hanya tersedia bersama paket Starter, Business, atau Commerce.';
-  }
-  if(index===2&&!templateSlug&&!customDesign)return 'Pilih salah satu template website atau desain custom.';
-  if(index===3){
+  if(index===1&&!templateSlug)return 'Pilih salah satu template website.';
+  if(index===2){
    if(fields.full_name.trim().length<2||fields.company.trim().length<2)return 'Nama lengkap dan nama bisnis wajib diisi.';
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()))return 'Email akun belum valid.';
-   if(!/^\+?[0-9()\s.-]{7,32}$/.test(fields.phone.trim()))return 'Nomor WhatsApp belum valid.';
+   if(!/^\+[0-9]{7,16}$/.test(normalizedPhone))return 'Nomor WhatsApp belum valid. Periksa kode negara dan nomor telepon.';
    if(fields.brief.trim().length<20)return 'Jelaskan kebutuhan website minimal 20 karakter.';
    if(fields.reference_url){try{const u=new URL(fields.reference_url);if(u.protocol!=='https:')return 'Link referensi harus menggunakan HTTPS.'}catch{return 'Link referensi tidak valid.'}}
+  }
+  if(index===3){
+   if(!websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices])return 'Pilih durasi website yang tersedia.';
+   if(promoCode.trim()&&!promoApplied)return 'Kode promo tidak valid. Gunakan BISABIKINWEB700 untuk diskon Rp700.000.';
   }
   return '';
  }
@@ -222,12 +220,12 @@ export function WebsiteCheckout(){
   if(!logged){setError('Silakan masuk ke akun pembeli terlebih dahulu.');return}
   setBusy(true);setError('');setPaymentError('');
   try{
-   const brief=fields.brief.trim()+'\n\nPreferensi durasi layanan: '+serviceTerm+' bulan (bukan biaya perpanjangan otomatis).';
+   const brief=fields.brief.trim()+'\n\nDurasi layanan: '+serviceTerm+' bulan. Editing website: '+(editingAddon?'Ya':'Tidak')+'. Kode promo: '+(promoApplied?WEBSITE_PROMO_CODE:'Tidak digunakan')+'.';
    const response=await websiteStoreApi('create_order',{
-    checkout_mode:directCheckout?'instant':'quote',
-    expected_base_price:directCheckout?Number(current?.base_price):null,
-    package_slug:packageSlug,template_slug:templateSlug||null,
-    ...fields,domain:normalizedDomain,domain_purchase:Boolean(domainProduct),domain_registrant:domainRegistrant,brief
+    checkout_mode:'instant',
+    expected_base_price:websiteBasePrice,service_term_months:Number(serviceTerm),editing_addon:editingAddon,promo_code:promoApplied?WEBSITE_PROMO_CODE:'',
+    package_slug:'starter',template_slug:templateSlug||null,
+    ...fields,phone:normalizedPhone,domain:normalizedDomain,domain_purchase:Boolean(domainProduct),domain_registrant:domainRegistrant,brief
    });
    const order=response.order;
    setResult(order);
@@ -249,8 +247,8 @@ export function WebsiteCheckout(){
  </section>;
  return <div className="ws-root"><section className="section ws-order">
   <nav aria-label="Breadcrumb" className="ws-breadcrumb"><a href="/beli-website/">Beli Website</a><span>/</span>Checkout website</nav>
-  <small>WEBSITE ORDER / 4 LANGKAH</small><h1>Pesan website.<br/><em>Lebih mudah.</em></h1>
-  <p>Pilih domain atau desain, paket, lalu isi data bisnismu. Untuk paket standar, setelah konfirmasi pesanan kamu langsung diarahkan ke pembayaran resmi DOKU. Paket Custom tetap melalui penawaran manual. Biaya domain, hosting, perpanjangan, dan fitur tambahan tidak termasuk dalam harga paket website.</p>
+  <small>WEBSITE ORDER / 5 LANGKAH</small><h1>Pesan website.<br/><em>Lebih mudah.</em></h1>
+  <p>Pilih domain, durasi website, template, lalu isi data bisnismu. Setelah konfirmasi, kamu langsung diarahkan ke pembayaran resmi DOKU. Harga website mengikuti durasi yang dipilih; domain dan layanan editing ditampilkan terpisah dalam rincian checkout.</p>
   <ol className="ws-checkout-progress" aria-label="Tahapan pemesanan website">{stepNames.map((name,index)=><li key={name} className={step===index?'current':step>index?'done':''} aria-current={step===index?'step':undefined}><span>{step>index?<Check size={15}/>:String(index+1).padStart(2,'0')}</span><strong>{name}</strong></li>)}</ol>
   <div className="ws-order-layout"><form className="ws-form ws-checkout-wizard" onSubmit={submit} noValidate>
    {logged===false&&<div className="ws-notice">Untuk menyimpan nomor pesanan dan melihat status proyek, <a href="/account/">login atau daftar akun pembeli</a> terlebih dahulu. Kembali ke halaman ini setelah login.</div>}
@@ -263,34 +261,34 @@ export function WebsiteCheckout(){
      <label className="wide ws-domain-later"><input type="checkbox" checked={domainLater} onChange={e=>{setDomainLater(e.target.checked);if(e.target.checked){setField('domain','');setDomainProduct(null);setDomainManualReview(false);setDomainMessage('')}}}/><span>Saya ingin menentukan domain nanti, tanpa biaya domain di checkout ini.</span></label>
     </div>
    </div>}
-   {step===1&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 02 / PAKET WEBSITE</span><h2>Pilih paket pengerjaan.</h2><p>Harga domain yang sudah dipilih akan ditambahkan otomatis ke paket. Total akhir diperiksa dan dikunci oleh server. Paket Custom tetap melalui penawaran manual.</p>
-    <div className="ws-wizard-packages">{packages.map(p=><button key={p.slug} type="button" className={p.slug===packageSlug?'active':''} aria-pressed={p.slug===packageSlug} onClick={()=>setPackageSlug(p.slug)}><span>{p.name}</span><CampaignPrice item={p}/><small>{p.description}</small></button>)}</div>
-    <div className="ws-form-grid"><label>Jenis industri<select value={fields.category} onChange={e=>setField('category',e.target.value)}>{websiteCategories.map(c=><option key={c.slug} value={c.slug}>{c.label}</option>)}</select></label><label>Durasi layanan yang diinginkan<select value={serviceTerm} onChange={e=>setServiceTerm(e.target.value)}><option value="12">12 bulan</option><option value="24">24 bulan</option><option value="36">36 bulan</option></select><small>Durasi dan biaya perpanjangan belum termasuk dalam harga awal.</small></label></div>
+   {step===3&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 04 / PAKET WEBSITE</span><h2>Tentukan durasi website.</h2><p>Pilih masa layanan website standar. Harga sudah ditetapkan berdasarkan durasi dan total akhir akan diperiksa serta dikunci oleh server.</p>
+    <div className="ws-wizard-packages ws-term-packages">{[['12','1 tahun','Rp1.500.000'],['24','2 tahun','Rp2.000.000'],['36','3 tahun','Rp2.800.000']].map(([months,label,price])=><button key={months} type="button" className={serviceTerm===months?'active':''} aria-pressed={serviceTerm===months} onClick={()=>setServiceTerm(months)}><span>{label}</span><strong>{price}</strong><small>Website standar BisaBikinWeb</small></button>)}</div>
+    <div className="ws-form-grid"><label>Jenis industri<select value={fields.category} onChange={e=>setField('category',e.target.value)}>{websiteCategories.map(c=><option key={c.slug} value={c.slug}>{c.label}</option>)}</select></label><label className="wide ws-domain-later"><input type="checkbox" checked={editingAddon} onChange={e=>setEditingAddon(e.target.checked)}/><span>Tambahkan layanan editing website (+Rp350.000)</span></label><label className="wide">Kode promo BisaBikinWeb<input value={promoCode} onChange={e=>setPromoCode(e.target.value.toUpperCase())} maxLength={40} placeholder="Masukkan kode promo"/><small>{promoApplied?'Kode promo aktif: diskon Rp700.000.':'Gunakan kode BISABIKINWEB700 untuk diskon Rp700.000.'}</small></label></div>
    </div>}
-   {step===2&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 03 / PILIH TEMPLATE</span><h2>Pilih tampilan website.</h2><p>Pilih template dari katalog 60 desain atau gunakan desain custom. Pilihan ini menjadi referensi awal pengerjaan.</p>
-    <label className="wide">Template website<select value={customDesign?'__custom__':templateSlug} onChange={e=>{const v=e.target.value;setCustomDesign(v==='__custom__');setTemplateSlug(v==='__custom__'?'':v);const d=websiteDemos.find(x=>x.slug===v);if(d)setField('category',d.category)}}><option value="">Pilih template website</option><option value="__custom__">Desain custom</option>{websiteDemos.map(d=><option value={d.slug} key={d.slug}>{d.title} — {websiteCategories.find(c=>c.slug===d.category)?.label||d.category}</option>)}</select></label>
-    {selectedDesign&&<div className="ws-selected-design"><strong>{selectedDesign.title}</strong><span>{selectedDesign.category} · Template BisaBikinWeb</span><a href={publicDemoUrl(selectedDesign.slug,{subdomainsReady:TEMPLATE_SUBDOMAINS_READY})} target="_blank" rel="noopener noreferrer">Lihat website demo <ArrowUpRight size={15}/></a></div>}
+   {step===1&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 02 / PILIH TEMPLATE</span><h2>Pilih tampilan website.</h2><p>Pilih satu template dari katalog 60 desain website yang tersedia. Pilihan ini menjadi referensi awal pengerjaan.</p>
+    <label className="wide">Template website<select value={templateSlug} onChange={e=>{const v=e.target.value;setTemplateSlug(v);const d=websiteDemos.find(x=>x.slug===v);if(d)setField('category',d.category)}}><option value="">Pilih template website</option>{websiteDemos.map(d=><option value={d.slug} key={d.slug}>{d.title} — {websiteCategories.find(c=>c.slug===d.category)?.label||d.category}</option>)}</select></label>
+    {selectedDesign&&<div className="ws-selected-template-preview"><div className="ws-selected-design"><strong>{selectedDesign.title}</strong><span>{selectedDesign.category} · Template BisaBikinWeb</span><a href={publicDemoUrl(selectedDesign.slug,{subdomainsReady:TEMPLATE_SUBDOMAINS_READY})} target="_blank" rel="noopener noreferrer">Lihat website demo <ArrowUpRight size={15}/></a></div><Preview item={{slug:selectedDesign.slug,title:selectedDesign.title,category:selectedDesign.category,description:selectedDesign.description,features:selectedDesign.highlights,image_url:selectedDesign.image,demo_url:publicDemoUrl(selectedDesign.slug,{subdomainsReady:TEMPLATE_SUBDOMAINS_READY}),theme:selectedDesign.category}}/></div>}
    </div>}
-   {step===3&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 04 / INFORMASI PELANGGAN</span><h2>Ceritakan bisnismu.</h2><p>Informasi pesanan akan tersimpan di akun pembeli; notifikasi transaksional dapat dikirim melalui email resmi BisaBikinWeb.</p>
+   {step===2&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 03 / INFORMASI PELANGGAN</span><h2>Ceritakan bisnismu.</h2><p>Informasi pesanan akan tersimpan di akun pembeli; notifikasi transaksional dapat dikirim melalui email resmi BisaBikinWeb.</p>
     <div className="ws-form-grid">
      <label>Nama lengkap *<input maxLength={120} value={fields.full_name} onChange={e=>setField('full_name',e.target.value)} autoComplete="name"/></label>
      <label>Email akun *<input type="email" maxLength={254} value={fields.email} onChange={e=>setField('email',e.target.value)} autoComplete="email" readOnly={logged===true}/><small>Order disimpan menggunakan email akun yang sedang login.</small></label>
-     <label>Nomor WhatsApp *<input maxLength={32} value={fields.phone} onChange={e=>setField('phone',e.target.value)} placeholder="08..." autoComplete="tel"/></label>
+     <div className="ws-phone-field"><label>Kode negara<select value={phoneCountryCode} onChange={e=>setPhoneCountryCode(e.target.value)}><option value="+62">Indonesia (+62)</option><option value="+60">Malaysia (+60)</option><option value="+65">Singapura (+65)</option><option value="+1">Amerika/Kanada (+1)</option><option value="+44">Inggris (+44)</option><option value="+61">Australia (+61)</option><option value="+91">India (+91)</option><option value="+971">Uni Emirat Arab (+971)</option></select></label><label>Nomor WhatsApp *<input maxLength={32} value={fields.phone} onChange={e=>setField('phone',e.target.value)} placeholder="81234567890" autoComplete="tel"/></label></div>
      <label>Nama perusahaan / bisnis *<input maxLength={160} value={fields.company} onChange={e=>setField('company',e.target.value)} autoComplete="organization"/></label>
      <label className="wide">Contoh website referensi (opsional)<input type="url" maxLength={500} value={fields.reference_url} onChange={e=>setField('reference_url',e.target.value)} placeholder="https://..."/></label>
      <label className="wide">Brief kebutuhan website *<textarea rows={6} maxLength={3200} value={fields.brief} onChange={e=>setField('brief',e.target.value)} placeholder="Tujuan website, halaman, fitur, target pelanggan, kebutuhan integrasi, dan estimasi deadline..."/></label>
     </div>
    </div>}
-   {step===4&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 05 / KONFIRMASI</span><h2>Periksa sebelum bayar.</h2><p>Rincian harga dihitung dari paket dan katalog domain. Pembayaran dilakukan dalam satu transaksi DOKU.</p>
-    <dl className="ws-wizard-review"><div><dt>Domain</dt><dd>{domainProduct?normalizedDomain:domainManualReview?normalizedDomain+' (konsultasi manual)':'Akan ditentukan nanti'}</dd></div>{domainProduct&&<div><dt>Registrasi domain ({domainProduct.registration_years} tahun)</dt><dd>{rupiah(Number(domainProduct.sale_price_idr))}</dd></div>}{domainManualReview&&<div><dt>Biaya domain</dt><dd>Belum ditagihkan · konfirmasi terpisah</dd></div>}<div><dt>Template</dt><dd>{selectedDesign?.title||(customDesign?'Desain custom':'-')}</dd></div><div><dt>Paket website</dt><dd>{current?.name||'-'}</dd></div><div><dt>Durasi layanan</dt><dd>{serviceTerm} bulan</dd></div><div><dt>Pelanggan</dt><dd>{fields.full_name} · {fields.company}</dd></div><div><dt>Kontak</dt><dd>{fields.email} · {fields.phone}</dd></div><div><dt>Harga paket</dt><dd>{rupiah(current?.base_price)}</dd></div><div><dt>Total pembayaran</dt><dd><strong>{directCheckout?rupiah(Number(current?.base_price||0)+Number(domainProduct?.sale_price_idr||0)):'Menunggu penawaran'}</strong></dd></div></dl>
-    <label className="ws-wizard-agreement"><input type="checkbox" checked={acceptedTerms} onChange={e=>setAcceptedTerms(e.target.checked)}/><span>{directCheckout?'Saya setuju membayar total paket website'+(domainProduct?' dan registrasi domain':'')+' di atas melalui DOKU.'+(domainManualReview?' Saya memahami domain dicatat untuk konsultasi manual dan tidak termasuk pembayaran ini.':''):'Saya memahami harga Custom masih memerlukan penawaran.'} Saya menyetujui <a href="/terms/" target="_blank" rel="noopener noreferrer">Syarat & Ketentuan</a> serta <a href="/privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi</a>.</span></label>
+   {step===4&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 05 / KONFIRMASI</span><h2>Periksa sebelum bayar.</h2><p>Rincian harga mengikuti durasi, add-on, kode promo, dan katalog domain. Pembayaran dilakukan dalam satu transaksi DOKU.</p>
+    <dl className="ws-wizard-review"><div><dt>Domain</dt><dd>{domainProduct?normalizedDomain:domainManualReview?normalizedDomain+' (konsultasi manual)':'Akan ditentukan nanti'}</dd></div>{domainProduct&&<div><dt>Registrasi domain ({domainProduct.registration_years} tahun)</dt><dd>{rupiah(Number(domainProduct.sale_price_idr))}</dd></div>}{domainManualReview&&<div><dt>Biaya domain</dt><dd>Belum ditagihkan · konfirmasi terpisah</dd></div>}<div><dt>Template</dt><dd>{selectedDesign?.title||'-'}</dd></div><div><dt>Paket website</dt><dd>Website BisaBikinWeb</dd></div><div><dt>Durasi layanan</dt><dd>{serviceTerm==='12'?'1 tahun':serviceTerm==='24'?'2 tahun':'3 tahun'}</dd></div><div><dt>Pelanggan</dt><dd>{fields.full_name} · {fields.company}</dd></div><div><dt>Kontak</dt><dd>{fields.email} · {normalizedPhone}</dd></div><div><dt>Harga website</dt><dd>{rupiah(websiteBasePrice)}</dd></div>{editingAddon&&<div><dt>Editing website</dt><dd>{rupiah(WEBSITE_EDITING_ADDON)}</dd></div>}{promoApplied&&<div><dt>Promo {WEBSITE_PROMO_CODE}</dt><dd>-{rupiah(promoDiscount)}</dd></div>}<div><dt>Total pembayaran</dt><dd><strong>{rupiah(checkoutTotal)}</strong></dd></div></dl>
+    <label className="ws-wizard-agreement"><input type="checkbox" checked={acceptedTerms} onChange={e=>setAcceptedTerms(e.target.checked)}/><span>Saya setuju membayar total website'+(domainProduct?' dan registrasi domain':'')+' di atas melalui DOKU.'+(domainManualReview?' Saya memahami domain dicatat untuk konsultasi manual dan tidak termasuk pembayaran ini.':'')+' Saya menyetujui <a href="/terms/" target="_blank" rel="noopener noreferrer">Syarat & Ketentuan</a> serta <a href="/privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi</a>.</span></label>
    </div>}
    {error&&<p className="ws-error" role="alert">{error}</p>}
    <div className="ws-wizard-actions">{step>0&&<button type="button" className="btn" onClick={goBack} disabled={busy}>Kembali</button>}
     {step<4?<button type="button" className="btn primary" onClick={goNext}>Lanjut ke {stepNames[step+1]} <ArrowRight size={16}/></button>:
     <button type="submit" className="btn primary" disabled={busy||!logged}>{busy?'Memproses pesanan...':directCheckout?'Konfirmasi & bayar dengan DOKU':'Kirim permintaan penawaran Custom'} <ArrowUpRight size={16}/></button>}</div>
   </form>
-  <aside className="ws-order-summary"><small>RINGKASAN PESANAN</small><h3>{current?.name||'Pilih paket website'}</h3>{current&&current.base_price!==null?<CampaignPrice item={current}/>:<strong>Menunggu penawaran</strong>}{domainProduct&&<p>Domain {normalizedDomain}: <strong>{rupiah(Number(domainProduct.sale_price_idr))}</strong></p>}{domainManualReview&&<p>Domain {normalizedDomain}: <strong>Konsultasi manual, belum termasuk checkout</strong></p>}<p>{directCheckout?'Total pembayaran paket'+(domainProduct?' dan domain':'')+' melalui DOKU.':'Harga awal; penawaran final dikirim untuk paket Custom.'} Hosting, add-on, serta perpanjangan belum termasuk.</p>{directCheckout&&<strong className="ws-summary-total">Total: {rupiah(Number(current?.base_price||0)+Number(domainProduct?.sale_price_idr||0))}</strong>}<ul>{(current?.features||[]).map(f=><li key={f}><Check size={14}/>{f}</li>)}</ul><div className="ws-summary-note"><Clock3 size={18}/> {directCheckout?'Bayar langsung setelah konfirmasi.':'Custom: tunggu penawaran admin.'}</div><div className="ws-summary-note"><ShieldCheck size={18}/> Nominal DOKU selalu dibuat dan dikunci oleh server.</div></aside></div>
+  <aside className="ws-order-summary"><small>RINGKASAN PESANAN</small><h3>Website BisaBikinWeb · {Number(serviceTerm)/12} tahun</h3><strong>{rupiah(websiteBasePrice)}</strong>{domainProduct&&<p>Domain {normalizedDomain}: <strong>{rupiah(Number(domainProduct.sale_price_idr))}</strong></p>}{domainManualReview&&<p>Domain {normalizedDomain}: <strong>Konsultasi manual, belum termasuk checkout</strong></p>}<p>Total website, add-on, promo, dan domain ditagihkan dalam satu transaksi DOKU. Hosting dan perpanjangan domain tidak termasuk.</p>{editingAddon&&<p>Editing website: <strong>{rupiah(WEBSITE_EDITING_ADDON)}</strong></p>}{promoApplied&&<p>Diskon promo: <strong>-{rupiah(promoDiscount)}</strong></p>}<strong className="ws-summary-total">Total: {rupiah(checkoutTotal)}</strong><ul>{['Website responsif','Penyesuaian template dan identitas bisnis','SEO on-page dasar','Konsultasi dan pengerjaan sesuai brief'].map(f=><li key={f}><Check size={14}/>{f}</li>)}</ul><div className="ws-summary-note"><Clock3 size={18}/> Bayar langsung setelah konfirmasi.</div><div className="ws-summary-note"><ShieldCheck size={18}/> Nominal DOKU selalu dibuat dan dikunci oleh server.</div></aside></div>
  </section></div>;
 }
 
@@ -359,12 +357,12 @@ export function WebsiteClientProjects({whatsappNumber}:{whatsappNumber:string}){
   {!busy&&logged&&orders.length===0&&<div className="ws-empty">Belum ada permintaan website yang tersimpan.</div>}
   <div className="ws-project-list">{orders.map(o=><article key={o.id}>
    <small>{o.order_no} · {new Date(o.created_at).toLocaleDateString('id-ID')}</small>
-   <h3>{o.company||'Website bisnis'} — {o.package_slug}</h3>
+   <h3>{o.company||'Website bisnis'} — Website BisaBikinWeb{o.order_total_breakdown?.package?.term_months?' · '+(Number(o.order_total_breakdown.package.term_months)/12)+' tahun':''}</h3>
    <p>{websiteStatusLabel[o.status]||o.status}</p>
    <span>Status pembayaran: {o.payment_status==='not_invoiced'?'Belum ada invoice':o.payment_status}</span>
    <p>Domain yang diminta: {o.requested_domain||'Belum ditentukan'} (status: {o.domain_status==='manual_review'?'Perlu diperiksa':o.domain_status})</p>
    {o.id===consultOrderId&&o.payment_status!=='paid'&&<p className="ws-notice">Menunggu konfirmasi pembayaran DOKU. Setelah pembayaran benar-benar terverifikasi, WhatsApp konsultasi akan terbuka otomatis.</p>}
-   {o.quoted_total!=null&&<strong>Nilai penawaran: {rupiah(Number(o.quoted_total))}</strong>}
+   {o.quoted_total!=null&&<strong>Total pesanan: {rupiah(Number(o.quoted_total))}</strong>}{o.order_total_breakdown?.editing_addon&&<p>Editing website: {rupiah(Number(o.order_total_breakdown.editing_addon.price))}</p>}{o.order_total_breakdown?.promo&&<p>Promo {o.order_total_breakdown.promo.code}: diskon {rupiah(Number(o.order_total_breakdown.promo.discount))}</p>}
    {o.status==='proposal'&&Number(o.quoted_total)>0&&o.payment_status==='not_invoiced'&&<section className="ws-quote-approval" aria-label="Persetujuan penawaran website">
     <h4>Penawaran resmi siap ditinjau</h4><p>Admin telah menetapkan harga final untuk pesanan ini. Tidak ada pembayaran yang diproses sebelum persetujuanmu.</p>
     <strong>{rupiah(Number(o.quoted_total))}</strong>

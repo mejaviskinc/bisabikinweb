@@ -46,10 +46,10 @@ test('Store Edge Function supports exact order counts and complete pagination af
  assert.match(api,/payment_status:'not_invoiced'/);
  assert.doesNotMatch(api,/payment_status:\s*'paid'/);
 });
-test('All 60 demo orders prefill category and package, and existing merchandising remains untouched',()=>{
+test('All 60 demo orders prefill industry and template, and existing merchandising remains untouched',()=>{
  assert.match(checkout,/websiteDemos\.find\(d=>d\.slug===design\)/);
  assert.match(checkout,/category:chosen\.category/);
- assert.match(checkout,/setPackageSlug\(chosen\.packageSlug\)/);
+ assert.match(checkout,/setTemplateSlug\(design\)/);
  assert.match(checkout,/template_slug:templateSlug\|\|null/);
  assert.match(main,/PaymentGatewayAdmin/);
  assert.match(admin,/collections\.orders/);

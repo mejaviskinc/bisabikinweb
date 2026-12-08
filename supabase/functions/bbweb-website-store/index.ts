@@ -79,7 +79,10 @@ async function isAdmin(user:any){
 const allowedStatuses=new Set(['requested','reviewing','proposal','awaiting_payment','in_progress','client_review','revision','completed','cancelled']);
 const allowedDomainStatuses=new Set(['unchecked','manual_review','available','unavailable','registered']);
 const builtInConcepts=new Set(['studio-umkm','corporate-grid','shop-essentials','global-trade','tour-story','cafe-menu','atelier','campus-info']);
-const instantCheckoutPackages=new Set(['starter','business','commerce']);
+const websiteTermPrices:Record<number,number>={12:1500000,24:2000000,36:2800000};
+const WEBSITE_EDITING_ADDON=350000;
+const WEBSITE_PROMO_CODE='BISABIKINWEB700';
+const WEBSITE_PROMO_DISCOUNT=700000;
 const categories=new Set(['umkm','company-profile','toko-online','ekspor','travel','restoran','fashion','pendidikan']);
 async function notifyWebsiteEmail(orderId:string){
  // No consumer data or email credentials enter the browser.
@@ -106,11 +109,17 @@ Deno.serve(async(req:Request)=>{
   const user=await authenticate(req);
   if(action==='create_order'){
    const packageSlug=slug(input.package_slug),templateSlug=input.template_slug?slug(input.template_slug):null;
-   const found=await db('bbweb_website_packages?select=slug,base_price,is_active&slug=eq.'+encodeURIComponent(packageSlug)+'&is_active=eq.true&limit=1');
-   const pack=Array.isArray(found)?found[0]:null;if(!pack)fail('Paket website belum tersedia.');
-   const listedPrice=pack.base_price==null?null:Number(pack.base_price),directCheckout=input.checkout_mode==='instant';
-   if(directCheckout&&(!instantCheckoutPackages.has(packageSlug)||!Number.isSafeInteger(listedPrice)||listedPrice===null||listedPrice<1||listedPrice>999999999999))fail('Paket ini membutuhkan penawaran manual sebelum pembayaran.',409);
-   if(directCheckout&&Number(input.expected_base_price)!==listedPrice)fail('Harga paket berubah. Muat ulang halaman dan periksa nominal sebelum pembayaran.',409);
+   if(packageSlug!=='starter')fail('Checkout hanya menggunakan paket website standar BisaBikinWeb.',409);
+   const found=await db('bbweb_website_packages?select=slug&slug=eq.starter&limit=1');
+   const pack=Array.isArray(found)?found[0]:null;if(!pack)fail('Paket website standar belum tersedia.',503);
+   const serviceTerm=Number(input.service_term_months),listedPrice=websiteTermPrices[serviceTerm],directCheckout=input.checkout_mode==='instant';
+   if(!directCheckout||!Number.isSafeInteger(listedPrice)||listedPrice<1)fail('Durasi website tidak valid.',409);
+   if(Number(input.expected_base_price)!==listedPrice)fail('Harga durasi website berubah. Muat ulang halaman dan periksa nominal sebelum pembayaran.',409);
+   const editingAddon=input.editing_addon===true;
+   const editingPrice=editingAddon?WEBSITE_EDITING_ADDON:0;
+   const promoCode=clean(input.promo_code,40).toUpperCase();
+   if(promoCode&&promoCode!==WEBSITE_PROMO_CODE)fail('Kode promo tidak valid atau sudah tidak berlaku.',409);
+   const promoDiscount=promoCode?Math.min(WEBSITE_PROMO_DISCOUNT,listedPrice):0;
    if(templateSlug&&!builtInConcepts.has(templateSlug)){
     const rows=await db('bbweb_website_templates?select=slug&slug=eq.'+encodeURIComponent(templateSlug)+'&is_active=eq.true&limit=1');
     if(!Array.isArray(rows)||!rows[0])fail('Desain yang dipilih belum tersedia.');
@@ -123,7 +132,7 @@ Deno.serve(async(req:Request)=>{
    let domainProduct:any=null,domainRegistrant:any={};
    if(input.domain_purchase===true){
     if(!domain)fail('Masukkan domain yang ingin dibeli.');
-    if(!directCheckout)fail('Pembelian domain otomatis saat ini hanya tersedia bersama paket website Starter, Business, atau Commerce.',409);
+    if(!directCheckout)fail('Pembelian domain otomatis hanya tersedia bersama checkout website standar.',409);
     const checkResponse=await fetch((Deno.env.get('SUPABASE_URL')||'')+'/functions/v1/bbweb-domain-sales',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'check',domain}),signal:AbortSignal.timeout(18000)});
     const check=await checkResponse.json().catch(()=>null);
     if(!checkResponse.ok||!check?.ok||check.status!=='available'||!check.product)fail(check?.message||'Domain tidak tersedia untuk pembelian otomatis. Periksa kembali nama domain.',409);
@@ -137,22 +146,23 @@ Deno.serve(async(req:Request)=>{
     const settings=dokuSettings();if(settings.environment!=='production')fail('Pembelian domain dalam satu transaksi hanya dibuka saat DOKU production aktif.',409);
    }
    const domainPrice=domainProduct?Number(domainProduct.sale_price_idr):0;
-   const total=directCheckout?Number(listedPrice)+domainPrice:null;
-   if(total!==null&&(!Number.isSafeInteger(total)||total<1||total>999999999999))fail('Total pembayaran melewati batas transaksi DOKU.');
+   const discountedWebsitePrice=listedPrice-promoDiscount;
+   const total=discountedWebsitePrice+editingPrice+domainPrice;
+   if(!Number.isSafeInteger(total)||total<1||total>999999999999)fail('Total pembayaran melewati batas transaksi DOKU.');
    const since=new Date(Date.now()-60*60*1000).toISOString();
    const existing=await db('bbweb_website_orders?select=id&user_id=eq.'+encodeURIComponent(user.id)+'&created_at=gte.'+encodeURIComponent(since)+'&limit=4');
    if(Array.isArray(existing)&&existing.length>=3)fail('Maksimal tiga permintaan website per jam. Coba lagi nanti.',429);
    const now=new Date().toISOString(),orderNo='BW-'+shortHex();
-   const breakdown={package:{slug:packageSlug,name:pack.name,price:listedPrice},domain:domainProduct?{domain,tld:domainProduct.tld,registration_years:domainProduct.registration_years,price:domainPrice}:null,total};
-   const payload={order_no:orderNo,user_id:user.id,package_slug:packageSlug,template_slug:templateSlug,category,full_name:name,email:String(user.email).toLowerCase(),phone,company,requested_domain:domain,domain_status:domainProduct?'available':domain?'manual_review':'unchecked',reference_url:reference,brief,base_price_snapshot:pack.base_price,quoted_total:total,status:directCheckout?'awaiting_payment':'requested',payment_status:'not_invoiced',domain_hostinger_item_id:domainProduct?.hostinger_item_id||null,domain_tld:domainProduct?.tld||null,domain_sale_price:domainProduct?domainPrice:null,domain_registration_years:domainProduct?.registration_years||null,domain_registrant:domainRegistrant,order_total_breakdown:breakdown,updated_at:now};
+   const breakdown={package:{slug:'website-standard',name:'Website BisaBikinWeb',price:listedPrice,term_months:serviceTerm},editing_addon:editingAddon?{name:'Editing website',price:editingPrice}:null,promo:promoCode?{code:promoCode,discount:promoDiscount}:null,domain:domainProduct?{domain,tld:domainProduct.tld,registration_years:domainProduct.registration_years,price:domainPrice}:null,total};
+   const payload={order_no:orderNo,user_id:user.id,package_slug:packageSlug,template_slug:templateSlug,category,full_name:name,email:String(user.email).toLowerCase(),phone,company,requested_domain:domain,domain_status:domainProduct?'available':domain?'manual_review':'unchecked',reference_url:reference,brief,base_price_snapshot:discountedWebsitePrice,quoted_total:total,status:directCheckout?'awaiting_payment':'requested',payment_status:'not_invoiced',domain_hostinger_item_id:domainProduct?.hostinger_item_id||null,domain_tld:domainProduct?.tld||null,domain_sale_price:domainProduct?domainPrice:null,domain_registration_years:domainProduct?.registration_years||null,domain_registrant:domainRegistrant,order_total_breakdown:breakdown,updated_at:now};
    const inserted=await db('bbweb_website_orders',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(payload)});
    const order=Array.isArray(inserted)?inserted[0]:null;if(!order)fail('Permintaan belum tersimpan.',503);
-   await db('bbweb_website_order_events',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({order_id:order.id,actor_user_id:user.id,event_type:'requested',note:directCheckout?'Paket website'+(domainProduct?' dan registrasi domain':'')+' siap dibayar melalui DOKU. Total dikunci oleh server.':'Brief custom diterima untuk penawaran.'})}).catch(()=>{});
+   await db('bbweb_website_order_events',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({order_id:order.id,actor_user_id:user.id,event_type:'requested',note:directCheckout?'Website standar'+(editingAddon?' dengan editing website':'')+(promoDiscount?' dengan promo '+promoCode:'')+(domainProduct?' dan registrasi domain':'')+' siap dibayar melalui DOKU. Total dikunci oleh server.':'Brief custom diterima untuk penawaran.'})}).catch(()=>{});
    await notifyWebsiteEmail(order.id);
    return response({order:{id:order.id,order_no:orderNo,status:payload.status,payment_status:'not_invoiced',quoted_total:total,order_total_breakdown:breakdown,checkout_ready:directCheckout}},200,origin);
   }
   if(action==='my_orders'){
-   const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_status,quoted_total,status,payment_status,created_at,updated_at&user_id=eq.'+encodeURIComponent(user.id)+'&order=created_at.desc&limit=100');
+   const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_status,quoted_total,order_total_breakdown,status,payment_status,created_at,updated_at&user_id=eq.'+encodeURIComponent(user.id)+'&order=created_at.desc&limit=100');
    const list=Array.isArray(orders)?orders:[];
    if(!list.length)return response({orders:[]},200,origin);
    const ids=list.map((o:any)=>o.id).filter(Boolean);
@@ -206,7 +216,7 @@ Deno.serve(async(req:Request)=>{
    const notification=(Deno.env.get('SUPABASE_URL')||'')+'/functions/v1/bbweb-website-doku-webhook';
    const body={
     order:{invoice_number:invoice,amount:Number(payment.amount),currency:'IDR',callback_url:callback,callback_url_cancel:callback,callback_url_result:callback,auto_redirect:true,disable_retry_payment:true,
-      line_items:[{name:'Paket website - '+clean(order.package_slug,70),price:Number(order.base_price_snapshot),quantity:1},...(Number(order.domain_sale_price)>0?[{name:'Registrasi domain '+clean(order.requested_domain,253)+' ('+clean(order.domain_registration_years,3)+' tahun)',price:Number(order.domain_sale_price),quantity:1}]:[])]},
+      line_items:[{name:'Website BisaBikinWeb - '+clean(order.order_total_breakdown?.package?.term_months,3)+' bulan'+(order.order_total_breakdown?.promo?.code?' (promo '+clean(order.order_total_breakdown.promo.code,40)+')':''),price:Number(order.base_price_snapshot),quantity:1},...(Number(order.order_total_breakdown?.editing_addon?.price)>0?[{name:'Editing website',price:Number(order.order_total_breakdown.editing_addon.price),quantity:1}]:[]),...(Number(order.domain_sale_price)>0?[{name:'Registrasi domain '+clean(order.requested_domain,253)+' ('+clean(order.domain_registration_years,3)+' tahun)',price:Number(order.domain_sale_price),quantity:1}]:[])]},
     payment:{payment_due_date:60,type:'SALE'},
     customer:{name:clean(order.full_name,120),email:clean(order.email,254),phone:phoneForDoku(clean(order.phone,40))},
     additional_info:{override_notification_url:notification}

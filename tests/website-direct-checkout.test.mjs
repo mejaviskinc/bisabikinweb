@@ -8,10 +8,10 @@ const backend=read('supabase/functions/bbweb-website-store/index.ts');
 const client=read('static-source/features/WebsiteStore.tsx');
 const page=read('static-source/features/WebsiteSalesDashboard.tsx');
 
-test('standard website packages redirect automatically through DOKU, custom remains a quotation',()=>{
+test('one standard website offer uses term pricing, add-on and promo before DOKU',()=>{
  assert.match(client,/websiteStoreApi\('create_order'/);
- assert.match(client,/checkout_mode:directCheckout\?'instant':'quote'/);
- assert.match(client,/expected_base_price:directCheckout\?Number\(current\?\.base_price\):null/);
+ assert.match(client,/checkout_mode:'instant'/);
+ assert.match(client,/expected_base_price:websiteBasePrice,service_term_months:Number\(serviceTerm\)/);
  assert.match(client,/if\(order\.checkout_ready\)/);
  assert.match(client,/await openDokuCheckout\(order\.id\)/);
  assert.match(client,/websiteStoreApi\('create_payment',\{id:orderId\}\)/);
@@ -20,14 +20,21 @@ test('standard website packages redirect automatically through DOKU, custom rema
  assert.match(client,/if\(result\)return/);
  assert.match(client,/result\.checkout_ready&&<button/);
  assert.match(client,/domainProduct&&<p>Domain/);
- assert.match(client,/Total pembayaran paket/);
- assert.match(client,/Paket Custom tetap melalui penawaran manual/);
- assert.match(page,/Paket <strong>Custom<\/strong> masih melalui penawaran/);
+ assert.match(client,/Total website, add-on, promo, dan domain ditagihkan/);
+ assert.match(client,/BISABIKINWEB700/);
+ assert.match(client,/function PriceCards\(\)/);
+ assert.match(client,/ws-term-price-list/);
+ for(const price of ['Rp1.500.000','Rp2.000.000','Rp2.800.000'])assert.ok(client.includes(price),'Missing public duration price '+price);
+ assert.doesNotMatch(client,/Pilih Starter, Business, Commerce, atau Custom sesuai kebutuhan/);
+ assert.match(page,/Pesanan lama dengan paket Starter, Business, Commerce, atau Custom/);
 });
 test('server accepts only fixed, active, unchanged catalog prices and never client-supplied amount',()=>{
- assert.match(backend,/instantCheckoutPackages=new Set\(\['starter','business','commerce'\]\)/);
+ assert.match(backend,/websiteTermPrices:Record<number,number>=\{12:1500000,24:2000000,36:2800000\}/);
  assert.match(backend,/input\.checkout_mode==='instant'/);
  assert.match(backend,/Number\(input\.expected_base_price\)!==listedPrice/);
+ assert.match(backend,/WEBSITE_EDITING_ADDON=350000/);
+ assert.match(backend,/WEBSITE_PROMO_DISCOUNT=700000/);
+ assert.match(backend,/promoCode!==WEBSITE_PROMO_CODE/);
  assert.match(backend,/quoted_total:total/);
  assert.match(backend,/order_total_breakdown:breakdown/);
  assert.match(backend,/domain_purchase===true/);
@@ -83,7 +90,9 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
    if(u.pathname==='/checkout/v1/payment'){
     dokuCalls++;
     const req=JSON.parse(options.body);
-    assert.equal(req.order.amount,800000);
+    assert.equal(req.order.amount,1150000);
+    assert.equal(req.order.line_items.reduce((sum,item)=>sum+item.price*item.quantity,0),req.order.amount);
+    assert.deepEqual(req.order.line_items.map(item=>item.price),[800000,350000]);
     assert.equal(req.order.currency,'IDR');
     assert.match(options.headers.Signature,/^HMACSHA256=/);
     assert.match(req.additional_info.override_notification_url,/bbweb-website-doku-webhook$/);
@@ -95,7 +104,7 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
    method:'POST',headers:{Origin:'https://bisabikinweb.site',Authorization:'Bearer mock-owner', 'Content-Type':'application/json'},
    body:JSON.stringify({action,...payload})
   }));
-  const base={checkout_mode:'instant',expected_base_price:800000,package_slug:'starter',template_slug:null,
+  const base={checkout_mode:'instant',expected_base_price:1500000,service_term_months:12,editing_addon:true,promo_code:'BISABIKINWEB700',package_slug:'starter',template_slug:null,
    full_name:'Example Buyer',company:'Example Company',email:'spoof@example.org',phone:'081234567890',
    category:'umkm',domain:'example.com',brief:'Build a professional standard website for our company.',amount:1,quoted_total:1};
   let response=await invoke('create_order',{...base,expected_base_price:1});
@@ -106,8 +115,12 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
   const order=(await response.json()).order;
   assert.equal(order.status,'awaiting_payment');
   assert.equal(order.checkout_ready,true);
-  assert.equal(order.quoted_total,800000);
-  assert.equal(record.quoted_total,800000);
+  assert.equal(order.quoted_total,1150000);
+  assert.equal(record.quoted_total,1150000);
+  assert.equal(record.base_price_snapshot,800000);
+  assert.equal(record.order_total_breakdown.package.term_months,12);
+  assert.equal(record.order_total_breakdown.editing_addon.price,350000);
+  assert.equal(record.order_total_breakdown.promo.discount,700000);
   assert.equal(record.email,'buyer@example.com','Email must come from signed-in session');
   assert.equal(record.domain_status,'manual_review','Domain never automatically marked available');
   assert.equal(created,1);
@@ -116,7 +129,7 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
   assert.equal(response.status,200);
   let outcome=await response.json();
   assert.equal(outcome.redirect_url,checkoutUrl);
-  assert.equal(outcome.amount,800000);
+  assert.equal(outcome.amount,1150000);
   assert.equal(dokuCalls,1);
   response=await invoke('create_payment',{id:orderId,amount:1});
   assert.equal(response.status,200);
@@ -124,14 +137,10 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
   assert.equal(outcome.redirect_url,checkoutUrl);
   assert.equal(dokuCalls,1,'Retry must reuse the existing payment URL');
   payment=null;record=null;
-  response=await invoke('create_order',{...base,checkout_mode:'quote',package_slug:'custom',expected_base_price:null});
-  assert.equal(response.status,200);
-  outcome=(await response.json()).order;
-  assert.equal(outcome.status,'requested');
-  assert.equal(outcome.checkout_ready,false);
-  assert.equal(outcome.quoted_total,null);
-  response=await invoke('create_payment',{id:orderId});
-  assert.equal(response.status,409,'Custom orders must not create payment without approved quotation');
+  response=await invoke('create_order',{...base,package_slug:'business'});
+  assert.equal(response.status,409,'Legacy package tiers must not bypass the standard term pricing');
+  response=await invoke('create_order',{...base,promo_code:'INVALID700'});
+  assert.equal(response.status,409,'Invalid promo codes must be rejected by the server');
  }finally{globalThis.Deno=previousDeno;globalThis.fetch=previousFetch;}
 });
 

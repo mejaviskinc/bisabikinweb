@@ -36,6 +36,10 @@ test('Only verified DOKU payment can trigger payment email dispatch',()=>{
  assert.match(worker,/job.event_type==='payment_paid'&&order.payment_status!=='paid'/);
  assert.match(worker,/payment.status!=='paid'/);
  assert.match(worker,/payment.environment!=='production'/);
+ assert.match(worker,/order_total_breakdown/);
+ assert.match(worker,/Durasi layanan/);
+ assert.match(worker,/Editing website/);
+ assert.match(worker,/Kode promo/);
 });
 
 test('Mail delivery is secret-guarded, official, and branded',()=>{
@@ -47,6 +51,8 @@ test('Mail delivery is secret-guarded, official, and branded',()=>{
  assert.match(worker,/SALES_SENDER='sales@bisabikinweb.site'/);
  assert.match(worker,/HOSTINGER_SALES_MAIL_API_TOKEN/);
  assert.match(worker,/HOSTINGER_SALES_MAILBOX_ID/);
+ assert.match(worker,/const customerRecipient=job\.recipient_role!=='admin'/);
+ assert.match(worker,/esc\(admin\?BUSINESS_SENDER:SALES_SENDER\)/);
  for(const str of ['#080a09','#c3f85c','PT GHAZALI DIGITAL INDONESIA',
   'Nomor pesanan','Nama klien','Nama bisnis','Domain diinginkan','Lihat detail proyek']){
   assert.ok(worker.includes(str),'Missing '+str);

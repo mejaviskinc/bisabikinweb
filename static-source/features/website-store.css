@@ -138,3 +138,19 @@
 @media(max-width:560px){.ws-checkout-progress{grid-template-columns:1fr 1fr}.ws-checkout-progress li{padding:9px;gap:7px;font-size:10px}.ws-checkout-progress li>span{flex-basis:25px;height:25px}.ws-start-options,.ws-wizard-packages{grid-template-columns:1fr}.ws-wizard-review>div{grid-template-columns:95px 1fr}.ws-wizard-actions .btn{width:100%;justify-content:center}}
 
 .ws-domain-later{display:flex;flex-direction:row;gap:8px;align-items:center;font-size:11px;color:var(--muted);font-weight:400}.ws-domain-later input{width:16px;height:16px;accent-color:var(--accent)}
+
+/* One public website offer with duration-based pricing. */
+.ws-standard-package{max-width:760px;margin-inline:auto}
+.ws-term-price-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+.ws-term-price-list>div{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.ws-term-price-list span{font-size:11px;color:var(--muted)}
+.ws-term-price-list strong{font-size:clamp(16px,2vw,22px);letter-spacing:-.04em;color:var(--text)}
+@media(max-width:560px){.ws-term-price-list{grid-template-columns:1fr}}
+
+.ws-selected-template-preview{display:grid;gap:12px;margin-top:14px;min-width:0}
+.ws-selected-template-preview .ws-preview{max-width:100%;min-height:180px}
+.ws-selected-template-preview .ws-live-canvas{min-height:180px}
+
+.ws-phone-field{display:grid;grid-column:1/-1;grid-template-columns:minmax(145px,.72fr) minmax(0,1.28fr);gap:10px;min-width:0}
+.ws-phone-field label{display:grid;gap:7px;min-width:0}
+@media(max-width:560px){.ws-phone-field{grid-template-columns:1fr}}

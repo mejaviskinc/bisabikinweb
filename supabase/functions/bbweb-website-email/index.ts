@@ -30,16 +30,20 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
  const intro=admin?'Ada aktivitas pesanan website yang membutuhkan pemantauan tim BisaBikinWeb.':paid
   ?'Pembayaran website telah tercatat pada sistem. Tim kami akan menindaklanjuti konsultasi desain dan kebutuhan domain.':quoteReady
   ?'Penawaran dan harga final siap ditinjau di dashboard pelanggan. Periksa detail paket dan domain, setujui penawaran, lalu lanjutkan pembayaran melalui DOKU. Ini belum merupakan bukti pembayaran.':instantOrder
-  ?'Pesanan paket website standar sudah dibuat. Kamu bisa langsung melanjutkan pembayaran melalui DOKU dari halaman checkout atau dashboard. Domain, hosting, dan layanan tambahan tidak termasuk dalam nominal paket serta perlu persetujuan terpisah.'
+  ?'Pesanan website sudah dibuat. Kamu bisa melanjutkan pembayaran melalui DOKU dari halaman checkout atau dashboard. Durasi, layanan editing, promo, dan domain akan mengikuti rincian pesanan yang tercantum di bawah.'
   :'Terima kasih sudah memilih BisaBikinWeb. Brief pesananmu tersimpan dan akan diperiksa tim sebelum kami menerbitkan penawaran final.';
  const subject=(isSandbox?'[SANDBOX / UJI COBA] ':'')+'BisaBikinWeb — '+(paid?'Konfirmasi pembayaran':quoteReady?'Penawaran website siap ditinjau':'Konfirmasi pesanan')+' '+clean(order.order_no);
  const lines=[
   ['Nomor pesanan',order.order_no],['Nama klien',order.full_name],['Nama bisnis',order.company],
   ['Email klien',order.email],['WhatsApp',order.phone],['Industri',order.category],
-  ['Paket',order.package_slug],['Desain',order.template_slug||'Custom / belum dipilih'],
+  ['Paket',order.order_total_breakdown?.package?.term_months?'Website BisaBikinWeb':'Paket lama: '+order.package_slug],
+  ...(order.order_total_breakdown?.package?.term_months?[['Durasi layanan',Number(order.order_total_breakdown.package.term_months)/12+' tahun'],['Harga website',cash(order.order_total_breakdown.package.price)]]:[]),
+  ...(Number(order.order_total_breakdown?.editing_addon?.price)>0?[['Editing website',cash(order.order_total_breakdown.editing_addon.price)]]:[]),
+  ...(Number(order.order_total_breakdown?.promo?.discount)>0?[['Kode promo '+clean(order.order_total_breakdown.promo.code),'Diskon '+cash(order.order_total_breakdown.promo.discount)]]:[]),
+  ['Desain',order.template_slug||'Custom / belum dipilih'],
   ['Domain diinginkan',order.requested_domain||'Belum ditentukan'],['Biaya registrasi domain',Number(order.domain_sale_price)>0?cash(order.domain_sale_price)+' · '+clean(order.domain_registration_years)+' tahun':'Tidak termasuk'],
   ...(paid&&paymentDetails?.merchant_order_id?[['Nomor invoice DOKU',paymentDetails.merchant_order_id]]:[]),
-  [paid?'Total pembayaran':quoteReady?'Penawaran final':instantOrder?'Total paket standar':'Harga awal',(paid||quoteReady||instantOrder)?cash(order.quoted_total):cash(order.base_price_snapshot)]
+  [paid?'Total pembayaran':quoteReady?'Penawaran final':instantOrder?'Total pesanan':'Harga awal',(paid||quoteReady||instantOrder)?cash(order.quoted_total):cash(order.base_price_snapshot)]
  ];
  const rows=lines.map(([label,value])=>'<tr><td style="padding:11px 16px;border-bottom:1px solid #e6e9df;color:#60675b;font-size:13px;vertical-align:top;width:42%">'+esc(label)+'</td><td style="padding:11px 16px;border-bottom:1px solid #e6e9df;color:#1a1e18;font-size:13px;font-weight:600;vertical-align:top;overflow-wrap:anywhere">'+esc(value)+'</td></tr>').join('');
  const flag=isSandbox?'<div style="padding:12px 16px;background:#fff3db;color:#795000;font-size:12px;border-radius:8px;margin:18px 0">Ini simulasi DOKU sandbox, bukan bukti pembayaran uang sungguhan.</div>':'';
@@ -61,12 +65,12 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
  '<p style="font-size:12px;line-height:1.7;color:#666d60">Untuk layanan pelanggan dan konsultasi, balas email ini atau kunjungi website resmi BisaBikinWeb. Kami tidak pernah meminta PIN, OTP, atau kata sandi melalui email.</p>'+
  '</td></tr><tr><td style="background:#f5f5ef;padding:25px 32px;border-top:1px solid #e6e9df">'+
  '<div style="color:#222820;font-size:12px;font-weight:700">PT GHAZALI DIGITAL INDONESIA</div>'+
- '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(paid?SALES_SENDER:BUSINESS_SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
+ '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(admin?BUSINESS_SENDER:SALES_SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
  '<p style="margin:12px 0 0;font-size:10px;color:#858b80">Email transaksional terkait pesanan website, bukan pesan promosi massal.</p>'+
  '</td></tr></table></td></tr></table></body></html>';
  const text=[heading,intro,isSandbox?'PERHATIAN: Ini transaksi sandbox / uji coba, bukan pembayaran nyata.':'','',
   ...lines.map(([k,v])=>k+': '+clean(v)), '', 'Lihat detail proyek: '+SITE+'/client/dashboard/',
-  'Pengirim: '+(paid?SALES_SENDER:BUSINESS_SENDER),'PT GHAZALI DIGITAL INDONESIA'].join('\n');
+  'Pengirim: '+(admin?BUSINESS_SENDER:SALES_SENDER),'PT GHAZALI DIGITAL INDONESIA'].join('\n');
  return {subject,html,text};
 }
 async function sendMail(to:string,mail:{subject:string,html:string,text:string},apiToken:string,mailboxId:string){
@@ -104,10 +108,10 @@ Deno.serve(async(req:Request)=>{
      sandbox=payment.environment!=='production';paymentDetails=payment;
     }
     const mail=emailContent(job,order,sandbox,paymentDetails);
-    const paidEvent=job.event_type==='payment_paid';
-    const apiToken=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
-    const mailboxId=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
-    if(paidEvent&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
+    const customerRecipient=job.recipient_role!=='admin';
+    const apiToken=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
+    const mailboxId=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
+    if(customerRecipient&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
     await sendMail(job.recipient_email,mail,apiToken,mailboxId);
     await database('bbweb_website_email_outbox?id=eq.'+encodeURIComponent(job.id)+'&status=eq.sending','PATCH',{status:'sent',sent_at:new Date().toISOString(),last_error:''});
     sent++;
