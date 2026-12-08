@@ -156,7 +156,7 @@ export function WebsiteCheckout(){
   const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
   // The legacy package query is ignored: checkout now has one standard website offer.
   if(requestedDomain&&requestedDomain.length<=253)setFields(f=>({...f,domain:requestedDomain}));
-  if(startingPoint==='domain')setStep(0);else if(design)setStep(2);
+  if(startingPoint==='domain')setStep(0);else if(design)setStep(1);
   if(design&&/^[a-z0-9-]+$/.test(design)){
    setTemplateSlug(design);
    const chosen=websiteDemos.find(d=>d.slug===design);
@@ -179,7 +179,7 @@ export function WebsiteCheckout(){
  const setField=(key:keyof typeof fields,value:string)=>setFields(p=>({...p,[key]:value}));
  const normalizedDomain=fields.domain.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
  const domainValid=!normalizedDomain||/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(normalizedDomain);
- const stepNames=['Domain','Paket website','Template website','Data bisnis','Tinjau pesanan'];
+ const stepNames=['Domain','Template website','Data bisnis','Paket website','Tinjau pesanan'];
  function validate(index:number){
   if(index===0){
    if(!domainValid)return 'Format domain tidak valid. Contoh: bisnisanda.com.';
@@ -187,17 +187,17 @@ export function WebsiteCheckout(){
    if(normalizedDomain&&!domainProduct&&!domainManualReview)return 'Periksa domain terlebih dahulu. Jika belum mendukung pembayaran otomatis, sistem akan mencatatnya untuk konsultasi manual.';
    if(domainProduct&&(!domainRegistrant.address.trim()||!domainRegistrant.city.trim()||!domainRegistrant.state.trim()||!domainRegistrant.zip.trim()))return 'Lengkapi alamat pemilik domain untuk pendaftaran.';
   }
-  if(index===1){
-   if(!websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices])return 'Pilih durasi website yang tersedia.';
-   if(promoCode.trim()&&!promoApplied)return 'Kode promo tidak valid. Gunakan BISABIKINWEB700 untuk diskon Rp700.000.';
-  }
-  if(index===2&&!templateSlug&&!customDesign)return 'Pilih salah satu template website atau desain custom.';
-  if(index===3){
+  if(index===1&&!templateSlug&&!customDesign)return 'Pilih salah satu template website atau desain custom.';
+  if(index===2){
    if(fields.full_name.trim().length<2||fields.company.trim().length<2)return 'Nama lengkap dan nama bisnis wajib diisi.';
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()))return 'Email akun belum valid.';
    if(!/^\+?[0-9()\s.-]{7,32}$/.test(fields.phone.trim()))return 'Nomor WhatsApp belum valid.';
    if(fields.brief.trim().length<20)return 'Jelaskan kebutuhan website minimal 20 karakter.';
    if(fields.reference_url){try{const u=new URL(fields.reference_url);if(u.protocol!=='https:')return 'Link referensi harus menggunakan HTTPS.'}catch{return 'Link referensi tidak valid.'}}
+  }
+  if(index===3){
+   if(!websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices])return 'Pilih durasi website yang tersedia.';
+   if(promoCode.trim()&&!promoApplied)return 'Kode promo tidak valid. Gunakan BISABIKINWEB700 untuk diskon Rp700.000.';
   }
   return '';
  }
@@ -270,15 +270,15 @@ export function WebsiteCheckout(){
      <label className="wide ws-domain-later"><input type="checkbox" checked={domainLater} onChange={e=>{setDomainLater(e.target.checked);if(e.target.checked){setField('domain','');setDomainProduct(null);setDomainManualReview(false);setDomainMessage('')}}}/><span>Saya ingin menentukan domain nanti, tanpa biaya domain di checkout ini.</span></label>
     </div>
    </div>}
-   {step===1&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 02 / PAKET WEBSITE</span><h2>Pilih paket pengerjaan.</h2><p>Harga domain yang sudah dipilih akan ditambahkan otomatis ke paket. Total akhir diperiksa dan dikunci oleh server. Paket Custom tetap melalui penawaran manual.</p>
+   {step===3&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 04 / PAKET WEBSITE</span><h2>Tentukan durasi website.</h2><p>Pilih masa layanan website standar. Harga sudah ditetapkan berdasarkan durasi dan total akhir akan diperiksa serta dikunci oleh server.</p>
     <div className="ws-wizard-packages ws-term-packages">{[['12','1 tahun','Rp1.500.000'],['24','2 tahun','Rp2.000.000'],['36','3 tahun','Rp2.800.000']].map(([months,label,price])=><button key={months} type="button" className={serviceTerm===months?'active':''} aria-pressed={serviceTerm===months} onClick={()=>setServiceTerm(months)}><span>{label}</span><strong>{price}</strong><small>Website standar BisaBikinWeb</small></button>)}</div>
     <div className="ws-form-grid"><label>Jenis industri<select value={fields.category} onChange={e=>setField('category',e.target.value)}>{websiteCategories.map(c=><option key={c.slug} value={c.slug}>{c.label}</option>)}</select></label><label className="wide ws-domain-later"><input type="checkbox" checked={editingAddon} onChange={e=>setEditingAddon(e.target.checked)}/><span>Tambahkan layanan editing website (+Rp350.000)</span></label><label className="wide">Kode promo BisaBikinWeb<input value={promoCode} onChange={e=>setPromoCode(e.target.value.toUpperCase())} maxLength={40} placeholder="Masukkan kode promo"/><small>{promoApplied?'Kode promo aktif: diskon Rp700.000.':'Gunakan kode BISABIKINWEB700 untuk diskon Rp700.000.'}</small></label></div>
    </div>}
-   {step===2&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 03 / PILIH TEMPLATE</span><h2>Pilih tampilan website.</h2><p>Pilih template dari katalog 60 desain atau gunakan desain custom. Pilihan ini menjadi referensi awal pengerjaan.</p>
+   {step===1&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 02 / PILIH TEMPLATE</span><h2>Pilih tampilan website.</h2><p>Pilih template dari katalog 60 desain atau gunakan desain custom. Pilihan ini menjadi referensi awal pengerjaan.</p>
     <label className="wide">Template website<select value={customDesign?'__custom__':templateSlug} onChange={e=>{const v=e.target.value;setCustomDesign(v==='__custom__');setTemplateSlug(v==='__custom__'?'':v);const d=websiteDemos.find(x=>x.slug===v);if(d)setField('category',d.category)}}><option value="">Pilih template website</option><option value="__custom__">Desain custom</option>{websiteDemos.map(d=><option value={d.slug} key={d.slug}>{d.title} — {websiteCategories.find(c=>c.slug===d.category)?.label||d.category}</option>)}</select></label>
     {selectedDesign&&<div className="ws-selected-design"><strong>{selectedDesign.title}</strong><span>{selectedDesign.category} · Template BisaBikinWeb</span><a href={publicDemoUrl(selectedDesign.slug,{subdomainsReady:TEMPLATE_SUBDOMAINS_READY})} target="_blank" rel="noopener noreferrer">Lihat website demo <ArrowUpRight size={15}/></a></div>}
    </div>}
-   {step===3&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 04 / INFORMASI PELANGGAN</span><h2>Ceritakan bisnismu.</h2><p>Informasi pesanan akan tersimpan di akun pembeli; notifikasi transaksional dapat dikirim melalui email resmi BisaBikinWeb.</p>
+   {step===2&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 03 / INFORMASI PELANGGAN</span><h2>Ceritakan bisnismu.</h2><p>Informasi pesanan akan tersimpan di akun pembeli; notifikasi transaksional dapat dikirim melalui email resmi BisaBikinWeb.</p>
     <div className="ws-form-grid">
      <label>Nama lengkap *<input maxLength={120} value={fields.full_name} onChange={e=>setField('full_name',e.target.value)} autoComplete="name"/></label>
      <label>Email akun *<input type="email" maxLength={254} value={fields.email} onChange={e=>setField('email',e.target.value)} autoComplete="email" readOnly={logged===true}/><small>Order disimpan menggunakan email akun yang sedang login.</small></label>
