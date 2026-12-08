@@ -42,3 +42,16 @@ test('public domain search displays registration price and funnels customers int
   assert.match(store,/query\.get\('domain'\)/);
   assert.match(store,/setFields\(f=>\(\{\.\.\.f,domain:requestedDomain\}\)\)/);
 });
+
+
+test('homepage domain checker loads and displays the full active extension price catalog',()=>{
+  const checker=readFileSync(new URL('../static-source/features/DomainChecker.tsx',import.meta.url),'utf8');
+  const styles=readFileSync(new URL('../static-source/features/domain-checker.css',import.meta.url),'utf8');
+  assert.match(checker,/action:'catalog'/);
+  assert.match(checker,/domain-extension-picker/);
+  assert.match(checker,/catalog\.map\(item/);
+  assert.match(checker,/item\.sale_price_idr/);
+  assert.match(checker,/chooseExtension\(item\.tld\)/);
+  assert.match(checker,/Perlu konfirmasi admin/);
+  assert.match(styles,/\.domain-extension-grid/);
+});
