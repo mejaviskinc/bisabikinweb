@@ -56,7 +56,7 @@ try{
   const checkoutResponse=await page.goto('http://127.0.0.1:4173/pesan-website/',{waitUntil:'domcontentloaded',timeout:30000});
   assert.equal(checkoutResponse?.status(),200,device.name+' checkout HTTP status');
   await page.locator('.ws-checkout-progress').waitFor({state:'visible'});
-  assert.equal(await page.locator('.ws-checkout-progress li').count(),4,'Checkout must have four clear steps');
+  assert.equal(await page.locator('.ws-checkout-progress li').count(),5,'Checkout must have five clear steps');
   await page.locator('.ws-start-options button').first().click();
   assert.equal(await page.locator('.ws-start-options button').first().getAttribute('aria-pressed'),'true');
   await page.getByPlaceholder('namabisnis.com').fill('contohbisnis.com');
