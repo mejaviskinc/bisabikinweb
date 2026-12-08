@@ -96,11 +96,11 @@ test('quote approval refuses stale amounts and requires matching order ownership
 test('public domain search displays registration price and funnels customers into website plus domain checkout',()=>{
  const checker=read('static-source/features/DomainChecker.tsx');
  const store=read('static-source/features/WebsiteStore.tsx');
- assert.match(checker,/Harga registrasi \\{product\\.registration_years\\} tahun/);
- assert.match(checker,/Lanjut pilih website \\+ domain/);
- assert.match(checker,/pesan-website\\/\\?mulai=domain&domain=/);
+ assert.match(checker,/Harga registrasi \{product\.registration_years\} tahun/);
+ assert.match(checker,/Lanjut pilih website \+ domain/);
+ assert.match(checker,/pesan-website\/\?mulai=domain&domain=/);
  assert.doesNotMatch(checker,/create_order/);
  assert.doesNotMatch(checker,/Bayar & Daftarkan Domain/);
- assert.match(store,/query\\.get\\('domain'\\)/);
- assert.match(store,/setFields\\(f=>\\(\\{\\.\\.\\.f,domain:requestedDomain\\}\\)\\)/);
+ assert.match(store,/query\.get\('domain'\)/);
+ assert.match(store,/setFields\(f=>\(\{\.\.\.f,domain:requestedDomain\}\)\)/);
 });
