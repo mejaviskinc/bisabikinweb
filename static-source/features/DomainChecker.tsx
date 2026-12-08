@@ -48,7 +48,7 @@ export default function DomainChecker(){
       <div className="domain-checker-copy">
         <span className="eyebrow"><i className="status-dot"/> PENCARIAN DOMAIN</span>
         <h2 id="domain-checker-title">Temukan domain.<br/><em>Bangun website.</em></h2>
-        <p>Cari nama domain dan lihat harga registrasinya. Setelah itu, gabungkan domain dengan paket website BisaBikinWeb dalam satu checkout.</p>
+        <p>Bandingkan harga 10 ekstensi domain, pilih alamat yang cocok, lalu cek ketersediaannya. Setelah itu, gabungkan domain dengan paket website BisaBikinWeb.</p>
         <div className="domain-checker-note"><ShieldCheck size={16}/> Harga domain ditampilkan terpisah dan ditambahkan ke total paket website.</div>
       </div>
       <div className="domain-checker-panel">
