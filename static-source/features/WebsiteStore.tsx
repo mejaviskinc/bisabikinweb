@@ -143,8 +143,7 @@ export default function WebsiteStore({path}:{path:string}){
 }
 
 export function WebsiteCheckout(){
- const [packageSlug,setPackageSlug]=useState('starter'),[templateSlug,setTemplateSlug]=useState('');
- const [packages,setPackages]=useState<Package[]>(basePackages);
+ const [templateSlug,setTemplateSlug]=useState('');
  const [fields,setFields]=useState({full_name:'',email:'',phone:'',company:'',category:'umkm',domain:'',reference_url:'',brief:''});
  const [domainProduct,setDomainProduct]=useState<any>(null),[domainManualReview,setDomainManualReview]=useState(false),[domainChecking,setDomainChecking]=useState(false),[domainMessage,setDomainMessage]=useState('');
  const [domainRegistrant,setDomainRegistrant]=useState({country:'ID',address:'',city:'',state:'',zip:''}),[customDesign,setCustomDesign]=useState(false);
@@ -155,13 +154,13 @@ export function WebsiteCheckout(){
   const query=new URLSearchParams(location.search);
   const pkg=query.get('paket'),design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
   const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
-  if(pkg&&/^[a-z0-9-]+$/.test(pkg))setPackageSlug(pkg);
+  // The legacy package query is ignored: checkout now has one standard website offer.
   if(requestedDomain&&requestedDomain.length<=253)setFields(f=>({...f,domain:requestedDomain}));
   if(startingPoint==='domain')setStep(0);else if(design)setStep(2);
   if(design&&/^[a-z0-9-]+$/.test(design)){
    setTemplateSlug(design);
    const chosen=websiteDemos.find(d=>d.slug===design);
-   if(chosen){setFields(f=>({...f,category:chosen.category}));if(!pkg)setPackageSlug(chosen.packageSlug)}
+   if(chosen)setFields(f=>({...f,category:chosen.category}))
   }
   customerGetSession().then(s=>{
    setLogged(Boolean(s));
@@ -169,8 +168,7 @@ export function WebsiteCheckout(){
   }).catch(()=>setLogged(false));
   getWebsiteCatalog().then(rows=>{if(rows?.packages.length)setPackages(rows.packages.map(p=>({...p,base_price:p.base_price==null?null:Number(p.base_price)})))});
  },[]);
- const current=packages.find(p=>p.slug==='starter')||basePackages[0];
- const websiteBasePrice=websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices]||0;
+  const websiteBasePrice=websiteTermPrices[serviceTerm as keyof typeof websiteTermPrices]||0;
  const promoApplied=promoCode.trim().toUpperCase()===WEBSITE_PROMO_CODE;
  const promoDiscount=promoApplied?Math.min(WEBSITE_PROMO_DISCOUNT,websiteBasePrice):0;
  const checkoutSubtotal=websiteBasePrice+(editingAddon?WEBSITE_EDITING_ADDON:0);
