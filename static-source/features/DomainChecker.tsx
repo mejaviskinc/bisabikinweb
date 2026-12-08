@@ -52,7 +52,8 @@ export default function DomainChecker(){
           {product?<>
             <div className="domain-price-row"><div><small>Harga registrasi {product.registration_years} tahun</small><strong>{money(Number(product.sale_price_idr))}</strong></div><span>Biaya domain, di luar paket website</span></div>
             <p className="domain-bundle-note">Pilih paket website, template, dan lengkapi data bisnis. Harga domain ini akan otomatis ditambahkan ke total checkout.</p>
-            <a className="btn primary domain-submit" href={checkoutUrl}>Lanjut pilih website + domain <ArrowUpRight size={17}/></a>
+            {product.auto_registration_enabled?<a className="btn primary domain-submit" href={checkoutUrl}>Lanjut pilih website + domain <ArrowUpRight size={17}/></a>:<a className="btn domain-submit" href="/kontak/">Konsultasikan pemesanan domain <ArrowUpRight size={17}/></a>}
+            {!product.auto_registration_enabled&&<p className="domain-bundle-note">Harga registrasi tersedia. Pembelian otomatis untuk ekstensi ini belum diaktifkan.</p>}
           </>:<>
             <p className="domain-bundle-note">Domain ini terdeteksi tersedia, tetapi harga atau registrasi otomatisnya belum didukung. Coba ekstensi lain yang memiliki harga tampil.</p>
             <a className="btn domain-submit" href="/kontak/">Konsultasikan domain ini <ArrowUpRight size={17}/></a>
