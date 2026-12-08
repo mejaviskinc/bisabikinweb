@@ -64,13 +64,14 @@ try{
   await page.getByRole('button',{name:'Cek domain'}).click();
   await page.getByText(/Domain tersedia dan siap ditambahkan ke checkout/).waitFor({state:'visible'});
   await page.locator('input[maxlength="2"]').fill('ID');
-  const addressInputs=page.locator('.ws-domain-check-result').locator('xpath=following-sibling::*');
   await page.locator('input[maxlength="240"]').fill('Jl. Contoh Nomor 1');
   await page.locator('input[maxlength="100"]').first().fill('Yogyakarta');
   await page.locator('input[maxlength="100"]').nth(1).fill('DI Yogyakarta');
   await page.locator('input[maxlength="24"]').fill('55111');
   await page.getByRole('button',{name:/Lanjut ke Paket website/}).click();
-  await page.locator('.ws-wizard-packages button').first().click();
+  const firstPackage=page.locator('.ws-wizard-packages button').first();
+  await firstPackage.waitFor({state:'visible'});
+  await firstPackage.click({force:true});
   await page.getByRole('button',{name:/Lanjut ke Template website/}).click();
   await page.locator('.ws-wizard-panel select').selectOption('__custom__');
   await page.getByRole('button',{name:/Lanjut ke Data bisnis/}).click();
