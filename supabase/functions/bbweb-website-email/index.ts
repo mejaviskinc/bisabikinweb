@@ -30,16 +30,20 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
  const intro=admin?'Ada aktivitas pesanan website yang membutuhkan pemantauan tim BisaBikinWeb.':paid
   ?'Pembayaran website telah tercatat pada sistem. Tim kami akan menindaklanjuti konsultasi desain dan kebutuhan domain.':quoteReady
   ?'Penawaran dan harga final siap ditinjau di dashboard pelanggan. Periksa detail paket dan domain, setujui penawaran, lalu lanjutkan pembayaran melalui DOKU. Ini belum merupakan bukti pembayaran.':instantOrder
-  ?'Pesanan paket website standar sudah dibuat. Kamu bisa langsung melanjutkan pembayaran melalui DOKU dari halaman checkout atau dashboard. Domain, hosting, dan layanan tambahan tidak termasuk dalam nominal paket serta perlu persetujuan terpisah.'
+  ?'Pesanan website sudah dibuat. Kamu bisa melanjutkan pembayaran melalui DOKU dari halaman checkout atau dashboard. Durasi, layanan editing, promo, dan domain akan mengikuti rincian pesanan yang tercantum di bawah.'
   :'Terima kasih sudah memilih BisaBikinWeb. Brief pesananmu tersimpan dan akan diperiksa tim sebelum kami menerbitkan penawaran final.';
  const subject=(isSandbox?'[SANDBOX / UJI COBA] ':'')+'BisaBikinWeb — '+(paid?'Konfirmasi pembayaran':quoteReady?'Penawaran website siap ditinjau':'Konfirmasi pesanan')+' '+clean(order.order_no);
  const lines=[
   ['Nomor pesanan',order.order_no],['Nama klien',order.full_name],['Nama bisnis',order.company],
   ['Email klien',order.email],['WhatsApp',order.phone],['Industri',order.category],
-  ['Paket',order.package_slug],['Desain',order.template_slug||'Custom / belum dipilih'],
+  ['Paket',order.order_total_breakdown?.package?.term_months?'Website BisaBikinWeb':'Paket lama: '+order.package_slug],
+  ...(order.order_total_breakdown?.package?.term_months?[['Durasi layanan',Number(order.order_total_breakdown.package.term_months)/12+' tahun'],['Harga website',cash(order.order_total_breakdown.package.price)]]:[]),
+  ...(Number(order.order_total_breakdown?.editing_addon?.price)>0?[['Editing website',cash(order.order_total_breakdown.editing_addon.price)]]:[]),
+  ...(Number(order.order_total_breakdown?.promo?.discount)>0?[['Kode promo '+clean(order.order_total_breakdown.promo.code),'Diskon '+cash(order.order_total_breakdown.promo.discount)]]:[]),
+  ['Desain',order.template_slug||'Custom / belum dipilih'],
   ['Domain diinginkan',order.requested_domain||'Belum ditentukan'],['Biaya registrasi domain',Number(order.domain_sale_price)>0?cash(order.domain_sale_price)+' · '+clean(order.domain_registration_years)+' tahun':'Tidak termasuk'],
   ...(paid&&paymentDetails?.merchant_order_id?[['Nomor invoice DOKU',paymentDetails.merchant_order_id]]:[]),
-  [paid?'Total pembayaran':quoteReady?'Penawaran final':instantOrder?'Total paket standar':'Harga awal',(paid||quoteReady||instantOrder)?cash(order.quoted_total):cash(order.base_price_snapshot)]
+  [paid?'Total pembayaran':quoteReady?'Penawaran final':instantOrder?'Total pesanan':'Harga awal',(paid||quoteReady||instantOrder)?cash(order.quoted_total):cash(order.base_price_snapshot)]
  ];
  const rows=lines.map(([label,value])=>'<tr><td style="padding:11px 16px;border-bottom:1px solid #e6e9df;color:#60675b;font-size:13px;vertical-align:top;width:42%">'+esc(label)+'</td><td style="padding:11px 16px;border-bottom:1px solid #e6e9df;color:#1a1e18;font-size:13px;font-weight:600;vertical-align:top;overflow-wrap:anywhere">'+esc(value)+'</td></tr>').join('');
  const flag=isSandbox?'<div style="padding:12px 16px;background:#fff3db;color:#795000;font-size:12px;border-radius:8px;margin:18px 0">Ini simulasi DOKU sandbox, bukan bukti pembayaran uang sungguhan.</div>':'';
