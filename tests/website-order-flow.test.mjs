@@ -10,7 +10,7 @@ const migration=read('supabase/patches/website_quote_email_20261110.sql');
 const styles=read('static-source/features/website-store.css');
 
 test('website checkout offers domain-first or design-first from the same order flow',()=>{
- for(const marker of ["domainProduct","websiteDemos.map(d=>","setStep(","LANGKAH 01 / PILIH DOMAIN","LANGKAH 02 / PILIH TEMPLATE","LANGKAH 03 / INFORMASI PELANGGAN","LANGKAH 04 / PAKET WEBSITE","LANGKAH 05 / KONFIRMASI"])
+ for(const marker of ["domainProduct","websiteDemos.map(d=>","setStep(","LANGKAH 01 / PILIH DOMAIN","LANGKAH 02 / PILIH TEMPLATE","LANGKAH 03 / PAKET WEBSITE","LANGKAH 04 / INFORMASI PELANGGAN","LANGKAH 05 / KONFIRMASI"])
   assert.ok(storefront.includes(marker),'Missing checkout marker '+marker);
  assert.match(storefront,/template_slug:templateSlug\|\|null/);
  assert.match(storefront,/domain:normalizedDomain/);
@@ -113,3 +113,22 @@ test('public domain search displays registration price and funnels customers int
 
 
 test('domain catalog price remains visible independently from automated registration readiness',()=>{const edge=read('supabase/functions/bbweb-domain-sales/index.ts');assert.ok(edge.includes('select=tld,sale_price_idr,registration_years,auto_registration_enabled&is_active=eq.true&tld=eq.'));assert.ok(!edge.includes('select=tld,sale_price_idr,registration_years&is_active=eq.true&auto_registration_enabled=eq.true&tld=eq.'));assert.ok(edge.includes('is_active:true,auto_registration_enabled:autoReady'));assert.ok(edge.includes('auto_registration_enabled&is_active=eq.true&order=sale_price_idr.asc'));const checker=read('static-source/features/DomainChecker.tsx');assert.ok(checker.includes('product.auto_registration_enabled?'));});
+
+
+test('checkout displays duration pricing before requesting customer business details',()=>{
+ assert.match(storefront,/const stepNames=\['Domain','Template website','Paket website','Data bisnis','Tinjau pesanan'\]/);
+ assert.match(storefront,/\{step===2&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 03 \/ PAKET WEBSITE/);
+ assert.match(storefront,/\{step===3&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 04 \/ INFORMASI PELANGGAN/);
+});
+
+test('homepage loads the active domain price catalog and allows selecting extensions',()=>{
+ const checker=read('static-source/features/DomainChecker.tsx');
+ const styles=read('static-source/features/domain-checker.css');
+ assert.match(checker,/action:'catalog'/);
+ assert.match(checker,/domain-extension-picker/);
+ assert.match(checker,/catalog\.map\(item/);
+ assert.match(checker,/item\.sale_price_idr/);
+ assert.match(checker,/chooseExtension\(item\.tld\)/);
+ assert.match(checker,/Perlu konfirmasi admin/);
+ assert.match(styles,/\.domain-extension-grid/);
+});
