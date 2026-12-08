@@ -14,7 +14,10 @@ test('website checkout offers domain-first or design-first from the same order f
   assert.ok(storefront.includes(marker),'Missing checkout marker '+marker);
  assert.match(storefront,/template_slug:templateSlug\|\|null/);
  assert.match(storefront,/domain:normalizedDomain/);
- assert.match(storefront,/Preferensi durasi layanan/);
+ assert.match(storefront,/Durasi layanan:/);
+ assert.match(storefront,/service_term_months:Number\(serviceTerm\)/);
+ assert.match(storefront,/WEBSITE_EDITING_ADDON=350000/);
+ assert.match(storefront,/WEBSITE_PROMO_DISCOUNT=700000/);
  assert.match(storefront,/Setujui syarat layanan/);
  assert.match(styles,/\.ws-checkout-progress/);
  assert.match(styles,/@media\(max-width:560px\)/);
