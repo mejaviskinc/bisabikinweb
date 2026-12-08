@@ -256,8 +256,8 @@ export function WebsiteCheckout(){
  </section>;
  return <div className="ws-root"><section className="section ws-order">
   <nav aria-label="Breadcrumb" className="ws-breadcrumb"><a href="/beli-website/">Beli Website</a><span>/</span>Checkout website</nav>
-  <small>WEBSITE ORDER / 4 LANGKAH</small><h1>Pesan website.<br/><em>Lebih mudah.</em></h1>
-  <p>Pilih domain atau desain, paket, lalu isi data bisnismu. Untuk paket standar, setelah konfirmasi pesanan kamu langsung diarahkan ke pembayaran resmi DOKU. Paket Custom tetap melalui penawaran manual. Biaya domain, hosting, perpanjangan, dan fitur tambahan tidak termasuk dalam harga paket website.</p>
+  <small>WEBSITE ORDER / 5 LANGKAH</small><h1>Pesan website.<br/><em>Lebih mudah.</em></h1>
+  <p>Pilih domain, durasi website, template, lalu isi data bisnismu. Setelah konfirmasi, kamu langsung diarahkan ke pembayaran resmi DOKU. Harga website mengikuti durasi yang dipilih; domain dan layanan editing ditampilkan terpisah dalam rincian checkout.</p>
   <ol className="ws-checkout-progress" aria-label="Tahapan pemesanan website">{stepNames.map((name,index)=><li key={name} className={step===index?'current':step>index?'done':''} aria-current={step===index?'step':undefined}><span>{step>index?<Check size={15}/>:String(index+1).padStart(2,'0')}</span><strong>{name}</strong></li>)}</ol>
   <div className="ws-order-layout"><form className="ws-form ws-checkout-wizard" onSubmit={submit} noValidate>
    {logged===false&&<div className="ws-notice">Untuk menyimpan nomor pesanan dan melihat status proyek, <a href="/account/">login atau daftar akun pembeli</a> terlebih dahulu. Kembali ke halaman ini setelah login.</div>}
