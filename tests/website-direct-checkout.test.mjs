@@ -102,7 +102,7 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
   assert.equal(response.status,409,'Mismatched displayed price must not create an invoice');
   assert.equal(created,0);
   response=await invoke('create_order',base);
-  assert.equal(response.status,200);
+  assert.equal(response.status,200,await response.clone().text());
   const order=(await response.json()).order;
   assert.equal(order.status,'awaiting_payment');
   assert.equal(order.checkout_ready,true);
