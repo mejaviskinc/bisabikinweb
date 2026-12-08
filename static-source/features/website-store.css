@@ -146,3 +146,7 @@
 .ws-term-price-list span{font-size:11px;color:var(--muted)}
 .ws-term-price-list strong{font-size:clamp(16px,2vw,22px);letter-spacing:-.04em;color:var(--text)}
 @media(max-width:560px){.ws-term-price-list{grid-template-columns:1fr}}
+
+.ws-selected-template-preview{display:grid;gap:12px;margin-top:14px;min-width:0}
+.ws-selected-template-preview .ws-preview{max-width:100%;min-height:180px}
+.ws-selected-template-preview .ws-live-canvas{min-height:180px}
