@@ -30,3 +30,15 @@ test('Domain Center lists standalone domain purchases only; website bundles stay
   assert.match(dashboard,/Khusus customer yang membeli domain saja/);
   assert.match(dashboard,/Domain bundling ditampilkan di Website Center/);
 });
+
+test('public domain search displays registration price and funnels customers into website plus domain checkout',()=>{
+  const checker=readFileSync(new URL('../static-source/features/DomainChecker.tsx',import.meta.url),'utf8');
+  const store=readFileSync(new URL('../static-source/features/WebsiteStore.tsx',import.meta.url),'utf8');
+  assert.match(checker,/Harga registrasi \{product\.registration_years\} tahun/);
+  assert.match(checker,/Lanjut pilih website \+ domain/);
+  assert.match(checker,/pesan-website\/\?mulai=domain&domain=/);
+  assert.doesNotMatch(checker,/create_order/);
+  assert.doesNotMatch(checker,/Bayar & Daftarkan Domain/);
+  assert.match(store,/query\.get\('domain'\)/);
+  assert.match(store,/setFields\(f=>\(\{\.\.\.f,domain:requestedDomain\}\)\)/);
+});
