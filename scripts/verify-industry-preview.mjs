@@ -69,7 +69,7 @@ try{
   await page.locator('input[maxlength="100"]').nth(1).fill('DI Yogyakarta');
   await page.locator('input[maxlength="24"]').fill('55111');
   await page.getByRole('button',{name:/Lanjut ke Template website/}).click({force:true});
-  await page.locator('.ws-wizard-panel select').selectOption('__custom__');
+  await page.locator('.ws-wizard-panel select').selectOption({index:1});
   await page.getByRole('button',{name:/Lanjut ke Data bisnis/}).click({force:true});
   await page.locator('input[autocomplete="name"]').fill('Pelanggan Contoh');
   await page.locator('input[autocomplete="email"]').fill('contoh@example.com');
