@@ -1,0 +1,110 @@
+{
+  "brand": "BisaBikinWeb Indonesia",
+  "account": "bisabikinweb.id",
+  "website": "bisabikinweb.site",
+  "date_wib": "2026-12-08",
+  "requested_at_wib": "2026-12-08T23:00:00+07:00",
+  "target_format": {
+    "type": "instagram_carousel",
+    "slides_per_story": 5,
+    "dimensions": "1080x1350",
+    "style": "dark editorial gradient, lime #B6FF00 accents, no logo, footer bisabikinweb.site, source and credits in caption"
+  },
+  "publication_status": "DRAFT_READY_FOR_DESIGN_NOT_PUBLISHED",
+  "publication_blockers": [
+    "Berita automation 2 Carousel Berita BisaBikinWeb sedang disabled.",
+    "Belum ada render 10 slide final atau upload aset ke jalur publisher yang terverifikasi.",
+    "Foto berita pihak ketiga tidak digunakan karena izin publikasi belum diverifikasi; gunakan infografik/typography original."
+  ],
+  "stories": [
+    {
+      "id": "bbweb-news-20261208-ekonomi-indonesia",
+      "category": "EKONOMI NASIONAL",
+      "headline": "PEMERINTAH LAPORKAN EKONOMI TUMBUH 5,45%",
+      "angle": "Angka pertumbuhan ekonomi, inflasi, investasi, dan PMI manufaktur dalam paparan resmi pemerintah pada 8 Desember 2026.",
+      "source": {
+        "publisher": "Sekretariat Presiden",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=EtcMb6ls-uM"
+      },
+      "facts": [
+        "Pertumbuhan ekonomi Januari–September 2026 dilaporkan sebesar 5,45%.",
+        "Inflasi November 2026 dilaporkan 3,01%, masih dalam rentang sasaran menurut paparan pemerintah.",
+        "Realisasi investasi dilaporkan Rp1.539,2 triliun, naik 7,3% secara tahunan.",
+        "PMI manufaktur Indonesia dilaporkan 54,8, tertinggi sejak Oktober 2021 menurut paparan tersebut."
+      ],
+      "slides": [
+        {
+          "headline": "EKONOMI INDONESIA TUMBUH 5,45%",
+          "body": "Pemerintah melaporkan pertumbuhan ekonomi Januari–September 2026 mencapai 5,45% dalam paparan resmi di Istana, 8 Desember."
+        },
+        {
+          "headline": "INFLASI NOVEMBER 3,01%",
+          "body": "Pemerintah menyebut inflasi November berada di 3,01% dan masih dalam rentang sasaran."
+        },
+        {
+          "headline": "INVESTASI TEMBUS RP1.539,2 TRILIUN",
+          "body": "Realisasi investasi dilaporkan naik 7,3% dibanding periode yang sama tahun sebelumnya."
+        },
+        {
+          "headline": "PMI MANUFAKTUR DI LEVEL 54,8",
+          "body": "Angka ini disebut menjadi yang tertinggi sejak Oktober 2021. PMI di atas 50 menunjukkan aktivitas manufaktur berada di zona ekspansi."
+        },
+        {
+          "headline": "APA ARTINYA BAGI DUNIA USAHA?",
+          "body": "Angka makro memberi gambaran arah ekonomi, tetapi kondisi tiap sektor dan bisnis tetap berbeda. Pelaku usaha perlu memantau permintaan, biaya, dan arus kas."
+        }
+      ],
+      "caption": "PEMERINTAH LAPORKAN PERTUMBUHAN EKONOMI 5,45%. Dalam paparan usai rapat terbatas di Istana Merdeka pada Selasa, 8 Desember 2026, pemerintah menyampaikan pertumbuhan ekonomi Januari–September sebesar 5,45%. Inflasi November dilaporkan 3,01%, realisasi investasi mencapai Rp1.539,2 triliun atau naik 7,3% tahunan, sementara PMI manufaktur berada di level 54,8.\n\nCatatan: angka-angka ini merupakan data yang disampaikan pemerintah dalam paparan resmi, bukan penilaian independen atas kondisi seluruh rumah tangga atau sektor usaha. Dampak ke bisnis tetap bergantung pada sektor, permintaan, biaya, dan daya beli.\n\nSUMBER: Sekretariat Presiden, paparan Menko Perekonomian Airlangga Hartarto, 8 Desember 2026: https://www.youtube.com/watch?v=EtcMb6ls-uM\n\nVisual: infografik orisinal berbasis angka; bukan foto dokumentasi rapat.\n\nIkuti informasi bisnis dan digital bersama BisaBikinWeb: https://bisabikinweb.site",
+      "visual_direction": "Original typographic/data infographic. Use large 5.45%, supporting stat tiles 3.01%, Rp1.539,2T, PMI 54.8. No copied government video stills."
+    },
+    {
+      "id": "bbweb-news-20261208-tempe-kedelai",
+      "category": "PANGAN & UMKM",
+      "headline": "TEMPE DIAKUI UNESCO, HARGA KEDELAI JADI TANTANGAN PRODUSEN",
+      "angle": "Pengakuan budaya tempe oleh UNESCO bertemu tantangan biaya bahan baku bagi produsen tempe.",
+      "sources": [
+        {
+          "publisher": "Kementerian Luar Negeri RI",
+          "date": "2026-12-02",
+          "url": "https://kemlu.go.id/berita/tempe-menjadi-warisan-budaya-takbenda-unesco?type=publication"
+        },
+        {
+          "publisher": "ANTARA",
+          "date": "2026-12-08",
+          "url": "https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai"
+        }
+      ],
+      "facts": [
+        "Budaya Tempe masuk Daftar Warisan Budaya Takbenda untuk Kemanusiaan UNESCO pada 2 Desember 2026.",
+        "Kemlu menyebut Budaya Tempe menjadi elemen warisan budaya takbenda Indonesia ke-17 yang terdaftar UNESCO.",
+        "ANTARA melaporkan pada 8 Desember bahwa Menteri Kebudayaan akan berkoordinasi dengan Menteri Pertanian terkait lonjakan harga kedelai yang dikhawatirkan memengaruhi keberlanjutan produksi tempe.",
+        "ANTARA melaporkan bahwa Indonesia masih bergantung pada kedelai impor karena produksi domestik belum mencukupi kebutuhan skala besar."
+      ],
+      "slides": [
+        {
+          "headline": "BUDAYA TEMPE RESMI DIAKUI UNESCO",
+          "body": "Pengakuan pada 2 Desember 2026 mencakup pengetahuan, keterampilan fermentasi, dan praktik budaya yang diwariskan antargenerasi."
+        },
+        {
+          "headline": "INI BUKAN SEKADAR PENGAKUAN MAKANAN",
+          "body": "Budaya Tempe menjadi elemen warisan budaya takbenda Indonesia ke-17 yang tercatat di UNESCO."
+        },
+        {
+          "headline": "PRODUSEN MASIH MENGHADAPI TEKANAN KEDELAI",
+          "body": "ANTARA melaporkan kekhawatiran kenaikan harga kedelai terhadap keberlanjutan produksi tempe."
+        },
+        {
+          "headline": "KETERGANTUNGAN IMPOR IKUT JADI ISU",
+          "body": "Pasokan kedelai impor membuat produsen rentan terhadap perubahan harga dan kondisi pasar global."
+        },
+        {
+          "headline": "WARISAN BUDAYA PERLU EKOSISTEM YANG KUAT",
+          "body": "Pelestarian tempe juga membutuhkan produsen yang berkelanjutan, akses bahan baku, inovasi, dan regenerasi perajin."
+        }
+      ],
+      "caption": "TEMPE MENDAPAT PENGAKUAN DUNIA, TETAPI PRODUSEN MASIH PUNYA TANTANGAN. Budaya Tempe resmi masuk Daftar Warisan Budaya Takbenda untuk Kemanusiaan UNESCO pada 2 Desember 2026. Pengakuan ini mencakup pengetahuan fermentasi, keterampilan tradisional, gotong royong, dan praktik budaya yang diwariskan antargenerasi.\n\nNamun, pada 8 Desember ANTARA melaporkan Menteri Kebudayaan akan berkoordinasi dengan Menteri Pertanian terkait lonjakan harga kedelai yang dikhawatirkan berdampak pada keberlanjutan produksi tempe. Ketergantungan pada kedelai impor menjadi salah satu kerentanan yang disorot.\n\nINSIGHT: pengakuan budaya perlu diikuti ekosistem produksi yang sehat, termasuk akses bahan baku, inovasi, dan keberlanjutan usaha perajin.\n\nSUMBER:\nKementerian Luar Negeri RI, 2 Desember 2026: https://kemlu.go.id/berita/tempe-menjadi-warisan-budaya-takbenda-unesco?type=publication\nANTARA, 8 Desember 2026: https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai\n\nVisual: infografik orisinal berupa ilustrasi proses produksi/diagram rantai pasok. Jangan gunakan foto berita ANTARA tanpa izin.\n\nBaca informasi bisnis dan digital lainnya: https://bisabikinweb.site",
+      "visual_direction": "Original editorial infographic showing soybean supply chain -> tempe producers -> consumers, with a small UNESCO recognition milestone. Avoid copying ANTARA photography."
+    }
+  ]
+}
