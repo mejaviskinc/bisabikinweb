@@ -152,7 +152,7 @@ export function WebsiteCheckout(){
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[paymentError,setPaymentError]=useState(''),[result,setResult]=useState<any>(null),[logged,setLogged]=useState<boolean|null>(null);
  useEffect(()=>{
   const query=new URLSearchParams(location.search);
-  const pkg=query.get('paket'),design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
+  const design=query.get('desain'),startingPoint=query.get('mulai')==='domain'?'domain':'design';
   const requestedDomain=(query.get('domain')||'').trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
   // The legacy package query is ignored: checkout now has one standard website offer.
   if(requestedDomain&&requestedDomain.length<=253)setFields(f=>({...f,domain:requestedDomain}));
