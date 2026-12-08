@@ -134,3 +134,13 @@ test('backend simulates direct order, authentic DOKU checkout and no duplicate s
   assert.equal(response.status,409,'Custom orders must not create payment without approved quotation');
  }finally{globalThis.Deno=previousDeno;globalThis.fetch=previousFetch;}
 });
+
+
+test('domains without automatic fulfillment remain transparent and do not block website payment',()=>{
+ assert.match(client,/domainManualReview/);
+ assert.match(client,/d\.product\.auto_registration_enabled!==true/);
+ assert.match(client,/biaya domain tidak termasuk checkout ini/i);
+ assert.match(client,/domain_purchase:Boolean\(domainProduct\)/);
+ assert.match(client,/Belum ditagihkan · konfirmasi terpisah/);
+ assert.match(client,/Nama domain dicatat untuk konsultasi manual dan tidak termasuk pembayaran ini/);
+});
