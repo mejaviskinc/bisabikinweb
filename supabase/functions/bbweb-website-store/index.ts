@@ -162,7 +162,7 @@ Deno.serve(async(req:Request)=>{
    return response({order:{id:order.id,order_no:orderNo,status:payload.status,payment_status:'not_invoiced',quoted_total:total,order_total_breakdown:breakdown,checkout_ready:directCheckout}},200,origin);
   }
   if(action==='my_orders'){
-   const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_status,quoted_total,status,payment_status,created_at,updated_at&user_id=eq.'+encodeURIComponent(user.id)+'&order=created_at.desc&limit=100');
+   const orders=await db('bbweb_website_orders?select=id,order_no,full_name,email,phone,company,category,package_slug,template_slug,requested_domain,domain_status,quoted_total,order_total_breakdown,status,payment_status,created_at,updated_at&user_id=eq.'+encodeURIComponent(user.id)+'&order=created_at.desc&limit=100');
    const list=Array.isArray(orders)?orders:[];
    if(!list.length)return response({orders:[]},200,origin);
    const ids=list.map((o:any)=>o.id).filter(Boolean);
