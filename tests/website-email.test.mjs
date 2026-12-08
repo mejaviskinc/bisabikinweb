@@ -31,7 +31,8 @@ test('Email outbox remains private and has atomic claim with retry',()=>{
 });
 
 test('Only verified DOKU payment can trigger payment email dispatch',()=>{
- assert.match(webhook,/if\(status==='paid'&&payment.order_id\)\{await notifyWebsiteEmail\(payment.order_id\);await fulfillBundledDomain\(payment.order_id,payment.environment\);\}/);
+ assert.match(webhook,/if\(status==='paid'&&payment.order_id\)await notifyWebsiteEmail\(payment.order_id\);/);
+ assert.match(webhook,/if\(status==='paid'&&payment.order_id\)await fulfillBundledDomain\(payment.order_id,payment.environment\);/);
  assert.match(store,/await notifyWebsiteEmail\(order.id\)/);
  assert.match(worker,/job.event_type==='payment_paid'&&order.payment_status!=='paid'/);
  assert.match(worker,/payment.status!=='paid'/);
