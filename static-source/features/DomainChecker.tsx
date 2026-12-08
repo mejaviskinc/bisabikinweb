@@ -24,7 +24,7 @@ export default function DomainChecker(){
   },[]);
 
   function chooseExtension(tld:string){
-    const clean=domain.trim().toLowerCase().replace(/^https?:\\/\\//,'').split('.')[0].replace(/[^a-z0-9-]/g,'')||'namabisnis';
+    const clean=domain.trim().toLowerCase().replace(/^https?:\/\//,'').split('.')[0].replace(/[^a-z0-9-]/g,'')||'namabisnis';
     setDomain(clean+'.'+tld);setStatus('idle');setChecked('');setProduct(null);setMessage('');
   }
 
