@@ -2,69 +2,69 @@
   "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-07",
-  "date_label": "7 DESEMBER 2026",
-  "requested_at_wib": "2026-12-07T09:33:18+07:00",
+  "date_wib": "2026-12-08",
+  "date_label": "8 DESEMBER 2026",
+  "requested_at_wib": "2026-12-08",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
-  "master_template": "Locked 2026-11-27 esports reference as encoded in existing publisher: 1080x1350 portrait; photo 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70 headline and 32px/39 body; fixed footer; no logo or extra badge. Screenshot binary not present in accessible files; layout follows the existing production renderer.",
-  "research_pool_status": "2026-12-07 daily research file absent. Avoided prior candidate overlap by selecting official releases from Kemendag (2 Dec) and Komdigi (5 Dec); facts rechecked against primary sources. No prior 7 Dec news carousel exists in publish ledger.",
+  "master_template": "Production renderer already in scripts/instagram_publish_two_news_daily.py: 1080x1350 portrait; full-bleed photo top 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70px headline and 32px/39px body; fixed bisabikinweb.site footer; no logo; final slide check mark. Use existing Pillow renderer only, no Canva.",
+  "research_pool_status": "Two stories fact-checked for 8 Dec 2026 using government/official and news sources. All ten contextual images have verified Wikimedia Commons reuse licenses/public-domain status. Captions include creator and license credits; images are explicitly described as contextual/archival rather than documentary evidence of the reported event.",
   "topics": [
     {
-      "id": "bbweb-news-20261207-neraca-perdagangan-oktober",
-      "slug": "neraca-perdagangan-oktober-2026",
-      "category": "EKONOMI & EKSPOR",
-      "source_url": "https://www.kemendag.go.id/index.php/berita/siaran-pers/perdagangan-oktober-2026-surplus-usd-165-miliar-ekspor-tumbuh-1508-persen-yoy",
+      "id": "bbweb-news-20261208-ekonomi",
+      "slug": "ekonomi-indonesia-545",
+      "category": "EKONOMI NASIONAL",
+      "source_url": "https://www.youtube.com/watch?v=EtcMb6ls-uM",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Five contextual archive photographs sourced from Wikimedia Commons, each verified as CC BY 4.0 on its file page. They depict container ships in Mombasa, Costa Rica and Casablanca, not Indonesian ports and not the publication of trade data. Captions credit all creators and explicitly state archive/context status; crops and typography overlays are disclosed.",
+      "rights_note": "Five contextual industrial photographs from Wikimedia Commons. Verified licenses: Shixart1985 CC BY 2.0; consigliere ivan CC0 1.0; AWG97 CC BY-SA 4.0; Government of Mojokerto public domain under Indonesian Copyright Law Article 43. Images are not presented as photographs of the government briefing or as evidence for the economic figures. Captions credit authors and disclose contextual use and text overlays.",
       "photos": [
         {
-          "file": "Container ship exiting Mombasa port.jpg",
-          "author": "Ian Kiptoo",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Container_ship_exiting_Mombasa_port.jpg",
+          "file": "Working in a manufacturing facility.jpg",
+          "author": "Shixart1985",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "MV Mary Schulte container ship.jpg",
-          "author": "Steve Knight",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:MV_Mary_Schulte_container_ship.jpg",
+          "file": "Industrial machine working in a manufacturing facility.jpg",
+          "author": "Shixart1985",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Industrial_machine_working_in_a_manufacturing_facility.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Navire conteneur MICHEL A au port de Casablanca.jpg",
-          "author": "Farid Mernissi",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_MICHEL_A_au_port_de_Casablanca.jpg",
+          "file": "Pupuk Kalimantan Timur Factory Complex Area.jpg",
+          "author": "consigliere ivan",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pupuk_Kalimantan_Timur_Factory_Complex_Area.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Navire conteneur ACE au port de Casablanca.jpg",
-          "author": "Farid Mernissi",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Navire_conteneur_ACE_au_port_de_Casablanca.jpg",
+          "file": "Hyundai Motor Manufacturing Indonesia (HMMI) 2023.jpg",
+          "author": "AWG97",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Manufacturing_Indonesia_(HMMI)_2023.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Navire AILA au port de Casablanca.jpg",
-          "author": "Farid Mernissi",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Navire_AILA_au_port_de_Casablanca.jpg",
+          "file": "Pabrik Ngoro Industrial Park.jpg",
+          "author": "Government of Mojokerto",
+          "license": "Public domain (Indonesia, Article 43)",
+          "url": "https://commons.wikimedia.org/wiki/File:Pabrik_Ngoro_Industrial_Park.jpg",
           "centering": [
             0.5,
             0.5
@@ -74,86 +74,86 @@
       "slides": [
         {
           "photo_index": 0,
-          "headline": "SURPLUS DAGANG OKTOBER 2026 MENYEMPIT",
-          "body": "Ekspor naik 15,08% tahunan, tetapi impor tumbuh lebih cepat. Neraca tetap surplus USD 1,65 miliar."
+          "headline": "EKONOMI INDONESIA TUMBUH 5,45%",
+          "body": "Pemerintah melaporkan pertumbuhan ekonomi Januari–September 2026 sebesar 5,45%."
         },
         {
           "photo_index": 1,
-          "headline": "EKSPOR NAIK, IMPOR MELAJU LEBIH CEPAT",
-          "body": "Oktober mencatat ekspor USD 27,83 miliar dan impor USD 26,18 miliar. Keduanya meningkat dibanding setahun lalu."
+          "headline": "INFLASI NOVEMBER TERCATAT 3,01%",
+          "body": "Angka ini disebut pemerintah masih berada dalam rentang sasaran inflasi."
         },
         {
           "photo_index": 2,
-          "headline": "SURPLUS USD 1,65 MILIAR MASIH TERCATAT",
-          "body": "Surplus Januari–Oktober mencapai USD 12,26 miliar. Angka Oktober lebih kecil dari surplus September USD 3,36 miliar."
+          "headline": "INVESTASI TEMBUS RP1.539,2 TRILIUN",
+          "body": "Realisasi investasi naik 7,3% dibanding periode yang sama tahun sebelumnya."
         },
         {
           "photo_index": 3,
-          "headline": "DEFISIT MIGAS IKUT MENEKAN SURPLUS",
-          "body": "Impor tumbuh 20,03% YoY, melampaui ekspor 15,08%. Kemendag menyebut pelebaran defisit migas sebagai faktor utama."
+          "headline": "PMI MANUFAKTUR CAPAI 54,8",
+          "body": "Pemerintah menyebut level ini tertinggi sejak Oktober 2021 dan berada di zona ekspansi."
         },
         {
           "photo_index": 4,
-          "headline": "BISNIS PERLU BACA DUA ARAH PERDAGANGAN",
-          "body": "Pantau kurs, biaya input, ongkos logistik, dan permintaan pasar. Pertumbuhan ekspor belum otomatis menaikkan margin semua bisnis."
+          "headline": "APA ARTINYA BAGI DUNIA USAHA?",
+          "body": "Angka makro memberi sinyal, bukan jaminan. Pantau permintaan, biaya, dan arus kas bisnis."
         }
       ],
-      "caption": "SURPLUS MASIH ADA, TAPI MENYUSUT. Neraca perdagangan Indonesia pada Oktober 2026 mencatat surplus USD 1,65 miliar. Ekspor mencapai USD 27,83 miliar atau tumbuh 15,08% dibanding Oktober 2025. Namun impor juga naik 20,03% menjadi USD 26,18 miliar.\n\nSecara kumulatif, surplus Januari–Oktober 2026 mencapai USD 12,26 miliar. Nilai surplus Oktober lebih rendah dari September yang mencapai USD 3,36 miliar. Kemendag menyebut pelebaran defisit migas sebagai faktor utama penyusutan.\n\nINSIGHT BISNIS: eksportir dan importir perlu membaca pergerakan kurs, biaya bahan baku, ongkos logistik, serta permintaan pasar secara bersamaan. Kenaikan ekspor nasional tidak otomatis berarti margin setiap perusahaan ikut naik.\n\nSUMBER PRIMER: Kementerian Perdagangan RI, 2 Desember 2026:\nhttps://www.kemendag.go.id/index.php/berita/siaran-pers/perdagangan-oktober-2026-surplus-usd-165-miliar-ekspor-tumbuh-1508-persen-yoy\n\nKREDIT FOTO & LISENSI (seluruhnya foto arsip/konteks perdagangan laut global, bukan foto pelabuhan Indonesia atau dokumentasi rilis data; crop dan overlay teks dilakukan):\nIan Kiptoo — Container ship exiting Mombasa port.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Container_ship_exiting_Mombasa_port.jpg\nSteve Knight — MV Mary Schulte container ship.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:MV_Mary_Schulte_container_ship.jpg\nFarid Mernissi — Navire conteneur MICHEL A au port de Casablanca.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Navire_conteneur_MICHEL_A_au_port_de_Casablanca.jpg\nFarid Mernissi — Navire conteneur ACE au port de Casablanca.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Navire_conteneur_ACE_au_port_de_Casablanca.jpg\nFarid Mernissi — Navire AILA au port de Casablanca.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Navire_AILA_au_port_de_Casablanca.jpg\nLisensi: https://creativecommons.org/licenses/by/4.0/\n\nBaca konteks bisnis dan siapkan kanal digital yang kredibel bersama BisaBikinWeb: https://wa.me/62882003740969"
+      "caption": "PEMERINTAH LAPORKAN EKONOMI INDONESIA TUMBUH 5,45%. Dalam paparan resmi pada 8 Desember 2026, pemerintah menyampaikan pertumbuhan ekonomi Januari–September sebesar 5,45%. Inflasi November dilaporkan 3,01%, realisasi investasi mencapai Rp1.539,2 triliun atau naik 7,3% secara tahunan, sementara PMI manufaktur berada di level 54,8.\n\nCatatan: angka-angka ini merupakan data yang disampaikan pemerintah dalam paparan resmi. Kondisi tiap sektor dan bisnis tetap berbeda. Pelaku usaha perlu membaca permintaan, biaya, dan arus kas masing-masing.\n\nSUMBER: Sekretariat Presiden, paparan pemerintah 8 Desember 2026: https://www.youtube.com/watch?v=EtcMb6ls-uM\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi paparan atau sumber data; foto dipotong dan diberi overlay teks): Shixart1985, “Working in a manufacturing facility” dan “Industrial machine working in a manufacturing facility”, CC BY 2.0; consigliere ivan, “Pupuk Kalimantan Timur Factory Complex Area”, CC0 1.0; AWG97, “Hyundai Motor Manufacturing Indonesia (HMMI) 2023”, CC BY-SA 4.0; Government of Mojokerto, “Pabrik Ngoro Industrial Park”, domain publik Indonesia. Detail lisensi: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ .\n\nIkuti informasi bisnis dan digital bersama BisaBikinWeb: https://bisabikinweb.site"
     },
     {
-      "id": "bbweb-news-20261207-komdigi-ai-iot-petani",
-      "slug": "komdigi-ai-iot-petani-petambak",
-      "category": "TEKNOLOGI",
-      "source_url": "https://www.komdigi.go.id/berita/siaran-pers/detail/kemkomdigi-perluas-pemanfaatan-ai-dan-iot-agar-petani-dan-petambak-lebih-produktif",
+      "id": "bbweb-news-20261208-tempe-kedelai",
+      "slug": "tempe-unesco-harga-kedelai",
+      "category": "PANGAN & UMKM",
+      "source_url": "https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Four distinct Indonesian rice-field archive photographs sourced from Wikimedia Commons, verified CC BY 4.0. The first photo is reused on the final slide. Images show agricultural landscapes only, not AI/IoT deployment; captions state this clearly and credit each author.",
+      "rights_note": "Five contextual tempe photographs from Wikimedia Commons with verified licenses: ProjectManhattan CC0 1.0; Sakurai Midori CC BY-SA 2.1 JP and CC BY-SA 2.5; Dhimas Ageng Bayu Saputra CC BY-SA 4.0; FotoosVanRobin CC BY-SA 2.0. Images illustrate tempe and food culture, not the UNESCO announcement or a specific producer interview. Captions include attribution, license links, and disclosure of cropping/text overlays.",
       "photos": [
         {
-          "file": "Rice Field - Bali.jpg",
-          "author": "Kyncho",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Rice_Field_-_Bali.jpg",
+          "file": "Tempeh.jpg",
+          "author": "ProjectManhattan",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Tempeh.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Rice field in Tulungagung.jpg",
-          "author": "Exynoss78739",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Rice_field_in_Tulungagung.jpg",
+          "file": "Tempeh tempe.jpg",
+          "author": "Sakurai Midori",
+          "license": "CC BY-SA 2.1 JP",
+          "url": "https://commons.wikimedia.org/wiki/File:Tempeh_tempe.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Sunrise in the rice field.jpg",
-          "author": "Louraika",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Sunrise_in_the_rice_field.jpg",
+          "file": "Tempe Kedelai.jpg",
+          "author": "Dhimas Ageng Bayu Saputra",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Tempe_Kedelai.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Morning Rice Terraces.jpg",
-          "author": "Tishaeni",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Morning_Rice_Terraces.jpg",
+          "file": "Sliced tempeh.jpg",
+          "author": "FotoosVanRobin",
+          "license": "CC BY-SA 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Sliced_tempeh.jpg",
           "centering": [
             0.5,
             0.5
           ]
         },
         {
-          "file": "Rice Field - Bali.jpg",
-          "author": "Kyncho",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Rice_Field_-_Bali.jpg",
+          "file": "Tempe mendoan.JPG",
+          "author": "Sakurai Midori",
+          "license": "CC BY-SA 2.5",
+          "url": "https://commons.wikimedia.org/wiki/File:Tempe_mendoan.JPG",
           "centering": [
             0.5,
             0.5
@@ -163,31 +163,31 @@
       "slides": [
         {
           "photo_index": 0,
-          "headline": "AI DAN IoT DIDORONG MENJANGKAU PETANI",
-          "body": "Komdigi mendorong teknologi digital menjangkau petani dan petambak untuk membantu produksi dan efisiensi."
+          "headline": "BUDAYA TEMPE DIAKUI UNESCO",
+          "body": "Pengakuan ditetapkan 2 Desember 2026 sebagai Warisan Budaya Takbenda untuk Kemanusiaan."
         },
         {
           "photo_index": 1,
-          "headline": "DORONGAN DISAMPAIKAN PADA 5 DESEMBER",
-          "body": "Siaran pers Komdigi terbit 5 Desember, setelah rapat kerja ekosistem digital di Semarang pada 3 Desember 2026."
+          "headline": "BUKAN HANYA SOAL MAKANAN",
+          "body": "Pengakuan mencakup pengetahuan, keterampilan fermentasi, dan praktik budaya yang diwariskan."
         },
         {
           "photo_index": 2,
-          "headline": "SENSOR DAN DATA BISA BANTU KEPUTUSAN",
-          "body": "IoT dapat memantau kondisi lahan atau air. AI dapat membantu membaca pola data untuk mendukung keputusan usaha."
+          "headline": "PRODUSEN HADAPI TEKANAN HARGA KEDELAI",
+          "body": "ANTARA melaporkan kekhawatiran kenaikan harga kedelai terhadap keberlanjutan produksi tempe."
         },
         {
           "photo_index": 3,
-          "headline": "TANTANGAN ADA DI LAPANGAN, BUKAN DI LAB",
-          "body": "Jaringan, biaya perangkat, keterampilan, kualitas data, dan pendampingan menentukan apakah teknologi benar-benar dipakai."
+          "headline": "KETERGANTUNGAN IMPOR JADI TANTANGAN",
+          "body": "Pasokan impor membuat produsen rentan terhadap perubahan harga dan kondisi pasar global."
         },
         {
           "photo_index": 4,
-          "headline": "MULAI DARI MASALAH YANG BISA DIUKUR",
-          "body": "Ukur satu hasil, misalnya pemakaian air atau efisiensi pakan. Teknologi berguna bila manfaatnya terbukti dan terjangkau."
+          "headline": "PELESTARIAN BUTUH EKOSISTEM KUAT",
+          "body": "Akses bahan baku, inovasi, dan keberlanjutan usaha perajin ikut menentukan masa depan tempe."
         }
       ],
-      "caption": "TEKNOLOGI PERTANIAN PERLU SAMPAI KE LAPANGAN. Kementerian Komunikasi dan Digital mendorong pemanfaatan AI dan Internet of Things (IoT) agar menjangkau petani serta petambak di berbagai daerah. Tujuannya membantu kegiatan produksi, meningkatkan efisiensi, dan memperluas akses terhadap inovasi digital.\n\nDalam siaran pers 5 Desember 2026, Komdigi menekankan pentingnya memperluas pemanfaatan teknologi hingga kelompok masyarakat yang belum banyak tersentuh program digital. Contoh potensinya: sensor IoT untuk memantau kondisi lahan atau air, lalu AI membantu membaca pola data sebagai bahan pengambilan keputusan. Ini contoh penggunaan yang mungkin, bukan klaim bahwa semua teknologi tersebut sudah diterapkan luas.\n\nINSIGHT BISNIS: penyedia solusi agritech sebaiknya memulai dari satu masalah terukur, misalnya pemakaian air atau efisiensi pakan. Catat kondisi awal dan hasil setelah teknologi dipakai. Jangan menjual jargon sebelum manfaatnya terbukti.\n\nSUMBER PRIMER: Kemkomdigi, Siaran Pers No. 299/HM-KKD/12/2026, 5 Desember 2026:\nhttps://www.komdigi.go.id/berita/siaran-pers/detail/kemkomdigi-perluas-pemanfaatan-ai-dan-iot-agar-petani-dan-petambak-lebih-produktif\n\nKREDIT FOTO & LISENSI (foto arsip persawahan Indonesia, bukan dokumentasi program AI/IoT; crop dan overlay teks dilakukan):\nKyncho — Rice Field - Bali.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Rice_Field_-_Bali.jpg\nExynoss78739 — Rice field in Tulungagung.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Rice_field_in_Tulungagung.jpg\nLouraika — Sunrise in the rice field.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Sunrise_in_the_rice_field.jpg\nTishaeni — Morning Rice Terraces.jpg, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Morning_Rice_Terraces.jpg\nLisensi: https://creativecommons.org/licenses/by/4.0/\n\nButuh website untuk memperkenalkan solusi digital dan mengumpulkan prospek? Konsultasi BisaBikinWeb: https://wa.me/62882003740969"
+      "caption": "BUDAYA TEMPE DIAKUI UNESCO, PRODUSEN MASIH MENGHADAPI TANTANGAN. Budaya Tempe masuk Daftar Warisan Budaya Takbenda untuk Kemanusiaan UNESCO pada 2 Desember 2026. Pengakuan ini mencakup pengetahuan fermentasi, keterampilan tradisional, dan praktik budaya yang diwariskan antargenerasi.\n\nNamun, pada 8 Desember ANTARA melaporkan kekhawatiran kenaikan harga kedelai terhadap keberlanjutan produksi tempe. Ketergantungan pada kedelai impor menjadi salah satu kerentanan yang disorot.\n\nINSIGHT: pelestarian budaya perlu didukung ekosistem produksi yang sehat, termasuk akses bahan baku, inovasi, dan keberlanjutan usaha perajin.\n\nSUMBER: Kementerian Luar Negeri RI, 2 Desember 2026: https://kemlu.go.id/berita/tempe-menjadi-warisan-budaya-takbenda-unesco?type=publication ; ANTARA, 8 Desember 2026: https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi pengumuman UNESCO atau wawancara perajin; foto dipotong dan diberi overlay teks): ProjectManhattan, “Tempeh.jpg”, CC0 1.0; Sakurai Midori, “Tempeh tempe.jpg”, CC BY-SA 2.1 JP; Dhimas Ageng Bayu Saputra, “Tempe Kedelai.jpg”, CC BY-SA 4.0; FotoosVanRobin, “Sliced tempeh.jpg”, CC BY-SA 2.0; Sakurai Midori, “Tempe mendoan.JPG”, CC BY-SA 2.5. Lisensi: https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/2.1/jp/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by-sa/2.0/ ; https://creativecommons.org/licenses/by-sa/2.5/ .\n\nBaca informasi bisnis dan digital lainnya: https://bisabikinweb.site"
     }
   ]
 }
