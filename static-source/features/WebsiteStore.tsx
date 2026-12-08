@@ -25,7 +25,7 @@ function rememberPaidConsultation(orderId:string){try{sessionStorage.setItem(pen
 function websitePaidConsultationMessage(order:any){
  const category=websiteCategories.find(c=>c.slug===order.category)?.label||order.category||'-';
  const design=websiteDemos.find(d=>d.slug===order.template_slug)?.title||order.template_slug||'Desain custom';
- const selectedPackage=websitePackages.find(p=>p.slug===order.package_slug)?.name||order.package_slug||'-';
+ const selectedPackage=order.order_total_breakdown?.package?.term_months?'Website BisaBikinWeb ('+order.order_total_breakdown.package.term_months+' bulan)':websitePackages.find(p=>p.slug===order.package_slug)?.name||order.package_slug||'-';
  return [
   'Halo tim BisaBikinWeb, saya ingin melanjutkan konsultasi desain website setelah pembayaran terverifikasi.',
   '',
@@ -288,7 +288,7 @@ export function WebsiteCheckout(){
      <label className="wide">Brief kebutuhan website *<textarea rows={6} maxLength={3200} value={fields.brief} onChange={e=>setField('brief',e.target.value)} placeholder="Tujuan website, halaman, fitur, target pelanggan, kebutuhan integrasi, dan estimasi deadline..."/></label>
     </div>
    </div>}
-   {step===4&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 05 / KONFIRMASI</span><h2>Periksa sebelum bayar.</h2><p>Rincian harga dihitung dari paket dan katalog domain. Pembayaran dilakukan dalam satu transaksi DOKU.</p>
+   {step===4&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 05 / KONFIRMASI</span><h2>Periksa sebelum bayar.</h2><p>Rincian harga mengikuti durasi, add-on, kode promo, dan katalog domain. Pembayaran dilakukan dalam satu transaksi DOKU.</p>
     <dl className="ws-wizard-review"><div><dt>Domain</dt><dd>{domainProduct?normalizedDomain:domainManualReview?normalizedDomain+' (konsultasi manual)':'Akan ditentukan nanti'}</dd></div>{domainProduct&&<div><dt>Registrasi domain ({domainProduct.registration_years} tahun)</dt><dd>{rupiah(Number(domainProduct.sale_price_idr))}</dd></div>}{domainManualReview&&<div><dt>Biaya domain</dt><dd>Belum ditagihkan · konfirmasi terpisah</dd></div>}<div><dt>Template</dt><dd>{selectedDesign?.title||(customDesign?'Desain custom':'-')}</dd></div><div><dt>Paket website</dt><dd>Website BisaBikinWeb</dd></div><div><dt>Durasi layanan</dt><dd>{serviceTerm==='12'?'1 tahun':serviceTerm==='24'?'2 tahun':'3 tahun'}</dd></div><div><dt>Pelanggan</dt><dd>{fields.full_name} · {fields.company}</dd></div><div><dt>Kontak</dt><dd>{fields.email} · {fields.phone}</dd></div><div><dt>Harga website</dt><dd>{rupiah(websiteBasePrice)}</dd></div>{editingAddon&&<div><dt>Editing website</dt><dd>{rupiah(WEBSITE_EDITING_ADDON)}</dd></div>}{promoApplied&&<div><dt>Promo {WEBSITE_PROMO_CODE}</dt><dd>-{rupiah(promoDiscount)}</dd></div>}<div><dt>Total pembayaran</dt><dd><strong>{rupiah(checkoutTotal)}</strong></dd></div></dl>
     <label className="ws-wizard-agreement"><input type="checkbox" checked={acceptedTerms} onChange={e=>setAcceptedTerms(e.target.checked)}/><span>{directCheckout?'Saya setuju membayar total paket website'+(domainProduct?' dan registrasi domain':'')+' di atas melalui DOKU.'+(domainManualReview?' Saya memahami domain dicatat untuk konsultasi manual dan tidak termasuk pembayaran ini.':''):'Saya memahami harga Custom masih memerlukan penawaran.'} Saya menyetujui <a href="/terms/" target="_blank" rel="noopener noreferrer">Syarat & Ketentuan</a> serta <a href="/privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi</a>.</span></label>
    </div>}
@@ -366,12 +366,12 @@ export function WebsiteClientProjects({whatsappNumber}:{whatsappNumber:string}){
   {!busy&&logged&&orders.length===0&&<div className="ws-empty">Belum ada permintaan website yang tersimpan.</div>}
   <div className="ws-project-list">{orders.map(o=><article key={o.id}>
    <small>{o.order_no} · {new Date(o.created_at).toLocaleDateString('id-ID')}</small>
-   <h3>{o.company||'Website bisnis'} — {o.package_slug}</h3>
+   <h3>{o.company||'Website bisnis'} — Website BisaBikinWeb{o.order_total_breakdown?.package?.term_months?' · '+(Number(o.order_total_breakdown.package.term_months)/12)+' tahun':''}</h3>
    <p>{websiteStatusLabel[o.status]||o.status}</p>
    <span>Status pembayaran: {o.payment_status==='not_invoiced'?'Belum ada invoice':o.payment_status}</span>
    <p>Domain yang diminta: {o.requested_domain||'Belum ditentukan'} (status: {o.domain_status==='manual_review'?'Perlu diperiksa':o.domain_status})</p>
    {o.id===consultOrderId&&o.payment_status!=='paid'&&<p className="ws-notice">Menunggu konfirmasi pembayaran DOKU. Setelah pembayaran benar-benar terverifikasi, WhatsApp konsultasi akan terbuka otomatis.</p>}
-   {o.quoted_total!=null&&<strong>Nilai penawaran: {rupiah(Number(o.quoted_total))}</strong>}
+   {o.quoted_total!=null&&<strong>Total pesanan: {rupiah(Number(o.quoted_total))}</strong>}{o.order_total_breakdown?.editing_addon&&<p>Editing website: {rupiah(Number(o.order_total_breakdown.editing_addon.price))}</p>}{o.order_total_breakdown?.promo&&<p>Promo {o.order_total_breakdown.promo.code}: diskon {rupiah(Number(o.order_total_breakdown.promo.discount))}</p>}
    {o.status==='proposal'&&Number(o.quoted_total)>0&&o.payment_status==='not_invoiced'&&<section className="ws-quote-approval" aria-label="Persetujuan penawaran website">
     <h4>Penawaran resmi siap ditinjau</h4><p>Admin telah menetapkan harga final untuk pesanan ini. Tidak ada pembayaran yang diproses sebelum persetujuanmu.</p>
     <strong>{rupiah(Number(o.quoted_total))}</strong>
