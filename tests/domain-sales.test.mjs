@@ -6,7 +6,11 @@ const dashboard=readFileSync(new URL('../static-source/features/DomainSalesDashb
 
 test('Indonesian domain extensions are eligible only when Hostinger exposes a catalog item',()=>{
   assert.match(backend,/AUTO_TLDS=new Set\(\["com","net","org","site","online","store","id","co\.id","web\.id"\]\)/);
-  assert.match(backend,/\(\?:co\|web\)\\\.id\|\[a-z\]\{2,12\}/);
+  assert.ok(backend.includes(String.raw`name.match(/\.((?:co|web)\.id|[a-z]{2,12})\b/i)`));
+  for (const sample of ["brand.id","brand.co.id","brand.web.id","brand.com"]) {
+    const suffix=sample.match(/\.((?:co|web)\.id|[a-z]{2,12})\b/i)?.[1];
+    assert.ok(suffix, `Expected a TLD suffix for ${sample}`);
+  }
   assert.match(backend,/function validTld\(value:string\)/);
   assert.match(backend,/if\(!validTld\(tld\)/);
   assert.match(backend,/if\(input\.auto_registration_enabled===true&&!AUTO_TLDS\.has\(tld\)\)/);
