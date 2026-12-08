@@ -82,7 +82,9 @@ try{
   await page.locator('.ws-checkout-wizard textarea').fill('Kami membutuhkan website multi halaman dan formulir penawaran untuk calon pelanggan.');
   await page.getByRole('button',{name:/Lanjut ke Tinjau pesanan/}).click({force:true});
   assert.match(await page.locator('.ws-wizard-review').textContent(),/contohbisnis\.com/);
-  assert.match(await page.locator('.ws-order-summary').textContent(),/Rp199\.000/,'Domain price must be included in checkout summary');
+  const orderSummary=await page.locator('.ws-order-summary').textContent();
+  assert.match(orderSummary,/Domain contohbisnis\.com: Rp\\s*199\.000/,'Domain price must be included in checkout summary');
+  assert.match(orderSummary,/Total: Rp\\s*1\.689\.000/,'Checkout total must add website and domain prices');
   await page.screenshot({path:root+'/checkout-'+device.name+'.png',animations:'disabled',fullPage:false});
   const checkoutOverflow=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
   assert.ok(checkoutOverflow<=3,device.name+' checkout horizontal overflow: '+checkoutOverflow);
