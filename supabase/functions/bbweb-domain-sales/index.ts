@@ -95,7 +95,7 @@ Deno.serve(async(req:Request)=>{const origin=req.headers.get("origin");if(req.me
    if(!category.includes("domain")&&!name.toLowerCase().includes("domain"))continue;
    for(const price of (Array.isArray(item.prices)?item.prices:[])){
     const id=String(price.id||""),currency=String(price.currency||"").toUpperCase(),cost=Number(price.first_period_price??price.price)/100;
-    const match=name.match(/\\.((?:co|web)\\.id|[a-z]{2,12})\\b/i),tld=match?.[1]?.toLowerCase()||"";
+    const match=name.match(/\.((?:co|web)\.id|[a-z]{2,12})\b/i),tld=match?.[1]?.toLowerCase()||"";
     if(!id||!allowed.has(tld)||seen.has(tld)){continue}
     seen.add(tld);
     if(currency!=="IDR"||!Number.isFinite(cost)||cost<=0){skipped.push({tld,reason:"Harga bukan IDR atau tidak valid; perlu konversi modal."});continue}
