@@ -1,4 +1,4 @@
-import {useState,type FormEvent} from 'react';
+import {useEffect,useState,type FormEvent} from 'react';
 import {Search,CheckCircle2,AlertCircle,LoaderCircle,ArrowUpRight,ShieldCheck} from 'lucide-react';
 import './domain-checker.css';
 
@@ -11,6 +11,22 @@ export default function DomainChecker(){
   const [product,setProduct]=useState<any>(null);
   const [status,setStatus]=useState<'idle'|'checking'|'available'|'unavailable'|'error'>('idle');
   const [message,setMessage]=useState('');
+  const [catalog,setCatalog]=useState<any[]>([]);
+  const [catalogError,setCatalogError]=useState('');
+
+  useEffect(()=>{
+    let active=true;
+    fetch(SALES,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'catalog'}),cache:'no-store'})
+      .then(async response=>{const data=await response.json();if(!response.ok||!data.ok)throw new Error(data.message||'Katalog domain belum tersedia.');return Array.isArray(data.catalog)?data.catalog:[]})
+      .then(rows=>{if(active)setCatalog(rows)})
+      .catch(error=>{if(active)setCatalogError(error?.message||'Harga domain belum dapat dimuat.')});
+    return()=>{active=false};
+  },[]);
+
+  function chooseExtension(tld:string){
+    const clean=domain.trim().toLowerCase().replace(/^https?:\\/\\//,'').split('.')[0].replace(/[^a-z0-9-]/g,'')||'namabisnis';
+    setDomain(clean+'.'+tld);setStatus('idle');setChecked('');setProduct(null);setMessage('');
+  }
 
   async function check(event:FormEvent){
     event.preventDefault();if(!domain.trim())return;
@@ -44,6 +60,8 @@ export default function DomainChecker(){
           </div>
           <small>Ketersediaan dan harga mengikuti katalog domain yang tersedia untuk BisaBikinWeb.</small>
         </form>
+        {catalog.length>0&&<div className="domain-extension-picker"><div className="domain-extension-heading"><strong>Pilihan ekstensi dan harga domain</strong><small>Pilih ekstensi untuk mengisi kolom pencarian.</small></div><div className="domain-extension-grid">{catalog.map(item=><button type="button" key={item.tld} className={'domain-extension-option '+(domain.toLowerCase().endsWith('.'+item.tld)?'selected':'')} onClick={()=>chooseExtension(item.tld)}><span>.{item.tld}</span><strong>{money(Number(item.sale_price_idr))}</strong><small>{Number(item.registration_years)||1} tahun</small><em>{item.auto_registration_enabled?'Siap dibeli otomatis':'Perlu konfirmasi admin'}</em></button>)}</div><p>Harga registrasi awal. Masa berlaku berbeda menurut ekstensi. Harga perpanjangan dapat berbeda.</p></div>}
+        {catalogError&&<p className="domain-catalog-error" role="status">{catalogError}</p>}
         {message&&<div className={'domain-checker-status '+(status==='available'?'is-success':status==='unavailable'||status==='error'?'is-error':'')} role="status" aria-live="polite">
           {status==='available'?<CheckCircle2 size={18}/>:status==='unavailable'||status==='error'?<AlertCircle size={18}/>:null}<span>{message}</span>
         </div>}
