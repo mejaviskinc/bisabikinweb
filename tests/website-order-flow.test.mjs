@@ -10,7 +10,7 @@ const migration=read('supabase/patches/website_quote_email_20261110.sql');
 const styles=read('static-source/features/website-store.css');
 
 test('website checkout offers domain-first or design-first from the same order flow',()=>{
- for(const marker of ["domainProduct","websiteDemos.map(d=>","setStep(","LANGKAH 01 / PILIH DOMAIN","LANGKAH 02 / PAKET WEBSITE","LANGKAH 03 / PILIH TEMPLATE","LANGKAH 04 / INFORMASI PELANGGAN","LANGKAH 05 / KONFIRMASI"])
+ for(const marker of ["domainProduct","websiteDemos.map(d=>","setStep(","LANGKAH 01 / PILIH DOMAIN","LANGKAH 02 / PILIH TEMPLATE","LANGKAH 03 / INFORMASI PELANGGAN","LANGKAH 04 / PAKET WEBSITE","LANGKAH 05 / KONFIRMASI"])
   assert.ok(storefront.includes(marker),'Missing checkout marker '+marker);
  assert.match(storefront,/template_slug:templateSlug\|\|null/);
  assert.match(storefront,/domain:normalizedDomain/);
