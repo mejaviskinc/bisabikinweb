@@ -22,7 +22,7 @@ test('one standard website offer uses term pricing, add-on and promo before DOKU
  assert.match(client,/domainProduct&&<p>Domain/);
  assert.match(client,/Total website, add-on, promo, dan domain ditagihkan/);
  assert.match(client,/BISABIKINWEB700/);
- assert.match(page,/Paket <strong>Custom<\/strong> masih melalui penawaran/);
+ assert.match(page,/Pesanan lama dengan paket Starter, Business, Commerce, atau Custom/);
 });
 test('server accepts only fixed, active, unchanged catalog prices and never client-supplied amount',()=>{
  assert.match(backend,/websiteTermPrices:Record<number,number>=\{12:1500000,24:2000000,36:2800000\}/);
