@@ -94,7 +94,7 @@ function WebsitePricingDetails(){
  </section>
  <section className="section bbw-policy-section" aria-label="Harga fitur tambahan">
   <div className="bbw-policy-heading"><small>ADD-ON</small><h2>Fitur tambahan dengan biaya terpisah.</h2><p>Pilih hanya fitur yang diperlukan. Harga bersifat mulai dari dan dapat berubah menurut kompleksitas teknis.</p></div>
-  <div className="bbw-addons">{priceAddons.map(([label,price])=><div className="bbw-addon-row" key={label}><span>{label}</span><strong>Mulai {rupiah(price)}</strong></div>)}</div>
+  <div className="bbw-addons"><div className="bbw-addon-row"><span>Editing website (opsional)</span><strong>{rupiah(WEBSITE_EDITING_ADDON)}</strong></div>{priceAddons.map(([label,price])=><div className="bbw-addon-row" key={label}><span>{label}</span><strong>Mulai {rupiah(price)}</strong></div>)}</div>
  </section>
  <section className="section bbw-policy-section" aria-label="Syarat paket pembuatan website">
   <div className="bbw-policy-heading"><small>SYARAT LAYANAN</small><h2>Scope jelas. Biaya terukur.</h2></div>
