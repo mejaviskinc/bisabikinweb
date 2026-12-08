@@ -104,3 +104,6 @@ test('public domain search displays registration price and funnels customers int
  assert.match(store,/query\.get\('domain'\)/);
  assert.match(store,/setFields\(f=>\(\{\.\.\.f,domain:requestedDomain\}\)\)/);
 });
+
+
+test('domain catalog price remains visible independently from automated registration readiness',()=>{const edge=read('supabase/functions/bbweb-domain-sales/index.ts');assert.match(edge,/select=tld,sale_price_idr,registration_years,auto_registration_enabled&is_active=eq\\.true&tld=eq\\./);assert.doesNotMatch(edge,/select=tld,sale_price_idr,registration_years&is_active=eq\\.true&auto_registration_enabled=eq\\.true&tld=eq\\./);assert.match(edge,/is_active:true,auto_registration_enabled:autoReady/);const checker=read('static-source/features/DomainChecker.tsx');assert.match(checker,/product\\.auto_registration_enabled\\?/);});
