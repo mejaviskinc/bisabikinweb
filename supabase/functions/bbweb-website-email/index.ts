@@ -65,12 +65,12 @@ function emailContent(item:any,order:any,isSandbox:boolean,paymentDetails:any=nu
  '<p style="font-size:12px;line-height:1.7;color:#666d60">Untuk layanan pelanggan dan konsultasi, balas email ini atau kunjungi website resmi BisaBikinWeb. Kami tidak pernah meminta PIN, OTP, atau kata sandi melalui email.</p>'+
  '</td></tr><tr><td style="background:#f5f5ef;padding:25px 32px;border-top:1px solid #e6e9df">'+
  '<div style="color:#222820;font-size:12px;font-weight:700">PT GHAZALI DIGITAL INDONESIA</div>'+
- '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(paid?SALES_SENDER:BUSINESS_SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
+ '<div style="font-size:11px;line-height:1.8;color:#6a7264;margin-top:5px">BisaBikinWeb — '+esc(admin?BUSINESS_SENDER:SALES_SENDER)+'<br>Jl. Jogja–Purworejo KM 5, Cengkawakrejo, Banyuurip, Purworejo, Jawa Tengah 54171<br><a href="'+SITE+'" style="color:#3d6622">'+SITE+'</a></div>'+
  '<p style="margin:12px 0 0;font-size:10px;color:#858b80">Email transaksional terkait pesanan website, bukan pesan promosi massal.</p>'+
  '</td></tr></table></td></tr></table></body></html>';
  const text=[heading,intro,isSandbox?'PERHATIAN: Ini transaksi sandbox / uji coba, bukan pembayaran nyata.':'','',
   ...lines.map(([k,v])=>k+': '+clean(v)), '', 'Lihat detail proyek: '+SITE+'/client/dashboard/',
-  'Pengirim: '+(paid?SALES_SENDER:BUSINESS_SENDER),'PT GHAZALI DIGITAL INDONESIA'].join('\n');
+  'Pengirim: '+(admin?BUSINESS_SENDER:SALES_SENDER),'PT GHAZALI DIGITAL INDONESIA'].join('\n');
  return {subject,html,text};
 }
 async function sendMail(to:string,mail:{subject:string,html:string,text:string},apiToken:string,mailboxId:string){
@@ -108,10 +108,10 @@ Deno.serve(async(req:Request)=>{
      sandbox=payment.environment!=='production';paymentDetails=payment;
     }
     const mail=emailContent(job,order,sandbox,paymentDetails);
-    const paidEvent=job.event_type==='payment_paid';
-    const apiToken=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
-    const mailboxId=paidEvent?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
-    if(paidEvent&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
+    const customerRecipient=job.recipient_role!=='admin';
+    const apiToken=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
+    const mailboxId=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
+    if(customerRecipient&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
     await sendMail(job.recipient_email,mail,apiToken,mailboxId);
     await database('bbweb_website_email_outbox?id=eq.'+encodeURIComponent(job.id)+'&status=eq.sending','PATCH',{status:'sent',sent_at:new Date().toISOString(),last_error:''});
     sent++;
