@@ -22,6 +22,10 @@ test('one standard website offer uses term pricing, add-on and promo before DOKU
  assert.match(client,/domainProduct&&<p>Domain/);
  assert.match(client,/Total website, add-on, promo, dan domain ditagihkan/);
  assert.match(client,/BISABIKINWEB700/);
+ assert.match(client,/function PriceCards\(\)/);
+ assert.match(client,/ws-term-price-list/);
+ for(const price of ['Rp1.500.000','Rp2.000.000','Rp2.800.000'])assert.ok(client.includes(price),'Missing public duration price '+price);
+ assert.doesNotMatch(client,/Pilih Starter, Business, Commerce, atau Custom sesuai kebutuhan/);
  assert.match(page,/Pesanan lama dengan paket Starter, Business, Commerce, atau Custom/);
 });
 test('server accepts only fixed, active, unchanged catalog prices and never client-supplied amount',()=>{
