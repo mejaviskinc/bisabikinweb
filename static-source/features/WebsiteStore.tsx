@@ -138,7 +138,7 @@ export function WebsiteCheckout(){
  const [domainProduct,setDomainProduct]=useState<any>(null),[domainManualReview,setDomainManualReview]=useState(false),[domainChecking,setDomainChecking]=useState(false),[domainMessage,setDomainMessage]=useState('');
  const [domainRegistrant,setDomainRegistrant]=useState({country:'ID',address:'',city:'',state:'',zip:''});
  const [step,setStep]=useState(0);
- const [serviceTerm,setServiceTerm]=useState('12'),[editingAddon,setEditingAddon]=useState(false),[promoCode,setPromoCode]=useState(''),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
+ const [serviceTerm,setServiceTerm]=useState('12'),[editingAddon,setEditingAddon]=useState(false),[promoCode,setPromoCode]=useState(''),[phoneCountryCode,setPhoneCountryCode]=useState('+62'),[acceptedTerms,setAcceptedTerms]=useState(false),[domainLater,setDomainLater]=useState(false);
  const [busy,setBusy]=useState(false),[error,setError]=useState(''),[paymentError,setPaymentError]=useState(''),[result,setResult]=useState<any>(null),[logged,setLogged]=useState<boolean|null>(null);
  useEffect(()=>{
   const query=new URLSearchParams(location.search);
@@ -168,6 +168,7 @@ export function WebsiteCheckout(){
  const safeDokuUrl=(raw:unknown,mode:string)=>{try{const u=new URL(String(raw||''));return u.protocol==='https:'&&!u.username&&!u.password&&(mode==='production'?['checkout.doku.com','jokul.doku.com']:['sandbox.doku.com']).includes(u.hostname)?u.href:''}catch{return ''}};
  const setField=(key:keyof typeof fields,value:string)=>setFields(p=>({...p,[key]:value}));
  const normalizedDomain=fields.domain.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/\/.*$/,'');
+ const normalizedPhone=fields.phone.trim().startsWith('+')?'+'+fields.phone.replace(/\D/g,''):phoneCountryCode+fields.phone.replace(/\D/g,'').replace(/^0/,'');
  const domainValid=!normalizedDomain||/^(?=.{4,253}$)[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/.test(normalizedDomain);
  const stepNames=['Domain','Template website','Data bisnis','Paket website','Tinjau pesanan'];
  function validate(index:number){
@@ -181,7 +182,7 @@ export function WebsiteCheckout(){
   if(index===2){
    if(fields.full_name.trim().length<2||fields.company.trim().length<2)return 'Nama lengkap dan nama bisnis wajib diisi.';
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.email.trim()))return 'Email akun belum valid.';
-   if(!/^\+?[0-9()\s.-]{7,32}$/.test(fields.phone.trim()))return 'Nomor WhatsApp belum valid.';
+   if(!/^\+[0-9]{7,16}$/.test(normalizedPhone))return 'Nomor WhatsApp belum valid. Periksa kode negara dan nomor telepon.';
    if(fields.brief.trim().length<20)return 'Jelaskan kebutuhan website minimal 20 karakter.';
    if(fields.reference_url){try{const u=new URL(fields.reference_url);if(u.protocol!=='https:')return 'Link referensi harus menggunakan HTTPS.'}catch{return 'Link referensi tidak valid.'}}
   }
@@ -224,7 +225,7 @@ export function WebsiteCheckout(){
     checkout_mode:'instant',
     expected_base_price:websiteBasePrice,service_term_months:Number(serviceTerm),editing_addon:editingAddon,promo_code:promoApplied?WEBSITE_PROMO_CODE:'',
     package_slug:'starter',template_slug:templateSlug||null,
-    ...fields,domain:normalizedDomain,domain_purchase:Boolean(domainProduct),domain_registrant:domainRegistrant,brief
+    ...fields,phone:normalizedPhone,domain:normalizedDomain,domain_purchase:Boolean(domainProduct),domain_registrant:domainRegistrant,brief
    });
    const order=response.order;
    setResult(order);
@@ -272,14 +273,14 @@ export function WebsiteCheckout(){
     <div className="ws-form-grid">
      <label>Nama lengkap *<input maxLength={120} value={fields.full_name} onChange={e=>setField('full_name',e.target.value)} autoComplete="name"/></label>
      <label>Email akun *<input type="email" maxLength={254} value={fields.email} onChange={e=>setField('email',e.target.value)} autoComplete="email" readOnly={logged===true}/><small>Order disimpan menggunakan email akun yang sedang login.</small></label>
-     <label>Nomor WhatsApp *<input maxLength={32} value={fields.phone} onChange={e=>setField('phone',e.target.value)} placeholder="08..." autoComplete="tel"/></label>
+     <div className="ws-phone-field"><label>Kode negara<select value={phoneCountryCode} onChange={e=>setPhoneCountryCode(e.target.value)}><option value="+62">Indonesia (+62)</option><option value="+60">Malaysia (+60)</option><option value="+65">Singapura (+65)</option><option value="+1">Amerika/Kanada (+1)</option><option value="+44">Inggris (+44)</option><option value="+61">Australia (+61)</option><option value="+91">India (+91)</option><option value="+971">Uni Emirat Arab (+971)</option></select></label><label>Nomor WhatsApp *<input maxLength={32} value={fields.phone} onChange={e=>setField('phone',e.target.value)} placeholder="81234567890" autoComplete="tel"/></label></div>
      <label>Nama perusahaan / bisnis *<input maxLength={160} value={fields.company} onChange={e=>setField('company',e.target.value)} autoComplete="organization"/></label>
      <label className="wide">Contoh website referensi (opsional)<input type="url" maxLength={500} value={fields.reference_url} onChange={e=>setField('reference_url',e.target.value)} placeholder="https://..."/></label>
      <label className="wide">Brief kebutuhan website *<textarea rows={6} maxLength={3200} value={fields.brief} onChange={e=>setField('brief',e.target.value)} placeholder="Tujuan website, halaman, fitur, target pelanggan, kebutuhan integrasi, dan estimasi deadline..."/></label>
     </div>
    </div>}
    {step===4&&<div className="ws-wizard-panel"><span className="ws-wizard-eyebrow">LANGKAH 05 / KONFIRMASI</span><h2>Periksa sebelum bayar.</h2><p>Rincian harga mengikuti durasi, add-on, kode promo, dan katalog domain. Pembayaran dilakukan dalam satu transaksi DOKU.</p>
-    <dl className="ws-wizard-review"><div><dt>Domain</dt><dd>{domainProduct?normalizedDomain:domainManualReview?normalizedDomain+' (konsultasi manual)':'Akan ditentukan nanti'}</dd></div>{domainProduct&&<div><dt>Registrasi domain ({domainProduct.registration_years} tahun)</dt><dd>{rupiah(Number(domainProduct.sale_price_idr))}</dd></div>}{domainManualReview&&<div><dt>Biaya domain</dt><dd>Belum ditagihkan · konfirmasi terpisah</dd></div>}<div><dt>Template</dt><dd>{selectedDesign?.title||'-'}</dd></div><div><dt>Paket website</dt><dd>Website BisaBikinWeb</dd></div><div><dt>Durasi layanan</dt><dd>{serviceTerm==='12'?'1 tahun':serviceTerm==='24'?'2 tahun':'3 tahun'}</dd></div><div><dt>Pelanggan</dt><dd>{fields.full_name} · {fields.company}</dd></div><div><dt>Kontak</dt><dd>{fields.email} · {fields.phone}</dd></div><div><dt>Harga website</dt><dd>{rupiah(websiteBasePrice)}</dd></div>{editingAddon&&<div><dt>Editing website</dt><dd>{rupiah(WEBSITE_EDITING_ADDON)}</dd></div>}{promoApplied&&<div><dt>Promo {WEBSITE_PROMO_CODE}</dt><dd>-{rupiah(promoDiscount)}</dd></div>}<div><dt>Total pembayaran</dt><dd><strong>{rupiah(checkoutTotal)}</strong></dd></div></dl>
+    <dl className="ws-wizard-review"><div><dt>Domain</dt><dd>{domainProduct?normalizedDomain:domainManualReview?normalizedDomain+' (konsultasi manual)':'Akan ditentukan nanti'}</dd></div>{domainProduct&&<div><dt>Registrasi domain ({domainProduct.registration_years} tahun)</dt><dd>{rupiah(Number(domainProduct.sale_price_idr))}</dd></div>}{domainManualReview&&<div><dt>Biaya domain</dt><dd>Belum ditagihkan · konfirmasi terpisah</dd></div>}<div><dt>Template</dt><dd>{selectedDesign?.title||'-'}</dd></div><div><dt>Paket website</dt><dd>Website BisaBikinWeb</dd></div><div><dt>Durasi layanan</dt><dd>{serviceTerm==='12'?'1 tahun':serviceTerm==='24'?'2 tahun':'3 tahun'}</dd></div><div><dt>Pelanggan</dt><dd>{fields.full_name} · {fields.company}</dd></div><div><dt>Kontak</dt><dd>{fields.email} · {normalizedPhone}</dd></div><div><dt>Harga website</dt><dd>{rupiah(websiteBasePrice)}</dd></div>{editingAddon&&<div><dt>Editing website</dt><dd>{rupiah(WEBSITE_EDITING_ADDON)}</dd></div>}{promoApplied&&<div><dt>Promo {WEBSITE_PROMO_CODE}</dt><dd>-{rupiah(promoDiscount)}</dd></div>}<div><dt>Total pembayaran</dt><dd><strong>{rupiah(checkoutTotal)}</strong></dd></div></dl>
     <label className="ws-wizard-agreement"><input type="checkbox" checked={acceptedTerms} onChange={e=>setAcceptedTerms(e.target.checked)}/><span>Saya setuju membayar total website'+(domainProduct?' dan registrasi domain':'')+' di atas melalui DOKU.'+(domainManualReview?' Saya memahami domain dicatat untuk konsultasi manual dan tidak termasuk pembayaran ini.':'')+' Saya menyetujui <a href="/terms/" target="_blank" rel="noopener noreferrer">Syarat & Ketentuan</a> serta <a href="/privacy/" target="_blank" rel="noopener noreferrer">Kebijakan Privasi</a>.</span></label>
    </div>}
    {error&&<p className="ws-error" role="alert">{error}</p>}
