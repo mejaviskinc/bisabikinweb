@@ -101,6 +101,7 @@ const pages={
   '/wilayah':['Jasa Website di Seluruh Indonesia','Lihat daftar layanan jasa bikin web BisaBikinWeb untuk Jakarta, Bandung, Surabaya, Medan, Makassar, seluruh 38 provinsi dan kota/kabupaten lainnya di Indonesia.'],
   '/harga':['Harga Jasa Pembuatan Website','Paket jasa pembuatan website mulai Rp1,49 juta. Bandingkan landing page, company profile, toko online, dan web app; domain serta hosting terpisah.'],
   '/portfolio':['Portofolio Website Bisnis & Brand','Jelajahi contoh website nyata BisaBikinWeb untuk Berbeda, Karpenter, Mejavi Skin+, GoO Ninks, dan GoJogja Travel. Lihat studi kasus dan layanan terkait.'],
+  '/partner':['Produk Partner BisaBikinWeb Indonesia','Jelajahi layanan domain, web hosting, VPS, dan email bisnis dari partner BisaBikinWeb. Temukan pilihan infrastruktur digital untuk website dan operasional bisnis.'],
   '/layanan-digital':['Layanan Digital: Pulsa, Data, Token & Travel','Rencana layanan digital BisaBikinWeb meliputi pulsa, paket data, token listrik, dan kebutuhan perjalanan. Fitur masih dalam tahap persiapan.'],
   '/merch':['Merchandise & Koleksi Apparel BisaBikinWeb','Jelajahi koleksi merchandise BisaBikinWeb, desain apparel, dan produk kreatif. Lihat pilihan produk, informasi stok, varian, serta cara pemesanan.'],
   '/tentang':['Tentang Studio Digital BisaBikinWeb di Yogyakarta','Kenali pendekatan dan proses kerja BisaBikinWeb dalam merancang website bisnis. Dari kebutuhan UMKM hingga solusi web khusus untuk perusahaan.'],
@@ -248,7 +249,8 @@ for(const [path,[name,description]] of Object.entries(pages)){
 await writeFile('site-dist/404.html',protectHtml(template.replace('<!--SEO-->','<title>Halaman Tidak Ditemukan | Bisabikinweb</title><meta name="robots" content="noindex,nofollow"/>').replace('<!--APP-->',render('/404',buildData))));
 const legacyNews='<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Berita BisaBikinWeb</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://bisabikinweb.site/berita/"><meta http-equiv="refresh" content="0;url=/berita/"></head><body><p>Berita sudah pindah. <a href="/berita/">Buka berita terbaru</a>.</p></body></html>';
 await writeFile('site-dist/berita.html',protectHtml(legacyNews));
-await writeFile('site-dist/partner.html',protectHtml(await readFile('partner.html','utf8')));
+const legacyPartner='<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Produk Partner | BisaBikinWeb Indonesia</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://bisabikinweb.site/partner/"><meta http-equiv="refresh" content="0;url=/partner/"></head><body><p>Produk Partner telah dipindahkan. <a href="/partner/">Buka Produk Partner BisaBikinWeb</a>.</p></body></html>';
+await writeFile('site-dist/partner.html',protectHtml(legacyPartner));
 const coverPart1=await readFile('.article-image-parts/gojogja-cover-1.b64','utf8');
 const coverPart2=await readFile('.article-image-parts/gojogja-cover-2.b64','utf8');
 const coverBytes=Buffer.from(coverPart1+coverPart2,'base64');
