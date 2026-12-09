@@ -1062,3 +1062,33 @@
 .footer-location-map iframe{display:block;width:100%;height:100%;min-height:300px;border:0;filter:saturate(.82)}
 @media(max-width:760px){.footer-location{grid-template-columns:1fr;gap:20px;padding:28px 0 32px}.footer-location-map,.footer-location-map iframe{min-height:260px}}
 @media(max-width:420px){.footer-location-map,.footer-location-map iframe{min-height:230px;border-radius:14px}}
+
+
+/* Partner service illustrations */
+.partner-product-card{overflow:hidden}
+.partner-visual{position:relative;display:flex;align-items:center;justify-content:center;height:190px;margin:-1px -1px 24px;border-radius:16px;overflow:hidden;background:#111827;color:#fff;isolation:isolate}
+.partner-visual:before,.partner-visual:after{content:"";position:absolute;border-radius:50%;filter:blur(1px);z-index:-1}
+.partner-visual:before{width:210px;height:210px;right:-55px;top:-105px;background:rgba(182,255,0,.16)}
+.partner-visual:after{width:160px;height:160px;left:-75px;bottom:-95px;background:rgba(85,130,255,.2)}
+.visual-domain-card{display:flex;flex-direction:column;align-items:center;gap:7px;padding:18px 34px;border:1px solid rgba(255,255,255,.2);border-radius:16px;background:rgba(255,255,255,.09);box-shadow:0 18px 45px rgba(0,0,0,.22);backdrop-filter:blur(8px);color:#b6ff00}
+.visual-domain-card strong{font-size:36px;line-height:1;color:#fff;letter-spacing:-.06em}
+.visual-domain-card span{font-size:11px;letter-spacing:.12em;color:rgba(255,255,255,.72)}
+.visual-spark{position:absolute;right:22%;top:25%;font-size:25px;color:#b6ff00}
+.hosting-visual{background:linear-gradient(135deg,#102c3a,#172d52 65%,#111827)}
+.visual-cloud{position:absolute;left:22%;top:20%;font-size:62px;line-height:1;color:#b6ff00;text-shadow:0 8px 30px rgba(182,255,0,.2)}
+.visual-server-stack{display:flex;flex-direction:column;gap:7px;position:absolute;right:23%;bottom:23%;width:76px;transform:skewY(-8deg)}
+.visual-server-stack i,.visual-vps-rack i{height:24px;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:linear-gradient(100deg,#263c55,#53677e);box-shadow:0 7px 15px rgba(0,0,0,.22);position:relative}
+.visual-server-stack i:after,.visual-vps-rack i:after{content:"";position:absolute;right:9px;top:9px;width:6px;height:6px;border-radius:50%;background:#b6ff00;box-shadow:0 0 9px #b6ff00}
+.visual-speed{position:absolute;left:23%;bottom:18%;font-size:10px;line-height:1.2;font-weight:800;letter-spacing:.16em;color:rgba(255,255,255,.72)}
+.vps-visual{background:linear-gradient(145deg,#141b2d,#263e61)}
+.visual-vps-rack{display:flex;flex-direction:column;gap:7px;width:105px;transform:perspective(300px) rotateY(-12deg)}
+.visual-vps-rack i{height:23px}
+.visual-shield{position:absolute;right:23%;top:26%;display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:rgba(182,255,0,.14);border:1px solid rgba(182,255,0,.45);color:#b6ff00}
+.visual-vps-label{position:absolute;bottom:17%;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.65)}
+.email-visual{background:linear-gradient(135deg,#172b42,#263b5a)}
+.visual-mail-window{position:absolute;left:17%;top:23%;width:58%;height:92px;padding:16px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(255,255,255,.1);display:flex;flex-direction:column;gap:9px;box-shadow:0 16px 35px rgba(0,0,0,.2)}
+.visual-mail-window div{height:7px;border-radius:9px;background:rgba(255,255,255,.35)}
+.visual-mail-window div:nth-child(2){width:76%}.visual-mail-window div:nth-child(3){width:52%}
+.visual-mail-icon{position:absolute;right:17%;bottom:20%;display:grid;place-items:center;width:62px;height:62px;border-radius:18px;background:#b6ff00;color:#152235;box-shadow:0 12px 28px rgba(0,0,0,.24)}
+.visual-mail-address{position:absolute;left:17%;bottom:16%;font-size:10px;letter-spacing:.04em;color:rgba(255,255,255,.75)}
+@media(max-width:760px){.partner-visual{height:170px;margin-bottom:20px}}
