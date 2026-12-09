@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from instagram_autopost import (
     SafeStop, eligible, github_state, live_publish, meta,
-    daily_publish_counts, DAILY_PUBLISH_LIMIT, DAILY_NEWS_LIMIT
+    
 )
 from instagram_carousel60_publish_one import upload_once, image_available, quota_available
 
