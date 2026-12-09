@@ -2,23 +2,112 @@
   "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-08",
-  "date_label": "8 DESEMBER 2026",
-  "requested_at_wib": "2026-12-08",
+  "date_wib": "2026-12-09",
+  "date_label": "9 DESEMBER 2026",
+  "requested_at_wib": "2026-12-09",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
   "master_template": "Production renderer already in scripts/instagram_publish_two_news_daily.py: 1080x1350 portrait; full-bleed photo top 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70px headline and 32px/39px body; fixed bisabikinweb.site footer; no logo; final slide check mark. Use existing Pillow renderer only, no Canva.",
-  "research_pool_status": "Two stories fact-checked for 8 Dec 2026 using government/official and news sources. All ten contextual images have verified Wikimedia Commons reuse licenses/public-domain status. Captions include creator and license credits; images are explicitly described as contextual/archival rather than documentary evidence of the reported event.",
+  "research_pool_status": "Two stories verified on 9 Dec 2026 using ANTARA and official Coordinating Ministry sources. Commons images have reuse licenses checked; photos are contextual/illustrative, not presented as documentary photos of today's specific events.",
   "topics": [
     {
-      "id": "bbweb-news-20261208-ekonomi",
-      "slug": "ekonomi-indonesia-545",
-      "category": "EKONOMI NASIONAL",
-      "source_url": "https://www.youtube.com/watch?v=EtcMb6ls-uM",
+      "id": "bbweb-news-20261209-stok-pangan",
+      "slug": "stok-pangan-ri-6-7-bulan",
+      "category": "PANGAN NASIONAL",
+      "source_url": "https://www.antaranews.com/berita/5908127/prabowo-terima-laporan-zulhas-stok-pangan-cukup-hingga-7-bulan",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Five contextual industrial photographs from Wikimedia Commons. Verified licenses: Shixart1985 CC BY 2.0; Government of Mojokerto public domain under Indonesian Copyright Law Article 43; AWG97 CC BY-SA 4.0; Indonesiagood CC BY 3.0. Images are not presented as photographs of the government briefing or as evidence for the economic figures. Captions credit authors and disclose contextual use and text overlays.",
+      "rights_note": "Contextual photos of rice stocks/warehouses from Wikimedia Commons. Not presented as photographs of the 8 Dec 2026 presidential briefing or evidence of current stock levels. Credits and license links included in caption.",
+      "photos": [
+        {
+          "file": "Rice sacks.jpg",
+          "author": "ProjectManhattan",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Rice_sacks.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Gudang Bulog Tegalgirang - panoramio.jpg",
+          "author": "Asril Ambo",
+          "license": "CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Gudang_Bulog_Tegalgirang_-_panoramio.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Dili warehouse.jpg",
+          "author": "David Stanley",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Dili_warehouse.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Rice sacks.jpg",
+          "author": "ProjectManhattan",
+          "license": "CC BY-SA 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Rice_sacks.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Gudang Bulog Tegalgirang - panoramio.jpg",
+          "author": "Asril Ambo",
+          "license": "CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Gudang_Bulog_Tegalgirang_-_panoramio.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "slides": [
+        {
+          "photo_index": 0,
+          "headline": "STOK PANGAN RI DIKLAIM CUKUP 6–7 BULAN",
+          "body": "Menko Pangan menyebut beras, ayam, telur, jagung, dan ikan cukup hingga Idulfitri 2027."
+        },
+        {
+          "photo_index": 1,
+          "headline": "PASOKAN DIHARAPKAN AMAN SAAT NATARU",
+          "body": "Pemerintah menyatakan stok mencukupi untuk Natal 2026 dan Tahun Baru 2027."
+        },
+        {
+          "photo_index": 2,
+          "headline": "SATU JUTA TON BERAS SPHP DISIAPKAN",
+          "body": "Penyaluran beras stabilisasi dipercepat untuk menjaga pasokan dan menahan gejolak harga."
+        },
+        {
+          "photo_index": 3,
+          "headline": "BANTUAN PANGAN UNTUK 33,2 JUTA KELUARGA",
+          "body": "Pemerintah menyebut bantuan Rp1 juta per keluarga masih dalam proses penyaluran."
+        },
+        {
+          "photo_index": 4,
+          "headline": "PEMERINTAH ANTISIPASI PRODUKSI TURUN",
+          "body": "Periode tanam musim hujan pada Desember–Januari berpotensi menekan produksi pangan."
+        }
+      ],
+      "caption": "STOK PANGAN NASIONAL DIKLAIM CUKUP HINGGA 6–7 BULAN. Menteri Koordinator Bidang Pangan Zulkifli Hasan menyampaikan laporan tersebut setelah rapat terbatas bersama Presiden Prabowo pada 8 Desember 2026. Komoditas yang disebut mencukupi meliputi beras, ayam, telur, jagung, dan ikan.\\n\\nPemerintah juga meminta percepatan bantuan pangan dan beras SPHP. Menurut keterangan Menko Pangan, satu juta ton beras SPHP disiapkan untuk membantu menjaga pasokan dan harga, sementara bantuan pangan Rp1 juta ditujukan kepada 33,2 juta keluarga.\\n\\nCatatan: angka kecukupan stok merupakan keterangan pemerintah, bukan audit independen. Pemerintah juga mengantisipasi potensi penurunan produksi pada Desember 2026–Januari 2027.\\n\\nSUMBER: ANTARA, 8 Desember 2026: https://www.antaranews.com/berita/5908127/prabowo-terima-laporan-zulhas-stok-pangan-cukup-hingga-7-bulan\\n\\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi rapat atau bukti stok terkini; foto dipotong dan diberi overlay teks): ProjectManhattan, “Rice sacks.jpg”, CC BY-SA 3.0; Asril Ambo, “Gudang Bulog Tegalgirang - panoramio.jpg”, CC BY 3.0; David Stanley, “Dili warehouse.jpg”, CC BY 2.0. Lisensi: https://creativecommons.org/licenses/by-sa/3.0/ ; https://creativecommons.org/licenses/by/3.0/ ; https://creativecommons.org/licenses/by/2.0/ .\\n\\nIkuti informasi bisnis dan digital: https://bisabikinweb.site"
+    },
+    {
+      "id": "bbweb-news-20261209-pabrik-baterai-karawang",
+      "slug": "pabrik-baterai-ev-karawang-7-triliun",
+      "category": "INDUSTRI & TEKNOLOGI",
+      "source_url": "https://makassar.antaranews.com/berita/646415/pabrik-baterai-kendaraan-listrik-di-karawang-diresmikan-prabowo",
+      "fact_checked": true,
+      "rights_verified": true,
+      "rights_note": "Five contextual industrial/manufacturing photographs from Wikimedia Commons. They are not photographs of the specific CATIB facility or its inauguration; captions disclose contextual use and list each author/license.",
       "photos": [
         {
           "file": "Working in a manufacturing facility.jpg",
@@ -74,120 +163,31 @@
       "slides": [
         {
           "photo_index": 0,
-          "headline": "EKONOMI INDONESIA TUMBUH 5,45%",
-          "body": "Pemerintah melaporkan pertumbuhan ekonomi Januari–September 2026 sebesar 5,45%."
+          "headline": "PABRIK BATERAI EV DI KARAWANG DIRESMIKAN",
+          "body": "Peresmian ekosistem baterai kendaraan listrik terintegrasi berlangsung pada 9 Desember 2026."
         },
         {
           "photo_index": 1,
-          "headline": "INFLASI NOVEMBER TERCATAT 3,01%",
-          "body": "Angka ini disebut pemerintah masih berada dalam rentang sasaran inflasi."
+          "headline": "PROYEK DIGARAP KONSORSIUM INDONESIA–CHINA",
+          "body": "Kolaborasi melibatkan CATL, Brunp, Lygend, Antam, dan Indonesia Battery Corporation."
         },
         {
           "photo_index": 2,
-          "headline": "INVESTASI TEMBUS RP1.539,2 TRILIUN",
-          "body": "Realisasi investasi naik 7,3% dibanding periode yang sama tahun sebelumnya."
+          "headline": "NILAI INVESTASI MENCAPAI RP7 TRILIUN",
+          "body": "Investasi diarahkan untuk membangun rantai industri baterai kendaraan listrik di Indonesia."
         },
         {
           "photo_index": 3,
-          "headline": "PMI MANUFAKTUR INDONESIA TEMBUS 54,8",
-          "body": "Pemerintah menyebut level ini tertinggi sejak Oktober 2021 dan berada di zona ekspansi."
+          "headline": "KAPASITAS PRODUKSI 6,9 GWH",
+          "body": "Fasilitas ini akan memproduksi baterai kendaraan listrik dan sistem penyimpanan energi."
         },
         {
           "photo_index": 4,
-          "headline": "APA ARTINYA BAGI DUNIA USAHA?",
-          "body": "Angka makro memberi sinyal, bukan jaminan. Pantau permintaan, biaya, dan arus kas bisnis."
+          "headline": "DITARGETKAN MENYERAP 3.000 TENAGA KERJA",
+          "body": "Proyek ini menambah kapasitas industri dan membuka peluang kerja saat mulai beroperasi."
         }
       ],
-      "caption": "PEMERINTAH LAPORKAN EKONOMI INDONESIA TUMBUH 5,45%. Dalam paparan resmi pada 8 Desember 2026, pemerintah menyampaikan pertumbuhan ekonomi Januari–September sebesar 5,45%. Inflasi November dilaporkan 3,01%, realisasi investasi mencapai Rp1.539,2 triliun atau naik 7,3% secara tahunan, sementara PMI manufaktur berada di level 54,8.\n\nCatatan: angka-angka ini merupakan data yang disampaikan pemerintah dalam paparan resmi. Kondisi tiap sektor dan bisnis tetap berbeda. Pelaku usaha perlu membaca permintaan, biaya, dan arus kas masing-masing.\n\nSUMBER: Sekretariat Presiden, paparan pemerintah 8 Desember 2026: https://www.youtube.com/watch?v=EtcMb6ls-uM\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi paparan atau sumber data; foto dipotong dan diberi overlay teks): Shixart1985, “Working in a manufacturing facility” dan “Industrial machine working in a manufacturing facility”, CC BY 2.0; AWG97, “Hyundai Motor Manufacturing Indonesia (HMMI) 2023”, CC BY-SA 4.0; Government of Mojokerto, “Pabrik Ngoro Industrial Park”, domain publik Indonesia; Indonesiagood, “Pintu Masuk ke Pabrik Gula Jombang Baru”, CC BY 3.0. Detail lisensi: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by/3.0/ .\n\nIkuti informasi bisnis dan digital bersama BisaBikinWeb: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261208-tempe-kedelai",
-      "slug": "tempe-unesco-harga-kedelai",
-      "category": "PANGAN & UMKM",
-      "source_url": "https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Five contextual tempe photographs from Wikimedia Commons with verified licenses: ProjectManhattan CC0 1.0; Sakurai Midori CC BY-SA 2.1 JP and CC BY-SA 2.5; Dhimas Ageng Bayu Saputra CC BY-SA 4.0; FotoosVanRobin CC BY-SA 2.0. Images illustrate tempe and food culture, not the UNESCO announcement or a specific producer interview. Captions include attribution, license links, and disclosure of cropping/text overlays.",
-      "photos": [
-        {
-          "file": "Tempeh.jpg",
-          "author": "ProjectManhattan",
-          "license": "CC0 1.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Tempeh.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Tempeh tempe.jpg",
-          "author": "Sakurai Midori",
-          "license": "CC BY-SA 2.1 JP",
-          "url": "https://commons.wikimedia.org/wiki/File:Tempeh_tempe.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Tempe Kedelai.jpg",
-          "author": "Dhimas Ageng Bayu Saputra",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Tempe_Kedelai.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Sliced tempeh.jpg",
-          "author": "FotoosVanRobin",
-          "license": "CC BY-SA 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Sliced_tempeh.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Tempe mendoan.JPG",
-          "author": "Sakurai Midori",
-          "license": "CC BY-SA 2.5",
-          "url": "https://commons.wikimedia.org/wiki/File:Tempe_mendoan.JPG",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "BUDAYA TEMPE RESMI DIAKUI UNESCO",
-          "body": "Pengakuan ditetapkan 2 Desember 2026 sebagai Warisan Budaya Takbenda untuk Kemanusiaan."
-        },
-        {
-          "photo_index": 1,
-          "headline": "TRADISI TEMPE BUKAN HANYA SOAL MAKANAN",
-          "body": "Pengakuan mencakup pengetahuan, keterampilan fermentasi, dan praktik budaya yang diwariskan."
-        },
-        {
-          "photo_index": 2,
-          "headline": "PRODUSEN TEMPE HADAPI TEKANAN HARGA KEDELAI",
-          "body": "ANTARA melaporkan kekhawatiran kenaikan harga kedelai terhadap keberlanjutan produksi tempe."
-        },
-        {
-          "photo_index": 3,
-          "headline": "KETERGANTUNGAN IMPOR KEDELAI JADI TANTANGAN",
-          "body": "Pasokan impor membuat produsen rentan terhadap perubahan harga dan kondisi pasar global."
-        },
-        {
-          "photo_index": 4,
-          "headline": "PELESTARIAN TEMPE BUTUH EKOSISTEM KUAT",
-          "body": "Akses bahan baku, inovasi, dan keberlanjutan usaha perajin ikut menentukan masa depan tempe."
-        }
-      ],
-      "caption": "BUDAYA TEMPE DIAKUI UNESCO, PRODUSEN MASIH MENGHADAPI TANTANGAN. Budaya Tempe masuk Daftar Warisan Budaya Takbenda untuk Kemanusiaan UNESCO pada 2 Desember 2026. Pengakuan ini mencakup pengetahuan fermentasi, keterampilan tradisional, dan praktik budaya yang diwariskan antargenerasi.\n\nNamun, pada 8 Desember ANTARA melaporkan kekhawatiran kenaikan harga kedelai terhadap keberlanjutan produksi tempe. Ketergantungan pada kedelai impor menjadi salah satu kerentanan yang disorot.\n\nINSIGHT: pelestarian budaya perlu didukung ekosistem produksi yang sehat, termasuk akses bahan baku, inovasi, dan keberlanjutan usaha perajin.\n\nSUMBER: Kementerian Luar Negeri RI, 2 Desember 2026: https://kemlu.go.id/berita/tempe-menjadi-warisan-budaya-takbenda-unesco?type=publication ; ANTARA, 8 Desember 2026: https://megapolitan.antaranews.com/berita/567919/menbud-kolaborasi-mentan-terkait-kedelai\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi pengumuman UNESCO atau wawancara perajin; foto dipotong dan diberi overlay teks): ProjectManhattan, “Tempeh.jpg”, CC0 1.0; Sakurai Midori, “Tempeh tempe.jpg”, CC BY-SA 2.1 JP; Dhimas Ageng Bayu Saputra, “Tempe Kedelai.jpg”, CC BY-SA 4.0; FotoosVanRobin, “Sliced tempeh.jpg”, CC BY-SA 2.0; Sakurai Midori, “Tempe mendoan.JPG”, CC BY-SA 2.5. Lisensi: https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/2.1/jp/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by-sa/2.0/ ; https://creativecommons.org/licenses/by-sa/2.5/ .\n\nBaca informasi bisnis dan digital lainnya: https://bisabikinweb.site"
+      "caption": "PABRIK BATERAI KENDARAAN LISTRIK TERINTEGRASI DI KARAWANG DIRESMIKAN. ANTARA melaporkan pada 9 Desember 2026 bahwa fasilitas hasil kerja sama konsorsium CATL, Brunp, dan Lygend dengan Antam melalui Indonesia Battery Corporation memiliki nilai investasi sekitar Rp7 triliun.\\n\\nPabrik tersebut dirancang memiliki kapasitas produksi 6,9 gigawatt jam (GWh). Saat beroperasi, fasilitas ini diperkirakan menyerap sekitar 3.000 tenaga kerja. Produk yang ditargetkan mencakup baterai kendaraan listrik dan baterai untuk sistem penyimpanan energi.\\n\\nCatatan: angka investasi, kapasitas, dan proyeksi tenaga kerja merujuk pada laporan ANTARA. Penyerapan tenaga kerja merupakan perkiraan saat fasilitas mulai beroperasi.\\n\\nSUMBER: ANTARA, 9 Desember 2026: https://makassar.antaranews.com/berita/646415/pabrik-baterai-kendaraan-listrik-di-karawang-diresmikan-prabowo\\n\\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi fasilitas CATIB atau acara peresmian; foto dipotong dan diberi overlay teks): Shixart1985, “Working in a manufacturing facility” dan “Industrial machine working in a manufacturing facility”, CC BY 2.0; Government of Mojokerto, “Pabrik Ngoro Industrial Park”, domain publik Indonesia; AWG97, “Hyundai Motor Manufacturing Indonesia (HMMI) 2023”, CC BY-SA 4.0; Indonesiagood, “Pintu Masuk ke Pabrik Gula Jombang Baru”, CC BY 3.0. Lisensi: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by/3.0/ .\\n\\nIkuti informasi bisnis dan digital: https://bisabikinweb.site"
     }
   ]
 }
