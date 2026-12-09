@@ -57,7 +57,7 @@ const headerNav:HeaderLink[]=[
       {label:'Personal Website',href:'/jasa/portfolio/',icon:'user'},
       {label:'Custom Website',href:'/jasa/custom-website/',icon:'code'}
     ]},
-    {label:'Beli Domain',href:'/#cek-domain',icon:'globe'},
+    {label:'Cek Domain',href:'/cek-domain/',icon:'globe'},
     {label:'Redesign Website Bisnis',href:'/kontak/?estimate=Redesign%20Website%20Bisnis',icon:'refresh'},
     {label:'Paket Website Terima Beres',href:'/beli-website/',icon:'package'},
     {label:'Maintenance Website',href:'/jasa/maintenance/',icon:'wrench'},
@@ -246,8 +246,7 @@ function Home({data,wish,toggleWish}:{data:any,wish:string[],toggleWish:(id:stri
   </div>
   <div className="hero-bottom"><span>DESIGNED FOR YOUR BUSINESS. BUILT TO WORK.</span><span>WEBSITE / E-COMMERCE / SOCIAL MEDIA</span><span>BUILD WITH CONFIDENCE ↗</span></div>
  </section>
- <DomainChecker/>
- <section className="bbw-fast-path" aria-label="Cara mudah memulai website">
+  <section className="bbw-fast-path" aria-label="Cara mudah memulai website">
   <div className="bbw-fast-step"><span>01</span><div><strong>Pilih paket</strong><small>Bandingkan fitur dan harga</small></div></div>
   <div className="bbw-fast-step"><span>02</span><div><strong>Isi kebutuhan</strong><small>Ceritakan website yang kamu mau</small></div></div>
   <div className="bbw-fast-step"><span>03</span><div><strong>Lanjutkan pemesanan</strong><small>Ikuti langkah checkout</small></div></div>
@@ -382,6 +381,7 @@ function CityLandingPage({city,data}:{city:any,data:any}){
 function PageContent({path,data,wish,toggleWish,variants,add,cart,update,remove,user,isAdmin,clear}:{[k:string]:any}){const parts=path.split('/').filter(Boolean);if(path==='/')return <><Home data={data} wish={wish} toggleWish={toggleWish}/><section className="section ws-home-promo"><span className="eyebrow">BARU / BELI WEBSITE ONLINE</span><h2>Pilih desain dan pesan website <em>langsung di BisaBikinWeb.</em></h2><p>Jelajahi konsep website untuk UMKM, perusahaan, fashion, ekspor, toko online dan lainnya. Pesan dengan brief lalu terima penawaran sesuai kebutuhan.</p><a className="btn primary" href="/beli-website/">Lihat katalog desain <ArrowUpRight size={16}/></a></section></>;
 if(parts[0]==='admin')return <Suspense fallback={<div className="section">Memuat studio…</div>}><Admin isAdmin={isAdmin} user={user}/></Suspense>;
 if(path==='/beli-website'||path==='/harga-website'||path.startsWith('/beli-website/')||path.startsWith('/desain/'))return <WebsiteStore path={path}/>;
+if(path==='/cek-domain')return <DomainChecker/>;
 if(path==='/pesan-website')return <WebsiteCheckout/>;
 if(path==='/client/dashboard')return <WebsiteClientProjects whatsappNumber={data.settings.whatsapp||''}/>;
 if(path==='/merch')return <MerchStore products={data.products} wish={wish} toggleWish={toggleWish}/>;
