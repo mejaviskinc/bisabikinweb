@@ -11,12 +11,8 @@ STATE = "social/instagram/state.json"
 class SafeStop(Exception):
     pass
 
-# Organic growth experiment: at most five shared-publisher attempts per WIB day.
-# Reserve two slots for the existing two-news-carousel task and allow at most three non-news posts.
-# Legacy high-frequency queues stay intact but are manual-only until approved Reels/Gen-Z slots exist.
-DAILY_PUBLISH_LIMIT = 5
-DAILY_NEWS_LIMIT = 2
-DAILY_OTHER_LIMIT = 3
+# Shared publisher: no arbitrary per-day publication cap. Duplicate and account/API safety checks remain active.
+NEWS_ID_PREFIX = "bbweb-news-"
 NEWS_ID_PREFIX = "bbweb-news-"
 WIB = ZoneInfo("Asia/Jakarta")
 
@@ -230,22 +226,8 @@ def live_publish(item):
     if item["id"] in state["entries"]:
         raise SafeStop("Konten pernah diklaim: jangan ulangi; cek state dan Instagram")
     counts = daily_publish_counts(state["entries"])
-    if counts["total"] >= DAILY_PUBLISH_LIMIT:
-        raise SafeStop(
-            f"Daily publishing cap reached ({counts['total']}/{DAILY_PUBLISH_LIMIT} WIB attempts); "
-            "no new claim or Instagram publication was made"
-        )
-    is_news = item["id"].startswith(NEWS_ID_PREFIX)
-    if is_news and counts["news"] >= DAILY_NEWS_LIMIT:
-        raise SafeStop(f"Daily news reservation already used ({counts['news']}/{DAILY_NEWS_LIMIT})")
-    if not is_news and counts["other"] >= DAILY_OTHER_LIMIT:
-        raise SafeStop(
-            f"Non-news daily share used ({counts['other']}/{DAILY_OTHER_LIMIT}); "
-            "two daily slots are reserved for news carousels"
-        )
     print(
-        f"DAILY_CAP total={counts['total']}/{DAILY_PUBLISH_LIMIT} "
-        f"news={counts['news']}/{DAILY_NEWS_LIMIT} other={counts['other']}/{DAILY_OTHER_LIMIT}",
+        f"DAILY_ACTIVITY total={counts['total']} news={counts['news']} other={counts['other']} (uncapped)",
         flush=True,
     )
     state["entries"][item["id"]] = {
