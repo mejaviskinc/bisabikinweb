@@ -30,6 +30,7 @@ on:
       - 'tests/instagram-studio.test.mjs'
       - 'portfolio-demos/template01/index.html'
       - 'tests/seo-output.test.mjs'
+      - 'tests/partner-page.test.mjs'
       - 'tests/editorial-posts.test.mjs'
       - 'tests/news.test.mjs'
       - 'tests/geo-readiness.test.mjs'
