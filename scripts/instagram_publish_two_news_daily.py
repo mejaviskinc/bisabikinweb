@@ -194,9 +194,10 @@ def main():
         manifest.get("account") != "bisabikinweb.id"
         or manifest.get("website") != "bisabikinweb.site"
         or manifest.get("approved_to_publish") is not True
-        or manifest.get("required_carousels") != 2
+        or not isinstance(manifest.get("required_carousels"), int)
+        or manifest.get("required_carousels") < 1
         or manifest.get("required_slides_each") != 5
-        or not isinstance(topics, list) or len(topics) != 2
+        or not isinstance(topics, list) or len(topics) != manifest.get("required_carousels")
     ):
         raise SafeStop("Manifest tidak memenuhi ketentuan dua carousel")
     if len({topic.get("id") for topic in topics}) != 2:
@@ -270,16 +271,10 @@ def main():
         print("BOTH_DAILY_NEWS_ALREADY_CONFIRMED", flush=True)
         return 0
 
-    counts = daily_publish_counts(entries)
-    if counts["total"] + len(ready) > DAILY_PUBLISH_LIMIT or counts["news"] + len(ready) > DAILY_NEWS_LIMIT:
-        print(
-            "READY_NOT_PUBLISHED_DAILY_CAP "
-            f"total={counts['total']}/{DAILY_PUBLISH_LIMIT} "
-            f"news={counts['news']}/{DAILY_NEWS_LIMIT} "
-            f"other={counts['other']}; staged={len(ready)}",
-            flush=True,
-        )
-        return 0
+    print(
+        "DAILY_NEWS_READY_UNCAPPED count=" + str(len(ready)),
+        flush=True,
+    )
 
     token, user_id = os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
     profile = meta("GET", user_id, token, {"fields": "id,username"}, stage="PROFILE_ACCESS")
