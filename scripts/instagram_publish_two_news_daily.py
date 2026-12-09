@@ -197,7 +197,7 @@ def main():
         or not isinstance(topics, list) or len(topics) != manifest.get("required_carousels")
     ):
         raise SafeStop("Manifest tidak memenuhi ketentuan dua carousel")
-    if len({topic.get("id") for topic in topics}) != 2:
+    if len({topic.get("id") for topic in topics}) != len(topics):
         raise SafeStop("ID carousel duplikat")
 
     now = dt.datetime.now(WIB)
