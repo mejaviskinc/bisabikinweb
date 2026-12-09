@@ -43,12 +43,12 @@ export default function DomainChecker(){
 
   const checkoutUrl=checked?'/pesan-website/?mulai=domain&domain='+encodeURIComponent(checked):'/pesan-website/?mulai=domain';
 
-  return <section className="section domain-checker" id="cek-domain" aria-labelledby="domain-checker-title">
+  return <section className="section domain-checker domain-checker-page" id="cek-domain" aria-labelledby="domain-checker-title">
     <div className="domain-checker-inner">
       <div className="domain-checker-copy">
         <span className="eyebrow"><i className="status-dot"/> PENCARIAN DOMAIN</span>
-        <h2 id="domain-checker-title">Temukan domain.<br/><em>Bangun website.</em></h2>
-        <p>Bandingkan harga 10 ekstensi domain, pilih alamat yang cocok, lalu cek ketersediaannya. Setelah itu, gabungkan domain dengan paket website BisaBikinWeb.</p>
+        <h1 id="domain-checker-title">Temukan domain.<br/><em>Bangun website.</em></h1>
+        <p>Cari nama domain bisnis, bandingkan harga ekstensi yang tersedia, lalu periksa ketersediaannya. Harga katalog diperbarui dari integrasi Hostinger dan dapat berubah mengikuti penyedia.</p>
         <div className="domain-checker-note"><ShieldCheck size={16}/> Harga domain ditampilkan terpisah dan ditambahkan ke total paket website.</div>
       </div>
       <div className="domain-checker-panel">
