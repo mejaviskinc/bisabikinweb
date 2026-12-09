@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render exactly two five-slide BisaBikinWeb news carousels and publish only within reserved daily capacity."""
+"""Render approved five-slide BisaBikinWeb news carousels and publish without an arbitrary daily cap."""
 import datetime as dt
 import hashlib
 import io
@@ -13,10 +13,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from instagram_autopost import (
-    SafeStop, eligible, github_state, live_publish, meta,
-    
-)
+from instagram_autopost import SafeStop, eligible, github_state, live_publish, meta
 from instagram_carousel60_publish_one import upload_once, image_available, quota_available
 
 REPO = "mejaviskinc/bisabikinweb"
