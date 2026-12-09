@@ -248,7 +248,7 @@ for(const [path,[name,description]] of Object.entries(pages)){
 await writeFile('site-dist/404.html',protectHtml(template.replace('<!--SEO-->','<title>Halaman Tidak Ditemukan | Bisabikinweb</title><meta name="robots" content="noindex,nofollow"/>').replace('<!--APP-->',render('/404',buildData))));
 const legacyNews='<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Berita BisaBikinWeb</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://bisabikinweb.site/berita/"><meta http-equiv="refresh" content="0;url=/berita/"></head><body><p>Berita sudah pindah. <a href="/berita/">Buka berita terbaru</a>.</p></body></html>';
 await writeFile('site-dist/berita.html',protectHtml(legacyNews));
-await writeFile('site-dist/partner.html',await readFile('partner.html','utf8'));
+await writeFile('site-dist/partner.html',protectHtml(await readFile('partner.html','utf8')));
 const coverPart1=await readFile('.article-image-parts/gojogja-cover-1.b64','utf8');
 const coverPart2=await readFile('.article-image-parts/gojogja-cover-2.b64','utf8');
 const coverBytes=Buffer.from(coverPart1+coverPart2,'base64');
