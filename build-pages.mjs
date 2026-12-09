@@ -129,6 +129,7 @@ pages['/beli-website']=['Katalog Desain Website untuk Bisnis','Jelajahi desain w
 pages['/harga-website']=['Paket Harga Website & Fitur','Lihat harga mulai dan fitur jasa pembuatan website BisaBikinWeb. Bandingkan paket sebelum memesan website online.'];
 pages['/jasa-bikin-web-indonesia']=['Jasa Bikin Web Indonesia | BisaBikinWeb Indonesia','Jasa bikin web profesional untuk UMKM, brand, dan perusahaan di Indonesia. Paket mulai Rp1,49 juta; website responsif, SEO-ready, sesuai kebutuhan bisnis.'];
 pages['/pesan-website']=['Formulir Pemesanan Website','Isi brief website dan pilih paket untuk menerima penawaran dari BisaBikinWeb.'];
+pages['/cek-domain']=['Cek Domain & Harga Domain Hostinger | BisaBikinWeb','Cari ketersediaan nama domain dan bandingkan harga ekstensi domain yang terhubung dengan katalog Hostinger melalui BisaBikinWeb.'];
 pages['/admin/digital-store']=['Admin Layanan Digital — BisaBikinWeb','Pantau permintaan pembelian game, pulsa, data, PLN, dan voucher di dashboard admin.'];
 pages['/admin/website-store']=['Website Store Admin','Kelola desain, paket, dan pesanan website melalui dashboard admin yang aman.'];
 pages['/client/dashboard']=['Proyek Website Saya','Dashboard pribadi untuk memantau progres permintaan dan proyek website.'];
