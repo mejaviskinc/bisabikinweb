@@ -8,6 +8,9 @@ on:
     paths:
       - '.github/workflows/pages.yml'
       - 'index.html'
+      - 'partner.html'
+      - 'public-assets/partner.html'
+      - 'static-source/features/Studio.tsx'
       - 'assets/hostinger-partner-badge.svg'
       - 'static-source/lib/legal-policies.ts'
       # Editorial posts and their locally hosted covers must trigger a deploy;
