@@ -56,6 +56,7 @@ on:
       - 'static-source/features/website-live-demo.css'
       - 'static-source/features/website-store.css'
       - 'static-source/features/Studio.tsx'
+      - 'public-assets/hostinger-partner-badge.svg'
       - 'static-source/features/DomainChecker.tsx'
       - 'static-source/features/domain-checker.css'
       - 'static-source/features/DomainSalesDashboard.tsx'
