@@ -3,7 +3,7 @@ import {serviceSeoById} from '../static-source/lib/service-seo.mjs';
 import {readFile} from 'node:fs/promises';
 
 const origin='https://bisabikinweb.site';
-const indexable=['','jasa','wilayah','harga','portfolio','merch','tentang','perusahaan/pt-ghazali-digital-indonesia','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
+const indexable=['','jasa','wilayah','harga','portfolio','partner','merch','tentang','perusahaan/pt-ghazali-digital-indonesia','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
 const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','seller','account','cart','checkout','track-order','layanan-digital'];
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
 const first=(html,re)=>html.match(re)?.[1]||'';
@@ -41,6 +41,11 @@ assert.match(first(priceMarkup,/<meta name="description" content="([^"]+)"/),/mu
 assert.ok(priceMarkup.includes('Harga paket mulai'),'Pricing page should answer package price intent directly.');
 for(const amount of ['1.490.000','3.490.000','6.990.000','12.500.000'])assert.ok(priceMarkup.includes(amount),'Pricing page is missing package price '+amount);
 assert.ok(priceMarkup.includes('untuk landing page')&&priceMarkup.includes('untuk company profile')&&priceMarkup.includes('untuk toko online')&&priceMarkup.includes('untuk web app custom.'),'Pricing page should map each price to its package type.');
+const partnerMarkup=await getHtml('partner');
+assert.match(partnerMarkup,/<h1>Ekosistem digital untuk/,'Partner page should use the native site shell and render a descriptive H1.');
+assert.match(partnerMarkup,/Produk Partner/,'Partner page should render its product catalogue.');
+assert.match(partnerMarkup,/Cari Domain|Lihat Hosting|Lihat VPS|Lihat Email/,'Partner page should expose product actions.');
+assert.ok(partnerMarkup.includes('href="/partner/"'),'Partner navigation should use the canonical native route.');
 const maintenanceMarkup=await getHtml('jasa/maintenance');
 assert.equal(first(maintenanceMarkup,/<title>([^<]+)<\/title>/),'Jasa Maintenance Website Rp299 Ribu | BisaBikinWeb','Maintenance page title should match commercial search intent and include the site brand.');
 assert.ok(first(maintenanceMarkup,/<title>([^<]+)<\/title>/).length<=60,'Maintenance page title should stay within the recommended title length.');
