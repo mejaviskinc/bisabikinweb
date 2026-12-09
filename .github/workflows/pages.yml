@@ -2,7 +2,7 @@ name: Deploy GitHub Pages
 on:
   # Production deploy trigger: include domain checker integration updates.
   # Deploy immediately when this workflow or legal policy changes, otherwise on a timed cadence.
-  # Manual production publish trigger: 2026-12-09 Hostinger footer badge release.
+  # Manual production publish trigger: 2026-12-09 Hostinger official badge asset release.
   push:
     branches: [main]
     paths:
