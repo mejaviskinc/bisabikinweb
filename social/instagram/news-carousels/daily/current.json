@@ -2,112 +2,23 @@
   "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-09",
-  "date_label": "9 DESEMBER 2026",
-  "requested_at_wib": "2026-12-09",
+  "date_wib": "2026-12-10",
+  "date_label": "10 DESEMBER 2026",
+  "requested_at_wib": "2026-12-10",
   "approved_to_publish": true,
-  "required_carousels": 6,
+  "required_carousels": 2,
   "required_slides_each": 5,
-  "master_template": "Production renderer already in scripts/instagram_publish_two_news_daily.py: 1080x1350 portrait; full-bleed photo top 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70px headline and 32px/39px body; fixed bisabikinweb.site footer; no logo; final slide check mark. Use existing Pillow renderer only, no Canva.",
-  "research_pool_status": "Six total news carousels planned for 9 Dec: two already published; four additional stories fact-checked against source reports and official Kemnaker information. Wikimedia Commons contextual photographs selected with reuse licenses checked; they are not presented as documentary images of the reported events.",
+  "master_template": "Existing fixed Pillow renderer: 1080x1350; full-bleed licensed contextual photo top 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70px headline and 32px/39px narrative; bisabikinweb.site footer; no logo; arrow/check icon.",
+  "research_pool_status": "Dated research pool for 2026-12-10 unavailable. Independent verification performed against official Kemenko Perekonomian and Kemendag releases dated 2026-12-08 and 2026-12-09. Existing Instagram state checked: no news carousel for 2026-12-10; two non-news items already published today, so news publication remains within daily two-news target.",
   "topics": [
     {
-      "id": "bbweb-news-20261209-stok-pangan",
-      "slug": "stok-pangan-ri-6-7-bulan",
-      "category": "PANGAN NASIONAL",
-      "source_url": "https://www.antaranews.com/berita/5908127/prabowo-terima-laporan-zulhas-stok-pangan-cukup-hingga-7-bulan",
+      "id": "bbweb-news-20261210-ekonomi-5-45",
+      "slug": "ekonomi-ri-tumbuh-545-investasi-pmi",
+      "category": "EKONOMI",
+      "source_url": "https://www.ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Contextual photos of rice stocks/warehouses from Wikimedia Commons. Not presented as photographs of the 8 Dec 2026 presidential briefing or evidence of current stock levels. Credits and license links included in caption.",
-      "photos": [
-        {
-          "file": "Rice sacks.jpg",
-          "author": "ProjectManhattan",
-          "license": "CC BY-SA 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Rice_sacks.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Gudang Bulog Tegalgirang - panoramio.jpg",
-          "author": "Asril Ambo",
-          "license": "CC BY 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Gudang_Bulog_Tegalgirang_-_panoramio.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Dili warehouse.jpg",
-          "author": "David Stanley",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Dili_warehouse.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Rice sacks.jpg",
-          "author": "ProjectManhattan",
-          "license": "CC BY-SA 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Rice_sacks.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Gudang Bulog Tegalgirang - panoramio.jpg",
-          "author": "Asril Ambo",
-          "license": "CC BY 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Gudang_Bulog_Tegalgirang_-_panoramio.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "STOK PANGAN RI DIKLAIM CUKUP 6–7 BULAN",
-          "body": "Menko Pangan menyebut beras, ayam, telur, jagung, dan ikan cukup hingga Idulfitri 2027."
-        },
-        {
-          "photo_index": 1,
-          "headline": "PASOKAN DIHARAPKAN AMAN SAAT NATARU",
-          "body": "Pemerintah menyatakan stok mencukupi untuk Natal 2026 dan Tahun Baru 2027."
-        },
-        {
-          "photo_index": 2,
-          "headline": "SATU JUTA TON BERAS SPHP DISIAPKAN",
-          "body": "Penyaluran beras stabilisasi dipercepat untuk menjaga pasokan dan menahan gejolak harga."
-        },
-        {
-          "photo_index": 3,
-          "headline": "BANTUAN PANGAN UNTUK 33,2 JUTA KELUARGA",
-          "body": "Pemerintah menyebut bantuan Rp1 juta per keluarga masih dalam proses penyaluran."
-        },
-        {
-          "photo_index": 4,
-          "headline": "PEMERINTAH ANTISIPASI PRODUKSI TURUN",
-          "body": "Periode tanam musim hujan pada Desember–Januari berpotensi menekan produksi pangan."
-        }
-      ],
-      "caption": "STOK PANGAN NASIONAL DIKLAIM CUKUP HINGGA 6–7 BULAN. Menteri Koordinator Bidang Pangan Zulkifli Hasan menyampaikan laporan tersebut setelah rapat terbatas bersama Presiden Prabowo pada 8 Desember 2026. Komoditas yang disebut mencukupi meliputi beras, ayam, telur, jagung, dan ikan.\\n\\nPemerintah juga meminta percepatan bantuan pangan dan beras SPHP. Menurut keterangan Menko Pangan, satu juta ton beras SPHP disiapkan untuk membantu menjaga pasokan dan harga, sementara bantuan pangan Rp1 juta ditujukan kepada 33,2 juta keluarga.\\n\\nCatatan: angka kecukupan stok merupakan keterangan pemerintah, bukan audit independen. Pemerintah juga mengantisipasi potensi penurunan produksi pada Desember 2026–Januari 2027.\\n\\nSUMBER: ANTARA, 8 Desember 2026: https://www.antaranews.com/berita/5908127/prabowo-terima-laporan-zulhas-stok-pangan-cukup-hingga-7-bulan\\n\\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi rapat atau bukti stok terkini; foto dipotong dan diberi overlay teks): ProjectManhattan, “Rice sacks.jpg”, CC BY-SA 3.0; Asril Ambo, “Gudang Bulog Tegalgirang - panoramio.jpg”, CC BY 3.0; David Stanley, “Dili warehouse.jpg”, CC BY 2.0. Lisensi: https://creativecommons.org/licenses/by-sa/3.0/ ; https://creativecommons.org/licenses/by/3.0/ ; https://creativecommons.org/licenses/by/2.0/ .\\n\\nIkuti informasi bisnis dan digital: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261209-pabrik-baterai-karawang",
-      "slug": "pabrik-baterai-ev-karawang-7-triliun-rev3",
-      "category": "INDUSTRI & TEKNOLOGI",
-      "source_url": "https://makassar.antaranews.com/berita/646415/pabrik-baterai-kendaraan-listrik-di-karawang-diresmikan-prabowo",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Five contextual industrial/manufacturing photographs from Wikimedia Commons. They are not photographs of the specific CATIB facility or its inauguration; captions disclose contextual use and list each author/license.",
+      "rights_note": "Licensed contextual photographs from Wikimedia Commons, not documentary images of the 8 December government briefing or current economic activity. Full creator/license/file-page attribution appears in the caption; no watermark removed.",
       "photos": [
         {
           "file": "Working in a manufacturing facility.jpg",
@@ -116,435 +27,168 @@
           "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
           "centering": [
             0.5,
+            0.45
+          ]
+        },
+        {
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
+          "centering": [
+            0.5,
             0.5
           ]
         },
         {
-          "file": "Industrial machine working in a manufacturing facility.jpg",
+          "file": "Working in a manufacturing facility.jpg",
           "author": "Shixart1985",
           "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Industrial_machine_working_in_a_manufacturing_facility.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
           "centering": [
-            0.5,
-            0.5
+            0.65,
+            0.4
           ]
         },
         {
-          "file": "Pabrik Ngoro Industrial Park.jpg",
-          "author": "Government of Mojokerto",
-          "license": "Public domain (Indonesia, Article 43)",
-          "url": "https://commons.wikimedia.org/wiki/File:Pabrik_Ngoro_Industrial_Park.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Hyundai Motor Manufacturing Indonesia (HMMI) 2023.jpg",
-          "author": "AWG97",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Manufacturing_Indonesia_(HMMI)_2023.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Pintu Masuk ke Pabrik Gula Jombang Baru.jpg",
-          "author": "Indonesiagood",
-          "license": "CC BY 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Pintu_Masuk_ke_Pabrik_Gula_Jombang_Baru.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "PABRIK BATERAI EV DI KARAWANG DIRESMIKAN",
-          "body": "Peresmian ekosistem baterai kendaraan listrik terintegrasi berlangsung pada 9 Desember 2026."
-        },
-        {
-          "photo_index": 1,
-          "headline": "PROYEK DIGARAP KONSORSIUM INDONESIA–CHINA",
-          "body": "Kolaborasi melibatkan CATL, Brunp, Lygend, Antam, dan Indonesia Battery Corporation."
-        },
-        {
-          "photo_index": 2,
-          "headline": "NILAI INVESTASI PROYEK CAPAI RP7 TRILIUN",
-          "body": "Investasi diarahkan untuk membangun rantai industri baterai kendaraan listrik di Indonesia."
-        },
-        {
-          "photo_index": 3,
-          "headline": "KAPASITAS PABRIK BATERAI CAPAI 6,9 GWH",
-          "body": "Fasilitas ini akan memproduksi baterai kendaraan listrik dan sistem penyimpanan energi."
-        },
-        {
-          "photo_index": 4,
-          "headline": "DITARGETKAN MENYERAP 3.000 TENAGA KERJA",
-          "body": "Proyek ini menambah kapasitas industri dan membuka peluang kerja saat mulai beroperasi."
-        }
-      ],
-      "caption": "PABRIK BATERAI KENDARAAN LISTRIK TERINTEGRASI DI KARAWANG DIRESMIKAN. ANTARA melaporkan pada 9 Desember 2026 bahwa fasilitas hasil kerja sama konsorsium CATL, Brunp, dan Lygend dengan Antam melalui Indonesia Battery Corporation memiliki nilai investasi sekitar Rp7 triliun.\\n\\nPabrik tersebut dirancang memiliki kapasitas produksi 6,9 gigawatt jam (GWh). Saat beroperasi, fasilitas ini diperkirakan menyerap sekitar 3.000 tenaga kerja. Produk yang ditargetkan mencakup baterai kendaraan listrik dan baterai untuk sistem penyimpanan energi.\\n\\nCatatan: angka investasi, kapasitas, dan proyeksi tenaga kerja merujuk pada laporan ANTARA. Penyerapan tenaga kerja merupakan perkiraan saat fasilitas mulai beroperasi.\\n\\nSUMBER: ANTARA, 9 Desember 2026: https://makassar.antaranews.com/berita/646415/pabrik-baterai-kendaraan-listrik-di-karawang-diresmikan-prabowo\\n\\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi fasilitas CATIB atau acara peresmian; foto dipotong dan diberi overlay teks): Shixart1985, “Working in a manufacturing facility” dan “Industrial machine working in a manufacturing facility”, CC BY 2.0; Government of Mojokerto, “Pabrik Ngoro Industrial Park”, domain publik Indonesia; AWG97, “Hyundai Motor Manufacturing Indonesia (HMMI) 2023”, CC BY-SA 4.0; Indonesiagood, “Pintu Masuk ke Pabrik Gula Jombang Baru”, CC BY 3.0. Lisensi: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by/3.0/ .\\n\\nIkuti informasi bisnis dan digital: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261209-mini-ras-ikan",
-      "slug": "1500-titik-budidaya-ikan-mini-ras",
-      "category": "PANGAN & PERIKANAN",
-      "source_url": "https://katadata.co.id/berita/industri/6b190c62b9380/kejar-swasembada-protein-pemerintah-bangun-1500-titik-budi-daya-ikan-mini-ras",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Foto kontekstual budidaya ikan dari Wikimedia Commons; bukan dokumentasi lokasi program pemerintah. Kredit dan lisensi dicantumkan di caption.",
-      "photos": [
-        {
-          "file": "Fish Farming Ponds.jpg",
-          "author": "Alabama Extension",
-          "license": "CC0 1.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Fish_Farming_Ponds.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Fish Farming Pond.jpg",
-          "author": "Alabama Extension",
-          "license": "CC0 1.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Fish_Farming_Pond.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Fish farms.jpg",
-          "author": "Peter Shanks",
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
           "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Fish_farms.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
           "centering": [
-            0.5,
+            0.4,
             0.5
           ]
         },
         {
-          "file": "Fish farming setup.jpg",
-          "author": "Zhayon",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Fish_farming_setup.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Fish farming in cage.jpg",
-          "author": "DelwarHossain",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Fish_farming_in_cage.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "PEMERINTAH PERCEPAT 1.500 TITIK BUDIDAYA IKAN",
-          "body": "Program Mini RAS disiapkan untuk memperkuat produksi ikan dan ketahanan pangan desa."
-        },
-        {
-          "photo_index": 1,
-          "headline": "PROGRAM MINI RAS DORONG PRODUKSI IKAN DESA",
-          "body": "Teknologi resirkulasi memungkinkan air kolam diolah dan digunakan kembali."
-        },
-        {
-          "photo_index": 2,
-          "headline": "TARGET PERLUASAN NAIK MENJADI 20.000 TITIK",
-          "body": "Pemerintah menargetkan perluasan program hingga 20.000 titik pada tahun berikutnya."
-        },
-        {
-          "photo_index": 3,
-          "headline": "SISTEM RESIRKULASI BANTU KELOLA AIR KOLAM",
-          "body": "Sistem budidaya ini dirancang agar produksi lebih terkontrol dan efisien."
-        },
-        {
-          "photo_index": 4,
-          "headline": "PROGRAM DIARAHKAN PERKUAT PASOKAN PROTEIN",
-          "body": "Target besarnya adalah memperluas akses protein sekaligus mendorong ekonomi lokal."
-        }
-      ],
-      "caption": "PEMERINTAH MEMPERCEPAT PEMBANGUNAN 1.500 TITIK BUDIDAYA IKAN MINI RAS DI DESA. Program Mini Recirculating Aquaculture System menjadi bagian dari upaya memperkuat swasembada protein dan ketahanan pangan. Pemerintah juga menyampaikan rencana perluasan menjadi 20.000 titik pada tahun berikutnya dan target jangka lebih jauh 40.000 titik. Angka tersebut merupakan target program, bukan jumlah fasilitas yang sudah seluruhnya beroperasi.\n\nMini RAS menggunakan sistem sirkulasi dan pengolahan air agar kualitas air budidaya lebih terjaga. Implementasi dan hasil produksi tetap bergantung pada kesiapan lokasi, pendampingan, benih, pakan, serta pengelolaan petani.\n\nSUMBER: Katadata, 9 Desember 2026: https://katadata.co.id/berita/industri/6b190c62b9380/kejar-swasembada-protein-pemerintah-bangun-1500-titik-budi-daya-ikan-mini-ras\n\nKREDIT FOTO KONTEKSTUAL, bukan dokumentasi proyek pemerintah: Alabama Extension, “Fish Farming Ponds.jpg”, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Fish_Farming_Ponds.jpg); Alabama Extension, “Fish Farming Pond.jpg”, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Fish_Farming_Pond.jpg); Peter Shanks, “Fish farms.jpg”, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Fish_farms.jpg); Zhayon, “Fish farming setup.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fish_farming_setup.jpg); DelwarHossain, “Fish farming in cage.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Fish_farming_in_cage.jpg). Foto dipotong dan diberi overlay teks.\n\nInformasi bisnis dan digital: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261209-maganghub-3b",
-      "slug": "hasil-seleksi-maganghub-batch-3b-11-desember",
-      "category": "PENDIDIKAN & KARIER",
-      "source_url": "https://dash.kemnaker.go.id/news/detail/hasil-seleksi-peserta-maganghub-batch-3b-diumumkan-11-desember",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Foto ruang belajar kontekstual dari Wikimedia Commons, bukan dokumentasi program MagangHub. Kredit dan lisensi dicantumkan di caption.",
-      "photos": [
-        {
-          "file": "Students in classroom.jpg",
-          "author": "Esthee2010",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Student classroom.jpg",
-          "author": "Mardika Novianti",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Student_classroom.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Students in classroom.jpg",
-          "author": "Esthee2010",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Student classroom.jpg",
-          "author": "Mardika Novianti",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Student_classroom.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Students in classroom.jpg",
-          "author": "Esthee2010",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "HASIL SELEKSI MAGANGHUB 3B DIUMUMKAN 11 DESEMBER",
-          "body": "Kemnaker menjadwalkan pengumuman hasil seleksi Batch 3B Angkatan II pada 11 Desember 2026."
-        },
-        {
-          "photo_index": 1,
-          "headline": "KEMNAKER LAKUKAN VERIFIKASI PESERTA TERLEBIH DULU",
-          "body": "Verifikasi data dilakukan sebelum peserta ditetapkan mengikuti program pemagangan."
-        },
-        {
-          "photo_index": 2,
-          "headline": "PESERTA TERPILIH MULAI MAGANG 14 DESEMBER",
-          "body": "Peserta yang lolos dijadwalkan memulai hari pertama magang pada 14 Desember 2026."
-        },
-        {
-          "photo_index": 3,
-          "headline": "PROGRAM DITUJUKAN UNTUK PENGALAMAN KERJA NYATA",
-          "body": "Program pemagangan dirancang untuk menghubungkan kompetensi lulusan dengan kebutuhan dunia kerja."
-        },
-        {
-          "photo_index": 4,
-          "headline": "PANTAU HASIL MELALUI PORTAL RESMI MAGANGHUB",
-          "body": "Calon peserta diminta memantau pengumuman melalui portal resmi MagangHub."
-        }
-      ],
-      "caption": "KEMENTERIAN KETENAGAKERJAAN MENJADWALKAN PENGUMUMAN HASIL SELEKSI MAGANGHUB BATCH 3B ANGKATAN II PADA 11 DESEMBER 2026. Sebelum pengumuman, Kemnaker melakukan seleksi, verifikasi data, dan penetapan peserta berdasarkan usulan mitra penyelenggara.\n\nPeserta yang ditetapkan dijadwalkan memulai hari pertama pemagangan pada 14 Desember 2026. Kemnaker mengimbau calon peserta untuk memantau informasi melalui portal resmi MagangHub. Jadwal dan status peserta dapat berubah mengikuti pengumuman resmi.\n\nSUMBER: Kementerian Ketenagakerjaan, 9 Desember 2026: https://dash.kemnaker.go.id/news/detail/hasil-seleksi-peserta-maganghub-batch-3b-diumumkan-11-desember\nPORTAL: https://maganghub.kemnaker.go.id/\n\nKREDIT FOTO KONTEKSTUAL, bukan dokumentasi program MagangHub: Esthee2010, “Students in classroom.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg); Mardika Novianti, “Student classroom.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Student_classroom.jpg); Esthee2010, “Students in classroom.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg); Mardika Novianti, “Student classroom.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Student_classroom.jpg); Esthee2010, “Students in classroom.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg). Foto dipotong dan diberi overlay teks.\n\nInformasi bisnis dan digital: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261209-umrah-cirebon",
-      "slug": "250-calon-jemaah-umrah-cirebon-gagal-berangkat",
-      "category": "NASIONAL",
-      "source_url": "https://katadata.co.id/video/news/6b1918e3a6fa2/menhaj-soroti-250-jemaah-umrah-gagal-berangkat-di-cirebon-rugi-rp-7-5-m",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Foto Ka'bah dari Wikimedia Commons; bersifat ilustrasi lokasi ibadah, bukan foto jemaah atau biro perjalanan yang diberitakan. Kredit dan lisensi dicantumkan di caption.",
-      "photos": [
-        {
-          "file": "Kaaba.jpg",
-          "author": "Benjamin Richter",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Kaaba.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "The Kaaba during Hajj.jpg",
-          "author": "Adli Wahid",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Kaaba Mecca.jpg",
-          "author": "Pras",
-          "license": "CC BY 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Kaaba_Mecca.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Kaaba.jpg",
-          "author": "Benjamin Richter",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Kaaba.jpg",
-          "centering": [
-            0.7,
-            0.5
-          ]
-        },
-        {
-          "file": "Kaaba, Makkah.jpg",
-          "author": "Moataz Tawfiq Ghabariya",
-          "license": "CC BY-SA 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Kaaba,_Makkah.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "250 CALON JEMAAH UMRAH CIREBON GAGAL BERANGKAT",
-          "body": "Sebanyak 250 calon jemaah di Kabupaten Cirebon dilaporkan gagal berangkat ke Tanah Suci."
-        },
-        {
-          "photo_index": 1,
-          "headline": "KERUGIAN JAMAAH DITAKSIR LEBIH DARI RP7,5 MILIAR",
-          "body": "Total kerugian dalam kasus tersebut diperkirakan melampaui Rp7,5 miliar."
-        },
-        {
-          "photo_index": 2,
-          "headline": "MENHAJ TURUN LANGSUNG MENINJAU KASUS",
-          "body": "Menteri Haji dan Umrah melakukan inspeksi ke kantor kementerian di Kabupaten Cirebon."
-        },
-        {
-          "photo_index": 3,
-          "headline": "PEMERINTAH JUGA CEK PERSIAPAN HAJI 2027",
-          "body": "Dalam kunjungan yang sama, kesiapan penyelenggaraan ibadah haji 2027 turut ditinjau."
-        },
-        {
-          "photo_index": 4,
-          "headline": "CALON JAMAAH DIMINTA CEK LEGALITAS PENYELENGGARA",
-          "body": "Pastikan izin PPIU dan rincian jadwal serta layanan tertulis sebelum membayar."
-        }
-      ],
-      "caption": "SEBANYAK 250 CALON JEMAAH UMRAH DI KABUPATEN CIREBON DILAPORKAN GAGAL BERANGKAT KE TANAH SUCI. Total kerugian dalam kasus ini diperkirakan mencapai lebih dari Rp7,5 miliar.\n\nMenteri Haji dan Umrah RI Mochamad Irfan Yusuf melakukan inspeksi mendadak ke Kantor Kementerian Haji dan Umrah Kabupaten Cirebon pada 7 Desember 2026. Selain menyoroti kasus tersebut, Menhaj juga memastikan kesiapan penyelenggaraan ibadah haji 2027 di daerah itu.\n\nBagi calon jemaah, penting memeriksa legalitas Penyelenggara Perjalanan Ibadah Umrah (PPIU), kontrak, jadwal, tiket, akomodasi, dan bukti pembayaran sebelum melakukan transaksi.\n\nSUMBER: Katadata, 9 Desember 2026: https://katadata.co.id/video/news/6b1918e3a6fa2/menhaj-soroti-250-jemaah-umrah-gagal-berangkat-di-cirebon-rugi-rp-7-5-m\n\nKREDIT FOTO KONTEKSTUAL Ka'bah, bukan dokumentasi kasus Cirebon: Benjamin Richter, “Kaaba.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Kaaba.jpg); Adli Wahid, “The Kaaba during Hajj.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj.jpg); Pras, “Kaaba Mecca.jpg”, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Kaaba_Mecca.jpg); Farazbinyusuf, “Al-Kaaba in Mecca.jpg”, CC0 1.0 (https://commons.wikimedia.org/wiki/File:Al-Kaaba_in_Mecca.jpg); Moataz Tawfiq Ghabariya, “Kaaba, Makkah.jpg”, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Kaaba,_Makkah.jpg). Foto dipotong dan diberi overlay teks.\n\nInformasi bisnis dan digital: https://bisabikinweb.site"
-    },
-    {
-      "id": "bbweb-news-20261209-bina-great-sale",
-      "slug": "bina-great-sale-harbolnas-epic-sale-target-100-triliun",
-      "category": "EKONOMI & RITEL",
-      "source_url": "https://www.antaranews.com/berita/5910235/pemerintah-bidik-transaksi-bina-2026-capai-rp45-triliun",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Foto toko, pusat belanja, dan aktivitas belanja kontekstual dari Wikimedia Commons, bukan dokumentasi acara BINA 2026. Kredit dan lisensi dicantumkan di caption.",
-      "photos": [
-        {
-          "file": "Retail store.jpg",
-          "author": "Henryofpelham",
-          "license": "CC BY-SA 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Retail_store.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Interior of Modern shopping Mall.jpg",
-          "author": "Deshna Subramanian",
-          "license": "CC BY 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Modern_shopping_Mall.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "A Shopping Mall.jpg",
-          "author": "Hindustanilanguage",
-          "license": "CC BY-SA 3.0",
-          "url": "https://commons.wikimedia.org/wiki/File:A_Shopping_Mall.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Woman shopping in a store aisle with a shopping cart.jpg",
+          "file": "Working in a manufacturing facility.jpg",
           "author": "Shixart1985",
           "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Woman_shopping_in_a_store_aisle_with_a_shopping_cart.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
           "centering": [
             0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Clothing Store.jpg",
-          "author": "Isaac Gyemfi",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Clothing_Store.jpg",
-          "centering": [
-            0.5,
-            0.5
+            0.6
           ]
         }
       ],
       "slides": [
         {
           "photo_index": 0,
-          "headline": "PESTA DISKON AKHIR TAHUN BIDIK RP100 TRILIUN",
-          "body": "Target gabungan BINA, Harbolnas, dan EPIC Sale diharapkan menggerakkan konsumsi."
+          "headline": "EKONOMI RI TUMBUH 5,45%",
+          "body": "Pemerintah melaporkan pertumbuhan kumulatif Januari–September 2026 tetap terjaga di atas lima persen."
         },
         {
           "photo_index": 1,
-          "headline": "BINA 2026 PASANG TARGET TRANSAKSI RP45 TRILIUN",
-          "body": "Target BINA Indonesia Great Sale 2026 meningkat dari Rp31 triliun pada 2025."
+          "headline": "INVESTASI TEMBUS RP1.539,2 TRILIUN",
+          "body": "Realisasi hingga September mencapai 75,4% dari target dan naik 7,3% dibanding setahun sebelumnya."
         },
         {
           "photo_index": 2,
-          "headline": "HARBOLNAS DAN EPIC SALE BIDIK RP70 TRILIUN",
-          "body": "Harbolnas dan EPIC Sale masing-masing memasang target transaksi Rp40 dan Rp30 triliun."
+          "headline": "PMI MANUFAKTUR MENYENTUH 54,8",
+          "body": "Indeks aktivitas pabrik berada di level ekspansi dan disebut tertinggi sejak Oktober 2021."
         },
         {
           "photo_index": 3,
-          "headline": "BINA BERLANGSUNG 15 DESEMBER HINGGA JANUARI",
-          "body": "Program BINA dijadwalkan berlangsung 15 Desember 2026 hingga 10 Januari 2027."
+          "headline": "INFLASI NOVEMBER TERCATAT 3,01%",
+          "body": "Pemerintah menyatakan inflasi masih berada dalam rentang sasaran, sambil menjaga daya beli."
         },
         {
           "photo_index": 4,
-          "headline": "400 MAL DAN 80.000 GERAI IKUT MERAMAIKAN",
-          "body": "Penyelenggara menyebut partisipasi sekitar 400 pusat belanja dan 80.000 gerai."
+          "headline": "APA ARTINYA BAGI PELAKU USAHA?",
+          "body": "Pantau permintaan, biaya modal, dan rantai pasok. Angka nasional tidak berarti semua sektor tumbuh sama."
         }
       ],
-      "caption": "PEMERINTAH MEMBIDIK TRANSAKSI SEKITAR RP100 TRILIUN DARI RANGKAIAN PROGRAM BELANJA AKHIR TAHUN. Target tersebut menggabungkan BINA Indonesia Great Sale, Harbolnas, dan EPIC Sale. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyebut target BINA 2026 sebesar Rp45 triliun, Harbolnas Rp40 triliun, dan EPIC Sale Rp30 triliun. Pemerintah mengakui ada potensi irisan transaksi, sehingga angka gabungan bukan penjumlahan bersih tanpa tumpang tindih.\n\nBINA Indonesia Great Sale dijadwalkan berlangsung mulai 15 Desember 2026 hingga 10 Januari 2027. Program ini melibatkan sekitar 400 pusat perbelanjaan, 80.000 gerai, dan 800 merek. Target BINA meningkat dibanding transaksi Rp31 triliun pada 2025 dan Rp25 triliun pada 2024.\n\nSUMBER: ANTARA, 9 Desember 2026: https://www.antaranews.com/berita/5910235/pemerintah-bidik-transaksi-bina-2026-capai-rp45-triliun\n\nKREDIT FOTO KONTEKSTUAL, bukan dokumentasi acara BINA 2026: Henryofpelham, “Retail store.jpg”, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Retail_store.jpg); Deshna Subramanian, “Interior of Modern shopping Mall.jpg”, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Interior_of_Modern_shopping_Mall.jpg); Hindustanilanguage, “A Shopping Mall.jpg”, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:A_Shopping_Mall.jpg); Shixart1985, “Woman shopping in a store aisle with a shopping cart.jpg”, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Woman_shopping_in_a_store_aisle_with_a_shopping_cart.jpg); Isaac Gyemfi, “Clothing Store.jpg”, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Clothing_Store.jpg). Foto dipotong dan diberi overlay teks.\n\nInformasi bisnis dan digital: https://bisabikinweb.site\nJADWAL BINA: Liputan6, 9 Desember 2026: https://www.liputan6.com/bisnis/read/8351484/konser-bts-jadi-mesin-ekonomi-akhir-tahun-18-mal-beri-diskon-khusus"
+      "caption": "EKONOMI INDONESIA TUMBUH 5,45% HINGGA SEPTEMBER 2026. Pemerintah menyampaikan sejumlah indikator ekonomi masih menunjukkan momentum positif dalam rapat terbatas bidang ekonomi pada 8 Desember 2026.\n\nRealisasi investasi mencapai Rp1.539,2 triliun atau 75,4% dari target, naik 7,3% secara tahunan. Purchasing Managers’ Index (PMI) manufaktur berada di 54,8, sementara inflasi November tercatat 3,01% menurut paparan pemerintah.\n\nApa artinya bagi bisnis? Indikator investasi dan manufaktur dapat menjadi sinyal untuk memeriksa peluang pemasok, kapasitas produksi, dan kebutuhan modal. Namun, angka agregat nasional tidak otomatis menggambarkan kondisi setiap daerah atau sektor. Pelaku usaha tetap perlu membaca permintaan dan arus kas masing-masing.\n\nSUMBER PRIMER: Kementerian Koordinator Bidang Perekonomian, siaran pers 8 Desember 2026: https://www.ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi rapat atau data ekonomi): Shixart1985, “Working in a manufacturing facility.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg ; Bertrand from Paris, “Woodturning Indonesia.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg . Foto dipotong dan diberi overlay teks; lisensi: https://creativecommons.org/licenses/by/2.0/ .\n\nDiskusikan kebutuhan website, katalog digital, atau SEO bisnis: https://wa.me/62882003740969"
+    },
+    {
+      "id": "bbweb-news-20261210-ekspor-ai-desain",
+      "slug": "kemendag-ai-desain-daya-saing-ekspor",
+      "category": "EKSPOR & TEKNOLOGI",
+      "source_url": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi",
+      "fact_checked": true,
+      "rights_verified": true,
+      "rights_note": "Licensed contextual photographs from Wikimedia Commons, not images of the Digital Design Lab or any specific exporter. Creator/license/file-page attribution is included in the caption; no watermark removed.",
+      "photos": [
+        {
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Pekerja Di Pabrik Genteng Sokka Kebumen.jpg",
+          "author": "SATELIT BM",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
+          "centering": [
+            0.65,
+            0.45
+          ]
+        },
+        {
+          "file": "Pekerja Di Pabrik Genteng Sokka Kebumen.jpg",
+          "author": "SATELIT BM",
+          "license": "CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
+          "centering": [
+            0.45,
+            0.5
+          ]
+        },
+        {
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
+          "centering": [
+            0.4,
+            0.55
+          ]
+        }
+      ],
+      "slides": [
+        {
+          "photo_index": 0,
+          "headline": "KEMENDAG DORONG AI UNTUK PRODUK EKSPOR",
+          "body": "Digital Design Lab membekali UMKM dan desainer membaca tren serta peluang pasar dengan teknologi."
+        },
+        {
+          "photo_index": 1,
+          "headline": "PROGRAM DIGELAR DI IDEx 2026",
+          "body": "Kegiatan pada 9 Desember menjadi bagian dari rangkaian Indonesia Design Exchange tahun ini."
+        },
+        {
+          "photo_index": 2,
+          "headline": "82,60% EKSPOR BERASAL DARI INDUSTRI OLAHAN",
+          "body": "Porsinya pada Januari–Oktober 2026 naik dari 80,35% pada periode sama tahun sebelumnya."
+        },
+        {
+          "photo_index": 3,
+          "headline": "AI BANTU RISET TREN DAN VISUAL PRODUK",
+          "body": "Teknologi dapat membantu ide desain dan tampilan e-commerce, tetapi bukan pengganti mutu produk."
+        },
+        {
+          "photo_index": 4,
+          "headline": "DESAIN BAGUS PERLU STANDAR EKSPOR",
+          "body": "UMKM perlu menggabungkan riset pasar, foto produk jujur, spesifikasi, dan kepatuhan negara tujuan."
+        }
+      ],
+      "caption": "AI MULAI DIMANFAATKAN UNTUK MEMBANTU UMKM MENYIAPKAN PRODUK YANG LEBIH KOMPETITIF DI PASAR EKSPOR. Kementerian Perdagangan menggelar Digital Design Lab dalam rangkaian Indonesia Design Exchange (IDEx) 2026 pada 9 Desember 2026.\n\nProgram tersebut membekali UMKM, desainer, dan mahasiswa menggunakan kecerdasan artifisial untuk mengidentifikasi tren serta peluang pasar ekspor, sekaligus mengoptimalkan tampilan visual produk di platform e-commerce.\n\nData Kemendag menunjukkan industri pengolahan berkontribusi 82,60% terhadap total ekspor Indonesia pada Januari–Oktober 2026, naik dari 80,35% pada periode yang sama tahun sebelumnya.\n\nINSIGHT BISNIS: AI bisa membantu eksplorasi desain dan riset tren, tetapi eksportir tetap perlu memvalidasi kebutuhan buyer, menjaga konsistensi kualitas, menyiapkan spesifikasi produk, serta memenuhi standar negara tujuan. Foto katalog harus akurat dan tidak menyesatkan.\n\nSUMBER PRIMER: Kementerian Perdagangan, 9 Desember 2026: https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi Digital Design Lab atau eksportir yang diberitakan): Bertrand from Paris, “Woodturning Indonesia.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg ; SATELIT BM, “Pekerja Di Pabrik Genteng Sokka Kebumen.jpg”, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg . Foto dipotong dan diberi overlay teks. Lisensi: https://creativecommons.org/licenses/by/2.0/ dan https://creativecommons.org/licenses/by-sa/4.0/ .\n\nButuh katalog digital atau website bisnis yang siap menerima buyer? Konsultasi: https://wa.me/62882003740969"
     }
   ],
-  "manual_publish_revision": "uncapped-6-carousels-2026-12-09-r4"
+  "manual_publish_revision": "daily-two-news-2026-12-10-r1"
 }
