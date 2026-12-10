@@ -392,7 +392,7 @@ function PartnerPage(){
 function PageContent({path,data,wish,toggleWish,variants,add,cart,update,remove,user,isAdmin,clear}:{[k:string]:any}){const parts=path.split('/').filter(Boolean);if(path==='/')return <><Home data={data} wish={wish} toggleWish={toggleWish}/><section className="section ws-home-promo"><span className="eyebrow">BARU / BELI WEBSITE ONLINE</span><h2>Pilih desain dan pesan website <em>langsung di BisaBikinWeb.</em></h2><p>Jelajahi konsep website untuk UMKM, perusahaan, fashion, ekspor, toko online dan lainnya. Pesan dengan brief lalu terima penawaran sesuai kebutuhan.</p><a className="btn primary" href="/beli-website/">Lihat katalog desain <ArrowUpRight size={16}/></a></section></>;
 if(path==='/partner')return <PartnerPage/>;
 if(parts[0]==='admin')return <Suspense fallback={<div className="section">Memuat studio…</div>}><Admin isAdmin={isAdmin} user={user}/></Suspense>;
-if(path==='/produk'||path==='/beli-website'||path==='/harga-website'||path.startsWith('/beli-website/')||path.startsWith('/desain/'))return <WebsiteStore path={path==='/produk'?'/beli-website':path}/>;
+if(path==='/produk'||path==='/beli-website'||path==='/harga-website'||path.startsWith('/beli-website/')||path.startsWith('/desain/'))return <WebsiteStore path={path}/>;
 if(path==='/cek-domain')return <DomainChecker/>;
 if(path==='/pesan-website')return <WebsiteCheckout/>;
 if(path==='/client/dashboard')return <WebsiteClientProjects whatsappNumber={data.settings.whatsapp||''}/>;
