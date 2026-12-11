@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/pages.yml'
       - 'index.html'
+      - 'seo.html'
       - 'partner.html'
       - 'public-assets/partner.html'
       - 'static-source/features/Studio.tsx'
