@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile,stat} from 'node:fs/promises';
 import {keywordPages} from '../static-source/lib/seo-solutions.mjs';
 import {seoStories} from '../static-source/lib/seo-story-content.mjs';
+import {geoGuideArticles} from '../static-source/lib/geo-guides.mjs';
 import {SEO_DESIGN_TOTAL,seoPageDesign,HERO_LAYOUTS,STORY_LAYOUTS,CARD_LAYOUTS} from '../static-source/lib/seo-page-design.mjs';
 assert.equal(SEO_DESIGN_TOTAL,600,'Must have 600 combinations');
 assert.equal(HERO_LAYOUTS*STORY_LAYOUTS*CARD_LAYOUTS,600);
@@ -45,3 +46,17 @@ for(const page of keywordPages){
  assert.ok(!sitemap.includes('<loc>'+host+page.path+'/</loc>'),'Draft indexed too early: '+file);
 }
 console.log('600 unique professional consultation pages, indexed hub, draft noindex and links verified.');
+
+const newGuideIds=["google-crawling-indexing-ranking","sitemap-robots-canonical-perbedaan","domain-bisnis-registrant-renewal-dns","email-domain-bisnis-spf-dkim-dmarc","checklist-sebelum-website-bisnis-diluncurkan","cms-atau-custom-web-app-panduan-memilih","redesign-website-tanpa-kehilangan-seo","shared-vps-cloud-hosting-untuk-website"];
+for(const id of newGuideIds){
+ const guide=geoGuideArticles.find(item=>item.id===id);
+ assert.ok(guide,'Missing editorial SEO guide data: '+id);
+ const file='site-dist/artikel/'+id+'/index.html';
+ assert.ok((await stat(file)).size>3500,'Editorial SEO guide output missing: '+file);
+ const html=await readFile(file,'utf8');
+ assert.ok(html.includes('<meta name="robots" content="index,follow'),'Editorial SEO guide must pass indexability gate: '+id);
+ assert.ok(html.includes('<link rel="canonical" href="https://bisabikinweb.site/artikel/'+id+'/"'),'Editorial SEO guide canonical missing: '+id);
+ assert.ok(sitemap.includes('<loc>https://bisabikinweb.site/artikel/'+id+'/</loc>'),'Editorial SEO guide missing from sitemap: '+id);
+ assert.ok(html.includes('<h1>')&&html.includes(guide.title),'Editorial SEO guide heading missing: '+id);
+}
+console.log('Editorial SEO batch: '+newGuideIds.length+' informative guides passed indexability, canonical, sitemap and output checks.');
