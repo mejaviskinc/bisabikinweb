@@ -1,0 +1,89 @@
+{
+  "brand": "BisaBikinWeb Indonesia",
+  "account": "bisabikinweb.id",
+  "website": "https://bisabikinweb.site",
+  "date_wib": "2026-12-12",
+  "date_label": "12 DESEMBER 2026",
+  "requested_count": 2,
+  "required_carousels": 2,
+  "required_slides_each": 5,
+  "master_template": "Pertahankan master berita yang disetujui: portrait 1080x1350, foto kontekstual berlisensi di area atas, gradasi hitam, label lime #B6FF00, headline putih, footer bisabikinweb.site, tanpa logo.",
+  "status": "DRAFT_NOT_POSTABLE",
+  "approved_to_publish": false,
+  "research_note": "Dua topik diverifikasi dari sumber resmi/terkait penyelenggara. Aset visual dan izin penggunaan foto belum diverifikasi; jangan render final, antrekan, atau publikasikan sampai visual berlisensi jelas tersedia.",
+  "topics": [
+    {
+      "id": "bbweb-news-20261212-iise-200-inovasi",
+      "slug": "brin-pamerkan-200-inovasi-iise-2026",
+      "category": "TEKNOLOGI & INOVASI",
+      "headline": "BRIN PAMERKAN LEBIH DARI 200 INOVASI DI IISE 2026",
+      "source_url": "https://www.brin.go.id/news/130847/lebih-dari-200-inovasi-akan-dipamerkan-di-iise-2026-gratis-untuk-masyarakat",
+      "cross_check_url": "https://iise-expo.id/siaran-pers-badan-riset-dan-inovasi-nasional/",
+      "fact_checked": true,
+      "rights_verified": false,
+      "visual_status": "BLOCKED_LICENSE_NOT_VERIFIED",
+      "slides": [
+        {
+          "headline": "BRIN PAMERKAN LEBIH DARI 200 INOVASI",
+          "body": "Indonesia Innovation Summit & Expo 2026 berlangsung 10–13 Desember di ICE BSD, Tangerang."
+        },
+        {
+          "headline": "PAMERAN HADIRKAN HASIL RISET DARI BERBAGAI BIDANG",
+          "body": "BRIN menyebut lebih dari 200 inovasi akan diperkenalkan kepada masyarakat dan calon pengguna."
+        },
+        {
+          "headline": "ADA PROGRAM BUSINESS MATCHING DAN LISENSI",
+          "body": "Forum mempertemukan periset dengan industri, investor, dan calon mitra pemanfaatan teknologi."
+        },
+        {
+          "headline": "UMKM BISA MELIHAT PELUANG TEKNOLOGI",
+          "body": "Inovasi berpotensi membantu produktivitas, efisiensi, kualitas produk, dan daya saing usaha."
+        },
+        {
+          "headline": "RISET PERLU BERUJUNG PADA PEMANFAATAN",
+          "body": "Tantangannya bukan hanya menciptakan teknologi, tetapi memastikan solusi benar-benar dipakai."
+        }
+      ],
+      "caption": "LEBIH DARI 200 INOVASI INDONESIA DIPAMERKAN DI IISE 2026. Badan Riset dan Inovasi Nasional (BRIN) menggelar Indonesia Innovation Summit & Expo pada 10–13 Desember 2026 di ICE BSD, Tangerang, Banten.\\n\\nBRIN menyebut acara ini menghadirkan lebih dari 200 inovasi, program business matching, serta peluang lisensi untuk mempertemukan peneliti, industri, investor, dan calon pengguna teknologi. Kegiatan ini terbuka gratis bagi masyarakat.\\n\\nBagi pelaku usaha, agenda pentingnya adalah mencari teknologi yang benar-benar menjawab masalah operasional: efisiensi, kualitas, proses produksi, atau pengembangan produk.\\n\\nSumber: BRIN, “Lebih dari 200 Inovasi Akan Dipamerkan di IISE 2026, Gratis untuk Masyarakat”; serta siaran pers penyelenggara IISE 2026.\\nhttps://www.brin.go.id/news/130847/lebih-dari-200-inovasi-akan-dipamerkan-di-iise-2026-gratis-untuk-masyarakat\\nhttps://iise-expo.id/siaran-pers-badan-riset-dan-inovasi-nasional/\\n\\nVisual final belum disetujui karena hak penggunaan foto belum diverifikasi."
+    },
+    {
+      "id": "bbweb-news-20261212-iporice-riset-sawit",
+      "slug": "iporice-2026-pertemukan-riset-dan-industri-sawit",
+      "category": "INDUSTRI & RISET",
+      "headline": "IPORICE 2026 PERKUAT KOLABORASI RISET DAN INDUSTRI SAWIT",
+      "source_url": "https://iise-expo.id/summit-conference/",
+      "cross_check_url": "https://mediaperkebunan.id/",
+      "fact_checked": true,
+      "rights_verified": false,
+      "visual_status": "BLOCKED_LICENSE_NOT_VERIFIED",
+      "slides": [
+        {
+          "headline": "IPORICE 2026 BERLANGSUNG 11–12 DESEMBER",
+          "body": "The 3rd Indonesia Palm Oil Research and Innovation Conference and Expo digelar di ICE BSD."
+        },
+        {
+          "headline": "FORUM PERtemukan PENELITI DAN PELAKU INDUSTRI",
+          "body": "Agenda melibatkan unsur pemerintah, asosiasi, perusahaan, akademisi, dan peneliti."
+        },
+        {
+          "headline": "RISET JADI KUNCI NILAI TAMBAH SAWIT",
+          "body": "Pembahasan diarahkan pada inovasi, daya saing, dan keberlanjutan industri."
+        },
+        {
+          "headline": "PEMANFAATAN LIMBAH BISA DIPERLUAS",
+          "body": "BRIN menyoroti peluang biomassa dan limbah sawit menjadi biogas serta bahan biomaterial."
+        },
+        {
+          "headline": "HILIRISASI BUTUH KOLABORASI NYATA",
+          "body": "Teknologi, kesiapan industri, investasi, dan akses pasar perlu berjalan bersama."
+        }
+      ],
+      "caption": "RISET DAN INOVASI MENJADI AGENDA PENTING BAGI MASA DEPAN INDUSTRI SAWIT. The 3rd Indonesia Palm Oil Research and Innovation Conference and Expo (IPORICE) 2026 dijadwalkan berlangsung pada 11–12 Desember di ICE BSD, Tangerang.\\n\\nAgenda ini mempertemukan peneliti, pemerintah, akademisi, dan pelaku industri untuk membahas inovasi, daya saing, serta keberlanjutan sektor sawit. Salah satu arah pengembangan yang disorot adalah pemanfaatan biomassa dan limbah menjadi produk bernilai tambah.\\n\\nBagi industri, pekerjaan berikutnya adalah menghubungkan hasil riset dengan kebutuhan pabrik, standar mutu, pembiayaan, dan pasar.\\n\\nSumber jadwal: Indonesia Innovation Summit & Expo 2026, agenda konferensi BRIN dan GPPI.\\nhttps://iise-expo.id/summit-conference/\\n\\nKonteks tambahan: Media Perkebunan, 11 Desember 2026.\\nhttps://mediaperkebunan.id/\\n\\nVisual final belum disetujui karena hak penggunaan foto belum diverifikasi."
+    }
+  ],
+  "blockers": [
+    "Hak penggunaan dua foto kontekstual belum diverifikasi.",
+    "File desain final 1080x1350 belum dibuat.",
+    "Publikasi tidak diaktifkan; approved_to_publish=false."
+  ]
+}
