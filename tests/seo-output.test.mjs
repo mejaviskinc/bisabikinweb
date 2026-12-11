@@ -392,4 +392,4 @@ for(const id of editorialBatchIds){
  assert.ok(html.includes('<h1>')&&html.includes(guide.title),'Editorial guide H1 missing: '+id);
  assert.ok(html.includes('href="/artikel/')||html.includes('href="/jasa/')||html.includes('href="/partner/'),'Editorial guide must contain a relevant internal link: '+id);
 }
-console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks.');
+console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks; sitemap total is reported separately because offline and CMS-backed builds differ.');
