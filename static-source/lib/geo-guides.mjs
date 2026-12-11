@@ -218,7 +218,7 @@ export const geoGuideArticles = [
       "## Kesalahan yang sering terjadi",
       "Kesalahan umum meliputi membuat lebih dari satu record SPF, menghapus DKIM saat mengganti penyedia email, memasang DMARC reject sebelum semua sistem tercatat, atau menganggap satu email yang masuk inbox berarti seluruh konfigurasi sudah benar. Autentikasi membantu mengurangi pemalsuan domain, tetapi tidak menjamin semua email masuk inbox dan tidak menggantikan keamanan akun, MFA, serta kewaspadaan terhadap phishing.",
       "## Referensi resmi",
-      "Lihat panduan Google Workspace tentang [metode autentikasi email](https://knowledge.workspace.google.com/admin/security/about-authentication-methods), [konfigurasi DKIM](https://knowledge.workspace.google.com/admin/security/set-up-dkim), dan [konfigurasi DMARC](https://knowledge.workspace.google.com/admin/security/set-up-dmarc). Catatan DNS harus disesuaikan dengan penyedia email yang benar-benar digunakan bisnis Anda."
+      "Lihat panduan Google Workspace tentang [metode autentikasi email](https://knowledge.workspace.google.com/admin/security/about-authentication-methods), [konfigurasi DKIM](https://knowledge.workspace.google.com/admin/security/set-up-dkim), dan [konfigurasi DMARC](https://knowledge.workspace.google.com/admin/security/set-up-dmarc). Catatan DNS harus disesuaikan dengan penyedia email yang benar-benar digunakan bisnis Anda. Jika sedang menyiapkan email perusahaan dan website dalam satu proyek, lihat juga [pilihan infrastruktur partner](https://bisabikinweb.site/partner/) dan pastikan pengelolaan domain tetap berada di bawah kendali bisnis."
     ]
   },
   {
