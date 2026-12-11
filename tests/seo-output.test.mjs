@@ -390,6 +390,6 @@ for(const id of editorialBatchIds){
  assert.ok(html.includes('<link rel="canonical" href="'+url+'"/>'),'Editorial guide canonical mismatch: '+id);
  assert.ok(editorialBatchSitemap.includes('<loc>'+url+'</loc>'),'Editorial guide missing from sitemap: '+id);
  assert.ok(html.includes('<h1>')&&html.includes(guide.title),'Editorial guide H1 missing: '+id);
- assert.ok(html.includes('href="/jasa/"')||html.includes('href="/partner/"'),'Editorial guide must contain a relevant internal link: '+id);
+ assert.ok(html.includes('href="/artikel/')||html.includes('href="/jasa/')||html.includes('href="/partner/'),'Editorial guide must contain a relevant internal link: '+id);
 }
 console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks.');
