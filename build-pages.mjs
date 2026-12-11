@@ -6,6 +6,7 @@ import {mergeEditorialPosts} from './static-source/lib/editorial-posts.mjs';
 import {assessEditorialIndexReadiness} from './static-source/lib/editorial-quality.mjs';
 import {approvedAiNewsExifDescriptions,patchWebpExifDisclosure,readWebpExifMetadata} from './static-source/lib/editorial-webp-metadata.mjs';
 import {geoGuideArticles} from './static-source/lib/geo-guides.mjs';
+// Source-backed evergreen SEO guides share the existing editorial article route, metadata and sitemap pipeline.
 import {cityLandingPages} from './static-source/lib/city-pages.mjs';
 import {provincePages,localityPages,provinceBySlug,localityByPath} from './static-source/lib/geo-pages.mjs';
 import {industryPages,industryByPath} from './static-source/lib/industry-pages.mjs';
