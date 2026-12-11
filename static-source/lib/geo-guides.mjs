@@ -80,7 +80,7 @@ export const geoGuideArticles = [
     ]
   }
 ,
-[
+...[
   {
     "id": "google-crawling-indexing-ranking",
     "title": "Cara Google Menemukan Website: Crawling, Indexing, dan Ranking",
