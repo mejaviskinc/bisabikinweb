@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {serviceSeoById} from '../static-source/lib/service-seo.mjs';
+import {geoGuideArticles} from '../static-source/lib/geo-guides.mjs';
 import {readFile} from 'node:fs/promises';
 
 const origin='https://bisabikinweb.site';
@@ -373,3 +374,22 @@ for(const [slug,seo] of Object.entries(serviceSeoById)){
  }
 }
 console.log('Commercial SEO verified: six focused service pages and crawlable relevant internal links.');
+
+// Editorial SEO batch 2026-12-12: every guide must be built, indexable and internally connected.
+const editorialBatchIds=["google-crawling-indexing-ranking","sitemap-robots-canonical-perbedaan","domain-bisnis-registrant-renewal-dns","email-domain-bisnis-spf-dkim-dmarc","checklist-sebelum-website-bisnis-diluncurkan","cms-atau-custom-web-app-panduan-memilih","redesign-website-tanpa-kehilangan-seo","shared-vps-cloud-hosting-untuk-website"];
+const editorialBatchSitemap=await readFile('site-dist/sitemap.xml','utf8');
+assert.equal(new Set(editorialBatchIds).size,8,'Editorial SEO batch must use unique slugs');
+for(const id of editorialBatchIds){
+ const guide=geoGuideArticles.find(item=>item.id===id);
+ assert.ok(guide,'Missing editorial guide data: '+id);
+ const route='artikel/'+id;
+ const html=await getHtml(route);
+ const url=origin+'/'+route+'/';
+ assert.ok(html.includes('<title>'+guide.title+'</title>'),'Editorial guide title mismatch: '+id);
+ assert.ok(html.includes('<meta name="robots" content="index,follow'),'Editorial guide must be indexable: '+id);
+ assert.ok(html.includes('<link rel="canonical" href="'+url+'"/>'),'Editorial guide canonical mismatch: '+id);
+ assert.ok(editorialBatchSitemap.includes('<loc>'+url+'</loc>'),'Editorial guide missing from sitemap: '+id);
+ assert.ok(html.includes('<h1>')&&html.includes(guide.title),'Editorial guide H1 missing: '+id);
+ assert.ok(html.includes('href="/artikel/')||html.includes('href="/jasa/')||html.includes('href="/partner/'),'Editorial guide must contain a relevant internal link: '+id);
+}
+console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks; sitemap total is reported separately because offline and CMS-backed builds differ.');
