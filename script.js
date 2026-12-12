@@ -110,26 +110,56 @@ function hideLoader(){window.addEventListener('load',()=>setTimeout(()=>document
 renderServices();renderAdvantages();renderPricing();renderPortfolioFilters();renderPortfolios();renderProcess();renderTestimonials();renderFaqs();
 document.addEventListener('DOMContentLoaded',()=>{initIcons();initNavigation();initWhatsApp();initPortfolio();initFaq();initForm();initReveal();initStats();initBackTop();initTestimonialControls();hideLoader()});
 
-/* Admin-controlled promotional popup: Website Settings > Pop-up promosi */
+/* Clean image-only promotional popup. Configure promo_image_url (or popup_image_url) in bbweb_site_settings. */
 (function(){
   var URL='https://iyhwephcrxeqwiemhppw.supabase.co';
   var KEY='sb_publishable_0QZOXv00GKp6ecUi2L-FLA_YvsQrzy3';
   function start(){
-    fetch(URL+'/rest/v1/bbweb_site_settings?select=announcement,whatsapp&id=eq.1&limit=1',{headers:{apikey:KEY,Accept:'application/json'},cache:'no-store'})
+    fetch(URL+'/rest/v1/bbweb_site_settings?select=*&id=eq.1&limit=1',{headers:{apikey:KEY,Accept:'application/json'},cache:'no-store'})
       .then(function(r){return r.ok?r.json():[];})
       .then(function(rows){
-        if(!Array.isArray(rows)||!rows.length||!String(rows[0].announcement||'').trim())return;
+        if(!Array.isArray(rows)||!rows.length)return;
+        var row=rows[0];
+        var image=String(row.promo_image_url||row.popup_image_url||row.announcement_image||row.image_url||'').trim();
+        if(!image&&/^https?:\\/\\//i.test(String(row.announcement||'').trim()))image=String(row.announcement).trim();
+        if(!/^https?:\\/\\//i.test(image))return;
         try{if(Number(sessionStorage.getItem('bbweb_promo_closed_until')||0)>Date.now())return;}catch(e){}
         window.setTimeout(function(){
           if(document.getElementById('bbweb-promo-overlay'))return;
-          var overlay=document.createElement('div');overlay.id='bbweb-promo-overlay';overlay.className='bbweb-promo-overlay';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
-          overlay.innerHTML='<div class="bbweb-promo-card"><button class="bbweb-promo-close" aria-label="Tutup promosi" type="button">&times;</button><span class="bbweb-promo-kicker">PROMO KHUSUS</span><h2>Ada penawaran menarik untuk bisnismu!</h2><p class="bbweb-promo-copy"></p><a class="bbweb-promo-cta" target="_blank" rel="noopener noreferrer">Tanya Promo via WhatsApp ↗</a><small>BisaBikinWeb · Website profesional untuk bisnismu</small></div>';
+          var overlay=document.createElement('div');
+          overlay.id='bbweb-promo-overlay';
+          overlay.className='bbweb-promo-overlay';
+          overlay.setAttribute('role','dialog');
+          overlay.setAttribute('aria-modal','true');
+          overlay.setAttribute('aria-label','Promosi BisaBikinWeb');
+          var card=document.createElement('div');
+          card.className='bbweb-promo-card';
+          var closeButton=document.createElement('button');
+          closeButton.className='bbweb-promo-close';
+          closeButton.type='button';
+          closeButton.setAttribute('aria-label','Tutup iklan');
+          closeButton.textContent='×';
+          var picture=document.createElement('img');
+          picture.className='bbweb-promo-image';
+          picture.src=image;
+          picture.alt='Promosi BisaBikinWeb Indonesia';
+          picture.loading='eager';
+          picture.decoding='async';
+          picture.onerror=function(){overlay.remove();};
+          card.appendChild(picture);
+          card.appendChild(closeButton);
+          overlay.appendChild(card);
           var style=document.createElement('style');
-          style.textContent='.bbweb-promo-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;isolation:isolate;overflow:auto;padding:max(18px,env(safe-area-inset-top)) 18px max(18px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 16% 16%,rgba(140,159,242,.31),transparent 54%),radial-gradient(ellipse at 88% 82%,rgba(238,177,147,.24),transparent 56%),rgba(18,21,30,.59);-webkit-backdrop-filter:blur(11px);backdrop-filter:blur(11px);}.bbweb-promo-card{position:relative;isolation:isolate;box-sizing:border-box;width:min(100%,560px);max-height:min(88vh,760px);max-height:min(88dvh,760px);overflow-y:auto;padding:48px 44px 34px;color:#161d2b;background:linear-gradient(134deg,rgba(255,255,255,.91) 0%,rgba(248,249,255,.83) 45%,rgba(255,242,235,.81) 100%);border:1px solid rgba(255,255,255,.79);border-radius:28px;box-shadow:0 35px 110px rgba(4,9,28,.28),inset 0 1px rgba(255,255,255,.83);-webkit-backdrop-filter:blur(26px) saturate(145%);backdrop-filter:blur(26px) saturate(145%);animation:bbweb-promo-arrive .32s cubic-bezier(.2,.8,.2,1) both;}.bbweb-promo-card::before{content:\'\';position:absolute;z-index:-1;pointer-events:none;width:280px;height:280px;right:-110px;top:-135px;border-radius:50%;background:radial-gradient(circle,rgba(150,160,245,.28),rgba(150,160,245,0) 73%);}.bbweb-promo-close{position:absolute;z-index:2;right:19px;top:18px;display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(67,75,101,.13);border-radius:50%;background:rgba(255,255,255,.69);color:#303647;font-size:27px;line-height:1;transition:background .2s ease,transform .2s ease;}.bbweb-promo-close:hover,.bbweb-promo-close:focus-visible{background:rgba(255,255,255,.96);transform:rotate(90deg);}.bbweb-promo-kicker{display:inline-block;max-width:calc(100% - 38px);margin-bottom:22px;padding:9px 13px;border:1px solid rgba(80,87,139,.13);border-radius:99px;background:linear-gradient(110deg,rgba(229,233,255,.85),rgba(255,238,232,.8));color:#52557c;font-size:10px;font-weight:800;letter-spacing:.11em;line-height:1.4;}.bbweb-promo-card h2{margin:0 0 18px;color:#182033;font-size:clamp(29px,4.2vw,39px);font-weight:800;letter-spacing:-.045em;line-height:1.13;text-wrap:balance;}.bbweb-promo-copy{margin:0 0 28px;color:#454c5c;font-size:16px;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere;}.bbweb-promo-cta{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:56px;padding:15px 20px;border:1px solid rgba(33,37,58,.13);border-radius:14px;background:linear-gradient(110deg,#1d2437 0%,#3b4268 100%);box-shadow:0 12px 28px rgba(37,47,85,.18);color:#fff;font-size:15px;font-weight:750;text-align:center;text-decoration:none;transition:filter .2s ease,transform .2s ease,box-shadow .2s ease;}.bbweb-promo-cta:hover,.bbweb-promo-cta:focus-visible{color:white;filter:brightness(1.13);transform:translateY(-2px);box-shadow:0 16px 32px rgba(37,47,85,.25);}.bbweb-promo-card small{display:block;margin-top:19px;color:#656c7d;font-size:11px;line-height:1.55;text-align:center;}@keyframes bbweb-promo-arrive{from{opacity:0;transform:translateY(18px) scale(.97);}to{opacity:1;transform:translateY(0) scale(1);}}@media (max-width:600px){.bbweb-promo-overlay{padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));}.bbweb-promo-card{padding:44px 24px 27px;border-radius:23px;}.bbweb-promo-card h2{font-size:clamp(27px,7.2vw,34px);}.bbweb-promo-copy{font-size:15px;}.bbweb-promo-kicker{margin-bottom:18px;font-size:9px;}.bbweb-promo-close{right:12px;top:12px;width:38px;height:38px;}}@media (prefers-reduced-motion:reduce){.bbweb-promo-card{animation:none;}.bbweb-promo-cta,.bbweb-promo-close{transition:none;}}';
-          document.head.appendChild(style);overlay.querySelector('.bbweb-promo-copy').textContent=String(rows[0].announcement).trim();
-          var phone=String(rows[0].whatsapp||'').replace(/[^0-9]/g,'');overlay.querySelector('.bbweb-promo-cta').href=phone?'https://wa.me/'+phone+'?text='+encodeURIComponent('Halo BisaBikinWeb, saya tertarik dengan promo di website.'):'https://bisabikinweb.site/#kontak';
-          function close(){overlay.remove();try{sessionStorage.setItem('bbweb_promo_closed_until',String(Date.now()+86400000));}catch(e){}}
-          overlay.querySelector('.bbweb-promo-close').addEventListener('click',close);overlay.addEventListener('click',function(e){if(e.target===overlay)close();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('bbweb-promo-overlay'))close();});document.body.appendChild(overlay);
+          style.textContent='.bbweb-promo-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));background:rgba(15,18,22,.48);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);}.bbweb-promo-card{position:relative;box-sizing:border-box;width:min(100%,560px);max-height:88vh;max-height:88dvh;display:grid;place-items:center;overflow:hidden;border-radius:16px;background:transparent;box-shadow:0 22px 70px rgba(0,0,0,.24);}.bbweb-promo-image{display:block;width:100%;height:auto;max-height:88vh;max-height:88dvh;object-fit:contain;border-radius:16px;background:#fff;}.bbweb-promo-close{position:absolute;top:10px;right:10px;z-index:2;display:grid;place-items:center;width:38px;height:38px;padding:0;border:0;border-radius:50%;background:rgba(20,20,20,.78);color:#fff;font:400 27px/1 Arial,sans-serif;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);}.bbweb-promo-close:hover,.bbweb-promo-close:focus-visible{background:#111;outline:2px solid #fff;outline-offset:2px;}@media(max-width:600px){.bbweb-promo-card{width:min(100%,520px);border-radius:12px}.bbweb-promo-image{border-radius:12px}.bbweb-promo-close{top:8px;right:8px;width:36px;height:36px}}';
+          document.head.appendChild(style);
+          function close(){
+            overlay.remove();
+            try{sessionStorage.setItem('bbweb_promo_closed_until',String(Date.now()+86400000));}catch(e){}
+          }
+          closeButton.addEventListener('click',close);
+          overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
+          document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('bbweb-promo-overlay'))close();});
+          document.body.appendChild(overlay);
         },1800);
       }).catch(function(){});
   }
