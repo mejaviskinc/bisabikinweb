@@ -7,6 +7,10 @@ const origin='https://bisabikinweb.site';
 const indexable=['','jasa','wilayah','harga','portfolio','partner','merch','tentang','perusahaan/pt-ghazali-digital-indonesia','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
 const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','seller','account','cart','checkout','track-order','layanan-digital'];
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
+const legacyEnglishLanding=await readFile('site-dist/en/jasa/landing-page/index.html','utf8');
+assert.match(legacyEnglishLanding,/<meta name="robots" content="noindex,follow">/,'Retired English URL must not be indexed as a duplicate.');
+assert.match(legacyEnglishLanding,/<link rel="canonical" href="https:\/\/bisabikinweb\.site\/jasa\/landing-page\/">/,'Retired English URL must canonicalize to the live Indonesian service page.');
+assert.match(legacyEnglishLanding,/<meta http-equiv="refresh" content="0;url=https:\/\/bisabikinweb\.site\/jasa\/landing-page\/">/,'Retired English URL must redirect visitors to the live service page.');
 const first=(html,re)=>html.match(re)?.[1]||'';
 const scripts=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>{const value=JSON.parse(m[1]);return Array.isArray(value['@graph'])?value['@graph']: [value]});
 function assertHeadingOrder(html,label){
@@ -393,3 +397,8 @@ for(const id of editorialBatchIds){
  assert.ok(html.includes('href="/artikel/')||html.includes('href="/jasa/')||html.includes('href="/partner/'),'Editorial guide must contain a relevant internal link: '+id);
 }
 console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks; sitemap total is reported separately because offline and CMS-backed builds differ.');
+
+// SEO solution drafts must not advertise a stale package price.
+const seoSolutionSource=await readFile('static-source/features/SeoSolutions.tsx','utf8');
+assert.ok(seoSolutionSource.includes('Paket pembuatan website BisaBikinWeb saat ini mulai dari Rp1,49 juta'),'SEO solution pages must match the verified published starting price.');
+assert.ok(!seoSolutionSource.includes('Rp800 ribuan'),'SEO solution pages must not publish the outdated Rp800 ribuan starting price.');
