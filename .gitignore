@@ -1,5 +1,0 @@
-node_modules/
-.pages-ssr/
-site-dist/
-.env*
-node_modules

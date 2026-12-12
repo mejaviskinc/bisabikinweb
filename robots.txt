@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://bisabikinweb.site/sitemap.xml
+Sitemap: https://densexportindonesia.bisabikinweb.site/sitemap.xml
