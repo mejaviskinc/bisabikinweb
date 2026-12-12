@@ -1,4 +1,4 @@
-name: Build three GitHub Pages subdomain packages
+name: Build four GitHub Pages subdomain packages
 on:
   push:
     branches: [main, feature/media-shop-subdomains]
