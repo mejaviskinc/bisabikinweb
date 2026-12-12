@@ -2,128 +2,29 @@
   "brand": "BisaBikinWeb Indonesia",
   "account": "bisabikinweb.id",
   "website": "bisabikinweb.site",
-  "date_wib": "2026-12-10",
-  "date_label": "10 DESEMBER 2026",
-  "requested_at_wib": "2026-12-10",
+  "date_wib": "2026-12-12",
+  "date_label": "12 DESEMBER 2026",
+  "requested_at_wib": "2026-12-12",
   "approved_to_publish": true,
   "required_carousels": 2,
   "required_slides_each": 5,
   "master_template": "Existing fixed Pillow renderer: 1080x1350; full-bleed licensed contextual photo top 850px; smooth black fade; lime #B6FF00 category pill; fixed 60px/70px headline and 32px/39px narrative; bisabikinweb.site footer; no logo; arrow/check icon.",
-  "research_pool_status": "Dated research pool for 2026-12-10 unavailable. Independent verification performed against official Kemenko Perekonomian and Kemendag releases dated 2026-12-08 and 2026-12-09. Existing Instagram state checked: no news carousel for 2026-12-10; two non-news items already published today, so news publication remains within daily two-news target.",
+  "research_pool_status": "Two distinct current news topics independently checked against reports dated 11-12 December 2026 and event information. Images are contextual Wikimedia Commons images with explicit creator/license attribution; not presented as event documentary photos. No duplicate news carousel for these IDs has been intentionally requested.",
   "topics": [
     {
-      "id": "bbweb-news-20261210-ekonomi-5-45",
-      "slug": "ekonomi-ri-tumbuh-545-investasi-pmi",
-      "category": "EKONOMI",
-      "source_url": "https://www.ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027",
+      "id": "bbweb-news-20261212-festival-mahakam-umkm",
+      "slug": "festival-mahakam-2026-34-umkm",
+      "category": "UMKM & DAERAH",
+      "source_url": "https://nwonline.or.id/festival-mahakam-2026-34-umkm-layanan-usaha/",
       "fact_checked": true,
       "rights_verified": true,
-      "rights_note": "Licensed contextual photographs from Wikimedia Commons, not documentary images of the 8 December government briefing or current economic activity. Full creator/license/file-page attribution appears in the caption; no watermark removed.",
-      "photos": [
-        {
-          "file": "Working in a manufacturing facility.jpg",
-          "author": "Shixart1985",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
-          "centering": [
-            0.5,
-            0.45
-          ]
-        },
-        {
-          "file": "Woodturning Indonesia.jpg",
-          "author": "Bertrand from Paris",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Working in a manufacturing facility.jpg",
-          "author": "Shixart1985",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
-          "centering": [
-            0.65,
-            0.4
-          ]
-        },
-        {
-          "file": "Woodturning Indonesia.jpg",
-          "author": "Bertrand from Paris",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
-          "centering": [
-            0.4,
-            0.5
-          ]
-        },
-        {
-          "file": "Working in a manufacturing facility.jpg",
-          "author": "Shixart1985",
-          "license": "CC BY 2.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg",
-          "centering": [
-            0.5,
-            0.6
-          ]
-        }
-      ],
-      "slides": [
-        {
-          "photo_index": 0,
-          "headline": "PERTUMBUHAN EKONOMI RI CAPAI 5,45 PERSEN",
-          "body": "Pemerintah melaporkan pertumbuhan kumulatif Januari–September 2026 tetap terjaga di atas lima persen."
-        },
-        {
-          "photo_index": 1,
-          "headline": "REALISASI INVESTASI TEMBUS RP1.539,2 TRILIUN",
-          "body": "Realisasi hingga September mencapai 75,4% dari target dan naik 7,3% dibanding setahun sebelumnya."
-        },
-        {
-          "photo_index": 2,
-          "headline": "PMI MANUFAKTUR CAPAI LEVEL 54,8 POIN",
-          "body": "Indeks aktivitas pabrik berada di level ekspansi dan disebut tertinggi sejak Oktober 2021."
-        },
-        {
-          "photo_index": 3,
-          "headline": "INFLASI NOVEMBER TERJAGA DI LEVEL 3,01 PERSEN",
-          "body": "Pemerintah menyatakan inflasi masih berada dalam rentang sasaran, sambil menjaga daya beli."
-        },
-        {
-          "photo_index": 4,
-          "headline": "APA MAKNA ANGKA EKONOMI BAGI PELAKU USAHA?",
-          "body": "Pantau permintaan, biaya modal, dan rantai pasok. Angka nasional tidak berarti semua sektor tumbuh sama."
-        }
-      ],
-      "caption": "EKONOMI INDONESIA TUMBUH 5,45% HINGGA SEPTEMBER 2026. Pemerintah menyampaikan sejumlah indikator ekonomi masih menunjukkan momentum positif dalam rapat terbatas bidang ekonomi pada 8 Desember 2026.\n\nRealisasi investasi mencapai Rp1.539,2 triliun atau 75,4% dari target, naik 7,3% secara tahunan. Purchasing Managers’ Index (PMI) manufaktur berada di 54,8, sementara inflasi November tercatat 3,01% menurut paparan pemerintah.\n\nApa artinya bagi bisnis? Indikator investasi dan manufaktur dapat menjadi sinyal untuk memeriksa peluang pemasok, kapasitas produksi, dan kebutuhan modal. Namun, angka agregat nasional tidak otomatis menggambarkan kondisi setiap daerah atau sektor. Pelaku usaha tetap perlu membaca permintaan dan arus kas masing-masing.\n\nSUMBER PRIMER: Kementerian Koordinator Bidang Perekonomian, siaran pers 8 Desember 2026: https://www.ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi rapat atau data ekonomi): Shixart1985, “Working in a manufacturing facility.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Working_in_a_manufacturing_facility.jpg ; Bertrand from Paris, “Woodturning Indonesia.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg . Foto dipotong dan diberi overlay teks; lisensi: https://creativecommons.org/licenses/by/2.0/ .\n\nDiskusikan kebutuhan website, katalog digital, atau SEO bisnis: https://wa.me/62882003740969"
-    },
-    {
-      "id": "bbweb-news-20261210-ekspor-ai-desain",
-      "slug": "kemendag-ai-desain-daya-saing-ekspor",
-      "category": "EKSPOR & TEKNOLOGI",
-      "source_url": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi",
-      "fact_checked": true,
-      "rights_verified": true,
-      "rights_note": "Licensed contextual photographs from Wikimedia Commons, not images of the Digital Design Lab or any specific exporter. Creator/license/file-page attribution is included in the caption; no watermark removed.",
+      "rights_note": "Licensed contextual image of Indonesian woodcraft from Wikimedia Commons, not a photograph of Festival Mahakam 2026. Full creator/license/file-page attribution included in caption; no watermark removed.",
       "photos": [
         {
           "file": "Woodturning Indonesia.jpg",
           "author": "Bertrand from Paris",
           "license": "CC BY 2.0",
           "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
-          "centering": [
-            0.5,
-            0.5
-          ]
-        },
-        {
-          "file": "Pekerja Di Pabrik Genteng Sokka Kebumen.jpg",
-          "author": "SATELIT BM",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
           "centering": [
             0.5,
             0.5
@@ -140,12 +41,12 @@
           ]
         },
         {
-          "file": "Pekerja Di Pabrik Genteng Sokka Kebumen.jpg",
-          "author": "SATELIT BM",
-          "license": "CC BY-SA 4.0",
-          "url": "https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg",
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
           "centering": [
-            0.45,
+            0.4,
             0.5
           ]
         },
@@ -155,40 +56,139 @@
           "license": "CC BY 2.0",
           "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
           "centering": [
-            0.4,
+            0.55,
             0.55
           ]
+        },
+        {
+          "file": "Woodturning Indonesia.jpg",
+          "author": "Bertrand from Paris",
+          "license": "CC BY 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg",
+          "centering": [
+            0.5,
+            0.4
+          ]
         }
       ],
       "slides": [
         {
           "photo_index": 0,
-          "headline": "KEMENDAG DORONG PEMANFAATAN AI UNTUK EKSPOR",
-          "body": "Digital Design Lab membekali UMKM dan desainer membaca tren serta peluang pasar dengan teknologi."
+          "headline": "FESTIVAL MAHAKAM 2026 HADIRKAN 34 UMKM",
+          "body": "Festival edisi ke-25 berlangsung satu hari di GOR Segiri, Samarinda, pada Minggu, 13 Desember."
         },
         {
           "photo_index": 1,
-          "headline": "DIGITAL DESIGN LAB HADIR DI IDEx 2026",
-          "body": "Kegiatan pada 9 Desember menjadi bagian dari rangkaian Indonesia Design Exchange tahun ini."
+          "headline": "PRODUK LOKAL JADI PUSAT PERHATIAN",
+          "body": "Bazar menghadirkan produk kriya, fesyen, dan kuliner dari pelaku usaha lokal."
         },
         {
           "photo_index": 2,
-          "headline": "INDUSTRI OLAHAN KUASAI 82,60 PERSEN EKSPOR",
-          "body": "Porsinya pada Januari–Oktober 2026 naik dari 80,35% pada periode sama tahun sebelumnya."
+          "headline": "PELAKU USAHA BISA AKSES LAYANAN PEMBIAYAAN",
+          "body": "Tersedia informasi KUR serta konsultasi pembiayaan Ultra Mikro bagi UMKM."
         },
         {
           "photo_index": 3,
-          "headline": "AI BANTU BACA TREN DAN TAMPILAN PRODUK DIGITAL",
-          "body": "Teknologi dapat membantu ide desain dan tampilan e-commerce, tetapi bukan pengganti mutu produk."
+          "headline": "ADA LAYANAN NIB, HALAL, HINGGA EKSPOR",
+          "body": "Instansi terkait membuka konsultasi perizinan, sertifikasi halal, dan pembiayaan ekspor."
         },
         {
           "photo_index": 4,
-          "headline": "DESAIN PRODUK SAJA TAK CUKUP UNTUK EKSPOR",
-          "body": "UMKM perlu menggabungkan riset pasar, foto produk jujur, spesifikasi, dan kepatuhan negara tujuan."
+          "headline": "KOLABORASI JADI KUNCI PENGUATAN UMKM",
+          "body": "Festival ini menunjukkan promosi produk dan akses layanan usaha dapat berjalan bersama."
         }
       ],
-      "caption": "AI MULAI DIMANFAATKAN UNTUK MEMBANTU UMKM MENYIAPKAN PRODUK YANG LEBIH KOMPETITIF DI PASAR EKSPOR. Kementerian Perdagangan menggelar Digital Design Lab dalam rangkaian Indonesia Design Exchange (IDEx) 2026 pada 9 Desember 2026.\n\nProgram tersebut membekali UMKM, desainer, dan mahasiswa menggunakan kecerdasan artifisial untuk mengidentifikasi tren serta peluang pasar ekspor, sekaligus mengoptimalkan tampilan visual produk di platform e-commerce.\n\nData Kemendag menunjukkan industri pengolahan berkontribusi 82,60% terhadap total ekspor Indonesia pada Januari–Oktober 2026, naik dari 80,35% pada periode yang sama tahun sebelumnya.\n\nINSIGHT BISNIS: AI bisa membantu eksplorasi desain dan riset tren, tetapi eksportir tetap perlu memvalidasi kebutuhan buyer, menjaga konsistensi kualitas, menyiapkan spesifikasi produk, serta memenuhi standar negara tujuan. Foto katalog harus akurat dan tidak menyesatkan.\n\nSUMBER PRIMER: Kementerian Perdagangan, 9 Desember 2026: https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi\n\nKREDIT FOTO KONTEKSTUAL (bukan dokumentasi Digital Design Lab atau eksportir yang diberitakan): Bertrand from Paris, “Woodturning Indonesia.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg ; SATELIT BM, “Pekerja Di Pabrik Genteng Sokka Kebumen.jpg”, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pekerja_Di_Pabrik_Genteng_Sokka_Kebumen.jpg . Foto dipotong dan diberi overlay teks. Lisensi: https://creativecommons.org/licenses/by/2.0/ dan https://creativecommons.org/licenses/by-sa/4.0/ .\n\nButuh katalog digital atau website bisnis yang siap menerima buyer? Konsultasi: https://wa.me/62882003740969"
+      "caption": "FESTIVAL MAHAKAM 2026 AKAN MENGHADIRKAN 34 PELAKU UMKM LOKAL. Festival Mahakam edisi ke-25 dijadwalkan berlangsung selama satu hari di GOR Segiri, Samarinda, pada Minggu, 13 Desember 2026. Bazar menghadirkan produk kriya, fesyen, dan kuliner.\\n\\nSelain ruang promosi, pelaku usaha dapat mengakses informasi Kredit Usaha Rakyat (KUR), konsultasi pembiayaan Ultra Mikro, layanan Nomor Induk Berusaha (NIB), konsultasi sertifikasi halal, serta informasi pembiayaan dan konsultasi ekspor.\\n\\nPenyelenggaraan tahun ini disesuaikan dengan keterbatasan anggaran. Kolaborasi lintas instansi menjadi salah satu cara agar kegiatan promosi dan layanan UMKM tetap berjalan.\\n\\nSUMBER: News Online, 12 Desember 2026: https://nwonline.or.id/festival-mahakam-2026-34-umkm-layanan-usaha/ ; KutaiRaya.com: https://www.kutairaya.com/news.php?id=19585 .\\n\\nKREDIT FOTO KONTEKSTUAL, BUKAN DOKUMENTASI FESTIVAL: Bertrand from Paris, “Woodturning Indonesia.jpg”, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woodturning_Indonesia.jpg . Foto dipotong dan diberi overlay teks. Lisensi: https://creativecommons.org/licenses/by/2.0/ .\\n\\nIkuti berita bisnis dan teknologi lainnya di bisabikinweb.site."
+    },
+    {
+      "id": "bbweb-news-20261212-iporice-riset-sawit",
+      "slug": "iporice-2026-riset-inovasi-sawit",
+      "category": "INDUSTRI & RISET",
+      "source_url": "https://www.infosawit.com/2026/12/11/brin-dan-gppi-gelar-iporice-2026-dorong-inovasi-dan-daya-saing-industri-sawit-global/amp/",
+      "fact_checked": true,
+      "rights_verified": true,
+      "rights_note": "Licensed contextual photograph of an Indonesian oil-palm plantation from Wikimedia Commons, not a photograph of IPORICE 2026. Creator/license/file-page attribution included in caption; no watermark removed.",
+      "photos": [
+        {
+          "file": "Palm-Oil.jpg",
+          "author": "Dickyramadhan514",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg",
+          "centering": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "file": "Palm-Oil.jpg",
+          "author": "Dickyramadhan514",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg",
+          "centering": [
+            0.6,
+            0.5
+          ]
+        },
+        {
+          "file": "Palm-Oil.jpg",
+          "author": "Dickyramadhan514",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg",
+          "centering": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "file": "Palm-Oil.jpg",
+          "author": "Dickyramadhan514",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg",
+          "centering": [
+            0.5,
+            0.45
+          ]
+        },
+        {
+          "file": "Palm-Oil.jpg",
+          "author": "Dickyramadhan514",
+          "license": "CC0 1.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg",
+          "centering": [
+            0.55,
+            0.5
+          ]
+        }
+      ],
+      "slides": [
+        {
+          "photo_index": 0,
+          "headline": "BRIN DAN GPPI GELAR IPORICE 2026",
+          "body": "Forum riset dan inovasi sawit berlangsung pada 11–12 Desember di ICE BSD, Tangerang."
+        },
+        {
+          "photo_index": 1,
+          "headline": "RISET DIARAHKAN UNTUK DAYA SAING GLOBAL",
+          "body": "Forum mempertemukan peneliti, akademisi, pemerintah, dan pelaku industri."
+        },
+        {
+          "photo_index": 2,
+          "headline": "NILAI TAMBAH JADI AGENDA UTAMA",
+          "body": "Inovasi dan pemanfaatan hasil penelitian didorong untuk memperkuat industri sawit."
+        },
+        {
+          "photo_index": 3,
+          "headline": "KOLABORASI INDUSTRI DAN PENELITI DIPERKUAT",
+          "body": "Pertemuan lintas pihak membuka ruang pertukaran pengetahuan dan peluang kerja sama."
+        },
+        {
+          "photo_index": 4,
+          "headline": "TANTANGANNYA: INOVASI HARUS SAMPAI KE PASAR",
+          "body": "Riset perlu terhubung dengan kebutuhan industri, produktivitas, dan standar keberlanjutan."
+        }
+      ],
+      "caption": "BRIN DAN GPPI MENDORONG PENGUATAN RISET SERTA INOVASI INDUSTRI KELAPA SAWIT MELALUI IPORICE 2026. The 3rd Indonesia Palm Oil Research and Innovation Conference and Expo berlangsung pada 11–12 Desember 2026 di ICE BSD, Tangerang, Banten.\\n\\nForum ini mempertemukan peneliti, akademisi, pemerintah, dan pelaku industri untuk membahas inovasi, daya saing, serta penciptaan nilai tambah bagi industri sawit nasional. Tema tahun ini menekankan industri sawit global yang tangguh dan kompetitif.\\n\\nTantangan berikutnya adalah memastikan hasil riset dapat diterapkan: menjawab kebutuhan industri, meningkatkan produktivitas, menciptakan produk bernilai tambah, dan memperhatikan aspek keberlanjutan.\\n\\nSUMBER: InfoSAWIT, 11 Desember 2026: https://www.infosawit.com/2026/12/11/brin-dan-gppi-gelar-iporice-2026-dorong-inovasi-dan-daya-saing-industri-sawit-global/amp/ ; Media Perkebunan: https://mediaperkebunan.id/berita/the-3rd-iporice-2026-brin-dan-gppi-perkuat-inovasi-dan-keberlanjutan-sawit ; agenda resmi IISE: https://iise-expo.id/summit-conference/ .\\n\\nKREDIT FOTO KONTEKSTUAL, BUKAN DOKUMENTASI IPORICE: Dickyramadhan514, “Palm-Oil.jpg”, CC0 1.0, https://commons.wikimedia.org/wiki/File:Palm-Oil.jpg . Foto dipotong dan diberi overlay teks. Lisensi: https://creativecommons.org/publicdomain/zero/1.0/ .\\n\\nIkuti berita industri, ekonomi, dan teknologi di bisabikinweb.site."
     }
   ],
-  "manual_publish_revision": "daily-two-news-2026-12-10-r2-headline-wrap"
+  "manual_publish_revision": "daily-two-news-2026-12-12-r1"
 }
