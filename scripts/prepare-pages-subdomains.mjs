@@ -3,7 +3,7 @@ import {resolve,join} from 'node:path';
 
 const root=process.cwd();
 const selected=process.argv[2]||'';
-if(selected&&!['app','media','shop','dens'].includes(selected))throw new Error('Subdomain harus app, media, atau shop');
+if(selected&&!['app','media','shop','dens'].includes(selected))throw new Error('Subdomain harus app, media, shop, atau dens');
 for (const [kind,host] of Object.entries({
   app:'app.bisabikinweb.site',
   media:'media.bisabikinweb.site',
