@@ -17,7 +17,7 @@ import WebsiteSalesDashboard from './WebsiteSalesDashboard';
 import DomainSalesDashboard from './DomainSalesDashboard';
 
 const blankProject={id:'',name:'',domain:'',category:'Company Profile',tag:'BUSINESS / WEBSITE',description:'',live:'https://',theme:'trade',technology:'Website',features:[],sort_order:100,is_active:true};
-const emptySettings={whatsapp:'62882003740969',email:'bisabikinw3b@gmail.com',instagram:'',tiktok:'',threads:'',linkedin:'',announcement:'',hero_label:'INDEPENDENT DIGITAL STUDIO · INDONESIA',headline:'',description:''};
+const emptySettings={whatsapp:'62882003740969',email:'bussines@bisabikinweb.site',instagram:'',tiktok:'',threads:'',linkedin:'',announcement:'',hero_label:'INDEPENDENT DIGITAL STUDIO · INDONESIA',headline:'',description:''};
 const leadStatuses=['new','contacted','proposal','won','lost','spam'];
 const statusLabel:any={new:'Baru',contacted:'Dihubungi',proposal:'Proposal',won:'Won',lost:'Lost',spam:'Spam'};
 const orderStatuses=['new','waiting_payment','paid','payment_error','processing','ready','packed','shipped','completed','cancelled','expired','refunded','partial_refund'];
