@@ -7,6 +7,10 @@ const origin='https://bisabikinweb.site';
 const indexable=['','jasa','wilayah','harga','portfolio','partner','merch','tentang','perusahaan/pt-ghazali-digital-indonesia','kontak','artikel','berita','redaksi','privacy','terms','refund','shipping'];
 const privateRoutes=['admin','admin/iklan','admin/sellers','admin/payments','seller','account','cart','checkout','track-order','layanan-digital'];
 const getHtml=route=>readFile('site-dist/'+(route?route+'/':'')+'index.html','utf8');
+const legacyEnglishLanding=await readFile('site-dist/en/jasa/landing-page/index.html','utf8');
+assert.match(legacyEnglishLanding,/<meta name="robots" content="noindex,follow">/,'Retired English URL must not be indexed as a duplicate.');
+assert.match(legacyEnglishLanding,/<link rel="canonical" href="https:\/\/bisabikinweb\.site\/jasa\/landing-page\/">/,'Retired English URL must canonicalize to the live Indonesian service page.');
+assert.match(legacyEnglishLanding,/<meta http-equiv="refresh" content="0;url=https:\/\/bisabikinweb\.site\/jasa\/landing-page\/">/,'Retired English URL must redirect visitors to the live service page.');
 const first=(html,re)=>html.match(re)?.[1]||'';
 const scripts=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>{const value=JSON.parse(m[1]);return Array.isArray(value['@graph'])?value['@graph']: [value]});
 function assertHeadingOrder(html,label){
