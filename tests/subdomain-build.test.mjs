@@ -85,3 +85,20 @@ test('shop navigation retains storefront paths and previews remain noindex',asyn
   assert.match(nav,/shop\.bisabikinweb\.site[^\n]*\/toko/);
   assert.match(storefront,/window\.location\.hostname==='shop\.bisabikinweb\.site'\?'noindex,nofollow'/);
 });
+
+
+test('Dens Export gets an isolated GitHub Pages deployment package',async()=>{
+  execFileSync(process.execPath,['scripts/prepare-pages-subdomains.mjs','dens'],{
+    cwd:process.cwd(),stdio:'pipe'
+  });
+  const out='pages-dens';
+  const entries=await readdir(out);
+  assert.ok(entries.includes('index.html'));
+  assert.ok(entries.includes('CNAME'));
+  assert.ok(entries.includes('.nojekyll'));
+  assert.ok(!entries.includes('_headers'));
+  assert.ok(!entries.includes('_redirects'));
+  assert.equal((await readFile(join(out,'CNAME'),'utf8')).trim(),'densexportindonesia.bisabikinweb.site');
+  const html=await readFile(join(out,'index.html'),'utf8');
+  assert.match(html,/<title>Dens Export Indonesia \\| Platform Ekspor dan Impor<\\/title>/);
+});
