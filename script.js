@@ -121,8 +121,8 @@ document.addEventListener('DOMContentLoaded',()=>{initIcons();initNavigation();i
         if(!Array.isArray(rows)||!rows.length)return;
         var row=rows[0];
         var image=String(row.promo_image_url||row.popup_image_url||row.announcement_image||row.image_url||'').trim();
-        if(!image&&/^https?:\\/\\//i.test(String(row.announcement||'').trim()))image=String(row.announcement).trim();
-        if(!/^https?:\\/\\//i.test(image))return;
+        if(!image&&/^https?:\/\//i.test(String(row.announcement||'').trim()))image=String(row.announcement).trim();
+        if(!/^https?:\/\//i.test(image))return;
         try{if(Number(sessionStorage.getItem('bbweb_promo_closed_until')||0)>Date.now())return;}catch(e){}
         window.setTimeout(function(){
           if(document.getElementById('bbweb-promo-overlay'))return;
