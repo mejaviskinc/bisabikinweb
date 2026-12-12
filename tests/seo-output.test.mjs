@@ -393,3 +393,8 @@ for(const id of editorialBatchIds){
  assert.ok(html.includes('href="/artikel/')||html.includes('href="/jasa/')||html.includes('href="/partner/'),'Editorial guide must contain a relevant internal link: '+id);
 }
 console.log('Editorial SEO batch 2026-12-12: 8 guides passed title, indexability, canonical, sitemap and internal-link output checks; sitemap total is reported separately because offline and CMS-backed builds differ.');
+
+// SEO solution drafts must not advertise a stale package price.
+const seoSolutionSource=await readFile('static-source/features/SeoSolutions.tsx','utf8');
+assert.ok(seoSolutionSource.includes('Paket pembuatan website BisaBikinWeb saat ini mulai dari Rp1,49 juta'),'SEO solution pages must match the verified published starting price.');
+assert.ok(!seoSolutionSource.includes('Rp800 ribuan'),'SEO solution pages must not publish the outdated Rp800 ribuan starting price.');
