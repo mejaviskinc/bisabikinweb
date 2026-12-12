@@ -3,11 +3,12 @@ import {resolve,join} from 'node:path';
 
 const root=process.cwd();
 const selected=process.argv[2]||'';
-if(selected&&!['app','media','shop'].includes(selected))throw new Error('Subdomain harus app, media, atau shop');
+if(selected&&!['app','media','shop','dens'].includes(selected))throw new Error('Subdomain harus app, media, atau shop');
 for (const [kind,host] of Object.entries({
   app:'app.bisabikinweb.site',
   media:'media.bisabikinweb.site',
-  shop:'shop.bisabikinweb.site'
+  shop:'shop.bisabikinweb.site',
+  dens:'densexportindonesia.bisabikinweb.site'
 }).filter(([kind])=>!selected||kind===selected)){
   const source=resolve(root,kind+'-dist');
   const target=resolve(root,'pages-'+kind);
