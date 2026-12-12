@@ -100,5 +100,5 @@ test('Dens Export gets an isolated GitHub Pages deployment package',async()=>{
   assert.ok(!entries.includes('_redirects'));
   assert.equal((await readFile(join(out,'CNAME'),'utf8')).trim(),'densexportindonesia.bisabikinweb.site');
   const html=await readFile(join(out,'index.html'),'utf8');
-  assert.match(html,/<title>Dens Export Indonesia \\| Platform Ekspor dan Impor<\\/title>/);
+  assert.ok(html.includes('<title>Dens Export Indonesia | Platform Ekspor dan Impor</title>'));
 });
