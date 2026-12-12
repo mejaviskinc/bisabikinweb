@@ -10,7 +10,7 @@ for (const [kind,host] of Object.entries({
   shop:'shop.bisabikinweb.site',
   dens:'densexportindonesia.bisabikinweb.site'
 }).filter(([kind])=>!selected||kind===selected)){
-  const source=resolve(root,kind+'-dist');
+  const source=resolve(root,kind==='dens'?'subdomains/densexportindonesia':kind+'-dist');
   const target=resolve(root,'pages-'+kind);
   await access(join(source,'index.html'));
   await rm(target,{recursive:true,force:true});
