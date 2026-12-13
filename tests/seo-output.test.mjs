@@ -96,6 +96,7 @@ assert.ok(instagramMarkup.includes('https://wa.me/'),'Instagram page must provid
 const sitemap=await readFile('site-dist/sitemap.xml','utf8');
 const locations=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 assert.equal(new Set(locations).size,locations.length,'Sitemap contains duplicate URLs');
+assert.ok(!locations.includes(origin+'/domain/order/'),'Domain order checkout must stay out of the public sitemap because it is noindex.');
 assert.ok(locations.every(url=>url.startsWith(origin+'/')),'Sitemap must not include other hosts');
 const indexedLocations=new Set(locations);
 const nationalPage=await getHtml('jasa-bikin-web-indonesia');
