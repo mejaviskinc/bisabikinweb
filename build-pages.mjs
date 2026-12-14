@@ -369,4 +369,5 @@ for(const article of editorialNeedsReview){
 }
 console.log('Editorial audit:',editorialNeedsReview.length,'articles need review and are excluded from search sitemaps and AdSense scripts.');
 console.log('Editorial audit issue counts:',JSON.stringify([...editorialIssueCounts.entries()].sort((a,b)=>b[1]-a[1])));
-console.log('Editorial audit sample (first 30):',JSON.stringify(editorialNeedsReview.slice(0,30).map(article=>({id:article.id,title:article.title,issues:editorialReadiness.get(article.id)?.issues||[]}))));
+console.log('Editorial audit sample (first 30):',JSON.stringify(editorialNeedsReview.slice(0,30).map(article=>({id:article.id,title:article.title,issues:editorialReadiness.get(article.id)?.issues||[]}))))
+console.log('Non-news short-content backlog:',JSON.stringify(editorialNeedsReview.filter(article=>!isNewsArticle(article)&&(editorialReadiness.get(article.id)?.issues||[]).includes('teks utama terlalu singkat untuk peninjauan otomatis')).map(article=>({id:article.id,title:article.title,bodyWords:editorialReadiness.get(article.id)?.bodyWords,paragraphs:editorialReadiness.get(article.id)?.paragraphs}))));;
