@@ -215,6 +215,16 @@ let currentLocale='id';
 let textOriginals=new Map();
 let attributeOriginals=new Map();
 
+export function detectPreferredLocale(languages=[],savedLocale=null){
+ // A deliberate visitor choice wins; otherwise use the first supported browser language.
+ if(savedLocale==='id'||savedLocale==='en')return savedLocale;
+ const candidates=(Array.isArray(languages)?languages:[languages]).map(value=>String(value||'').toLowerCase());
+ for(const language of candidates){
+  if(language==='en'||language.startsWith('en-'))return 'en';
+  if(language==='id'||language.startsWith('id-'))return 'id';
+ }
+ return 'id';
+}
 export function canTranslatePath(path){
  return !blockedPath.test(String(path||'/'));
 }
