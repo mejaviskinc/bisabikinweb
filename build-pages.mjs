@@ -361,4 +361,12 @@ const securedVeloraPreview=protectHtml(veloraPreview)
 await writeFile('site-dist/template01/index.html',securedVeloraPreview);
 
 console.log('Prerendered',Object.keys(pages).length,'pages with SEO metadata and structured data, including',buildArticles.length,'published articles.');
-console.log('Editorial audit:',buildArticles.filter(article=>!editorialIndexReady(article)).length,'articles need review and are excluded from search sitemaps and AdSense scripts.');
+const editorialNeedsReview=buildArticles.filter(article=>!editorialIndexReady(article));
+const editorialIssueCounts=new Map();
+for(const article of editorialNeedsReview){
+ const audit=editorialReadiness.get(article.id);
+ for(const issue of audit?.issues||[])editorialIssueCounts.set(issue,(editorialIssueCounts.get(issue)||0)+1);
+}
+console.log('Editorial audit:',editorialNeedsReview.length,'articles need review and are excluded from search sitemaps and AdSense scripts.');
+console.log('Editorial audit issue counts:',JSON.stringify([...editorialIssueCounts.entries()].sort((a,b)=>b[1]-a[1])));
+console.log('Editorial audit sample (first 30):',JSON.stringify(editorialNeedsReview.slice(0,30).map(article=>({id:article.id,title:article.title,issues:editorialReadiness.get(article.id)?.issues||[]}))));
