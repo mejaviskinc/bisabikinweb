@@ -1,4 +1,5 @@
 import {editorial20261110} from './editorial-20261110.mjs';
+import {educationalGuides} from './educational-guides.mjs';
 import {publishedNews20261113} from './published-news-20261113.mjs';
 import {publishedBusiness20261109} from './published-business-20261109.mjs';
 import {publishedNews20261107} from './published-news-20261107.mjs';
@@ -685,6 +686,9 @@ editorialPosts.push(...editorial20261110.filter(post => !editorialPosts.some(exi
 
 // 13 November 2026: verified news articles stored as a separate, versioned module.
 editorialPosts.push(...publishedNews20261113.filter(post => !editorialPosts.some(existing => existing.id === post.id)));
+
+// Original evergreen guides for the BisaBikinWeb education center.
+editorialPosts.push(...educationalGuides.filter(post => !editorialPosts.some(existing => existing.id === post.id)));
 
 // The cover map supplies only an asset URL; preserve CMS-owned alt, caption, credit, license and source metadata.
 export function mergeEditorialPosts(articles = []) {
