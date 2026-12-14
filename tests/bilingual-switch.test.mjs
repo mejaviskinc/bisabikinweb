@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {translateInterfaceText,canTranslatePath} from '../static-source/lib/inline-translation.mjs';
+import {translateInterfaceText,canTranslatePath,detectPreferredLocale} from '../static-source/lib/inline-translation.mjs';
 
 test('public site translation is immediate, offline and only changes text, not URLs',()=>{
  const examples=[
@@ -47,4 +47,13 @@ test('UI language module never calls remote translation API or redirects a page'
  assert.match(studio,/onClick=\{\(\)=>changeLocale\(locale===/);
  assert.ok(studio.includes("localStorage.setItem('bbweb_locale'"));
  assert.ok(!studio.includes('englishSwitchHref'));
+});
+
+test('browser language is detected while a saved visitor choice takes priority',()=>{
+ assert.equal(detectPreferredLocale(['en-US','id-ID'],null),'en');
+ assert.equal(detectPreferredLocale(['id-ID','en-US'],null),'id');
+ assert.equal(detectPreferredLocale(['ja-JP','en-GB'],null),'en');
+ assert.equal(detectPreferredLocale(['ja-JP'],null),'id','unsupported browser languages fall back to Indonesian');
+ assert.equal(detectPreferredLocale(['en-US'],'id'),'id','saved manual choice wins');
+ assert.equal(detectPreferredLocale(['id-ID'],'en'),'en','saved manual choice wins');
 });
