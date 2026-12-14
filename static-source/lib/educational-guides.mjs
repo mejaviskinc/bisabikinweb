@@ -34,6 +34,8 @@ export const educationalGuides = [
     'Periksa ejaan nama; pastikan nama tidak melanggar merek pihak lain; bandingkan harga perpanjangan; baca syarat ekstensi; pastikan akun registrar dikuasai bisnis; aktifkan keamanan akun; dan catat tanggal kedaluwarsa. Jika nama utama tidak tersedia, jangan buru-buru membeli variasi yang membingungkan. Buat beberapa alternatif yang tetap mudah dikenali.',
     '## Contoh keputusan sederhana',
     'Sebuah kedai bernama Kopi Pagi ingin menjangkau pelanggan Indonesia. Timnya dapat membandingkan kopipagi.id, kopipagi.co.id, dan variasi lain yang benar-benar tersedia. Pilihan akhir sebaiknya mempertimbangkan legalitas nama, kemudahan diucapkan, biaya tahunan, dan konsistensi nama di kanal pemasaran. Contoh ini hanya ilustrasi, bukan pernyataan bahwa domain tersebut tersedia.',
+    '## Rujukan resmi',
+    'Sebelum membeli, baca penjelasan ICANN tentang proses pendaftaran domain: https://www.icann.org/resources/pages/domain-name-registration-process-2023-11-02-en. Persyaratan ekstensi domain negara dapat berbeda dan perlu diperiksa pada registrar atau pengelola ekstensi yang bersangkutan.',
     '## Kesimpulan',
     'Pilih domain sebagai aset jangka panjang. Nama yang mudah diingat, biaya yang transparan, pemeriksaan merek, serta kepemilikan akun yang jelas lebih penting daripada diskon pendaftaran sesaat. Setelah domain aktif, amankan akun registrar dan perbarui informasi kontak agar bisnis tidak kehilangan alamat digitalnya.'
   ]
@@ -62,6 +64,8 @@ export const educationalGuides = [
     'Bandingkan total biaya bulanan dan tahunan, bukan hanya harga paket. Masukkan domain, email bisnis, backup eksternal, lisensi, pemantauan, dukungan teknis, dan waktu staf. Minta penyedia menjelaskan batas penggunaan serta prosedur upgrade dan migrasi sebelum membeli.',
     '## Kapan perlu upgrade?',
     'Pertimbangkan upgrade ketika metrik menunjukkan sumber daya sering mencapai batas, waktu respons meningkat secara konsisten, error server bertambah, atau kebutuhan aplikasi tidak lagi didukung paket saat ini. Periksa log dan optimasi website lebih dahulu. Gambar terlalu besar, plugin bermasalah, query database lambat, atau skrip pihak ketiga juga dapat menyebabkan website terasa berat.',
+    '## Rujukan untuk memahami istilah infrastruktur',
+    'Untuk memahami konsep dasar jaringan dan layanan cloud, gunakan dokumentasi teknis penyedia yang benar-benar akan dipakai. Istilah dan batas paket dapat berbeda antarpenyedia, sehingga spesifikasi kontrak layanan tetap menjadi acuan utama.',
     '## Ringkasan',
     'Shared hosting mengutamakan kemudahan dan biaya awal yang rendah; VPS memberi kontrol dengan tanggung jawab teknis lebih besar; cloud menawarkan komponen yang lebih fleksibel dengan model biaya dan konfigurasi yang perlu dipahami. Pilih layanan berdasarkan beban nyata, kemampuan tim, kebutuhan pemulihan, dan anggaran total.'
   ]
@@ -102,6 +106,8 @@ export const educationalGuides = [
     'Catat perubahan besar seperti migrasi URL, desain ulang, robots, canonical, atau struktur internal link. Setelah rilis, uji ulang beberapa URL penting, pantau error crawl, dan bandingkan data sebelum serta sesudah perubahan. Hindari mengubah banyak hal sekaligus tanpa catatan karena penyebab masalah akan sulit dilacak.',
     '## Checklist ringkas',
     'Versi domain konsisten; HTTPS aktif; robots.txt benar; halaman penting tidak noindex; sitemap hanya berisi URL kanonis; title dan deskripsi unik; heading logis; canonical tepat; halaman mobile nyaman; gambar teroptimasi; tautan tidak rusak; schema sesuai isi; dan Search Console dipantau.',
+    '## Dokumentasi resmi untuk pemeriksaan lanjutan',
+    'Google menjelaskan cara kerja robots.txt di https://developers.google.com/search/docs/crawling-indexing/robots/intro dan sitemap di https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview. Panduan data terstruktur tersedia di https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data. Gunakan dokumentasi tersebut ketika memeriksa konfigurasi website.',
     'SEO teknis adalah pekerjaan pemeliharaan, bukan tombol ajaib. Perbaiki hambatan yang terbukti, lalu isi website dengan informasi orisinal yang benar-benar menjawab kebutuhan pengunjung.'
   ]
 },
@@ -132,6 +138,8 @@ export const educationalGuides = [
     'Setiap bulan, catat klik dan tayangan total, halaman dengan pertumbuhan terbesar, kueri yang relevan, serta alasan indeksasi yang berubah. Pilih beberapa halaman untuk diperbaiki berdasarkan bukti. Setelah perubahan, catat tanggal dan jenis perubahan agar dampaknya bisa dievaluasi beberapa minggu kemudian.',
     '## Kesalahan yang perlu dihindari',
     'Jangan mengejar setiap kata kunci yang sedang naik jika tidak relevan dengan bisnis. Jangan mengirim permintaan indeksasi berulang untuk semua URL. Jangan menghapus artikel hanya karena belum mendapat klik dalam beberapa hari. Jangan menyamakan average position dengan peringkat yang dilihat setiap orang.',
+    '## Dokumentasi Google Search Console',
+    'Panduan resmi laporan performa tersedia di https://support.google.com/webmasters/answer/7576553?hl=id dan penjelasan laporan indeksasi halaman tersedia di https://support.google.com/webmasters/answer/7440203?hl=id. Tampilan dan nama laporan dapat berubah mengikuti pembaruan produk Google.',
     'Search Console paling berguna ketika dipakai untuk mengajukan pertanyaan yang spesifik: halaman mana yang mulai ditemukan, kueri apa yang relevan, dan hambatan apa yang dapat diperbaiki. Gunakan data sebagai petunjuk untuk pemeriksaan, bukan sebagai pengganti penilaian editorial.'
   ]
 },
@@ -161,6 +169,8 @@ export const educationalGuides = [
     'Aktifkan log yang relevan, pantau login administrator, perubahan file, error aplikasi, dan lonjakan trafik tidak biasa. Tentukan langkah awal jika terjadi insiden: batasi akses yang terdampak, simpan bukti log, pulihkan dari sumber bersih, perbarui kredensial, dan beri tahu pihak yang terdampak sesuai kewajiban yang berlaku. Jangan menghapus semua log saat panik.',
     '## Checklist pemilik website',
     'MFA aktif pada akun utama; kata sandi unik; akses tim dibatasi; akun mantan pengelola dicabut; domain dikunci; HTTPS aktif; komponen diperbarui; backup eksternal berjalan; pemulihan pernah diuji; formulir divalidasi; dan kontak darurat diketahui tim.',
+    '## Rujukan keamanan',
+    'CISA menyediakan panduan kebiasaan keamanan dasar di https://www.cisa.gov/secure-our-world. Terapkan rekomendasi sesuai arsitektur, risiko, dan kewajiban perlindungan data yang berlaku pada bisnis.',
     '## Kesimpulan',
     'Keamanan website adalah gabungan kebiasaan, konfigurasi, pemeliharaan, dan kesiapan merespons masalah. Mulai dari akun yang paling berisiko, buat jadwal pemeriksaan, dan dokumentasikan siapa yang bertanggung jawab. Tidak ada satu plugin atau layanan yang dapat menjamin website aman sepenuhnya.'
   ]
