@@ -114,7 +114,7 @@ const pages={
   '/tentang':['Tentang Studio Digital BisaBikinWeb di Yogyakarta','Kenali pendekatan dan proses kerja BisaBikinWeb dalam merancang website bisnis. Dari kebutuhan UMKM hingga solusi web khusus untuk perusahaan.'],
   '/perusahaan/pt-ghazali-digital-indonesia':['Profil PT Ghazali Digital Indonesia','PT GHAZALI DIGITAL INDONESIA adalah perusahaan pengembangan solusi digital yang menaungi BisaBikinWeb. Kenali profil perusahaan, layanan teknologi dan digital marketing, serta founder Bondan Bani Ghazali.'],
   '/kontak':['Konsultasi Jasa Website','Konsultasikan pembuatan website untuk bisnis atau UMKM. Sampaikan jenis usaha, fitur, anggaran, dan target waktu untuk penawaran yang sesuai.'],
-  '/artikel':['Artikel SEO & Bisnis Digital','Baca panduan praktis tentang SEO, pembuatan website, desain web, pemasaran digital, dan pengembangan bisnis dari tim editorial BisaBikinWeb.'],
+  '/artikel':['Pusat Edukasi Digital BisaBikinWeb','Baca panduan praktis dan orisinal tentang domain, hosting, keamanan website, SEO teknis, Google Search Console, dan pengembangan bisnis digital.'],
   '/berita':['Berita Bisnis, Ekonomi & Teknologi','Ikuti berita terkurasi BisaBikinWeb seputar ekonomi, bisnis, politik, teknologi, dan perkembangan dalam maupun luar negeri dengan rujukan sumber.'],
   '/redaksi':['Redaksi & Kebijakan Koreksi Berita','Ketahui standar editorial BisaBikinWeb: penggunaan sumber, verifikasi fakta, koreksi berita, hak penggunaan gambar, dan informasi kontak redaksi.'],
   '/privacy':['Kebijakan Privasi & Penggunaan Data','Baca bagaimana BisaBikinWeb mengumpulkan, memproses, dan melindungi data saat konsultasi website, berlangganan konten, dan transaksi.'],
