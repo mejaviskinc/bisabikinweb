@@ -39,7 +39,7 @@ import {ServiceGuidance,PricingGuidance} from './ServiceGuidance';
 import EcommerceShowcase from './EcommerceShowcase';
 import {SeoSolutionsIndex,SeoSolutionPage,keywordPageByPath} from './SeoSolutions';
 import NationalServiceLanding from './NationalServiceLanding';
-const nav=[['Beranda','/'],['Beli Website','/beli-website/'],['Pesanan Website','/client/dashboard/'],['Jasa Website','/jasa/'],['Kelola Instagram','/jasa/kelola-instagram/'],['Harga Website','/harga/'],['Toko Online','/jasa/ecommerce/'],['Portofolio','/portfolio/'],['Wilayah Layanan','/wilayah/'],['Merch','/merch/'],['Layanan Digital','/layanan-digital/'],['Jadi Seller','/seller/'],['Partner','/partner/'],['Tentang','/tentang/'],['Artikel','/artikel/'],['Berita','/berita/'],['Kontak','/kontak/']];
+const nav=[['Beranda','/'],['Beli Website','/beli-website/'],['Pesanan Website','/client/dashboard/'],['Jasa Website','/jasa/'],['Kelola Instagram','/jasa/kelola-instagram/'],['Harga Website','/harga/'],['Toko Online','/jasa/ecommerce/'],['Portofolio','/portfolio/'],['Wilayah Layanan','/wilayah/'],['Merch','/merch/'],['Layanan Digital','/layanan-digital/'],['Jadi Seller','/seller/'],['Partner','/partner/'],['Tentang','/tentang/'],['Pusat Edukasi','/artikel/'],['Berita','/berita/'],['Kontak','/kontak/']];
 type HeaderLink = {label:string;href:string;icon?:string;badge?:'New'|'Promo';children?:HeaderLink[]};
 const headerNav:HeaderLink[]=[
   {label:'Beranda',href:'/'},
@@ -76,6 +76,7 @@ const headerNav:HeaderLink[]=[
     {label:'Kontak Kami',href:'/kontak/'},
     {label:'Jadi Seller',href:'/seller/'}
   ]},
+  {label:'Pusat Edukasi',href:'/artikel/',icon:'file'},
   {label:'FAQ',href:'/#faq'}
 ];
 const navServiceIcons:Record<string,any>={
@@ -181,7 +182,7 @@ function EditorialIndex({items,news=false}:{items:any[],news?:boolean}){
  const all=items.filter(a=>isNewsArticle(a)===news).sort((a,b)=>(Date.parse(b.published_at)||0)-(Date.parse(a.published_at)||0));
  const categories=news?['Semua',...Array.from(new Set(all.map(a=>String(a.category||'Insight'))))]:['Semua',...editorialIndustries.filter(industry=>all.some(a=>editorialIndustry(a)===industry))];
  const filtered=all.filter(a=>(category==='Semua'||(news?(a.category||'Insight')===category:editorialIndustry(a)===category))&&[a.title,a.summary,a.category].join(' ').toLocaleLowerCase('id-ID').includes(query.trim().toLocaleLowerCase('id-ID')));
- return <section className="section editorial-index"><div className="editorial-heading"><div><span className="eyebrow">{news?'BISABIKINWEB / NEWSROOM':'THE STUDIO JOURNAL'}</span><h1>{news?'Berita & perkembangan':'Ide, panduan &'}<br/><em>{news?'terkini.':'insight bisnis.'}</em></h1><p>{news?'Ikuti kabar ekonomi, bisnis, teknologi, dan peristiwa pilihan redaksi.':'Jelajahi catatan tentang website, SEO, dan langkah membangun bisnis di dunia digital.'}</p></div><nav className="editorial-switch" aria-label="Jenis bacaan"><a href="/artikel/" aria-current={!news?'page':undefined}>Artikel <ArrowUpRight size={15}/></a><a href="/berita/" aria-current={news?'page':undefined}>Berita <ArrowUpRight size={15}/></a></nav></div>
+ return <section className="section editorial-index"><div className="editorial-heading"><div><span className="eyebrow">{news?'BISABIKINWEB / NEWSROOM':'PUSAT EDUKASI DIGITAL'}</span><h1>{news?'Berita & perkembangan':'Panduan digital'}<br/><em>{news?'terkini.':'untuk bisnis.'}</em></h1><p>{news?'Ikuti kabar ekonomi, bisnis, teknologi, dan peristiwa pilihan redaksi.':'Panduan praktis dan penjelasan yang membantu pemilik usaha memilih domain, hosting, mengelola website, memahami SEO, dan menjaga keamanan digital.'}</p></div><nav className="editorial-switch" aria-label="Jenis bacaan"><a href="/artikel/" aria-current={!news?'page':undefined} >Pusat Edukasi <ArrowUpRight size={15}/></a><a href="/berita/" aria-current={news?'page':undefined}>Berita <ArrowUpRight size={15}/></a></nav></div>
  <div className="editorial-toolbar"><div className="editorial-categories" role="group" aria-label="Filter kategori">{categories.map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>{setCategory(c);setLimit(12)}}>{c}</button>)}</div><label className="editorial-search"><Search size={18}/><input type="search" aria-label={news?'Cari berita':'Cari artikel'} placeholder={news?'Cari berita…':'Cari artikel…'} value={query} onChange={e=>{setQuery(e.target.value);setLimit(12)}}/></label></div>
  <div className="editorial-results"><span role="status">{filtered.length} {news?'berita':'artikel'}{query||category!=='Semua'?' ditemukan':' tersedia'}</span>{news?<a href="/redaksi/">Tentang redaksi <ArrowUpRight size={14}/></a>:<span>Panduan untuk bisnis kamu</span>}</div>
  {filtered.length?<Articles items={filtered.slice(0,limit)}/>:<div className="empty"><Search size={28}/><h2>Belum ada bacaan yang cocok.</h2><p>Coba kata kunci atau kategori lain.</p><button className="btn" onClick={()=>{setQuery('');setCategory('Semua');setLimit(12)}}>Lihat semua</button></div>}
