@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from instagram_autopost import DAILY_NEWS_LIMIT, DAILY_OTHER_LIMIT, DAILY_PUBLISH_LIMIT, daily_publish_counts
+from instagram_autopost import daily_publish_counts
 
 TZ = ZoneInfo("Asia/Jakarta")
 ROOT = Path("social/instagram")
@@ -82,17 +82,11 @@ def audit(entries, now):
         "unique_meta_media_ids":len(set(media_ids)),
         "duplicate_meta_media_ids":len(media_ids)-len(set(media_ids)),
         "timestamp_basis_counts":dict(timestamp_sources),
-        "target_daily":DAILY_PUBLISH_LIMIT,
-        "publisher_daily_cap":DAILY_PUBLISH_LIMIT,
-        "publisher_daily_news_cap":DAILY_NEWS_LIMIT,
-        "publisher_daily_other_cap":DAILY_OTHER_LIMIT,
+        "target_daily_experiment":5,
         "today_attempts":attempts["total"],
         "today_news_attempts":attempts["news"],
         "today_other_attempts":attempts["other"],
-        "remaining_target":max(0,DAILY_PUBLISH_LIMIT-attempts["total"]),
-        "remaining_news_slots":max(0,DAILY_NEWS_LIMIT-attempts["news"]),
-        "remaining_other_slots":max(0,DAILY_OTHER_LIMIT-attempts["other"]),
-        "recommendation":"Daily cap reached; shared-publisher posts are blocked today" if attempts["total"]>=DAILY_PUBLISH_LIMIT else "Review approved items against remaining total, news, and non-news capacity",
+        "recommendation":"Compare actual publication activity with the five-content coordinated experiment; do not infer capacity or add posts from this read-only audit.",
         "experimental_slots_wib":list(SLOTS),
         "enforced":True,
         "cap_scope":"shared live_publish gate; legacy high-frequency quote/carousel/recovery schedules are manual-only during this experiment"
