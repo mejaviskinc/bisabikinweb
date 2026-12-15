@@ -1,5 +1,8 @@
 name: Instagram Two News Daily
 on:
+  schedule:
+    - cron: '0 2 * * *' # 09:00 WIB (Asia/Jakarta)
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
