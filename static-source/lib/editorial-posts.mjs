@@ -9,6 +9,7 @@ import {published20261107} from './published-20261107.mjs';
 import {published20261108} from './published-20261108.mjs';
 import {seoCluster20261109} from './seo-cluster-20261109.mjs';
 import {seoPages20261216} from './seo-pages-20261216.mjs';
+// SEO metadata overrides for this batch are maintained in editorial-seo-map.mjs.
 // Editorial content published in the static site repository.
 // Database versions of matching article slugs take precedence when present.
 export const editorialPosts = [
