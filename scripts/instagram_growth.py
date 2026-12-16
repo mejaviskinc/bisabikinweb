@@ -88,8 +88,8 @@ def audit(entries, now):
         "today_other_attempts":attempts["other"],
         "recommendation":"Compare actual publication activity with the five-content coordinated experiment; do not infer capacity or add posts from this read-only audit.",
         "experimental_slots_wib":list(SLOTS),
-        "enforced":True,
-        "cap_scope":"shared live_publish gate; legacy high-frequency quote/carousel/recovery schedules are manual-only during this experiment"
+        "enforced":False,
+        "cap_scope":"uncapped shared live_publish; five-content daily mix is an experiment target, not a publisher-enforced limit"
     }
 
 def queue_reconciliation(items, entries):
