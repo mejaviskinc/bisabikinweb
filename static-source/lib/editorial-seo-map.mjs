@@ -179,4 +179,16 @@ export const editorialSeoMap = {
     title: "Strategi BI untuk Industri Padat Karya: 5 Langkah UMKM",
     description: "BI dan pemerintah menyepakati lima strategi produksi, vokasi, pembiayaan, pasar, dan digitalisasi pada 1 Desember 2026. Ini checklist bagi UMKM pemasok."
   },
+
+  // 16 December 2026: unique search snippets for the new commercial-intent guides.
+  "website-kontraktor-proyek-tender": { title: "Website Kontraktor: Proyek, Layanan & Tender", description: "Panduan website kontraktor: tampilkan spesialisasi pekerjaan, portofolio proyek berizin, proses penawaran, dokumen, dan kontak perusahaan." },
+  "website-klinik-praktik-informasi-pasien": { title: "Website Klinik: Layanan, Jadwal & Kontak Pasien", description: "Susun website klinik dengan informasi layanan terverifikasi, jadwal, tenaga profesional, lokasi, privasi, dan cara membuat janji." },
+  "website-kursus-lembaga-pendidikan-pendaftaran": { title: "Website Kursus: Program, Jadwal & Pendaftaran", description: "Panduan website kursus untuk menjelaskan program, level kelas, jadwal, biaya, pengajar, FAQ, dan formulir pendaftaran peserta." },
+  "website-travel-paket-wisata-booking": { title: "Website Travel: Paket Wisata & Permintaan Booking", description: "Buat website travel dengan detail paket, itinerary, fasilitas, syarat perjalanan, jadwal keberangkatan, dan formulir permintaan booking." },
+  "website-properti-katalog-unit-leads": { title: "Website Properti: Katalog Unit & Inquiry Pembeli", description: "Panduan katalog properti dengan spesifikasi unit, galeri, status ketersediaan, lokasi, informasi legal terverifikasi, dan formulir minat." },
+  "website-restoran-menu-pemesanan": { title: "Website Restoran: Menu, Jam Buka & Reservasi", description: "Susun website restoran dengan menu dan harga terkini, jam operasional, lokasi, informasi alergen, serta alur pemesanan yang jelas." },
+  "website-supplier-katalog-b2b-spesifikasi": { title: "Website Supplier B2B: Katalog & Permintaan Harga", description: "Panduan website supplier B2B untuk menata kategori produk, spesifikasi terverifikasi, MOQ, dokumen, dan formulir permintaan penawaran." },
+  "website-event-komunitas-registrasi-peserta": { title: "Website Event: Agenda, Tiket & Registrasi Peserta", description: "Buat website event yang menjelaskan agenda, pembicara, lokasi, tiket, syarat keikutsertaan, FAQ, dan status registrasi secara akurat." },
+  "website-jasa-profesional-lead-generation": { title: "Website Jasa Profesional: Layanan & Inquiry", description: "Panduan website konsultan dan penyedia jasa untuk menjelaskan ruang lingkup, proses kerja, portofolio, biaya, dan formulir inquiry." },
+  "maintenance-website-checklist-pemilik-bisnis": { title: "Checklist Maintenance Website untuk Bisnis", description: "Periksa maintenance website melalui checklist backup, pembaruan, keamanan akun, formulir, domain, sertifikat HTTPS, dan performa." },
 };
