@@ -33,7 +33,7 @@ jobs:
         run: |
           python3 scripts/instagram_growth.py > /tmp/growth-audit.json
           echo '## Instagram growth: public publication audit' >> "$GITHUB_STEP_SUMMARY"
-          echo 'GitHub state only, not Meta Insights. Shared publisher cap: max 5 attempts per WIB day (2 news + 3 non-news). Legacy quote/carousel/recovery cron streams are manual-only; exact five-slot content mix remains advisory until approved assets exist.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'GitHub state only, not Meta Insights. Publisher is uncapped; five-content daily mix is an experiment target, not an enforced limit. Keep existing news workflow separate; never add or retry posts from this read-only audit. Exact five-slot mix remains advisory until approved assets exist.' >> "$GITHUB_STEP_SUMMARY"
           echo '```json' >> "$GITHUB_STEP_SUMMARY"
           cat /tmp/growth-audit.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
