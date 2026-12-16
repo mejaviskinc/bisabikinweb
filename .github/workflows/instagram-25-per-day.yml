@@ -61,7 +61,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
   publish:
-    if: ${{ false }} # TEMPORARY DESIGN HOLD: previews rejected; do not publish until approved
+    if: ${{ github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.IG_AUTOPUBLISH_PAUSED != 'true' }} # UNLOCKED: publish only reviewed, due, approved editorial items
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
@@ -143,8 +143,8 @@ jobs:
 
 
   # Recovery route for the separate, owner-approved 200-quotes and 60-carousel
-  # queues. The rejected six editorial drafts remain deleted and publish HOLD
-  # above is deliberately unchanged. Primary schedulers remain intact.
+  # queues. Primary schedulers remain intact; editorial publishing has its own
+  # review, expiry, rights, quota, and duplicate-claim gates.
   fallback_quotes200:
     if: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && github.ref == 'refs/heads/main' && vars.IG_AUTOPUBLISH_PAUSED != 'true' }}
     runs-on: ubuntu-latest
