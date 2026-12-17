@@ -9,6 +9,7 @@ import {published20261107} from './published-20261107.mjs';
 import {published20261108} from './published-20261108.mjs';
 import {seoCluster20261109} from './seo-cluster-20261109.mjs';
 import {seoPages20261216} from './seo-pages-20261216.mjs';
+import {seoPages20261216b} from './seo-pages-20261216b.mjs';
 // SEO metadata overrides for this batch are maintained in editorial-seo-map.mjs.
 // Editorial content published in the static site repository.
 // Database versions of matching article slugs take precedence when present.
@@ -682,6 +683,7 @@ editorialPosts.push(...seoCluster20261109.filter(post => !editorialPosts.some(ex
 
 // 16 Desember 2026: sepuluh panduan SEO baru dengan intent berbeda dan konten editorial orisinal.
 editorialPosts.push(...seoPages20261216.filter(post => !editorialPosts.some(existing => existing.id === post.id)));
+editorialPosts.push(...seoPages20261216b.filter(post => !editorialPosts.some(existing => existing.id === post.id)));
 
 // Nov 9: ten original business-news summaries with source and image-license metadata.
 editorialPosts.push(...publishedBusiness20261109.filter(post => !editorialPosts.some(existing => existing.id === post.id)));
