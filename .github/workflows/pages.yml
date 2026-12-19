@@ -8,6 +8,13 @@ on:
     paths:
       - '.github/workflows/pages.yml'
       - 'index.html'
+      - 'script.js'
+      - 'data.js'
+      - 'style-base.css'
+      - 'style-components.css'
+      - 'style-responsive.css'
+      - 'robots.txt'
+      - 'sitemap.xml'
       - 'seo.html'
       - 'partner.html'
       - 'public-assets/partner.html'
