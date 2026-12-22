@@ -155,7 +155,7 @@ for(const guide of featuredSeoGuides){
  const route='artikel/'+guide.id;
  const url=origin+'/'+route+'/';
  const html=await getHtml(route);
- assert.ok(editorialIndexMarkup.includes('href="'+url+'"'),guide.id+' must be linked from the initial server-rendered education index');
+ assert.ok(editorialIndexMarkup.includes('href="/artikel/'+guide.id+'/'+'"'),guide.id+' must be linked from the initial server-rendered education index');
  assert.ok(indexedLocations.has(url),guide.id+' must be included in the canonical sitemap');
  assert.equal(first(html,/<link rel="canonical" href="([^"]+)"/),url,guide.id+' must self-canonicalize');
  assert.match(first(html,/<meta name="robots" content="([^"]+)"/),/^index,follow/,guide.id+' must pass the editorial indexability gate');
