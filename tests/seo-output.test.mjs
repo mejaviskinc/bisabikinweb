@@ -147,6 +147,21 @@ for(const route of privateRoutes){
  assert.ok(!indexedLocations.has(origin+'/'+route+'/'),route+' must not be in sitemap');
  assert.equal(scripts(html).length,0,route+' must not publish marketing/organization schema');
 }
+const editorialIndexMarkup=await getHtml('artikel');
+const {seoPages20261216}=await import('../static-source/lib/seo-pages-20261216.mjs');
+const {seoPages20261216b}=await import('../static-source/lib/seo-pages-20261216b.mjs');
+const featuredSeoGuides=[...seoPages20261216,...seoPages20261216b];
+for(const guide of featuredSeoGuides){
+ const route='artikel/'+guide.id;
+ const url=origin+'/'+route+'/';
+ const html=await getHtml(route);
+ assert.ok(editorialIndexMarkup.includes('href="'+url+'"'),guide.id+' must be linked from the initial server-rendered education index');
+ assert.ok(indexedLocations.has(url),guide.id+' must be included in the canonical sitemap');
+ assert.equal(first(html,/<link rel="canonical" href="([^"]+)"/),url,guide.id+' must self-canonicalize');
+ assert.match(first(html,/<meta name="robots" content="([^"]+)"/),/^index,follow/,guide.id+' must pass the editorial indexability gate');
+ assert.ok(first(html,/<meta name="description" content="([^"]+)"/).length>=55,guide.id+' needs a useful unique meta description');
+}
+assert.equal(featuredSeoGuides.length,20,'The two December SEO batches should contain exactly 20 unique guide records');
 const exportArticleHtml=await getHtml('artikel/website-ekspor-bisnis-internasional');
 assertHeadingOrder(exportArticleHtml,'website export article detail');
 assert.ok(exportArticleHtml.includes('<h2>Punya ide untuk bisnis kamu?</h2>'),'Article consultation CTA must be a section-level H2');
