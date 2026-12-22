@@ -116,7 +116,11 @@ export const seoPages20261216b = [
  '## Pastikan kanal donasi resmi',
  'Sebutkan nama penerima dana, metode pembayaran, biaya yang mungkin dikenakan, dan kontak untuk verifikasi. Gunakan akun pembayaran milik organisasi atau kanal resmi yang telah disetujui. Jelaskan apakah donasi dapat dibatalkan atau dikembalikan sesuai kebijakan. Jangan membuat klaim status pengurangan pajak atau legalitas tanpa bukti dan pemeriksaan yang sesuai.',
  '## Lindungi penerima manfaat dan relawan',
- 'Foto, cerita, dan testimoni harus digunakan dengan persetujuan yang sesuai, terutama ketika melibatkan anak atau kelompok rentan. Hindari menampilkan lokasi rinci atau identitas yang dapat membahayakan seseorang. Form relawan dan donatur sebaiknya hanya meminta data yang diperlukan, disertai penjelasan penggunaan dan penyimpanannya.'
+ 'Foto, cerita, dan testimoni harus digunakan dengan persetujuan yang sesuai, terutama ketika melibatkan anak atau kelompok rentan. Hindari menampilkan lokasi rinci atau identitas yang dapat membahayakan seseorang. Form relawan dan donatur sebaiknya hanya meminta data yang diperlukan, disertai penjelasan penggunaan dan penyimpanannya.',
+ '## Sediakan kanal pertanyaan dan koreksi',
+ 'Tampilkan kontak organisasi yang benar-benar dipantau dan jelaskan siapa yang dapat menjawab pertanyaan tentang program, donasi, atau laporan. Jika ada koreksi atas informasi publik, catat bagian yang diperbaiki dan tanggal pembaruannya. Hindari mengumpulkan dokumen identitas melalui formulir umum; arahkan proses verifikasi sensitif ke kanal yang aman dan telah disetujui pengurus.',
+ '## Tetapkan pengelola dan jadwal pembaruan',
+ 'Tentukan siapa yang berwenang memperbarui profil, laporan, jadwal kegiatan, dan informasi donasi. Berikan akses admin sesuai tugas, gunakan autentikasi yang kuat, dan cabut akses ketika relawan atau pengurus tidak lagi mengelola situs. Periksa tautan pembayaran dan kontak secara berkala agar pengunjung tidak diarahkan ke kanal lama atau akun yang sudah tidak digunakan.'
  ]
 },
 {
