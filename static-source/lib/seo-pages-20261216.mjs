@@ -28,7 +28,12 @@ export const seoPages20261216 = [
    'Calon klien perlu tahu informasi apa yang dibutuhkan untuk estimasi awal. Formulir dapat meminta jenis pekerjaan, lokasi proyek, gambaran volume, jadwal, dokumen gambar bila tersedia, serta kontak penanggung jawab. Sediakan pilihan untuk mengirim brief awal tanpa memaksa pengunjung mengunggah dokumen sensitif. Jelaskan bahwa harga dan jadwal final baru dapat ditetapkan setelah lingkup pekerjaan diperiksa.',
    '## Susunan halaman dan pemeriksaan sebelum tayang',
    'Mulai dari beranda, profil perusahaan, halaman layanan, portofolio, proses kerja, FAQ, dan kontak. Pastikan setiap halaman memiliki judul yang menjelaskan isinya, tautan internal yang relevan, serta tampilan ponsel yang mudah dibaca. Periksa formulir, nomor telepon, alamat email, dan tautan dokumen sebelum promosi. Untuk kebutuhan profil perusahaan, lihat layanan company profile dan siapkan daftar proyek yang boleh dipublikasikan.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah website kontraktor perlu menampilkan nilai setiap proyek?",
+  "Tidak selalu. Nilai kontrak hanya perlu ditampilkan jika perusahaan berwenang membagikannya dan klien menyetujui publikasi. Jika tidak, jelaskan ruang lingkup, tahun, peran perusahaan, serta jenis pekerjaan tanpa membuka informasi komersial rahasia.",
+  "### Dokumen apa yang aman ditampilkan untuk calon klien?",
+  "Publikasikan profil perusahaan, ringkasan metode kerja, dan dokumen yang memang disetujui untuk umum. Jangan mengunggah dokumen tender, identitas pekerja, data klien, atau berkas internal yang memuat informasi rahasia."]
 },
 {
   ...base, id:'website-klinik-praktik-informasi-pasien', title:'Website Klinik dan Praktik: Informasi Layanan yang Jelas dan Bertanggung Jawab',
@@ -47,7 +52,12 @@ export const seoPages20261216 = [
    'Formulir kontak publik sebaiknya hanya meminta data yang diperlukan untuk mengatur komunikasi. Jangan meminta riwayat medis rinci atau dokumen sensitif melalui formulir umum tanpa sistem dan prosedur perlindungan yang sesuai. Jelaskan tujuan pengumpulan data, pihak yang dapat mengaksesnya, dan cara meminta penghapusan sesuai kebijakan privasi fasilitas.',
    '## Uji pengalaman dari ponsel',
    'Pengunjung sering membuka informasi saat sedang bepergian. Pastikan alamat, jadwal, tombol kontak, dan petunjuk janji temu terlihat tanpa harus mencari jauh di halaman. Periksa kontras teks, ukuran tombol, kecepatan gambar, dan navigasi. Sebelum peluncuran, minta staf memeriksa setiap informasi operasional. Struktur company profile dapat menjadi dasar, lalu disesuaikan dengan kebutuhan komunikasi fasilitas.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah website klinik dapat menggantikan konsultasi tenaga kesehatan?",
+  "Tidak. Website dapat menjelaskan layanan, jadwal, lokasi, dan cara membuat janji. Diagnosis, rekomendasi tindakan, dan keputusan klinis tetap perlu dilakukan oleh tenaga kesehatan yang berwenang melalui proses konsultasi yang sesuai.",
+  "### Data apa yang sebaiknya diminta pada formulir kontak klinik?",
+  "Mulai dari data minimum untuk menghubungi pasien, seperti nama, nomor kontak, layanan yang ingin ditanyakan, dan waktu yang diinginkan. Hindari meminta riwayat medis rinci pada formulir umum yang belum dirancang untuk menangani data sensitif."]
 },
 {
   ...base, id:'website-kursus-lembaga-pendidikan-pendaftaran', title:'Website Kursus dan Lembaga Pendidikan: Program, Jadwal, dan Pendaftaran',
@@ -66,7 +76,12 @@ export const seoPages20261216 = [
    'Profil pengajar dapat memuat bidang keahlian, pengalaman relevan, dan kualifikasi yang telah diverifikasi. Tampilkan contoh materi atau cuplikan kelas hanya dengan izin. Testimoni peserta perlu autentik dan mendapat persetujuan untuk dipublikasikan. Jika belum memiliki dokumentasi, lebih baik tampilkan contoh silabus dan metode belajar daripada membuat cerita keberhasilan.',
    '## Rancang pendaftaran yang ringkas',
    'Formulir awal dapat meminta nama, kontak, program pilihan, dan waktu yang diinginkan. Beri konfirmasi setelah formulir berhasil dikirim dan jelaskan kapan tim akan menghubungi calon peserta. Uji pengiriman di ponsel, validasi kolom, notifikasi admin, serta perlindungan data. Landing page cocok untuk promosi satu program, sedangkan website lembaga lebih tepat untuk banyak program dan informasi yang terus berkembang.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah biaya kursus harus dicantumkan di website?",
+  "Jika biaya sudah tetap dan berlaku, tampilkan nominal, periode, serta apa saja yang termasuk. Jika bergantung pada level, durasi, atau kebutuhan peserta, jelaskan faktor penentunya dan sediakan kanal untuk meminta rincian terbaru.",
+  "### Bisakah pendaftaran dan pembayaran dilakukan langsung di website?",
+  "Bisa jika formulir, sistem pembayaran, notifikasi, dan pencatatan peserta benar-benar sudah disiapkan serta diuji. Jika belum, gunakan formulir minat dan jelaskan bahwa konfirmasi tempat dilakukan oleh admin."]
 },
 {
   ...base, id:'website-travel-paket-wisata-booking', title:'Website Travel dan Tour: Paket Wisata, Itinerary, dan Permintaan Booking',
@@ -85,7 +100,12 @@ export const seoPages20261216 = [
    'Tampilkan identitas penyedia, saluran kontak, ketentuan pemesanan, pembayaran, perubahan jadwal, pembatalan, dan penanganan keadaan darurat. Gunakan foto milik sendiri atau aset yang memiliki izin. Jelaskan apakah layanan berupa paket privat, gabungan, atau sekadar itinerary mandiri. Ulasan hanya boleh dipublikasikan jika berasal dari pelanggan nyata dan mendapat izin.',
    '## Buat alur permintaan booking mudah diuji',
    'Formulir dapat meminta tanggal, jumlah peserta, paket, titik penjemputan, dan kontak. Setelah dikirim, tampilkan status bahwa permintaan diterima, bukan mengklaim kursi sudah dipesan jika belum ada konfirmasi. Uji notifikasi admin dan tindak lanjut. Halaman paket yang spesifik juga memudahkan mesin pencari memahami perbedaan tiap perjalanan, selama isi dan ketersediaannya benar.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah harga paket wisata harus selalu ditampilkan?",
+  "Tampilkan harga jika informasinya masih berlaku dan jelaskan apa yang termasuk serta tidak termasuk. Jika biaya berubah menurut musim, jumlah peserta, atau ketersediaan, terangkan faktor tersebut dan berikan cara meminta penawaran yang diperbarui.",
+  "### Kapan website boleh menyatakan booking sudah terkonfirmasi?",
+  "Hanya setelah ketersediaan, ketentuan pembayaran, dan data pemesan diperiksa sesuai alur yang diterapkan. Jika website hanya mengirim permintaan, gunakan istilah seperti permintaan booking diterima, bukan reservasi pasti."]
 },
 {
   ...base, id:'website-properti-katalog-unit-leads', title:'Website Properti: Katalog Unit, Spesifikasi, dan Formulir Minat Pembeli',
@@ -104,7 +124,12 @@ export const seoPages20261216 = [
    'Gunakan peta dan petunjuk lokasi hanya untuk alamat proyek yang benar. Dokumen legal atau perizinan sebaiknya disebut sesuai status yang telah diverifikasi dan tidak mengunggah dokumen pribadi atau dokumen internal. Jika informasi legal perlu dijelaskan, minta pemeriksaan dari tim legal atau pihak berwenang.',
    '## Formulir minat yang tidak berlebihan',
    'Formulir awal dapat meminta nama, kontak, tipe unit yang diminati, dan waktu komunikasi. Jelaskan bahwa pengiriman formulir bukan pemesanan atau persetujuan kredit. Batasi akses data prospek, berikan pemberitahuan privasi, dan uji agar permintaan benar-benar sampai ke tim pemasaran. Katalog dengan halaman unit tersendiri membantu pengunjung membagikan tautan yang tepat.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah semua unit properti harus ditampilkan sebagai tersedia?",
+  "Tidak. Tampilkan status unit berdasarkan data yang diperbarui, misalnya tersedia, dalam proses, atau terjual. Cantumkan tanggal pembaruan bila memungkinkan dan minta calon pembeli mengonfirmasi ketersediaan sebelum mengambil keputusan.",
+  "### Apakah formulir minat perlu meminta dokumen identitas?",
+  "Biasanya tidak pada tahap pertanyaan awal. Cukup kumpulkan kontak dan kebutuhan dasar. Dokumen identitas hanya diminta ketika memang diperlukan pada tahap transaksi melalui proses yang aman dan dijelaskan kepada calon pembeli."]
 },
 {
   ...base, id:'website-restoran-menu-pemesanan', title:'Website Restoran dan Kafe: Menu, Jam Operasional, dan Pemesanan Meja',
@@ -123,7 +148,12 @@ export const seoPages20261216 = [
    'Jika menerima reservasi, terangkan apakah permintaan harus dikonfirmasi oleh staf atau langsung masuk ke sistem. Formulir dapat meminta tanggal, waktu pilihan, jumlah tamu, dan kontak. Jangan menampilkan pesan “meja berhasil dipesan” sebelum sistem atau staf benar-benar mengonfirmasi. Untuk takeaway atau delivery, jelaskan kanal pemesanan yang tersedia dan area layanan yang dapat dipenuhi.',
    '## Foto, aksesibilitas, dan pemeliharaan',
    'Gunakan foto makanan dan suasana yang mewakili kondisi tempat. Kompres gambar agar halaman tetap cepat dibuka, tulis teks alternatif yang menjelaskan isi gambar, dan pastikan teks menu terbaca di ponsel. Tentukan siapa yang memperbarui harga, menu habis, dan jam khusus. Website sederhana yang akurat lebih berguna daripada halaman penuh animasi yang informasinya kedaluwarsa.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Seberapa sering menu dan harga perlu diperbarui?",
+  "Perbarui setiap kali ada perubahan menu, harga, jam operasional, atau ketersediaan yang memengaruhi pelanggan. Tetapkan satu penanggung jawab dan periksa halaman penting sebelum periode ramai atau promosi.",
+  "### Apakah restoran wajib menyediakan pembayaran online?",
+  "Tidak. Pilihan pembayaran bergantung pada cara pemesanan dan operasional restoran. Website dapat dimulai dari menu, lokasi, reservasi, atau tombol pesan, lalu menambahkan pembayaran online setelah alur pesanan dan rekonsiliasi siap."]
 },
 {
   ...base, id:'website-supplier-katalog-b2b-spesifikasi', title:'Website Supplier B2B: Katalog Produk, Spesifikasi, dan Permintaan Harga',
@@ -142,7 +172,12 @@ export const seoPages20261216 = [
    'Dokumen seperti lembar spesifikasi, katalog PDF, atau sertifikat hanya boleh diunggah jika benar, masih berlaku, dan boleh dibagikan. Formulir RFQ dapat meminta perusahaan pembeli, kontak, produk, kuantitas, tujuan pengiriman, dan tenggat. Jangan menjanjikan harga otomatis jika penawaran perlu mempertimbangkan volume, ongkos kirim, dan syarat transaksi.',
    '## Hubungkan katalog dengan tim sales',
    'Tentukan siapa menerima inquiry dan berapa lama target tindak lanjut internal. Uji formulir, email notifikasi, dan tautan WhatsApp dari ponsel. Catat sumber prospek serta status penawaran agar pengelola dapat melihat halaman mana yang menghasilkan pertanyaan relevan. Website katalog dan company profile dapat dibangun bertahap sesuai prioritas produk.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Kapan supplier sebaiknya menampilkan harga publik?",
+  "Harga publik cocok jika harga relatif tetap dan mudah dipahami. Untuk produk dengan harga yang dipengaruhi volume, spesifikasi, ongkos kirim, atau negosiasi, tampilkan faktor penentu dan sediakan permintaan penawaran yang meminta informasi secukupnya.",
+  "### Informasi minimum apa yang perlu ada pada formulir RFQ?",
+  "Minta jenis produk, spesifikasi utama, jumlah perkiraan, lokasi tujuan, dan kontak bisnis. Jangan mewajibkan dokumen sensitif pada formulir awal. Tim sales dapat meminta rincian tambahan setelah kebutuhan calon pembeli dipahami."]
 },
 {
   ...base, id:'website-event-komunitas-registrasi-peserta', title:'Website Event dan Komunitas: Informasi Acara dan Registrasi Peserta',
@@ -161,7 +196,12 @@ export const seoPages20261216 = [
    'Minta data yang diperlukan untuk mengelola peserta, seperti nama, kontak, kategori tiket, dan kebutuhan aksesibilitas yang relevan. Setelah pengiriman, tampilkan status yang sesuai: permintaan diterima atau pembayaran menunggu, bukan tiket terbit jika proses belum selesai. Uji email konfirmasi, pembayaran bila tersedia, dan penanganan pendaftaran ganda.',
    '## Rencana pembaruan setelah acara',
    'Tentukan siapa yang mengubah agenda, lokasi, pembicara, atau status pendaftaran. Setelah acara, halaman dapat diperbarui menjadi ringkasan atau informasi dokumentasi dengan izin peserta dan pembicara. Landing page cocok untuk satu acara, sementara komunitas dengan agenda berulang mungkin memerlukan sistem konten dan pengelolaan event yang lebih lengkap.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Informasi apa yang harus diperbarui setelah pendaftaran dibuka?",
+  "Periksa kapasitas, jadwal, lokasi, pembicara, biaya, syarat peserta, dan tenggat pendaftaran. Jika ada perubahan, tampilkan pemberitahuan beserta tanggal pembaruannya agar peserta tidak bergantung pada informasi lama.",
+  "### Apa yang sebaiknya dilakukan pada halaman setelah acara selesai?",
+  "Ubah status acara menjadi selesai, simpan informasi yang masih berguna, dan jelaskan apakah materi atau dokumentasi tersedia. Jangan membiarkan formulir lama menerima data jika pendaftaran sudah ditutup."]
 },
 {
   ...base, id:'website-jasa-profesional-lead-generation', title:'Website Jasa Profesional: Cara Menjelaskan Layanan dan Mendapatkan Inquiry',
@@ -180,7 +220,12 @@ export const seoPages20261216 = [
    'Gunakan contoh pekerjaan yang memang boleh dipublikasikan dan terangkan peran tim secara akurat. Jika tidak dapat menampilkan nama klien, gunakan deskripsi anonim hanya dengan izin dan tanpa mengarang hasil. Untuk layanan custom, jelaskan faktor penentu harga dan cara mendapatkan estimasi, bukan angka pasti yang tidak sesuai dengan kompleksitas.',
    '## Ubah kunjungan menjadi percakapan yang terarah',
    'Form inquiry dapat menanyakan jenis kebutuhan, target waktu, fitur utama, dan kontak. Berikan konfirmasi setelah pesan benar-benar terkirim serta tentukan proses tindak lanjut. Pantau inquiry yang relevan, bukan hanya klik tombol. Hubungkan halaman layanan ke harga, portofolio, FAQ, dan kontak agar pengunjung dapat melanjutkan keputusan tanpa mencari ulang.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah penyedia jasa profesional harus mencantumkan harga?",
+  "Jika ruang lingkup dan biaya relatif tetap, harga atau kisaran yang telah disetujui dapat membantu calon klien menyaring pilihan. Jika biaya bergantung pada kondisi proyek, jelaskan faktor penentunya tanpa membuat nominal yang belum disahkan.",
+  "### Bagaimana menjaga data calon klien dari formulir inquiry?",
+  "Kumpulkan informasi yang benar-benar diperlukan, jelaskan tujuan penggunaannya, batasi akses internal, dan tentukan masa penyimpanan. Jangan meminta kata sandi, dokumen rahasia, atau data sensitif melalui formulir umum."]
 },
 {
   ...base, id:'maintenance-website-checklist-pemilik-bisnis', title:'Checklist Maintenance Website untuk Pemilik Bisnis: Backup, Update, dan Keamanan',
@@ -199,6 +244,11 @@ export const seoPages20261216 = [
    'Periksa pembaruan sistem, plugin, tema, dependensi, dan integrasi sebelum diterapkan. Uji pada lingkungan yang aman jika perubahan berisiko memengaruhi transaksi atau formulir. Tinjau akun administrator, aktivitas yang tidak biasa, tautan mencurigakan, dan masa berlaku sertifikat HTTPS. Jangan menghapus log atau bukti insiden sebelum diperiksa.',
    '## Uji fungsi yang dilihat pelanggan',
    'Buka halaman penting dari ponsel dan desktop. Kirim formulir uji, periksa tautan, gambar, tombol WhatsApp, halaman checkout bila ada, dan email notifikasi. Pantau kecepatan serta error yang muncul. Buat jadwal berdasarkan risiko dan frekuensi perubahan situs. Layanan maintenance perlu memiliki daftar pekerjaan, batas respons, dan biaya yang disepakati secara tertulis.'
-  ]
+  ,
+  "## Pertanyaan yang sering diajukan",
+  "### Seberapa sering website perlu di-backup?",
+  "Frekuensinya bergantung pada seberapa sering konten dan transaksi berubah serta berapa banyak data yang dapat diterima jika hilang. Tentukan jadwal yang sesuai, simpan salinan terpisah, dan uji pemulihan, bukan hanya memeriksa bahwa file backup ada.",
+  "### Apakah maintenance rutin otomatis mencakup redesign atau fitur baru?",
+  "Tidak. Pembaruan, pemeriksaan, dan backup rutin berbeda dari redesign, migrasi, integrasi, atau pengembangan fitur. Ruang lingkup, waktu, dan biaya pekerjaan tambahan perlu disepakati secara terpisah."]
 }
 ];

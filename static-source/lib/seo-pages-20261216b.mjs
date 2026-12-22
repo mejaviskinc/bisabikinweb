@@ -27,7 +27,12 @@ export const seoPages20261216b = [
  'Jangan menampilkan daftar siswa, nilai, nomor identitas, alamat rumah, atau foto anak tanpa dasar dan persetujuan yang sesuai. Formulir publik cukup meminta data yang benar-benar diperlukan untuk tahap pendaftaran. Jelaskan tujuan pengumpulan, akses petugas, masa penyimpanan, dan kanal pertanyaan privasi. Hindari mengirim dokumen sensitif melalui tautan terbuka.',
  '## Atur pengelolaan konten dan akses',
  'Tentukan editor untuk berita, petugas PPDB, dan administrator teknis dengan hak akses berbeda. Sediakan panduan singkat untuk memperbarui kalender, mengganti formulir, dan mengarsipkan pengumuman. Uji tampilan ponsel, keterbacaan dokumen, aksesibilitas, dan tautan kontak. Website sekolah yang terawat membantu publik menemukan informasi resmi tanpa bergantung pada unggahan media sosial yang cepat tenggelam.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Bagaimana mencegah informasi PPDB lama tetap ditemukan orang tua?",
+  "Cantumkan tahun ajaran dan tanggal berlaku, tunjuk pengelola informasi, lalu arsipkan atau tandai periode yang sudah berakhir. Periksa formulir dan nomor kontak setelah pendaftaran ditutup agar tidak menerima data untuk proses yang sudah selesai.",
+  "### Apakah foto dan data siswa boleh ditampilkan di website?",
+  "Gunakan hanya materi yang memiliki persetujuan dan sesuai kebijakan sekolah. Batasi data pribadi yang dipublikasikan, terutama identitas, jadwal, lokasi rinci, dan informasi yang dapat meningkatkan risiko bagi siswa."]
 },
 {
  ...base,id:'website-hotel-homestay-reservasi-langsung',title:'Website Hotel dan Homestay: Informasi Kamar dan Reservasi Langsung',
@@ -45,7 +50,12 @@ export const seoPages20261216b = [
  'Alur sederhana dapat meminta tanggal, jumlah tamu, tipe kamar, dan kontak, lalu staf mengonfirmasi ketersediaan. Sistem reservasi langsung membutuhkan sinkronisasi inventori, perhitungan harga, pajak atau biaya, pembayaran, notifikasi, dan pencegahan pemesanan ganda. Jangan menampilkan ketersediaan real-time jika kalender tidak benar-benar tersambung dengan sumber inventori.',
  '## Optimalkan halaman lokasi dan kepercayaan',
  'Tampilkan alamat, petunjuk perjalanan, area parkir, akses transportasi, dan kontak yang aktif. Jika properti memiliki beberapa lokasi, buat halaman masing-masing hanya untuk properti nyata dengan informasi unik. Uji formulir dari ponsel dan desktop, pastikan email konfirmasi masuk, dan siapkan prosedur ketika staf tidak dapat menjawab permintaan secara langsung.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah formulir reservasi langsung menjamin kamar tersedia?",
+  "Tidak jika sistem belum terhubung dengan inventaris kamar secara real time. Jelaskan apakah formulir hanya mengirim permintaan atau langsung mengonfirmasi reservasi, lalu sebutkan kapan tamu menerima kepastian.",
+  "### Kebijakan apa yang harus terlihat sebelum tamu memesan?",
+  "Tampilkan ketentuan check-in dan check-out, pembatalan, perubahan tanggal, biaya tambahan, kapasitas tamu, serta aturan properti yang berlaku. Gunakan kebijakan resmi yang benar-benar diterapkan dan perbarui ketika berubah."]
 },
 {
  ...base,id:'website-manufaktur-pabrik-kemampuan-produksi',title:'Website Manufaktur: Kapabilitas Pabrik, Spesifikasi, dan Permintaan Penawaran',
@@ -63,7 +73,12 @@ export const seoPages20261216b = [
  'Jika menyebut standar, audit, sertifikat, atau sistem manajemen, pastikan nama, ruang lingkup, lembaga penerbit, dan masa berlaku sesuai dokumen. Jangan menggunakan logo sertifikasi tanpa hak. Pisahkan kemampuan internal dari pengujian yang dilakukan laboratorium atau mitra eksternal. Calon pembeli harus dapat membedakan klaim pemasaran dan bukti teknis.',
  '## Rancang permintaan penawaran untuk tim sales',
  'Form RFQ dapat meminta perusahaan, kontak, kategori produk, kuantitas, tujuan pengiriman, spesifikasi, dan tenggat. Beri opsi untuk mengirim dokumen melalui kanal yang aman dan jelaskan siapa yang akan meninjau. Jangan menjanjikan harga otomatis jika biaya perlu dihitung berdasarkan material, tooling, volume, dan jadwal. Uji notifikasi, pencatatan prospek, serta tindak lanjut internal sebelum situs dipublikasikan.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah kapasitas produksi di website boleh ditampilkan sebagai angka tetap?",
+  "Tampilkan angka hanya jika sumber internalnya jelas dan masih berlaku. Bedakan kapasitas teoritis, kapasitas terpasang, dan kapasitas yang tersedia untuk pesanan baru. Jelaskan bahwa jadwal produksi dapat dipengaruhi spesifikasi dan antrean.",
+  "### Apa yang perlu diminta pada formulir permintaan penawaran pabrik?",
+  "Minta jenis produk, spesifikasi, standar yang relevan, jumlah, target waktu, dan lokasi pengiriman. Informasi tersebut membantu tim menilai kebutuhan awal tanpa meminta dokumen rahasia yang belum diperlukan."]
 },
 {
  ...base,id:'website-konsultan-hukum-informasi-layanan',title:'Website Firma Hukum: Area Praktik, Profil Advokat, dan Kontak Klien',
@@ -81,7 +96,12 @@ export const seoPages20261216b = [
  'Formulir kontak publik sebaiknya meminta ringkasan singkat dan informasi kontak, bukan meminta seluruh bukti perkara atau data sensitif. Beri peringatan agar pengunjung tidak mengirim informasi rahasia sebelum pemeriksaan konflik kepentingan dan hubungan profesional dilakukan. Jelaskan siapa yang menerima pesan dan bagaimana data awal ditangani.',
  '## Buat proses konsultasi mudah dipahami',
  'Terangkan apakah konsultasi perlu janji, apakah ada biaya, dokumen apa yang perlu dibawa, dan kapan kantor biasanya merespons. Jangan menampilkan tombol yang menyiratkan hubungan pengacara-klien telah terbentuk. Periksa nomor kontak, keamanan situs, kebijakan privasi, dan seluruh konten bersama penanggung jawab firma sebelum peluncuran.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah artikel di website firma hukum merupakan nasihat hukum untuk semua pembaca?",
+  "Tidak otomatis. Artikel umum dapat membantu menjelaskan topik, tetapi penerapannya bergantung pada fakta dan aturan yang relevan. Jelaskan bahwa pembaca perlu berkonsultasi untuk menilai keadaan spesifik dan bahwa hubungan profesional mengikuti ketentuan engagement yang disepakati.",
+  "### Bolehkah firma hukum menampilkan nama dan perkara klien?",
+  "Hanya jika publikasi diizinkan dan tidak melanggar kewajiban kerahasiaan atau ketentuan profesi. Jika izin tidak tersedia, gunakan uraian umum atau contoh anonim yang tidak memungkinkan identitas klien dikenali."]
 },
 {
  ...base,id:'website-arsitek-portofolio-proyek-proses-desain',title:'Website Arsitek: Portofolio Proyek, Proses Desain, dan Brief Klien',
@@ -99,7 +119,12 @@ export const seoPages20261216b = [
  'Formulir awal dapat menanyakan jenis bangunan, lokasi, luas perkiraan, kebutuhan ruang, kondisi lahan, anggaran indikatif, dan target waktu. Jelaskan bahwa informasi tersebut dipakai untuk menilai kecocokan awal, bukan penawaran final. Hindari meminta dokumen kepemilikan atau data pribadi yang tidak diperlukan pada tahap pertama.',
  '## Buat portofolio cepat dan nyaman dibaca',
  'Kelompokkan proyek berdasarkan tipe atau layanan, sediakan teks alternatif gambar, dan kompres aset berukuran besar. Pastikan navigasi proyek berikutnya, tautan kontak, serta tampilan ponsel berfungsi. Jika studio memiliki beberapa disiplin, pisahkan halaman layanan dengan penjelasan yang spesifik agar calon klien tidak perlu menebak siapa yang mengerjakan bagian tertentu.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Bagaimana membedakan proyek konsep dan proyek yang sudah dibangun?",
+  "Beri label yang jelas pada visual konsep, render, desain kompetisi, dan proyek terbangun. Jelaskan peran arsitek serta tahap proyek agar pengunjung tidak mengira gambar konseptual sebagai dokumentasi bangunan selesai.",
+  "### Apa yang perlu disiapkan calon klien sebelum konsultasi desain?",
+  "Siapkan lokasi atau kondisi lahan, kebutuhan ruang, tujuan proyek, perkiraan anggaran, target waktu, dan referensi gaya. Informasi awal ini membantu percakapan lebih terarah, tetapi detail teknis tetap perlu diperiksa melalui proses profesional."]
 },
 {
  ...base,id:'website-organisasi-nirlaba-donasi-transparansi',title:'Website Yayasan dan Organisasi Nirlaba: Program, Donasi, dan Transparansi',
@@ -121,7 +146,12 @@ export const seoPages20261216b = [
  'Tampilkan kontak organisasi yang benar-benar dipantau dan jelaskan siapa yang dapat menjawab pertanyaan tentang program, donasi, atau laporan. Jika ada koreksi atas informasi publik, catat bagian yang diperbaiki dan tanggal pembaruannya. Hindari mengumpulkan dokumen identitas melalui formulir umum; arahkan proses verifikasi sensitif ke kanal yang aman dan telah disetujui pengurus.',
  '## Tetapkan pengelola dan jadwal pembaruan',
  'Tentukan siapa yang berwenang memperbarui profil, laporan, jadwal kegiatan, dan informasi donasi. Berikan akses admin sesuai tugas, gunakan autentikasi yang kuat, dan cabut akses ketika relawan atau pengurus tidak lagi mengelola situs. Periksa tautan pembayaran dan kontak secara berkala agar pengunjung tidak diarahkan ke kanal lama atau akun yang sudah tidak digunakan.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah laporan donasi harus menampilkan identitas penerima manfaat?",
+  "Tidak. Laporan dapat menjelaskan periode, jumlah agregat, program, dan penggunaan dana tanpa membuka identitas atau lokasi pribadi penerima manfaat. Data yang dapat mengidentifikasi seseorang hanya boleh dibagikan jika ada dasar dan persetujuan yang sesuai.",
+  "### Bagaimana donatur memastikan kanal pembayaran adalah kanal resmi?",
+  "Publikasikan nama penerima dana dan kanal yang disetujui organisasi, lalu sediakan kontak verifikasi yang dipantau. Perbarui informasi jika rekening atau penyedia pembayaran berubah dan jangan meminta donatur mengirim data rahasia melalui formulir umum."]
 },
 {
  ...base,id:'website-portofolio-freelancer-personal-brand',title:'Website Portofolio Freelancer: Studi Kasus, Layanan, dan Kontak Profesional',
@@ -139,7 +169,12 @@ export const seoPages20261216b = [
  'Calon klien perlu mengetahui cara brief dikumpulkan, bagaimana estimasi dibuat, jadwal komunikasi, jumlah revisi, pembayaran, dan serah terima. Tampilkan kisaran harga hanya jika masih akurat dan jelaskan faktor yang memengaruhinya. Sediakan formulir singkat untuk jenis pekerjaan, target waktu, dan kontak.',
  '## Rawat reputasi digital',
  'Pastikan domain, email profesional, tautan media sosial, dan profil portofolio konsisten. Minta izin sebelum memasang logo atau testimoni klien. Perbarui proyek yang sudah tidak relevan dan cek tautan secara berkala. Website pribadi yang fokus pada bukti kerja dan proses yang jelas biasanya lebih membantu daripada klaim “ahli nomor satu” tanpa dasar.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Bolehkah freelancer menampilkan proyek yang terikat NDA?",
+  "Jangan mempublikasikan materi atau identitas yang dilindungi perjanjian. Jika diizinkan, gunakan ringkasan anonim yang tidak membuka klien, data, atau detail rahasia. Alternatifnya, buat proyek demonstrasi dan beri label sebagai konsep.",
+  "### Apakah freelancer perlu memasang daftar harga di portofolio?",
+  "Jika layanan memiliki ruang lingkup standar, harga awal yang telah disetujui dapat membantu menyaring inquiry. Untuk pekerjaan khusus, jelaskan faktor biaya seperti kompleksitas, jumlah output, tenggat, dan revisi tanpa mengarang nominal."]
 },
 {
  ...base,id:'website-klinik-kecantikan-salon-booking-layanan',title:'Website Salon dan Klinik Kecantikan: Daftar Treatment, Harga, dan Booking',
@@ -157,7 +192,12 @@ export const seoPages20261216b = [
  'Formulir dapat meminta layanan, tanggal, waktu, staf pilihan bila tersedia, dan kontak. Jelaskan kapan booking dianggap terkonfirmasi, apakah perlu deposit, batas keterlambatan, serta aturan perubahan dan pembatalan. Jangan mengirim konfirmasi final jika jadwal belum dicek. Uji notifikasi ke pelanggan dan admin agar tidak ada permintaan yang hilang.',
  '## Jaga privasi dan pembaruan informasi',
  'Jangan meminta riwayat kesehatan atau foto pribadi melalui formulir umum jika tidak ada sistem perlindungan dan tujuan yang jelas. Batasi akses data pelanggan dan jelaskan kebijakan privasi. Tetapkan penanggung jawab untuk memperbarui harga, layanan, jam buka, serta staf yang tersedia. Periksa seluruh halaman dari ponsel sebelum promosi.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Bolehkah website menjanjikan hasil treatment tertentu?",
+  "Hindari janji hasil yang sama untuk setiap orang atau klaim permanen tanpa dasar. Jelaskan informasi layanan secara seimbang dan minta tenaga profesional yang berwenang meninjau klaim, terutama jika layanan termasuk tindakan medis.",
+  "### Data apa yang dibutuhkan untuk membuat janji?",
+  "Biasanya nama, kontak, layanan yang dipilih, serta waktu yang diinginkan sudah cukup untuk permintaan awal. Data kesehatan atau informasi sensitif hanya dikumpulkan bila benar-benar diperlukan melalui proses yang aman dan dijelaskan."]
 },
 {
  ...base,id:'website-distributor-dealer-jaringan-cabang',title:'Website Distributor dan Dealer: Jaringan Cabang, Produk, dan Layanan Purna Jual',
@@ -175,7 +215,12 @@ export const seoPages20261216b = [
  'Jelaskan masa garansi, pihak yang menangani klaim, dokumen yang dibutuhkan, pengecualian, serta saluran dukungan. Bedakan garansi produsen dengan layanan tambahan dari dealer. Jangan menjanjikan penggantian atau waktu penyelesaian yang belum dikonfirmasi oleh kebijakan resmi.',
  '## Hubungkan katalog dengan proses penjualan',
  'Tombol inquiry sebaiknya membawa konteks produk atau cabang yang dipilih agar pelanggan tidak perlu mengulang informasi. Form dapat meminta model, jumlah, lokasi, dan kontak. Jika transaksi dilakukan melalui toko fisik atau kanal lain, jelaskan langkah selanjutnya. Uji tautan, data produk, serta notifikasi admin secara berkala.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Apakah semua reseller atau titik penjualan boleh disebut cabang resmi?",
+  "Tidak. Bedakan cabang milik perusahaan, dealer resmi, reseller, dan mitra independen. Cantumkan status hubungan secara akurat dan gunakan alamat hanya jika lokasi tersebut benar serta disetujui untuk dipublikasikan.",
+  "### Bagaimana menjaga informasi stok produk tetap akurat?",
+  "Tentukan sistem atau penanggung jawab pembaruan, tampilkan tanggal pemeriksaan bila stok tidak real time, dan sediakan cara untuk mengonfirmasi ketersediaan. Jangan menampilkan status tersedia jika data belum diperiksa."]
 },
 {
  ...base,id:'website-umkm-produk-lokal-katalog-pemesanan',title:'Website UMKM Produk Lokal: Katalog, Cerita Produk, dan Pemesanan',
@@ -193,6 +238,11 @@ export const seoPages20261216b = [
  'Profil usaha dapat menjelaskan asal produk, proses pembuatan, bahan baku, dan nilai lokal yang dapat dibuktikan. Foto proses perlu mendapat izin dari orang yang terlihat. Jika produk dibuat oleh kelompok atau mitra, jelaskan peran masing-masing secara akurat. Cerita yang spesifik lebih meyakinkan daripada klaim superlatif tanpa bukti.',
  '## Siapkan proses pemesanan dan pengiriman',
  'Jelaskan area pengiriman, estimasi yang bersifat perkiraan, biaya, minimum order bila ada, metode pembayaran, serta kebijakan retur. Uji pesan otomatis, tautan WhatsApp, dan konfirmasi pesanan. Tetapkan siapa yang memperbarui harga dan stok. Tautkan halaman produk dengan kategori dan FAQ agar pembeli dapat menemukan informasi tanpa harus bertanya dari awal.'
- ]
+ ,
+  "## Pertanyaan yang sering diajukan",
+  "### Kapan UMKM cukup memakai katalog dan belum membutuhkan toko online?",
+  "Katalog cocok jika pelanggan masih perlu bertanya atau memesan melalui percakapan. Toko online lebih sesuai ketika bisnis membutuhkan keranjang, checkout, pembayaran, dan pencatatan pesanan yang berjalan di website.",
+  "### Informasi pengiriman apa yang perlu dijelaskan pada katalog produk?",
+  "Jelaskan wilayah layanan, pilihan pengiriman yang tersedia, perkiraan waktu, faktor biaya, minimum pesanan bila ada, dan kebijakan retur. Hindari menjanjikan waktu atau ongkos tetap jika bergantung pada alamat dan penyedia logistik."]
 }
 ];

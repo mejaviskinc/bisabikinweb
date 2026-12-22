@@ -160,6 +160,8 @@ for(const guide of featuredSeoGuides){
  assert.equal(first(html,/<link rel="canonical" href="([^"]+)"/),url,guide.id+' must self-canonicalize');
  assert.match(first(html,/<meta name="robots" content="([^"]+)"/),/^index,follow/,guide.id+' must pass the editorial indexability gate');
  assert.ok(first(html,/<meta name="description" content="([^"]+)"/).length>=55,guide.id+' needs a useful unique meta description');
+ assert.ok(html.includes('Pertanyaan yang sering diajukan'),guide.id+' needs a visible FAQ section');
+ assert.ok([...html.matchAll(/<h3>/g)].length>=2,guide.id+' needs at least two question headings');
 }
 assert.equal(featuredSeoGuides.length,20,'The two December SEO batches should contain exactly 20 unique guide records');
 const exportArticleHtml=await getHtml('artikel/website-ekspor-bisnis-internasional');
