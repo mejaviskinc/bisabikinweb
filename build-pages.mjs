@@ -344,6 +344,9 @@ await writeFile('site-dist/auto-artikel/index.html',monitorGithubApi);
 
 // Generate ads.txt from the same publisher ID as the verification tag.
 await writeFile('site-dist/ads.txt',`google.com, ${adsenseClient.replace(/^ca-/,'')}, DIRECT, f08c47fec0942fa0\n`);
+// Publish the separately authenticated infrastructure dashboard (kept out of the public sitemap).
+await mkdir('site-dist/control-center',{recursive:true});
+await writeFile('site-dist/control-center/index.html',protectHtml(await readFile('public-assets/control-center/index.html','utf8')));
 await writeFile('site-dist/.nojekyll','');await writeFile('site-dist/CNAME','bisabikinweb.site\n');
 // Apply the same security policy to the retained standalone invitation demo.
 const invitationPath='site-dist/undangan-jawa-tengah/index.html';
