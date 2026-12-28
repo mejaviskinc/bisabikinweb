@@ -416,7 +416,6 @@ export const geoGuideArticles = [
       "Jika katalog dan proses operasional sudah dipetakan, bandingkan kebutuhan tersebut dengan layanan website ecommerce di https://bisabikinweb.site/jasa/ecommerce/, komponen paket di https://bisabikinweb.site/harga/, serta contoh pekerjaan di https://bisabikinweb.site/portfolio/. Untuk membahas ruang lingkup, gunakan https://bisabikinweb.site/kontak/. Fitur akhir, biaya, dan tanggung jawab pengelolaan harus disepakati sebelum pengembangan dimulai."
     ]
   },
-,
   {
     "id": "cara-membaca-google-analytics-4-traffic-website",
     "title": "Cara Membaca Google Analytics 4: Traffic, Halaman Masuk, dan Leads",
