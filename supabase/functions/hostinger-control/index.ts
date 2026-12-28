@@ -32,7 +32,7 @@ async function requireAdmin(req:Request){
   if(!userRes.ok||!user?.email)throw Object.assign(new Error("Sesi login tidak valid."),{status:401});
   const email=String(user.email).trim().toLowerCase();
   const dbKey=service;
-  const allowRes=await fetch(root+"/rest/v1/bbweb_admin_allowlist?select=email&email=eq."+encodeURIComponent(email)+"&limit=1",{headers:{apikey:dbKey,Authorization:"Bearer "+dbKey,Accept:"application/json"},signal:AbortSignal.timeout(10000)});
+  const dbHeaders:Record<string,string>={apikey:dbKey,Accept:"application/json"};if(!dbKey.startsWith("sb_secret_"))dbHeaders.Authorization="Bearer "+dbKey;const allowRes=await fetch(root+"/rest/v1/bbweb_admin_allowlist?select=email&email=eq."+encodeURIComponent(email)+"&limit=1",{headers:dbHeaders,signal:AbortSignal.timeout(10000)});
   const allow:any=await allowRes.json().catch(()=>null);
   if(!allowRes.ok)throw Object.assign(new Error("Validasi administrator gagal."),{status:503});
   if(!Array.isArray(allow)||allow[0]?.email!==email)throw Object.assign(new Error("Akses Control Center tidak diizinkan."),{status:403});
