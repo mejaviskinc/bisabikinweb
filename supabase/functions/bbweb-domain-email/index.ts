@@ -12,9 +12,9 @@ Deno.serve(async(req:Request)=>{
  let input:any;try{input=await req.json()}catch{return reply({error:"Invalid JSON"},400)}
  const orderId=String(input?.order_id||"");if(orderId&&!/^[a-f0-9-]{36}$/i.test(orderId))return reply({error:"Invalid order id"},400);
  try{
-  if(orderId)await db("rpc/bbweb_enqueue_domain_email_jobs",{method:"POST",body:JSON.stringify({p_order_id:orderId})});
+  if(orderId)await db("rpc/bbweb_enqueue_domain_email_jobs","POST",{p_order_id:orderId});
   const token=Deno.env.get("HOSTINGER_MAIL_API_TOKEN")||"";if(!token)return reply({configured:false,message:"Email tersimpan di antrean; HOSTINGER_MAIL_API_TOKEN belum tersedia."},503);
-  const jobs=await db("rpc/bbweb_claim_domain_email_jobs",{method:"POST",body:JSON.stringify({p_order_id:orderId||null,p_max:8})});
+  const jobs=await db("rpc/bbweb_claim_domain_email_jobs","POST",{p_order_id:orderId||null,p_max:8});
   let sent=0,failed=0;
   for(const job of Array.isArray(jobs)?jobs:[]){
    try{
