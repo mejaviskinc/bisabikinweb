@@ -4,6 +4,7 @@ import { ArrowUpRight, CheckCircle2, Clock3, Heart, LogOut, MapPin, Package, Ref
 import { customerApi, customerGetSession, customerSendPasswordReset, customerSignIn, customerSignOut, customerSignUp, type CustomerSession } from '../lib/customer';
 import { money } from '../lib/data';
 import { ProductCard } from './Commerce';
+import DomainDnsManager from './DomainDnsManager';
 
 const emptyAddress = { address: '', district: '', city: '', province: '', postcode: '' };
 const emptyProfile = { full_name: '', phone: '', company: '', default_shipping_address: emptyAddress };
@@ -19,7 +20,7 @@ export default function BuyerDashboard({ wish, products, toggleWish }: { wish: s
   const [busy, setBusy] = useState(false);
   const [busyOrder, setBusyOrder] = useState('');
   const [mode, setMode] = useState<'login' | 'signup' | 'reset'>('login');
-  const [tab, setTab] = useState<'overview' | 'orders' | 'profile' | 'favorites'>('overview');
+  const [tab, setTab] = useState<'overview' | 'orders' | 'profile' | 'favorites' | 'dns'>('overview');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [registerName, setRegisterName] = useState('');
@@ -201,6 +202,7 @@ export default function BuyerDashboard({ wish, products, toggleWish }: { wish: s
         <button className={tab === 'overview' ? 'active' : ''} onClick={() => setTab('overview')}><Wallet size={16}/> Ringkasan</button>
         <button className={tab === 'orders' ? 'active' : ''} onClick={() => setTab('orders')}><Package size={16}/> Pesanan <span>{orders.length}</span></button>
         <button className={tab === 'profile' ? 'active' : ''} onClick={() => setTab('profile')}><UserRound size={16}/> Profil & alamat</button>
+        <button className={tab === 'dns' ? 'active' : ''} onClick={() => setTab('dns')}><ShieldCheck size={16}/> Domain & DNS</button>
         <button className={tab === 'favorites' ? 'active' : ''} onClick={() => setTab('favorites')}><Heart size={16}/> Favorit <span>{wish.length}</span></button>
       </nav>
       {error && <p className="error buyer-alert" role="alert">{error}</p>}
@@ -242,6 +244,8 @@ export default function BuyerDashboard({ wish, products, toggleWish }: { wish: s
           <button className="btn primary" disabled={busy}>{busy ? 'Menyimpan…' : 'Simpan profil'} <ArrowUpRight size={17}/></button>
         </form>
       </div>}
+
+      {tab === 'dns' && <DomainDnsManager session={session}/>}
 
       {tab === 'favorites' && <>
         <div className="buyer-section-heading"><div><span className="eyebrow">SAVED FOR LATER</span><h2>Produk favorit</h2><p>Wishlist saat ini disimpan di perangkat ini.</p></div><ShoppingBag size={20}/></div>

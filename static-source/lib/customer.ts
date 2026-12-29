@@ -128,3 +128,18 @@ export async function customerApi(action: string, data: Record<string, any> = {}
   if (!response.ok) throw new Error(String(payload?.error || payload?.message || 'Permintaan dashboard gagal (' + response.status + ').'));
   return payload;
 }
+
+
+export async function customerDnsApi(action: string, data: Record<string, any> = {}, token?: string): Promise<any> {
+  if (!token) throw new Error('Sesi login tidak ditemukan. Silakan login kembali.');
+  const response = await fetch(FUNCTIONS_URL + '/bbweb-dns-manager', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: 'Bearer ' + token },
+    body: JSON.stringify({ action, ...data }), cache: 'no-store'
+  });
+  const raw = await response.text();
+  let payload: any = null;
+  if (raw) { try { payload = JSON.parse(raw); } catch { payload = { message: raw }; } }
+  if (!response.ok) throw new Error(String(payload?.error || payload?.message || 'Permintaan DNS gagal (' + response.status + ').'));
+  return payload;
+}
