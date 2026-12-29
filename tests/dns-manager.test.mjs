@@ -51,6 +51,9 @@ test('Domain payment email worker uses official mailbox and idempotent outbox',(
  assert.match(worker,/bbweb_claim_domain_email_jobs/);
  assert.match(worker,/bbweb_enqueue_domain_email_jobs/);
  assert.match(migration,/unique\(order_id,event_type,recipient_role\)/);
- assert.match(migration,/for update skip locked/);\n assert.match(migration,/enable row level security/);\n assert.match(migration,/claimed_at<now\(\)-interval '10 minutes'/);\n assert.match(worker,/db\(\"rpc\/bbweb_enqueue_domain_email_jobs\",\"POST\"/);
+ assert.match(migration,/for update skip locked/);
+ assert.match(migration,/enable row level security/);
+ assert.match(migration,/claimed_at<now\(\)-interval '10 minutes'/);
+ assert.match(worker,/db\(\"rpc\/bbweb_enqueue_domain_email_jobs\",\"POST\"/);
  assert.match(webhook,/await notifyDomainEmail\(settled\.order_id\)/);
 });
