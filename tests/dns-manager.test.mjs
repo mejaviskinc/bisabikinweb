@@ -38,3 +38,17 @@ test('Customer dashboard exposes DNS manager only inside authenticated buyer are
  assert.match(ui,/update_record/);
  assert.match(ui,/delete_record/);
 });
+
+
+test('Domain payment email worker uses official mailbox and idempotent outbox',()=>{
+ const worker=read('supabase/functions/bbweb-domain-email/index.ts');
+ const migration=read('supabase/migrations/20261229010000_domain_email_outbox.sql');
+ const webhook=read('supabase/functions/bbweb-domain-doku-webhook/index.ts');
+ assert.match(worker,/bussines@bisabikinweb\.site/);
+ assert.match(worker,/HOSTINGER_MAIL_API_TOKEN/);
+ assert.match(worker,/bbweb_claim_domain_email_jobs/);
+ assert.match(worker,/bbweb_enqueue_domain_email_jobs/);
+ assert.match(migration,/unique\(order_id,event_type,recipient_role\)/);
+ assert.match(migration,/for update skip locked/);
+ assert.match(webhook,/await notifyDomainEmail\(settled\.order_id\)/);
+});
