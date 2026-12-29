@@ -9,11 +9,11 @@ async function send(to:string,subject:string,html:string,text:string,token:strin
 Deno.serve(async(req:Request)=>{
  if(req.method!=="POST")return reply({error:"Method not allowed"},405);
  const key=serviceKey();if(!key||req.headers.get("authorization")!=="Bearer "+key)return reply({error:"Unauthorized"},401);
- const token=Deno.env.get("HOSTINGER_MAIL_API_TOKEN")||"";if(!token)return reply({configured:false,message:"HOSTINGER_MAIL_API_TOKEN belum tersedia; email tetap berada di antrean."},503);
  let input:any;try{input=await req.json()}catch{return reply({error:"Invalid JSON"},400)}
  const orderId=String(input?.order_id||"");if(orderId&&!/^[a-f0-9-]{36}$/i.test(orderId))return reply({error:"Invalid order id"},400);
  try{
   if(orderId)await db("rpc/bbweb_enqueue_domain_email_jobs",{method:"POST",body:JSON.stringify({p_order_id:orderId})});
+  const token=Deno.env.get("HOSTINGER_MAIL_API_TOKEN")||"";if(!token)return reply({configured:false,message:"Email tersimpan di antrean; HOSTINGER_MAIL_API_TOKEN belum tersedia."},503);
   const jobs=await db("rpc/bbweb_claim_domain_email_jobs",{method:"POST",body:JSON.stringify({p_order_id:orderId||null,p_max:8})});
   let sent=0,failed=0;
   for(const job of Array.isArray(jobs)?jobs:[]){
