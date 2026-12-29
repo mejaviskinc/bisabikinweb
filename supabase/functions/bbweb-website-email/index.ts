@@ -2,7 +2,7 @@
 // Required secret: HOSTINGER_MAIL_API_TOKEN (Hostinger Panel scoped to bussines@bisabikinweb.site).
 const BUSINESS_SENDER='bussines@bisabikinweb.site';
 const BUSINESS_MAILBOX_ID='AC5774d7c90567091132114c549377';
-const SALES_SENDER='sales@bisabikinweb.site';
+const SALES_SENDER=BUSINESS_SENDER;
 const SITE='https://bisabikinweb.site';
 const esc=(x:unknown)=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
 const cash=(n:unknown)=>n==null?'Menunggu penawaran':new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n));
@@ -109,9 +109,8 @@ Deno.serve(async(req:Request)=>{
     }
     const mail=emailContent(job,order,sandbox,paymentDetails);
     const customerRecipient=job.recipient_role!=='admin';
-    const apiToken=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAIL_API_TOKEN')||''):businessToken;
-    const mailboxId=customerRecipient?(Deno.env.get('HOSTINGER_SALES_MAILBOX_ID')||''):BUSINESS_MAILBOX_ID;
-    if(customerRecipient&&(!apiToken||!mailboxId))throw Error('SALES_MAILBOX_NOT_CONFIGURED');
+    const apiToken=businessToken;
+    const mailboxId=BUSINESS_MAILBOX_ID;
     await sendMail(job.recipient_email,mail,apiToken,mailboxId);
     await database('bbweb_website_email_outbox?id=eq.'+encodeURIComponent(job.id)+'&status=eq.sending','PATCH',{status:'sent',sent_at:new Date().toISOString(),last_error:''});
     sent++;
