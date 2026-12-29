@@ -10,7 +10,9 @@ test('Customer DNS API authenticates users and checks paid, registered domain ow
  assert.match(fn,/auth\/v1\/user/);
  assert.match(fn,/email_confirmed_at/);
  assert.match(fn,/bbweb_domain_orders/);
- assert.match(fn,/user_id=eq\./);
+ assert.match(fn,/user_id\.eq\./);
+ assert.match(fn,/buyer_email\.eq\./);
+ assert.match(fn,/email\.eq\./);
  assert.match(fn,/payment_status=eq\.paid/);
  assert.match(fn,/status=eq\.registered/);
  assert.match(fn,/bbweb_website_orders/);
