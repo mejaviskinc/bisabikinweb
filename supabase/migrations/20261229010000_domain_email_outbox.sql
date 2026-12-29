@@ -14,6 +14,9 @@ create table if not exists public.bbweb_domain_email_outbox (
  unique(order_id,event_type,recipient_role)
 );
 create index if not exists bbweb_domain_email_outbox_ready_idx on public.bbweb_domain_email_outbox(status,next_attempt_at,created_at);
+alter table public.bbweb_domain_email_outbox enable row level security;
+revoke all on table public.bbweb_domain_email_outbox from public,anon,authenticated;
+grant all on table public.bbweb_domain_email_outbox to service_role;
 create or replace function public.bbweb_enqueue_domain_email_jobs(p_order_id uuid)
 returns integer language plpgsql security definer set search_path=public as $$
 declare v_order public.bbweb_domain_orders%rowtype; v_count integer:=0;
@@ -34,7 +37,7 @@ begin
  return query
  with candidates as (
   select id from public.bbweb_domain_email_outbox
-  where status in ('pending','failed') and next_attempt_at<=now() and attempts<8
+  where (status in ('pending','failed') or (status='processing' and claimed_at<now()-interval '10 minutes')) and next_attempt_at<=now() and attempts<8
    and (p_order_id is null or order_id=p_order_id)
   order by created_at for update skip locked limit greatest(1,least(coalesce(p_max,8),20))
  )
